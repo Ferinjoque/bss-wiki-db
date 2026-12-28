@@ -19,8 +19,7 @@ ROOT = Path(__file__).resolve().parent.parent
 WIKI = ROOT / "wiki"
 CACHE = ROOT / ".cache" / "html"
 INDEX = WIKI / "index.json"
-# The site states no licence, so its data stays in the ignored cache and out of the repo.
-COMBO_FILE = ROOT / ".cache" / "combos.json"
+COMBO_FILE = ROOT / "sources" / "mixante" / "combos.json"
 
 _last = 0.0
 

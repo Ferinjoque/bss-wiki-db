@@ -3,7 +3,8 @@ MIT License
 Copyright (c) 2026 Fernando Injoque
 
 This licence covers the code in this repository. The files in wiki/ are text by
-the Bee Swarm Simulator Wiki contributors and stay under CC BY-SA, see README.md.
+the Bee Swarm Simulator Wiki contributors and stay under CC BY-SA. The hive combo
+data in sources/mixante is by mixante and is not covered either. See README.md.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

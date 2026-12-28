@@ -22,11 +22,9 @@ You need [uv](https://docs.astral.sh/uv/) and git. The wiki text comes with the 
 ```
 git clone https://github.com/Ferinjoque/bss-wiki-db.git
 cd bss-wiki-db
-uv run bss sync --combos
+uv run bss build
 uv run bss search pinecone beequip
 ```
-
-The sync line downloads where each bee of a combo sits and builds the database. Without it you still get every combo with its bees, bonus and reward, but no drawings or shapes.
 
 ## Check your own hive
 
@@ -59,6 +57,7 @@ Git ignores `my-*.txt`, `my-*.md` and the `guides` folder. I keep my hive, inven
 | `bss recent` | Lists the articles edited last |
 | `bss combos "spicy bee"` | Finds combos by bee, name or bonus |
 | `bss sync` | Downloads what changed and rebuilds the database |
+| `bss sync --combos` | Downloads only the hive combo positions |
 | `bss build` | Rebuilds the database from the files on disk |
 | `bss sql "select ..."` | Runs a read-only query |
 
@@ -71,6 +70,8 @@ Put `uv run` in front of each one. The first full `bss sync` on a new clone take
 | `wiki/text` | Articles as Markdown, with their tables as JSON next to them |
 | `wiki/source` | Original wikitext of articles, templates, categories and Lua modules |
 | `wiki/index.json` | Revision, last edit and categories of every page |
+| `sources/mixante` | Where each bee of a hive combo sits, from mixante's site |
+| `GUIDES.md` | Community guides, with their authors and links |
 | `bss` | The code, with the database tables defined at the top of `bss/db.py` |
 | `tests` | Run them offline with `uv run pytest` |
 
@@ -78,7 +79,9 @@ Put `uv run` in front of each one. The first full `bss sync` on a new clone take
 
 The wiki text is the work of the [Bee Swarm Simulator Wiki](https://bee-swarm-simulator.fandom.com) contributors, shared under [CC BY-SA](https://www.fandom.com/licensing). I converted it to Markdown, and everything in `wiki` stays under that licence. `bss show` prints the link to the original page, where you can see its history and authors.
 
-Combo positions come from [mixante's hive combo site](https://hive-combos.mixante.workers.dev/). It states no licence, so the repo does not include them and your copy downloads them from the site.
+Thanks to mixante, whose [hive combo site](https://hive-combos.mixante.workers.dev/) is where the combo positions in `sources/mixante` come from. The site states no licence, so the MIT licence here does not cover that file.
+
+The guides in [GUIDES.md](GUIDES.md) belong to the authors named there.
 
 The code is under the [MIT licence](LICENSE).
 
