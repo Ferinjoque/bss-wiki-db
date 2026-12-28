@@ -1,6 +1,6 @@
 [
 [
-"Anomalies > Sunflower Field > Rewards per Rank",
+"Sunflower Beams > Rewards per Rank",
 [
 [
 "Rank",
@@ -8,93 +8,40 @@
 ],
 [
 "Rank 1",
-"1 Slot-Swapper / 1 Oil / 1 Neonberry"
+"1 Slot-Swapper, 1 Oil, 1 Neonberry"
 ],
 [
 "Rank 2",
-"1 Slot-Swapper / 1 Oil / 3 Soft Waxes"
+"1 Slot-Swapper, 1 Oil, 3 Soft Waxes"
 ],
 [
 "Rank 3",
-"1 Slot-Swapper / 1 Oil / 1 Jelly Beans"
+"1 Slot-Swapper, 1 Oil, 1 Jelly Beans"
 ],
 [
 "Rank 4",
-"1 Slot-Swapper / 1 Oil / 1 Magic Bean"
+"1 Slot-Swapper, 1 Oil, 1 Magic Bean"
 ],
 [
 "Rank 5",
 "1 Silver Egg"
 ],
 [
+"Rank 9",
+"1 Slot-Swapper, 2 Oils, 1 Swirled Wax"
+],
+[
 "Rank 10",
 "1 Ticket Voucher"
-]
-]
-],
-[
-"Anomalies > Bamboo Field > Rewards per Rank",
-[
-[
-"Rank",
-"Rewards"
-],
-[
-"Rank 1",
-"1 Slot-Swapper / 1 Blue Extract / 1 Neonberry"
-],
-[
-"Rank 2",
-"1 Slot-Swapper / 1 Blue Extract / 3 Field Dice"
-],
-[
-"Rank 3",
-"1 Slot-Swapper / 1 Blue Extract / 3 Jelly Beans"
-],
-[
-"Rank 4",
-"1 Slot-Swapper / 1 Blue Extract / 1 Magic Bean"
-],
-[
-"Rank 5",
-"1 Slot-Swapper / 1 Blue Extract / 1 Silver Egg"
-],
-[
-"Rank 6",
-"1 Slot-Swapper / 2 Blue Extracts / 3 Smooth Dice"
-],
-[
-"Rank 7",
-"1 Slot-Swapper / 2 Blue Extracts / 1 Star Jelly"
-],
-[
-"Rank 9",
-"1 Slot-Swapper / 2 Blue Extracts / 1 Gold Egg"
-],
-[
-"Rank 10",
-"1 Slot-Swapper / 2 Blue Extracts / 1 Ticket Voucher"
-],
-[
-"Rank 11",
-"1 Slot-Swapper / 3 Blue Extracts / 1 Loaded Dice"
-],
-[
-"Rank 12",
-"1 Slot-Swapper / 3 Blue Extracts / 10 Whirligigs"
-],
-[
-"Rank 13",
-"1 Slot-Swapper / 3 Blue Extracts / [Neonberry] 5 Neonberries"
 ],
 [
 "Rank 15",
-"1 Slot-Swapper / 3 Blue Extracts / 1 Gifted Silver Egg / 1 Ticket Voucher"
+"1 Gifted Silver Egg"
 ]
 ]
 ],
 [
-"Anomalies > Rose Field > Rewards per Rank",
+"Bamboo Shoots > Rewards per Rank",
 [
 [
 "Rank",
@@ -102,11 +49,80 @@
 ],
 [
 "Rank 1",
-"1 Slot-Swapper / 1 Red Extract / 1 Neonberry"
+"1 Slot-Swapper, 1 Blue Extract, 1 Neonberry"
 ],
 [
 "Rank 2",
-"1 Slot-Swapper / 1 Red Extract / 3 Stingers"
+"1 Slot-Swapper, 1 Blue Extract, 3 Field Dice"
+],
+[
+"Rank 3",
+"1 Slot-Swapper, 1 Blue Extract, 3 Jelly Beans"
+],
+[
+"Rank 4",
+"1 Slot-Swapper, 1 Blue Extract, 1 Magic Bean"
+],
+[
+"Rank 5",
+"1 Slot-Swapper, 1 Blue Extract, 1 Silver Egg"
+],
+[
+"Rank 6",
+"1 Slot-Swapper, 2 Blue Extracts, 3 Smooth Dice"
+],
+[
+"Rank 7",
+"1 Slot-Swapper, 2 Blue Extracts, 1 Star Jelly"
+],
+[
+"Rank 8",
+"1 Slot-Swapper, 2 Blue Extracts, [Neonberry] 5 Neonberries"
+],
+[
+"Rank 9",
+"1 Slot-Swapper, 2 Blue Extracts, 1 Gold Egg"
+],
+[
+"Rank 10",
+"1 Slot-Swapper, 2 Blue Extracts, 1 Ticket Voucher"
+],
+[
+"Rank 11",
+"1 Slot-Swapper, 3 Blue Extracts, 1 Loaded Dice"
+],
+[
+"Rank 12",
+"1 Slot-Swapper, 3 Blue Extracts, 10 Whirligigs"
+],
+[
+"Rank 13",
+"1 Slot-Swapper, 3 Blue Extracts, [Neonberry] 5 Neonberries"
+],
+[
+"Rank 14",
+"1 Slot-Swapper, 3 Blue Extracts, 1 Loaded Dice, 1 Bloom Shaker"
+],
+[
+"Rank 15",
+"1 Slot-Swapper, 3 Blue Extracts, 1 Gifted Silver Egg, 1 Ticket Voucher"
+]
+]
+],
+[
+"Rosebud Brambles > Rewards per Rank",
+[
+[
+"Rank",
+"Rewards"
+],
+[
+"Rank 1",
+"1 Slot-Swapper, 1 Red Extract, 1 Neonberry"
+],
+[
+"Rank 2",
+"1 Slot-Swapper, 1 Red Extract, 3 Stingers"
 ],
 [
 "Rank 5",

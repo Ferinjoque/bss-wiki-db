@@ -6,7 +6,7 @@ COOLDOWN
 
 1 second
 
-Stingers are an inventory item added in the 2018-09-10 update. When used, it will grant x1.5 Bee attack for 30 seconds. It can also be used to obtain Vicious Bee (costs 250 Stingers). Stingers are also used in many crafting recipes.
+Stingers are an inventory item added in the 2018-09-10 update. When used, it will grant x1.5 Bee attack for 30 seconds. It can also be used to tame a Vicious Bee (costing 250 Stingers). They are also used in many crafting recipes.
 
 ## Ways to Obtain
 

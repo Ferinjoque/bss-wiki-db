@@ -4,11 +4,14 @@ There are several mechanics in Bee Swarm Simulator that don't fit under bees, mo
 
 These are mechanics that are related only to bees such as their energy.
 
+- Ability Tokens
 - Bee Attack
 - Bond
 - Emoticons
 - Energy
 - Gifted Bee
+- Hive Combo
+- Lobs
 - Mutation
 - Radiation
 - Stats

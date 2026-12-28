@@ -12,7 +12,9 @@ For smaller ranges, see [[/Probability|the linked subpage]].
 
 {{#invoke:Beequip Stats|main|GetProbabilityTables|Pinecone|true}}
 == Ways to Obtain ==
-'''There are currently no ways to obtain a {{Cost|Pinecone|||0}} without trading.'''
+
+* As a rare drop from a Festive Nymph
+
 ===Outdated Ways===
 {| class="mw-collapsible mw-collapsed article-table"
 |+

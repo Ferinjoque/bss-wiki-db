@@ -1008,7 +1008,11 @@ Fantastic! This is all I need to construct the [Glitched Drive]. And just in tim
 * Give a Bee a [[Mutation]] 5 times.
 * Discover a [[Hive Combos|Hive Combo]].
 * Chase 77 [[Firefly|Fireflies]].
-* Obtain 2 Simple Sun [[Sticker]]s to give to Science Bear or Obtain 1 Waxing Crescent Moon [[Sticker]] or Obtain 1 Lightning [[Sticker]] to give to Science bear.
+* Obtain one of the following [[Sticker]]s to give to Science Bear
+: 2 Simple Sun [[Sticker]]s 
+: 2 Window [[Sticker]]s 
+: 1 Waxing Crescent Moon [[Sticker]]
+: 1 Lightning [[Sticker]]
 
 |{{Cost|Honey|5,759,599}}<br>
 {{Cost|Ticket|10}}<br>

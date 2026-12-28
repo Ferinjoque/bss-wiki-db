@@ -11,7 +11,7 @@
 * +25% [[Sunflower Field]] Capacity
 * +5% Honey Per Pollen
 {{Cost|Snowflake|25}}<br>
-5 [[Smooth Dice]]<br>
+{{Cost|Smooth Dice|5}}<br>
 x3 [[Mountain Top Field|Sunflower Field]] Boost
 |-
 |[[Mother Bear]]
@@ -54,14 +54,20 @@ x3 [[Mountain Top Field|Sunflower Field]] Boost
 * +25% [[Mountain Top Field]] Capacity
 * +20% Tool Pollen [[Gingerbread Bear]]
 
-1 Slot Swapper<br>
-1 Rune Shard<br>
+{{Cost|Slot-Swapper|1}}<br>
+{{Cost|Rune Shards|1}}<br>
 {{Cost|Super Smoothie|4=0}} Buff<br>
 [[File:Mountain Top Field Icon.png|alt=Mountain Top Field|25x25px]]x3 [[Mountain Top Field]] Boost
 |-
 |[[Spirit Bear]]
 | -
-|
+|[[File:Memory_Match_Champion_Ornament.png|25x25px]] Memory Match Champion Ornament:
+
+* +25% Convert Rate
+* +25% [[Stump Field]] Capacity
+* +5% Bee Ability Pollen
+
+25 Snowflakes 3 Glitters 3 Bloom Shakers Summons a Snow Storm
 |-
 |[[Robo Bear]]
 |Completing [[Robo Bear#Main Quest - Repairing Robo Bear|Robo Bear's Repairing Robo Bear]].
@@ -92,7 +98,17 @@ x3 [[Mountain Top Field|Sunflower Field]] Boost
 |-
 |[[Honey Bee (NPC)|Honey Bee]]
 |Player must be wearing [[Honey Mask]].
-|
+|[[File:Bag Of Honey Ornament.png|25px]] Bag Of Honey Ornament:
+* +25% Convert Rate
+* +10% Epic Bee Pollen
+* +10% Honey From Tokens
+* +1% Honey Per Goo
+{{Cost|Gingerbread Bear|1}}<br>
+{{Cost|Slot-Swapper|3}}<br>
+{{cost|Enzymes|3}}<br>
+[[File:Pine Tree Forest Icon.png|25px]]x3 [[Pine Tree Forest]] Boost<br>
+[[File:Honey.png|25px]] [[Buffs & Debuffs#From NPCs|Conversion Boost]] (1 hour)<br>
+<sub>Honey Bee also takes {{Cost|Honey|4,500}} from the player upon giving it a present</sub>
 |-
 |[[Gummy Bear]]
 |Player must have completed [[Gummy Bear#Beesmas Quest - Goo Years Beacon|Gummy Bear's Goo Years Beacon]].

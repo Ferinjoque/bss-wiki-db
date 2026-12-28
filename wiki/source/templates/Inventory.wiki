@@ -13,7 +13,7 @@
 ! rowspan="8" class="NavCategory" | Regular
 
 <!--UNGROUPED -->
-| colspan="2" class="NavLinks NavLinksBasicEven" | '''{{ILink|Sprinkler Builder|link=Sprinklers}} • {{ILink|Gumdrops}} • {{ILink|Coconut}} • {{ILink|Stinger}} • {{ILink|Micro-Converter}} • {{ILink|Honeysuckle}} • {{ILink|Whirligig}} • {{ILink|Jelly Beans}} • {{ILink|Magic Bean}} • {{ILink|Cloud Vial}} • {{ILink|Night Bell}} • {{ILink|Ant Pass}} • {{ILink|Robo Pass}} • {{ILink|Box-O-Frogs}} •  {{ILink|Turpentine}} • {{ILink|Basic Egg|Eggs|link=Egg}} • {{ILink|Royal Jelly}} • {{ILink|Star Jelly}}''' • {{ILink|Bloom Shaker}}'''
+| colspan="2" class="NavLinks NavLinksBasicEven" | '''{{ILink|Sprinkler Builder|link=Sprinklers}} • {{ILink|Gumdrops}} • {{ILink|Coconut}} • {{ILink|Stinger}} • {{ILink|Micro-Converter}} • {{ILink|Honeysuckle}} • {{ILink|Whirligig}} • {{ILink|Jelly Beans}} • {{ILink|Magic Bean}} • {{ILink|Cloud Vial}} • {{ILink|Bloom Shaker}} • {{ILink|Night Bell}} • {{ILink|Ant Pass}} • {{ILink|Robo Pass}} • {{ILink|Box-O-Frogs}} •  {{ILink|Turpentine}} • {{ILink|Slot-Swapper}} • {{ILink|Basic Egg|Eggs|link=Egg}} • {{ILink|Royal Jelly}} • {{ILink|Star Jelly}} • {{ILink|Rune Shards}}'''
 |-
 <!--CRAFTING MATS -->
 ! class="NavCategory" | Crafting Materials

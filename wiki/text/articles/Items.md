@@ -1,3 +1,7 @@
+The icon for the inventory.
+
+The inventory in Grid View.
+
 The following is a list of all of the items in Bee Swarm Simulator.
 
 **Tools**

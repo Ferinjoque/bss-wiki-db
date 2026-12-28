@@ -6,26 +6,29 @@ This article is a stub.
 
 You can help Bee Swarm Simulator Wiki by expanding or improving existing text.
 
-Anomalies are minigames added in the December 25, 2026 Update. One anomaly activates in either the Sunflower Field, Bamboo Field, or Rose Field, spawning a rune in the shape of a hive combo.
+Anomalies are minigame events that appear across fields. Currently, anomalies appear in either the Sunflower Field, Bamboo Field, or Rose Field, spawning a rune in the shape of a hive combo. Throughout each field, the anomalies behave differently and reward different items based on their type and level.
 
-To activate an anomaly, the player must have a hive combo with a shape that corresponds to the rune slot. If the player has an active hive combo with the correct shape, a short cutscene will play before the field anomaly activates.
+Anomalies were added in the December 25, 2026 Update, after being introduced into the test realm.
 
-There are two types of runes that can spawn on fields:
-
-- Permanent runes: These are unlocked by obtaining hive combo badges. They have a cooldown of 2 hours and randomize their shape after every use. The shape can be rerolled every 2 hours.
-- Random runes: These spawn randomly on any field with an anomaly and do not require a badge to trigger. They despawn after 15 minutes, appear in a different spot from permanent runes, and do not share cooldowns with them.
+To activate an anomaly, the player must have a hive combo with a shape that corresponds to the rune slot in their hive. If the player has an active hive combo with the correct shape, a short cutscene will play before the field anomaly activates. Additionally, Using Rune Shards starts anomalies without any hive combo requirement.
 
 While an anomaly is active, some decorations in the affected field change temporarily until the anomaly is completed.
 
-Using Rune Shards starts anomalies without any hive combo requirement.
-
 Upon completion of an anomaly, rewards spawn individually for all players who contributed to the event. If the anomaly was summoned with a permanent rune, the player who spawned the anomaly will receive a special reward depending on their anomaly rank for that field. The rank increases with each clear and offers better rewards.
 
-## Anomalies
+Beemas 2026-27 Onett Quest Note:
 
-Anomalies behave differently on each field and give different items upon completion.
+Part of Onett's Beesmas Quest requires: "Activate 25 Anomalies" which can ONLY be done by activating the permanent runes that have a cooldown of 2-hours or by using Rune Shards. In order to access the permanent runes in Bamboo, Sunflower, and Rose, you must tier up your Hive Combo Badge to Cadet, Hotshot and Ace respectively. Note: Activating the runes that appear ever so often do not count towards the progress of said quest.
 
-### Sunflower Field
+### Runes
+
+Full article: Rune
+
+There are two separate types of runes that spawn in fields:
+
+### Sunflower Beams
+
+Main article: Sunflower Beams
 
 On the Sunflower Field, the anomaly is the Sunflower Beams, in which the sunflowers on the field emit red and white beams onto the field. The anomaly lasts 180 seconds (3 minutes).
 
@@ -43,34 +46,36 @@ This anomaly does not end when the player dies or leaves the field. Instead, it 
 
 | Rank | Rewards |
 | --- | --- |
-| Rank 1 | 1 Slot-Swapper / 1 Oil / 1 Neonberry |
-| Rank 2 | 1 Slot-Swapper / 1 Oil / 3 Soft Waxes |
-| Rank 3 | 1 Slot-Swapper / 1 Oil / 1 Jelly Beans |
-| Rank 4 | 1 Slot-Swapper / 1 Oil / 1 Magic Bean |
+| Rank 1 | 1 Slot-Swapper, 1 Oil, 1 Neonberry |
+| Rank 2 | 1 Slot-Swapper, 1 Oil, 3 Soft Waxes |
+| Rank 3 | 1 Slot-Swapper, 1 Oil, 1 Jelly Beans |
+| Rank 4 | 1 Slot-Swapper, 1 Oil, 1 Magic Bean |
 | Rank 5 | 1 Silver Egg |
+| Rank 9 | 1 Slot-Swapper, 2 Oils, 1 Swirled Wax |
 | Rank 10 | 1 Ticket Voucher |
+| Rank 15 | 1 Gifted Silver Egg |
 
 Note: Some Ranks are omitted because the data is unknown. If you have information, please let us know!
 
-### Bamboo Field
+### Bamboo Shoots
+
+Main article: Bamboo Shoots
 
 On the Bamboo Field, the anomaly is the Bamboo Shoots, in which players have to collect pollen where the field's bamboo stands to make a way up to a tall bamboo shoot.
 
-When the anomaly first spawns, a tall bamboo shoot sprouts near the middle of the field, displaying a locked item at the top. Small, ingrown shoots then spawn one after another, forming an obby toward the tall shoot.
+When the anomaly first spawns, a tall bamboo shoot sprouts near the middle of the field, displaying a locked item at the top. Small, ingrown shoots then spawn one after another, forming an obby toward the tall shoot. When the player stands on a shoot, their jump power stat is increased.
 
-Filling the pollen meter on a bamboo shoot makes it grow upward and gain collision, which allows players to jump on it. An item token also spawns at the top of the shoot. Once all of the bamboo shoots are grown, the item on top of the final shoot unlocks, allowing players to access it. Notably, the items on the smaller shoots despawn shortly after the main reward is collected.
-
-The shoots act as trampolines that lower gravity when players jump on or off them, so jump boosts are not required to reach the top of each shoot. (After finishing the minigame there will be [Bitterberry] Bitterberries and [Blueberry] Blueberries left on the ground)
+The shoots display a pollen meter, which when filled grows the shoot and spawns an item token upon it. Once all of the bamboo shoots are grown, the item on top of the final shoot unlocks. Notably, the items on the smaller shoots despawn shortly after the main reward is collected.
 
 The shoots can spawn in varying rarities, which offer different rewards. The possible rarities are:
 
-- None (green).
+- Common (green).
 - Rare (silver).
 - Epic (gold).
 - Legendary (cyan).
 - Mythic (purple).
 
-Items spawned by smaller shoots can be [Bitterberry] Bitterberries, Blue Extracts, Field Dice, and Smooth Dice. There may be more unknown rewards from smaller shoots that vary by rank and rarity.
+Items spawned by smaller shoots can be [Bitterberry] Bitterberries, Blue Extracts, Field Dice, and Smooth Dice. After finishing the minigame, Blueberries and Bitterberries will spawn on the field. There may be more unknown rewards from smaller shoots that vary by rank and rarity. A Bamboo Field boost is also activated, which scales based on the rarity and level of the shoots.
 
 *(currently after rounds 15+ or higher only will spawn mythic shoots and there are also no rank up rewards)
 
@@ -86,25 +91,29 @@ Possible rewards after rank 15:
 
 | Rank | Rewards |
 | --- | --- |
-| Rank 1 | 1 Slot-Swapper / 1 Blue Extract / 1 Neonberry |
-| Rank 2 | 1 Slot-Swapper / 1 Blue Extract / 3 Field Dice |
-| Rank 3 | 1 Slot-Swapper / 1 Blue Extract / 3 Jelly Beans |
-| Rank 4 | 1 Slot-Swapper / 1 Blue Extract / 1 Magic Bean |
-| Rank 5 | 1 Slot-Swapper / 1 Blue Extract / 1 Silver Egg |
-| Rank 6 | 1 Slot-Swapper / 2 Blue Extracts / 3 Smooth Dice |
-| Rank 7 | 1 Slot-Swapper / 2 Blue Extracts / 1 Star Jelly |
-| Rank 9 | 1 Slot-Swapper / 2 Blue Extracts / 1 Gold Egg |
-| Rank 10 | 1 Slot-Swapper / 2 Blue Extracts / 1 Ticket Voucher |
-| Rank 11 | 1 Slot-Swapper / 3 Blue Extracts / 1 Loaded Dice |
-| Rank 12 | 1 Slot-Swapper / 3 Blue Extracts / 10 Whirligigs |
-| Rank 13 | 1 Slot-Swapper / 3 Blue Extracts / [Neonberry] 5 Neonberries |
-| Rank 15 | 1 Slot-Swapper / 3 Blue Extracts / 1 Gifted Silver Egg / 1 Ticket Voucher |
+| Rank 1 | 1 Slot-Swapper, 1 Blue Extract, 1 Neonberry |
+| Rank 2 | 1 Slot-Swapper, 1 Blue Extract, 3 Field Dice |
+| Rank 3 | 1 Slot-Swapper, 1 Blue Extract, 3 Jelly Beans |
+| Rank 4 | 1 Slot-Swapper, 1 Blue Extract, 1 Magic Bean |
+| Rank 5 | 1 Slot-Swapper, 1 Blue Extract, 1 Silver Egg |
+| Rank 6 | 1 Slot-Swapper, 2 Blue Extracts, 3 Smooth Dice |
+| Rank 7 | 1 Slot-Swapper, 2 Blue Extracts, 1 Star Jelly |
+| Rank 8 | 1 Slot-Swapper, 2 Blue Extracts, [Neonberry] 5 Neonberries |
+| Rank 9 | 1 Slot-Swapper, 2 Blue Extracts, 1 Gold Egg |
+| Rank 10 | 1 Slot-Swapper, 2 Blue Extracts, 1 Ticket Voucher |
+| Rank 11 | 1 Slot-Swapper, 3 Blue Extracts, 1 Loaded Dice |
+| Rank 12 | 1 Slot-Swapper, 3 Blue Extracts, 10 Whirligigs |
+| Rank 13 | 1 Slot-Swapper, 3 Blue Extracts, [Neonberry] 5 Neonberries |
+| Rank 14 | 1 Slot-Swapper, 3 Blue Extracts, 1 Loaded Dice, 1 Bloom Shaker |
+| Rank 15 | 1 Slot-Swapper, 3 Blue Extracts, 1 Gifted Silver Egg, 1 Ticket Voucher |
 
 Note: Some Ranks are omitted because the data is unknown. If you have information, please let us know!
 
-### Rose Field
+### Rosebud Brambles
 
-On the Rose Field, the anomaly is the Rose Brambles, in which players have to collect pollen near the brambles to prevent them from taking over the whole field.
+Main article: Rosebud Brambles
+
+On the Rose Field, the anomaly is the Rosebud Brambles, in which players have to collect pollen near the brambles to prevent them from taking over the whole field.
 
 The anomaly spawns a Rosebud in the middle of the field, which shows the anomaly's current level and how many brambles need to be cleared to level it up.
 
@@ -119,12 +128,30 @@ Once the Rosebud reaches a certain level, stronger variations of the brambles sp
 
 | Rank | Rewards |
 | --- | --- |
-| Rank 1 | 1 Slot-Swapper / 1 Red Extract / 1 Neonberry |
-| Rank 2 | 1 Slot-Swapper / 1 Red Extract / 3 Stingers |
+| Rank 1 | 1 Slot-Swapper, 1 Red Extract, 1 Neonberry |
+| Rank 2 | 1 Slot-Swapper, 1 Red Extract, 3 Stingers |
 | Rank 5 | 1 Silver Egg |
 | Rank 10 | 1 Ticket Voucher |
 
 Note: Some Ranks are omitted because the data is unknown. If you have information, please let us know!
+
+## Audio
+
+FieldAnomalyBeginning.ogg
+
+One of the sounds that play when an anomaly begins.
+
+FieldAnomalyBeginning2.ogg
+
+One of the sounds that play when an anomaly begins.
+
+FieldAnomalyEnding.ogg
+
+The sounds that plays when an anomaly ends.
+
+RuneRankUp.ogg
+
+The sound that plays when an anomaly successfully ranks up.
 
 ## Gallery
 

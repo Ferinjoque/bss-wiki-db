@@ -16,7 +16,11 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 
 🥇 {Username} earned the {Badge Name} - {Badge Rank} 🥇
 
-https://bee-swarm-simulator.fandom.com/wiki/File:Yay2.ogg
+https://bee-swarm-simulator.fandom.com/wiki/File:Yay2.oggThe audio that plays when a badge is claimed.
+
+The badge menu in Grid View.
+
+The badge menu without Grid View toggled.
 
 A player receiving a badge, with the notification in chat.
 
@@ -94,9 +98,9 @@ A player receiving a badge, with the notification in chat.
 
 | Badge | Requirements | Reward |
 | --- | --- | --- |
-| Cadet | Discover 5 Hive Combos. | +10% Lob Pollen / 5 Tickets |
-| Hotshot | Discover 20 Hive Combos. | +20% Lob Pollen / 10 Tickets |
-| Ace | Discover 50 Hive Combos. | +30% Lob Pollen / 15 Tickets |
+| Cadet | Discover 5 Hive Combos. | +10% Lob Pollen / 5 Tickets / Access to Bamboo Shoots Ranked Mode |
+| Hotshot | Discover 20 Hive Combos. | +20% Lob Pollen / 10 Tickets / Access to Sunflower Beams Ranked Mode |
+| Ace | Discover 50 Hive Combos. | +30% Lob Pollen / 15 Tickets / Access to Rosebud Brambles Ranked Mode |
 | Master | Discover 100 Hive Combos. | +40% Lob Pollen / 25 Tickets |
 | Grandmaster | Discover 200 Hive Combos. | +50% Lob Pollen / 40 Tickets |
 

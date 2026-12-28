@@ -47,7 +47,7 @@ It collects 3 pollen from 49 surrounding patches in 0.7 seconds, increasing whit
 
 Every 10th swing will summon a large copy of this tool rising up, it then summons a pillar of light collecting lots of pollen from 29 flowers (in a 5x5 area around the player and 4 other flowers 3 tiles ahead, to the side and behind the player) and plays the following audio:
 
-https://bee-swarm-simulator.fandom.com/wiki/File:PDAbility.ogg
+http://bee-swarm-simulator.fandom.com/wiki/File:PDAbility.ogg
 
 ## Gallery
 

@@ -18,11 +18,11 @@ Welcome to the Bee Swarm Simulator Wiki!
 
 A collaborative community wiki about Bee Swarm Simulator, the bee hive-themed ROBLOX game created by Onett.
 
-This wiki can be edited by anyone! We currently have 451,519 edits to 715 articles and 27,568 images.
+This wiki can be edited by anyone! We currently have 451,664 edits to 715 articles and 27,593 images.
 
 Home
 
-451,519 edits since March 25, 2018
+451,664 edits since March 25, 2018
 
 Game Topics
 

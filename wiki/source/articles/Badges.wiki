@@ -14,11 +14,10 @@ Event badges are the only badges that don't give any tickets, permanent buffs, o
 Upon claiming any non-event badge, it will be announced in the server publicly, and a cheerful audio will play in the background, saying:
 
 {{Notification|Honey|🥇 {Username} earned the {Badge Name} - {Badge Rank} 🥇|16}}
-
-[[File:Yay2.ogg|left|frameless|174x174px]]
-
+[[File:Yay2.ogg|left|frameless|174x174px|The audio that plays when a badge is claimed.]]<br>
+[[File:BadgeMenuGrid.png|thumb|The badge menu in Grid View.|150px]]
+[[File:BadgeMenuNoGrid.png|thumb|The badge menu without Grid View toggled.|150px]]
 [[File:RobloxScreenShot20190201 161219050.png|thumb|220x220px|A player receiving a badge, with the notification in chat.]]
-
 
 
 
@@ -297,18 +296,21 @@ Upon claiming any non-event badge, it will be announced in the server publicly, 
 |
 *+10% Lob Pollen
 *{{Cost|Ticket|5}}
+*Access to [[Bamboo Shoots]] Ranked Mode
 |-
 |[[File:Hive Combo Hotshot.png|centre|100x100px]] Hotshot
 |Discover 20 Hive Combos.
 |
 *+20% Lob Pollen
 *{{Cost|Ticket|10}}
+*Access to [[Sunflower Beams]] Ranked Mode
 |-
 |[[File:Hive Combo Ace.png|centre|100x100px]] Ace
 |Discover 50 Hive Combos.
 |
 *+30% Lob Pollen
 *{{Cost|Ticket|15}}
+*Access to [[Rosebud Brambles]] Ranked Mode
 |-
 |[[File:Hive Combo Master.png|centre|100x100px]] Master
 |Discover 100 Hive Combos.

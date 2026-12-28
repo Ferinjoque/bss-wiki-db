@@ -1,4 +1,4 @@
-A field wind showing it's length, field boost and conversion.
+A field wind showing its length, field boost and conversion.
 
 A Field Wind is a stacking buff that grants a bonus to pollen and instant conversion to a specific field. Each stack of a field wind increases pollen gained from its field by a set amount depending on the field, and also gives 3% instant conversion to the field starting with a base of 25%. Field winds last for 30 minutes. Field winds are obtained by donating certain items to the Wind Shrine or using various codes. Field wind tokens from the Wind Shrine have a lifespan of 30 seconds.
 

@@ -43,29 +43,45 @@ Crafting Ingredients
 
 ## Audio
 
-- Intro
+### Intro
 
-https://bee-swarm-simulator.fandom.com/wiki/File:Cococombo_intro.ogg
+Cococombo intro.ogg
 
-- Combos
+### Combos
 
-https://bee-swarm-simulator.fandom.com/wiki/File:Cococombo1.ogg
+Cococombo1.ogg
 
-https://bee-swarm-simulator.fandom.com/wiki/File:Cococombo2.ogg
+Sound 1
 
-https://bee-swarm-simulator.fandom.com/wiki/File:Cococombo3.ogg
+Cococombo2.ogg
 
-https://bee-swarm-simulator.fandom.com/wiki/File:Cococombo4.ogg
+Sound 2
 
-- Basses
+Cococombo3.ogg
 
-https://bee-swarm-simulator.fandom.com/wiki/File:Cococombo_bass1.ogg
+Sound 3
 
-https://bee-swarm-simulator.fandom.com/wiki/File:Cococombo_bass2.ogg
+Cococombo4.ogg
 
-https://bee-swarm-simulator.fandom.com/wiki/File:Cococombo_bass3.ogg
+Sound 4
 
-https://bee-swarm-simulator.fandom.com/wiki/File:Cococombo_bass4.ogg
+### Basses
+
+Cococombo bass1.ogg
+
+Sound 1
+
+Cococombo bass2.ogg
+
+Sound 2
+
+Cococombo bass3.ogg
+
+Sound 3
+
+Cococombo bass4.ogg
+
+Sound 4
 
 ## Gallery
 

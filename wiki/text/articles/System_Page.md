@@ -1,5 +1,9 @@
 This page is for stats that apply to the player, collecting pollen, and the hive. For stats that apply to bees, see Stats.
 
+This piece of content recently got an update.
+
+We are in the process of catching up to the game. Please feel free to help us by updating this information.
+
 The icon for the System Page.
 
 A small part of the System Page.

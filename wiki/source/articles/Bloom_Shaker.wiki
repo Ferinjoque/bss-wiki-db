@@ -38,6 +38,7 @@ A {{Color|Bloom Shaker}} is an [[:Category:Inventory|inventory item]] added in t
 <gallery>
 Bloomshakertokenn.png|A {{Cost|Bloom Shaker|||1}} token.
 Bloom shaker inv.png|A {{Cost|Bloom Shaker|||1}} in a player's inventory.
+BShaker.ogg|The sound that plays when using a Bloom Shaker.
 </gallery>
 
 {{Items}}

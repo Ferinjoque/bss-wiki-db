@@ -1,4 +1,38 @@
 <span style="{{#ifeq:{{{noline|-}}}|||border-bottom:1px dotted gray; }}cursor:help;{{#if:{{{style|}}}| {{{style}}}}}" title="{{{tiptext|{{{2|{{{1|Missing tip.}}}}}}}}}">{{{text|{{{1|''Missing text.''}}}}}}</span><noinclude>
+<templatedata>
+{
+	"params": {
+		"text": {
+			"aliases": [
+				"1"
+			],
+			"label": "Text",
+			"type": "string",
+			"required": true
+		},
+		"tiptext": {
+			"aliases": [
+				"2"
+			],
+			"label": "Tip text",
+			"description": "Shows when hovering over template",
+			"type": "string"
+		},
+		"noline": {
+			"label": "No line",
+			"description": "Removes line from beneath (not suggested)",
+			"type": "boolean"
+		},
+		"style": {
+			"label": "Style",
+			"description": "Custom CSS style",
+			"type": "string"
+		}
+	},
+	"description": "Add a texttip that appears when hovering over text"
+}
+</templatedata>
+
 [[Category:Templates]]
 [[Category:Templates used on any main page]]
 </noinclude>

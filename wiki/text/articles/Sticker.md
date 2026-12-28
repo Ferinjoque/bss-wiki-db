@@ -698,4 +698,4 @@ Obtaining a Bear Bee Offer Sticker by feeding Bear Bee a Star Treat.
   - Invigorating in Pepper Patch.
   - Comforting in Dandelion Field.
 - Stickers dropped from Wild Windy Bee does not specify the Wild variant, only showing it as Windy Bee in the notification.
-- Stickers like TNT and Triple Exclamation will always spawn at the field relating to the player's most recent and relevant activities (Example: Triple Exclamation will Always spawn at the field that was rolled 3 times in a row).
+- Stickers like TNT and Triple Exclamation will always spawn at the field relating to the player's most recent and relevant activities (Example: Triple Exclamation will Always spawn at the field that was rolled 3 times in a row). xd

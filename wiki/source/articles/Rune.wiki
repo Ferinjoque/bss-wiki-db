@@ -1,4 +1,5 @@
 {{Stub}}
+{{Update}}
 [[File:Rune.png|thumb|A rune.]]
 '''Runes''' are markings that appear on walls of certain [[fields]] and start [[Anomaly|anomalies]]. They were added in the [[Updates|2026-12-25]] update. Once they appear, they can be activated by having certain [[Hive Combos|hive combos]].  They spawn every hour and disappear after being left alone for 15 minutes.
 
@@ -18,8 +19,8 @@ This type of rune can spawn naturally '''without''' the usage of a [[Badges|hive
 This type of rune spawns via player intervention. The player must have a '''cadet''' or higher rank '''hive combo badge''' in order to see them next to a field. The '''hotshot''' and '''ace''' ranks add 1 more permanent rune to the player's vision on the 2 remaining eligible fields.<ref>Conformation needed.</ref> These have 2 cooldowns, a sleep cooldown and a shape change cooldown, both being 2-3 hours long. If the shape change cooldown expires before the sleep cooldown, the permanent rune will prompt it's player to change the shape of the rune. Now, the player must have an active hive combo with the new shape in order to activate their permanent rune. These always spawn in a different spot next to the field than the respective '''random rune'''. These are client sided.
 
 == Shapes ==
-'''Runes''' come in all the different hive combo shapes that consist of '''3''' [[bees]]. 
- 
+'''Runes''' come in all the different hive combo shapes that consist of '''3''' [[bees]]. Each anomaly has a certain set of hive combo shapes that it can use.
+ <!-- Each anomaly has rune shapes that are exclusive to it. They need to be documented -->
 == Minigames ==
 Minigames (Also known as [[Anomaly|Anomalies]]) can be unlocked with a rune, It requires you to have the hive combo shape in your hive in order to activate, this consists of 3 minigames 
 
@@ -28,11 +29,17 @@ May be wrong about the rose level rewards
 # [[Bamboo Shoots]]. Activated by Runes in The Bamboo field. It requires you to collect pollen around them (Simmilar to [[Puffshroom|Puffshrooms]] and [[Bloom|Blooms]]) In order to grow them into a trampoline With Loot on. which gets higher and requires more pollen until you reach the final shoot and win the minigame.
 # [[Sunflower Beams]]. Activated by Runes in The Sunflower field. It requires you to stand in the Sunbeam from one of the three flowers, The quota for levels doubles each time. The 1st change is Moving the Sunbeam, Followed by Adding harmful sunbeams from the other two, Then making Every beam faster. it drops loot each level in a simmilar way to  [[Mythic Meteor Shower|Meteors]].
 # [[Rosebud Brambles]]. Activated by a rune in Rose field. It requires you to defeat Brambles Which appear at the Robo Bear end and the Sunflower field end of the field. There is a required ammount of Brambles needed to be defeated in order to level up the rose in the middle, which then spews out rewards each level (Similar to [[Stick Bug]]). Once the Brambles reach The rose, the game ends and the rose spews out more rewards. <br />
-== Gallery ==
-<gallery caption="[[File:Bamboo Shoot.png|thumb|1x1px]]">
+==Audio==
+<!-- The description for the last four audios need further verification -->
+<gallery>
+File:RuneActivated.ogg|One of the sounds that plays when a Rune is activated.
+File:RuneActivated2.ogg|One of the sounds that plays when a Rune is activated.
+File:RuneAppears.ogg|The sound that plays when you unlock a permanent rune for the first time from the [[Badges#Hive Combo Badges|Hive Combo]] badge.
+File:RuneAppearsNoCombo.ogg|Same thing except this plays when the combo shape isn't in your hive.
+File:RuneUnlocksWithReal.ogg|The sound that plays when a rune is coming off cooldown or changing shape.
+File:RuneUnlocksWithoutReal.ogg|The sound that plays when a rune you can't use is ready to have its shape changed.
 </gallery>
-
-=== Runes ===
+==Gallery==
 <gallery>
 File:RuneActive.png|An active rune.
 File:RuneShapeReq.png|A rune in the Bamboo Field.
@@ -40,8 +47,5 @@ File:RoseRune.png|A rune in the Rose Field.
 File:SunflowerRune.png|A rune in the Sunflower Field.
 File:Right After Cutscene Activated Rune.png|A rune right after the activation cutscene.
 </gallery>
-
-== Trivia ==
-* An active '''permanent rune''' looks the same as an active '''random rune'''.
 [[Category:Mechanics]]
 [[Category:Recent Update]]

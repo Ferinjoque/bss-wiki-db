@@ -1,6 +1,3 @@
-| [7-Pronged Cog] | This piece of content is unobtainable or inaccessible. / This content can no longer be obtained or accessed but still exists in the game. This content may still be subject to updates, so feel free to edit below. |
-| --- | --- |
-
 This piece of content contains information obtained through datamining.
 
 Due to the nature of the information, details may be inaccurate or outdated.
@@ -171,7 +168,7 @@ Star Egg (Exceptionally Rare)
 
 ## Ways to Obtain
 
-Currently there is one way to obtain the Festive Planter and that is through the bee bear catalogue for 750 snowflakes
+- By purchasing a Festive Planter from Bee Bear's Catalog.
 
 ### Outdated Ways
 

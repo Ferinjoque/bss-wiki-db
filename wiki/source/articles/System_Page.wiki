@@ -1,4 +1,5 @@
 {{Redirect|This page is for stats that apply to the player, collecting [[pollen]], and the hive. For stats that apply to [[bees]], see [[Stats]].}}
+{{Update}}
 [[File:SystemPageIcon.png|thumb|The icon for the System Page.]][[File:1-12-2024 update settings menu.png|thumb|A small part of the System Page.]]
 The '''System Page''' is shown by clicking the cog in the menu bar. It is in between the [[Badges]] page and the [[Robux Shop]] page. Here, the player can redeem [[codes]], send [[Trading|Trade Requests]], view the [[Leaderboards|Global Leaderboard]], use the [[Cub Console]], view the players' stats, turn on and off in-game [[music]], toggle Pollen Text, Abbreviate Pollen, allow Trade Requests, display and hide other players' [[bees]], toggle Reducing Strobing VFX, and toggle Auto-Jelly. Turning off all in-game music only silences the music, not the sound effects (such as the sounds of [[Ability Tokens]] and obtaining [[Bees/Legendary|Legendary]], [[Bees/Mythic|Mythic]], [[Gifted Bee|Gifted]], and [[Bees/Event|Event]]). You can mute all sound by turning off the in-game sound on the Roblox menu.
 

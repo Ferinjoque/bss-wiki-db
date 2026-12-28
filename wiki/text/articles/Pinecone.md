@@ -423,7 +423,7 @@ Show/hide tables
 
 ## Ways to Obtain
 
-There are currently no ways to obtain a Pinecone without trading.
+- As a rare drop from a Festive Nymph
 
 ### Outdated Ways
 

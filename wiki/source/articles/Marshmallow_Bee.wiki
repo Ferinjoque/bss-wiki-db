@@ -16,7 +16,8 @@ When used, it grants the following [[Buffs & Debuffs#From Items|buffs]] for 30 m
 *Redeeming certain valid [[codes]].
 **15MMembers (Gives {{Cost|Marshmallow Bee|1}} + other stuff)
 **ThreeBeeVee (Gives {{Cost|Marshmallow Bee|1}} + other stuff)
-**FOURtunate (Gives {{Cost|Marshmallow Bee|1}} + other stuff)
+*Purchasing the Sticky Bundle from [[Bee Bear's Catalog]] for {{Cost|Snowflake|100}} and {{Cost|Gingerbread Bear|5}}.
+*Purchasing the Big Boostin' Bundle from [[Bee Bear's Catalog]] for {{Cost|Snowflake|1000}} and {{Cost|Gingerbread Bear|50}}
 
 === Outdated Ways ===
 {| class="mw-collapsible mw-collapsed article-table"
@@ -63,6 +64,7 @@ When used, it grants the following [[Buffs & Debuffs#From Items|buffs]] for 30 m
 **boo swarm (Gave 1 Marshmallow Bee + other stuff).
 **DiscordMillion (Gave 1 Marshmallow Bee + other stuff)
 **FrogFix (Gave 1 Marshmallow Bee + other stuff)
+**FOURtunate (Gave {{Cost|Marshmallow Bee|1}} + other stuff)
 
 === Old Token Locations ===
 *Found behind [[Gifted Riley Bee]].

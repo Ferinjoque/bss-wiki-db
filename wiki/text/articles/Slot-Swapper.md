@@ -4,19 +4,29 @@ Slot-Swapper
 
 A Slot-Swapper is an item added in the 2026-12-25 update used to swap the locations of two bees' hive slots. Clicking it prompts to select two bees to swap, and dragging it onto a bee prompts to select the second bee. Swapped bees retain all previous stats, including beequips and levels.
 
+This item makes it much easier to discover Hive Combos.
+
 ## Ways to Obtain
 
-- Bamboo shoots, activating the runes with the proper hive combos, and completing the anomaly. Guaranteed.
-- Sunflower beams, activating the runes with the proper hive combos.
-- Rose field branches, activating the runes with the proper hive combos.
-- Beesmas catalog (1 time purchase, 33 snowflakes and 3 gingerbreads for 3 slot swappers)
-- Purchasing the offer "Purpleasant Pack" (1 time purchase, 25 purple potions, 50 red extracts, 50 blue extracts, 10 slot-swappers and 1 motivating vial are given to the player, in exchange of 10.000 snowflakes)
-- Completing Brown Bear's Beesmas quest
-- A Slot-Swapper token can be obtained at the top of the christmas tree, located in the Ant Field (Only during beesmas)
-- Can be bought with 5 Tickets at Top Bear's shop, located in the Top Mountain Field, each purchase increases its price by 5 (It reaches a total amount of 100 Tickets for a Slot-Swapper).
-- Opening the Flamingo Gift Box next to Black Bear(help 3 bears prepare for beesmas)
-- Opening the Pistachio Gift Box on top of Blue HQ (help 4 bears prepare for beesmas)
+- As a guaranteed drop by completing anomalies:
+  - Bamboo Shoots.
+  - Rosebud Brambles.
+  - Sunflower Beams.
+- By purchasing them in Bee Bear's Catalog for 33 Snowflakes and 5 Gingerbread Bears.
+- By purchasing the Purpleasant Pack in Bee Bear's Catalog for 10,000 Snowflakes.
+- Completing Brown Bear's Beesmas quest.
+- A token at the top of the Beesmas Tree, near the 20 Bee Gate.
+- Purchased for 5 Tickets at the Mountain Top Shop. Each purchase increases its price by 5 Tickets, reaching a maximum amount of 100.
+- By opening certain Gift Boxes in Beesmas 2026.
+  - Flamingo Gift Box, gives 1.
+  - Pistachio Gift Box, gives 1.
+  - Saffron Gift Box, gives 1.
+  - Pectin Gift Box, gives 3.
+  - Forest Gift Box, gives 3.
+  - Corrugated Gift Box, gives 3.
 
 ## Gallery
 
 Two slots being swapped.
+
+Items

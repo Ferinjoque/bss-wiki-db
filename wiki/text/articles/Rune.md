@@ -2,6 +2,10 @@ This article is a stub.
 
 You can help Bee Swarm Simulator Wiki by expanding or improving existing text.
 
+This piece of content recently got an update.
+
+We are in the process of catching up to the game. Please feel free to help us by updating this information.
+
 A rune.
 
 Runes are markings that appear on walls of certain fields and start anomalies. They were added in the 2026-12-25 update. Once they appear, they can be activated by having certain hive combos. They spawn every hour and disappear after being left alone for 15 minutes.
@@ -26,7 +30,7 @@ This type of rune spawns via player intervention. The player must have a cadet o
 
 ## Shapes
 
-Runes come in all the different hive combo shapes that consist of 3 bees.
+Runes come in all the different hive combo shapes that consist of 3 bees. Each anomaly has a certain set of hive combo shapes that it can use.
 
 ## Minigames
 
@@ -38,9 +42,33 @@ May be wrong about the rose level rewards
 2. Sunflower Beams. Activated by Runes in The Sunflower field. It requires you to stand in the Sunbeam from one of the three flowers, The quota for levels doubles each time. The 1st change is Moving the Sunbeam, Followed by Adding harmful sunbeams from the other two, Then making Every beam faster. it drops loot each level in a simmilar way to Meteors.
 3. Rosebud Brambles. Activated by a rune in Rose field. It requires you to defeat Brambles Which appear at the Robo Bear end and the Sunflower field end of the field. There is a required ammount of Brambles needed to be defeated in order to level up the rose in the middle, which then spews out rewards each level (Similar to Stick Bug). Once the Brambles reach The rose, the game ends and the rose spews out more rewards.
 
-## Gallery
+## Audio
 
-### Runes
+RuneActivated.ogg
+
+One of the sounds that plays when a Rune is activated.
+
+RuneActivated2.ogg
+
+One of the sounds that plays when a Rune is activated.
+
+RuneAppears.ogg
+
+The sound that plays when you unlock a permanent rune for the first time from the Hive Combo badge.
+
+RuneAppearsNoCombo.ogg
+
+Same thing except this plays when the combo shape isn't in your hive.
+
+RuneUnlocksWithReal.ogg
+
+The sound that plays when a rune is coming off cooldown or changing shape.
+
+RuneUnlocksWithoutReal.ogg
+
+The sound that plays when a rune you can't use is ready to have its shape changed.
+
+## Gallery
 
 An active rune.
 
@@ -51,9 +79,5 @@ A rune in the Rose Field.
 A rune in the Sunflower Field.
 
 A rune right after the activation cutscene.
-
-## Trivia
-
-- An active permanent rune looks the same as an active random rune.
 
 1. Conformation needed.

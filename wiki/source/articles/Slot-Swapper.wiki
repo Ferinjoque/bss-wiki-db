@@ -4,22 +4,31 @@
 }}
 A {{Color|Slot-Swapper}} is an [[item]] added in the [[Updates#2026-12-25|2026-12-25 update]] used to swap the locations of two [[bees]]' [[Hive Slot|hive slots]]. Clicking it prompts to select two bees to swap, and dragging it onto a bee prompts to select the second bee. Swapped bees retain all previous stats, including [[beequip]]s and [[Bond|levels]].
 
+This [[Items|item]] makes it much easier to discover [[Hive Combo|Hive Combos.]]
+
 ==Ways to Obtain==
-*Bamboo shoots, activating the runes with the proper hive combos, and completing the anomaly. Guaranteed.
-*Sunflower beams, activating the runes with the proper hive combos.
-*Rose field branches, activating the runes with the proper hive combos.
-*Beesmas catalog (1 time purchase, 33 snowflakes and 3 gingerbreads for 3 slot swappers)
-*Purchasing the offer "Purpleasant Pack" (1 time purchase, 25 purple potions, 50 red extracts, 50 blue extracts, 10 slot-swappers and 1 motivating vial are given to the player, in exchange of 10.000 snowflakes)
-*Completing Brown Bear's Beesmas quest
-*A Slot-Swapper token can be obtained at the top of the christmas tree, located in the Ant Field (Only during beesmas)
-*Can be bought with 5  Tickets at Top Bear's shop, located in the Top Mountain Field, each purchase increases its price by 5 (It reaches a total amount of 100 Tickets for a Slot-Swapper).
-*Opening the Flamingo Gift Box next to Black Bear(help 3 bears prepare for beesmas) 
-*Opening the Pistachio Gift Box on top of Blue HQ (help 4 bears prepare for beesmas)
+* As a guaranteed drop by completing [[Anomaly|anomalies]]:
+**[[Bamboo Shoots]].
+**[[Rosebud Brambles]].
+**[[Sunflower Beams]].
+*By purchasing them in [[Bee Bear's Catalog]] for {{Cost|Snowflake|33}} and {{Cost|Gingerbread Bear|5}}.
+*By purchasing the Purpleasant Pack in [[Bee Bear's Catalog]] for {{Cost|Snowflake|10000}}.
+*Completing [[Brown Bear|Brown Bear's]] Beesmas quest.
+*A token at the top of the [[Beesmas Tree]], near the [[Ant Gate|20 Bee Gate]].
+*Purchased for {{Cost|Ticket|5}} at the [[Mountain Top Shop]]. Each purchase increases its price by {{Cost|Ticket|5}}, reaching a maximum amount of 100.
+*By opening certain [[Gift Boxes]] in [[Beesmas]] 2026.
+**[[Gift Boxes/2026|Flamingo Gift Box]], gives 1.
+**[[Gift Boxes/2026|Pistachio Gift Box]], gives 1.
+**[[Gift Boxes/2026|Saffron Gift Box]], gives 1.
+**[[Gift Boxes/2026|Pectin Gift Box,]] gives 3.
+**[[Gift Boxes/2026|Forest Gift Box]], gives 3.
+**[[Gift Boxes/2026|Corrugated Gift Box]], gives 3.
 
 ==Gallery==
 <gallery>
 Bee swap.gif|Two slots being swapped.
 </gallery>
+{{Items}}
 
 [[Category:Items]]
 [[Category:Inventory]]

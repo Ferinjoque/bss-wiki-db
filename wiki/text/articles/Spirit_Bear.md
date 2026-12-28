@@ -111,7 +111,7 @@ Note: You need to complete her first quest (Spirit's Starter) in order to claim 
 
 | Quest | Requirements | Reward |
 | --- | --- | --- |
-| Spirit Bear's Galentine Shrine | Collect 4,000,000,000 White Pollen. / Collect 40,000,000 Goo from the Rose Field. / Catch 4,000 White Bloom Petals. / Collect 1,100 Tokens from Wild Windy Bee. / Let Lobs bounce 400 times. / Share 400 Jelly Bean Tokens. / Match 80 Pairs in Memory Match Games. / Grow a Rosebud to Level 10. / Donate 1 Star Jelly to the Wind Shrine / Obtain Stickers to give to Spirit Bear. Sticker requirements may vary between players, the following are confirmed assignments: / 1 Pale Heart Sticker or 1 Pink Chair Sticker |  |
+| Spirit Bear's Galentine Shrine | Collect 4,000,000,000 White Pollen. / Collect 40,000,000 Goo from the Rose Field. / Catch 4,000 White Bloom Petals. / Collect 1,100 Tokens from Wild Windy Bee. / Let Lobs bounce 400 times. / Share 400 Jelly Bean Tokens. / Match 80 Pairs in Memory Match Games. / Grow a Rosebud to Level 10. / Donate 1 Star Jelly to the Wind Shrine / Obtain Stickers to give to Spirit Bear. Sticker requirements may vary between players, the following are confirmed assignments: / 1 Pale Heart Sticker, 1 Pink Chair Sticker, or 1 Shrugging Heart Sticker |  |
 
 **2025**
 

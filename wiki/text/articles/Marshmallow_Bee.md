@@ -25,7 +25,8 @@ When used, it grants the following buffs for 30 minutes:
 - Redeeming certain valid codes.
   - 15MMembers (Gives 1 Marshmallow Bee + other stuff)
   - ThreeBeeVee (Gives 1 Marshmallow Bee + other stuff)
-  - FOURtunate (Gives 1 Marshmallow Bee + other stuff)
+- Purchasing the Sticky Bundle from Bee Bear's Catalog for 100 Snowflakes and 5 Gingerbread Bears.
+- Purchasing the Big Boostin' Bundle from Bee Bear's Catalog for 1,000 Snowflakes and 50 Gingerbread Bears
 
 ### Outdated Ways
 
@@ -69,6 +70,7 @@ When used, it grants the following buffs for 30 minutes:
   - boo swarm (Gave 1 Marshmallow Bee + other stuff).
   - DiscordMillion (Gave 1 Marshmallow Bee + other stuff)
   - FrogFix (Gave 1 Marshmallow Bee + other stuff)
+  - FOURtunate (Gave 1 Marshmallow Bee + other stuff)
 
 ### Old Token Locations
 

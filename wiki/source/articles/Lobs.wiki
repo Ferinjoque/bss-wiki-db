@@ -32,3 +32,4 @@ Lobs are created by the DDoS upgrade in the [[Robo Bear Challenge]] and by certa
 
 == Gallery ==
 TBA
+[[Category:Mechanics]]

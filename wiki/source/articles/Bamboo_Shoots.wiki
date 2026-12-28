@@ -1,76 +1,99 @@
-'''Bamboo Shoots''' are the anomalies that occur in [[Bamboo Field]] added in the 12-26-26 update. They can only be acivated by inserting an active Rune in your Hive or by using a Rune Shard.
+'''Bamboo Shoots''' are the anomaly that occurs in the [[Bamboo Field]] added in the 12-26-26 update. They can be activated by activating a [[Rune]], which requires you to have a [[Hive Combo]] in your hive in the shape of the Rune, or by using {{Cost|Rune Shards}}
 
 ==Mechanics==
-The Bamboo Shoots starts with a random set of Bamboo that must be grown by collecting pollen, after collecting the pollen needed, the next Bamboo will start to grow. Once all shoots grow out, the player must jump to all the rewards until the top shoot in order to obtain all rewards.
+The Bamboo Shoots anomaly starts with a red arrow pointing towards an ungrown bamboo shoot that needs pollen in order to grow. Once that bamboo shoot is grown, a new, taller row of bamboo shoots appears and so on until the final bamboo shoot. Ungrown bamboo shoots are translucent and peek from the ground. As pollen is collected around them, they grow, and once enough pollen is collected, they stop growing, become opaque, and gain collision. Once a bamboo shoot is grown a reward appears on top of it and the player can jump onto it to collect the reward. Bamboo shoots are a server-wide event and everyone can collect the rewards.
 
-Upon completion, the field returns to its regular state, and gives you [[Field Boost|Bamboo Field Boost]].
+There are two types of bamboo shoots. The first type is activated by a timed rune and the rarity of those bamboo shoots is random. The second type is activated either by the player using a {{Cost|Rune Shards}} or by activating their own permanent rune, which they get from obtaining the [[Badges|Hive Combo Cadet]] badge. These bamboo shoots have their own rank and each time the player activates the anomaly, the bamboo shoots rank up. The rarity of these bamboo shoots is directly dependent on the rank. There are also special rank rewards the player receives after collecting the final reward from the tallest bamboo shoot which can be seen in the table below.
 
-==Tips==
-TBA
+Common shoots:<br>
+Rare shoots:<br>
+Epic shoots:<br>
+Legendary shoots: Rank 10-12<br>
+Mythic shoots: Rank 13-15
+
+Once the anomaly is over, the field returns to normal while blueberries and bitterberries get scattered around the field for everyone to collect. Every player who participates in growing the bamboo shoots also receives Bamboo Field boost. x1 field boost is given by common and rare shoots, x2 field boost is given by epic and legendary shoots and x3 field boost is given by mythic shoots.
 
 ==Rank Rewards==
-After obtaining [[Badges#Hive Combo Badges|Hive Combo Cadet]], a Ranked mode is unlocked available for the player who unlocked it. It increases every completion. These are the rewards of each rank.
+A Slot-Swapper and Blue Extracts are guaranteed rewards whereas the third reward varies.
 {| class="mw-collapsible mw-collapsed fandom-table"
 !Rank
 !Rewards
 |-
 |1
-|TBA
+|{{Cost|Slot-Swapper|1}}, {{Cost|Blue Extract|1}}
+{{Cost|Neonberry|1}}
 |-
 |2
-|TBA
+|{{Cost|Slot-Swapper|1}}, {{Cost|Blue Extract|1}}
+{{Cost|Field Dice|3}}
 |-
 |3
-|TBA
+|{{Cost|Slot-Swapper|1}}, {{Cost|Blue Extract|1}}
+{{Cost|Jelly Beans|3}}
 |-
 |4
-|TBA
+|{{Cost|Slot-Swapper|1}}, {{Cost|Blue Extract|1}}
+{{Cost|Magic Bean|1}}
 |-
 |5
-|1 [[Slot-Swapper|slot-swapper]]
-{{Cost|Blue Extract|1}}
+|{{Cost|Slot-Swapper|1}}, {{Cost|Blue Extract|1}}
 {{Cost|Silver Egg|1}}
 |-
 |6
-|1 [[Slot-Swapper|slot-swapper]]
-{{Cost|Blue Extract|2}}
+|{{Cost|Slot-Swapper|1}}, {{Cost|Blue Extract|2}}
 {{Cost|Smooth Dice|3}}
 |-
 |7
-|1 [[Slot-Swapper]] 2 [[Blue Extract|Blue Extracts]]
-3 [[Smooth Dice]]  or 1 [[Star Jelly]]
+|{{Cost|Slot-Swapper|1}}, {{Cost|Blue Extract|2}}
+{{Cost|Smooth Dice|3}} or {{Cost|Star Jelly|1}}
 |-
 |8
-|1 [[Slot-Swapper]] 2 [[Blue Extract|Blue Extracts]] 
-5 [[Neonberry|Neonberries]]
+|{{Cost|Slot-Swapper|1}}, {{Cost|Blue Extract|2}}
+{{Cost|Neonberry|5}}
 |-
 |9
-|1 [[Slot-Swapper]] 2 [[Blue Extract|Blue Extracts]] 
-1 [[Egg|Gold Egg]]
+|{{Cost|Slot-Swapper|1}}, {{Cost|Blue Extract|2}}
+{{Cost|Gold Egg|1}}
 |-
 |10 
-|1 [[Slot-Swapper]] 
-2 [[Blue Extract|Blue Extracts]] 1 [[Sticker#Sticker Index|Ticket Voucher]]
+|{{Cost|Slot-Swapper|1}},  {{Cost|Blue Extract|2}}
+{{Cost|Ticket Voucher|1}}
 |-
 |11 
-|1 [[Slot-Swapper]] 
-3 [[Blue Extract|Blue Extracts]] 1 [[Loaded Dice]]
+|{{Cost|Slot-Swapper|1}}, {{Cost|Blue Extract|3}}
+{{Cost|Loaded Dice|1}}
 |-
 |12
-|1 [[Slot-Swapper]] 
-3 [[Blue Extract|Blue Extracts]] 10 [[Whirligig|Whirligigs]]
+|{{Cost|Slot-Swapper|1}}, {{Cost|Blue Extract|3}}
+{{Cost|Whirligig|10}}
+|-
+|13
+|{{Cost|Slot-Swapper|1}}, {{Cost|Blue Extract|3}}
+{{Cost|Loaded Dice|1}} or {{Cost|Bloom Shaker|1}} or {{Cost|Neonberry|5}}
+|-
+|14
+|{{Cost|Slot-Swapper|1}}, {{Cost|Blue Extract|3}}
+{{Cost|Loaded Dice|1}}, {{Cost|Bloom Shaker|1}}
+|-
+|15
+|{{Cost|Slot-Swapper|1}}, {{Cost|Blue Extract|3}}
+{{Cost|Gifted Silver Egg|1}}, {{Cost|Ticket Voucher|1}}
 |}
 
 == Rewards ==
-Separately, Bamboo shoots have their own rewards based on their rarity. Aditionally, when completed, 5 honey tokens will surround a bamboo shoot, and dissapear once the anomaly is over. 
+Separately, Bamboo shoots have their own rewards based on their rarity. Additionally, when completed, 5 honey tokens will surround a bamboo shoot, and dissappear once the anomaly is over. 
 
 Floor rewards include: Bitterberries, Blueberries
 
-Common rewards include: Blue extract, field dice
+Common rewards include: Blue extract, field dice, rune shards (rare, more common at higher ranks)
 
 Rare rewards include: Common rewards, smooth dice
 
-Epic rewards include: Rare rewards, rune shards
+Epic rewards include: Rare rewards, bloom shakers, ticket voucher (likely very rare)
 
-New discover: Diamond Bamboo Shoots can give you a Ticket Voucher as a reward (rank 10)
+Legendary rewards include: Epic rewards, and no new rewards found so far
+
+New discover: Diamond Bamboo Shoots can give you a Ticket Voucher as a reward (rank 10) (rank 14)
+
+Rank 15 Bamboo Shoots are the '''highest''' Bamboo Shoots level. Past rank 15, there are no longer rank rewards.
 [[Category:Anomalies]]

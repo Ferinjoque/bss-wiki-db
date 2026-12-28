@@ -6,7 +6,18 @@ This article is a stub.
 
 You can help Bee Swarm Simulator Wiki by expanding or improving existing text.
 
-Sunflower Beams is the name of the Anomaly that spawns in the Sunflower Field. It can be activated through Runes on the wall leading up to the Red HQ and the Rose Field. Collecting pollen within the white beam helps level up the beams and grant more rewards. The red beams move randomly and target players the step in their area. Affected players take damage.
+Sunflower Beams are the Anomalies that spawns in the Sunflower Field. It can be activated through Runes on the wall leading up to the Red HQ and the Rose Field. Collecting pollen within the white beam helps level up the beams and grant more rewards. The red beams move randomly and target players the step in their area. Affected players take damage. Staring at rank 12, the sunflower closest to the 3 gift box will begin shooting a high damage, slow moving, concentrated laser.
+
+## Moves and Mechanics
+
+There are 3 Sunflower Beams that will illuminate in the Sunflower Field. Two of them will become colored red and one will be colored white. They will each pass on the white colored light. Red Lights damage the player while the White Light illuminates the space where the players can collect pollen to level up the beams. The higher the level of the beams, the faster they will move around.
+
+### Attack Phases
+
+- Search Phase: The Red Beams will search for a player slowly and randomly throughout Sunflower Field.
+- Locked-In Phase: If the Red Beams detects the player, they will follow the player slowly.
+- Quick Search Phase: After a while whether they have managed to detect a player or not. They will go into a phase where they will swiftly search the Sunflower Field, dealing massive damage along the way. During this phase, they will not lock in any players that are struck by the beams.
+- Fourth Beam: After leveling up the beams to 13, a fourth beam gets released. Slowly following any player nearby.
 
 ## Rewards
 
@@ -34,3 +45,10 @@ After obtaining Hive Combo Hotshot, a Ranked mode is unlocked available for the 
 | 2 | 1 Slot-Swapper / 1 Oil 3 Soft Waxes |
 | 3 | 1 Slot-Swapper 1 Oil / 3 Jelly beans |
 | 4 | 1 Slot-Swapper 1 Oil / 1 Magic Bean |
+| 5 | 1 Slot-Swapper 1 Oil / 1 Silver egg |
+
+## Gallery
+
+The first 3 Sunflower Beams
+
+The fourth Sunflower Beam.

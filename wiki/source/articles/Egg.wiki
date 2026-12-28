@@ -279,7 +279,7 @@ A {{Color|Choose-A-Mythic Egg}} allows the player to pick whichever Mythic Bee t
 
 <u>Ways to obtain a Choose-A-Mythic Egg:</u>
 
-* There are currently no ways to obtain a Choose-A-Mythic Egg.
+*Purchasing the Merry Mythic Bundle from the Robux Shop for {{Cost|Robux|4,500}}.
 
 {{=}}{{=}}{{=}}{{=}} Outdated Ways {{=}}{{=}}{{=}}{{=}}
 {{{!}} class{{=}}"mw-collapsible mw-collapsed article-table"

@@ -1,23 +1,26 @@
 {{Update}}
 {{Stub}}
-'''Anomalies''' are minigames added in the [[Updates#2026-12-25|December 25, 2026 Update]]. One anomaly activates in either the [[Sunflower Field]], [[Bamboo Field]], or [[Rose Field]], spawning a [[Runes|rune]] in the shape of a [[Hive Combos|hive combo]].
+'''Anomalies''' are minigame events that appear across fields. Currently, anomalies appear in either the [[Sunflower Field]], [[Bamboo Field]], or [[Rose Field]], spawning a [[Runes|rune]] in the shape of a [[Hive Combos|hive combo]]. Throughout each field, the anomalies behave differently and reward different [[items]] based on their type and level.
 
-To activate an anomaly, the player must have a hive combo with a shape that corresponds to the rune slot. If the player has an active hive combo with the correct shape, a short cutscene will play before the field anomaly activates.
+Anomalies were added in the [[Updates|December 25, 2026 Update]], after being introduced into the [[Onett's Testing Group|test realm]].
 
-There are two types of runes that can spawn on fields:
-* '''Permanent runes:''' These are unlocked by obtaining hive combo badges. They have a cooldown of 2 hours and randomize their shape after every use. The shape can be rerolled every 2 hours.
-* '''Random runes:''' These spawn randomly on any field with an anomaly and do not require a badge to trigger. They despawn after 15 minutes, appear in a different spot from permanent runes, and do not share cooldowns with them.
+To activate an anomaly, the player must have a hive combo with a shape that corresponds to the rune slot in their hive. If the player has an active hive combo with the correct shape, a short cutscene will play before the field anomaly activates. Additionally, Using [[Rune Shards]] starts anomalies without any hive combo requirement.
 
 While an anomaly is active, some decorations in the affected field change temporarily until the anomaly is completed.
 
-Using {{Cost|Rune Shards}} starts anomalies without any hive combo requirement.
-
 Upon completion of an anomaly, rewards spawn individually for all players who contributed to the event. If the anomaly was summoned with a permanent rune, the player who spawned the anomaly will receive a special reward depending on their anomaly rank for that field. The rank increases with each clear and offers better rewards.
 
-== Anomalies ==
-Anomalies behave differently on each field and give different items upon completion.
+'''Beemas 2026-27 Onett Quest Note:'''
 
-=== Sunflower Field ===
+Part of Onett's Beemas Quest requires: "Activate 25 Anomalies" which can '''<u>ONLY</u>''' be done by activating the permanent runes that have a cooldown of 2-hours or by using Rune Shards. In order to access the permanent runes in [[Bamboo Field|Bamboo]], [[Sunflower Field|Sunflower]], and [[Rose Field|Rose]], you must tier up your Hive Combo Badge to Cadet, Hotshot and Ace respectuvely. <small><i>Note: Activating the runes that appear ever so often do not count towards the progress of said quest.</i></small>
+
+=== Runes ===
+<small>Full article: [[Rune]]</small>
+
+There are two separate types of runes that spawn in fields:
+
+=== Sunflower Beams ===
+{{Main|Sunflower Beams}}
 On the [[Sunflower Field]], the anomaly is the '''Sunflower Beams''', in which the sunflowers on the field emit red and white beams onto the field. The anomaly lasts 180 seconds (3 minutes).
 
 Filling up the pollen meter by collecting pollen within the single white beam emitted by the sunflowers levels up the anomaly, which increases the required pollen and drops small rewards onto the field.
@@ -29,58 +32,55 @@ As the level of the anomaly increases, the paths of the beams become more errati
 As the level/rank of the bamboo shots minigame gets completed the player will receive a stack of 1x-3x bamboo field boost
 
 This anomaly does not end when the player dies or leaves the field. Instead, it ends when time runs out to complete the pollen goal. Upon completion of the anomaly, the sunflowers dispense rewards onto the field, mainly dropping large amounts of {{Cost|Sunflower Seed}}, {{Cost|Oil}}, and {{Cost|Treat}}.
+
 <!-- This table should be removed if the assumption (see above) is incorrect. -->
 {| class="article-table mw-collapsible mw-collapsed"
 |+ Rewards per Rank
+! Rank
+! Rewards
 |-
-!Rank
-!Rewards
+| Rank 1
+| {{Cost|Slot-Swapper|1}}, {{Cost|Oil|1}}, {{Cost|Neonberry|1}}
 |-
-|Rank 1
-| {{Cost|Slot-Swapper|1}}<br>
-{{Cost|Oil|1}}<br>
-{{Cost|Neonberry|1}}<br>
+| Rank 2
+| {{Cost|Slot-Swapper|1}}, {{Cost|Oil|1}}, {{Cost|Soft Wax|3}}
 |-
-|Rank 2
-| {{Cost|Slot-Swapper|1}}<br>
-{{Cost|Oil|1}}<br>
-{{Cost|Soft Wax|3}}<br>
+| Rank 3
+| {{Cost|Slot-Swapper|1}}, {{Cost|Oil|1}}, {{Cost|Jelly Beans|1}}
 |-
-|Rank 3
-| {{Cost|Slot-Swapper|1}}<br>
-{{Cost|Oil|1}}<br>
-{{Cost|Jelly Beans|1}}<br>
+| Rank 4
+| {{Cost|Slot-Swapper|1}}, {{Cost|Oil|1}}, {{Cost|Magic Bean|1}}
 |-
-|Rank 4
-| {{Cost|Slot-Swapper|1}}<br>
-{{Cost|Oil|1}}<br>
-{{Cost|Magic Bean|1}}<br>
+| Rank 5
+| {{Cost|Silver Egg|1}}
 |-
-|Rank 5
-| {{Cost|Silver Egg|1}}<br>
+| Rank 9
+| {{Cost|Slot-Swapper|1}}, {{Cost|Oil|2}}, {{Cost|Swirled Wax|1}}
 |-
-|Rank 10
-| {{Cost|Ticket Voucher|1}}<br>
+| Rank 10
+| {{Cost|Ticket Voucher|1}}
+|-
+| Rank 15
+| {{Cost|Gifted Silver Egg|1}}
 |}
 <small><i>Note: Some Ranks are omitted because the data is unknown. If you have information, please let us know!</i></small>
 
-=== Bamboo Field ===
+=== Bamboo Shoots ===
+{{Main|Bamboo Shoots}}
 On the [[Bamboo Field]], the anomaly is the '''Bamboo Shoots''', in which players have to collect pollen where the field's bamboo stands to make a way up to a tall bamboo shoot.
 
-When the anomaly first spawns, a tall bamboo shoot sprouts near the middle of the field, displaying a locked item at the top. Small, ingrown shoots then spawn one after another, forming an obby toward the tall shoot.
+When the anomaly first spawns, a tall bamboo shoot sprouts near the middle of the field, displaying a locked item at the top. Small, ingrown shoots then spawn one after another, forming an obby toward the tall shoot. When the player stands on a shoot, their jump power stat is increased.
 
-Filling the pollen meter on a bamboo shoot makes it grow upward and gain collision, which allows players to jump on it. An item token also spawns at the top of the shoot. Once all of the bamboo shoots are grown, the item on top of the final shoot unlocks, allowing players to access it. Notably, the items on the smaller shoots despawn shortly after the main reward is collected.
-
-The shoots act as trampolines that lower gravity when players jump on or off them, so jump boosts are not required to reach the top of each shoot. (After finishing the minigame there will be {{Cost|Bitterberry}} and {{Cost|Blueberry}} left on the ground)
+The shoots display a pollen meter, which when filled grows the shoot and spawns an item token upon it. Once all of the bamboo shoots are grown, the item on top of the final shoot unlocks. Notably, the items on the smaller shoots despawn shortly after the main reward is collected.
 
 The shoots can spawn in varying rarities, which offer different rewards. The possible rarities are:
-* None (green).
+* Common (green).
 * Rare (silver).
 * Epic (gold).
 * Legendary (cyan).
 * Mythic (purple).
 
-Items spawned by smaller shoots can be {{Cost|Bitterberry}}, {{Cost|Blue Extract}}, {{Cost|Field Dice}}, and {{Cost|Smooth Dice}}. There may be more unknown rewards from smaller shoots that vary by rank and rarity.
+Items spawned by smaller shoots can be {{Cost|Bitterberry}}, {{Cost|Blue Extract}}, {{Cost|Field Dice}}, and {{Cost|Smooth Dice}}. After finishing the minigame, Blueberries and Bitterberries will spawn on the field. There may be more unknown rewards from smaller shoots that vary by rank and rarity. A Bamboo Field boost is also activated, which scales based on the rarity and level of the shoots.
 
 <nowiki>*</nowiki>(currently after rounds 15+ or higher only will spawn mythic shoots and there are also no rank up rewards)
 
@@ -95,80 +95,59 @@ Possible rewards after rank 15:
 <!--[Image/Table here, fill in later when applicable.]-->
 {| class="article-table mw-collapsible mw-collapsed"
 |+ Rewards per Rank
+! Rank
+! Rewards
 |-
-!Rank
-!Rewards
+| Rank 1
+| {{Cost|Slot-Swapper|1}}, {{Cost|Blue Extract|1}}, {{Cost|Neonberry|1}}
 |-
-|Rank 1
-| {{Cost|Slot-Swapper|1}}<br>
-{{Cost|Blue Extract|1}}<br>
-{{Cost|Neonberry|1}}<br>
+| Rank 2
+| {{Cost|Slot-Swapper|1}}, {{Cost|Blue Extract|1}}, {{Cost|Field Dice|3}}
 |-
-|Rank 2
-| {{Cost|Slot-Swapper|1}}<br>
-{{Cost|Blue Extract|1}}<br>
-{{Cost|Field Dice|3}}<br>
+| Rank 3
+| {{Cost|Slot-Swapper|1}}, {{Cost|Blue Extract|1}}, {{Cost|Jelly Beans|3}}
 |-
-|Rank 3
-| {{Cost|Slot-Swapper|1}}<br>
-{{Cost|Blue Extract|1}}<br>
-{{Cost|Jelly Beans|3}}<br>
+| Rank 4
+| {{Cost|Slot-Swapper|1}}, {{Cost|Blue Extract|1}}, {{Cost|Magic Bean|1}}
 |-
-|Rank 4
-| {{Cost|Slot-Swapper|1}}<br>
-{{Cost|Blue Extract|1}}<br>
-{{Cost|Magic Bean|1}}<br>
+| Rank 5
+| {{Cost|Slot-Swapper|1}}, {{Cost|Blue Extract|1}}, {{Cost|Silver Egg|1}}
 |-
-|Rank 5
-| {{Cost|Slot-Swapper|1}}<br>
-{{Cost|Blue Extract|1}}<br>
-{{Cost|Silver Egg|1}}<br>
+| Rank 6
+| {{Cost|Slot-Swapper|1}}, {{Cost|Blue Extract|2}}, {{Cost|Smooth Dice|3}}
 |-
-|Rank 6
-| {{Cost|Slot-Swapper|1}}<br>
-{{Cost|Blue Extract|2}}<br>
-{{Cost|Smooth Dice|3}}<br>
+| Rank 7
+| {{Cost|Slot-Swapper|1}}, {{Cost|Blue Extract|2}}, {{Cost|Star Jelly|1}}
 |-
-|Rank 7
-| {{Cost|Slot-Swapper|1}}<br>
-{{Cost|Blue Extract|2}}<br>
-{{Cost|Star Jelly|1}}<br>
+| Rank 8
+| {{Cost|Slot-Swapper|1}}, {{Cost|Blue Extract|2}}, {{Cost|Neonberry|5}}
 |-
-|Rank 9
-| {{Cost|Slot-Swapper|1}}<br>
-{{Cost|Blue Extract|2}}<br>
-{{Cost|Gold Egg|1}}<br>
+| Rank 9
+| {{Cost|Slot-Swapper|1}}, {{Cost|Blue Extract|2}}, {{Cost|Gold Egg|1}}
 |-
-|Rank 10
-| {{Cost|Slot-Swapper|1}}<br>
-{{Cost|Blue Extract|2}}<br>
-{{Cost|Ticket Voucher|1}}<br>
+| Rank 10
+| {{Cost|Slot-Swapper|1}}, {{Cost|Blue Extract|2}}, {{Cost|Ticket Voucher|1}}
 |-
-|Rank 11
-| {{Cost|Slot-Swapper|1}}<br>
-{{Cost|Blue Extract|3}}<br>
-{{Cost|Loaded Dice|1}}<br>
+| Rank 11
+| {{Cost|Slot-Swapper|1}}, {{Cost|Blue Extract|3}}, {{Cost|Loaded Dice|1}}
 |-
-|Rank 12
-| {{Cost|Slot-Swapper|1}}<br>
-{{Cost|Blue Extract|3}}<br>
-{{Cost|Whirligig|10}}<br>
+| Rank 12
+| {{Cost|Slot-Swapper|1}}, {{Cost|Blue Extract|3}}, {{Cost|Whirligig|10}}
 |-
-|Rank 13
-| {{Cost|Slot-Swapper|1}}<br>
-{{Cost|Blue Extract|3}}<br>
-{{Cost|Neonberry|5}}<br>
+| Rank 13
+| {{Cost|Slot-Swapper|1}}, {{Cost|Blue Extract|3}}, {{Cost|Neonberry|5}}
 |-
-|Rank 15
-| {{Cost|Slot-Swapper|1}}<br>
-{{Cost|Blue Extract|3}}<br>
-{{Cost|Gifted Silver Egg|1}}<br>
-{{Cost|Ticket Voucher|1}}<br>
+| Rank 14
+| {{Cost|Slot-Swapper|1}}, {{Cost|Blue Extract|3}}, {{Cost|Loaded Dice|1}}, {{Cost|Bloom Shaker|1}}
+|-
+| Rank 15
+| {{Cost|Slot-Swapper|1}}, {{Cost|Blue Extract|3}}, {{Cost|Gifted Silver Egg|1}}, {{Cost|Ticket Voucher|1}}
 |}
 <small><i>Note: Some Ranks are omitted because the data is unknown. If you have information, please let us know!</i></small>
 
-=== Rose Field ===
-On the [[Rose Field]], the anomaly is the '''Rose Brambles''', in which players have to collect pollen near the brambles to prevent them from taking over the whole field.
+=== Rosebud Brambles ===
+{{Main|Rosebud Brambles}}
+On the [[Rose Field]], the anomaly is the '''Rosebud Brambles''', in which players have to collect pollen near the brambles to prevent them from taking over the whole field.
 
 The anomaly spawns a '''Rosebud''' in the middle of the field, which shows the anomaly's current level and how many brambles need to be cleared to level it up.
 
@@ -181,29 +160,31 @@ Once the Rosebud reaches a certain level, stronger variations of the brambles sp
 <!-- [Image/table here; fill in later when applicable.] -->
 {| class="article-table mw-collapsible mw-collapsed"
 |+ Rewards per Rank
+! Rank
+! Rewards
 |-
-!Rank
-!Rewards
+| Rank 1
+| {{Cost|Slot-Swapper|1}}, {{Cost|Red Extract|1}}, {{Cost|Neonberry|1}}
 |-
-|Rank 1
-|{{Cost|Slot-Swapper|1}}<br>
-{{Cost|Red Extract|1}}<br>
-{{Cost|Neonberry|1}}
+| Rank 2
+| {{Cost|Slot-Swapper|1}}, {{Cost|Red Extract|1}}, {{Cost|Stinger|3}}
 |-
-|Rank 2
-|{{Cost|Slot-Swapper|1}}<br>
-{{Cost|Red Extract|1}}<br>
-{{Cost|Stinger|3}}
+| Rank 5
+| {{Cost|Silver Egg|1}}
 |-
-|Rank 5
-|{{Cost|Silver Egg|1}}
-|-
-|Rank 10
-|{{Cost|Ticket Voucher|1}}
+| Rank 10
+| {{Cost|Ticket Voucher|1}}
 |}
-<small><i>Note: Some Ranks are omitted because the data is unknown. If you have information, please let us know!</i></small>
 
-== Gallery ==
+<small><i>Note: Some Ranks are omitted because the data is unknown. If you have information, please let us know!</i></small>
+==Audio==
+<gallery>
+File:FieldAnomalyBeginning.ogg|One of the sounds that play when an anomaly begins.
+File:FieldAnomalyBeginning2.ogg|One of the sounds that play when an anomaly begins.
+File:FieldAnomalyEnding.ogg|The sounds that plays when an anomaly ends.
+File:RuneRankUp.ogg|The sound that plays when an anomaly successfully ranks up.
+</gallery>
+==Gallery==
 <gallery>
 SunflowerBeams.png|The Sunflower Beams anomaly.
 SunflowerBeamsRank1.png|The rewards of Rank 1 for the Sunflower Beams anomaly.

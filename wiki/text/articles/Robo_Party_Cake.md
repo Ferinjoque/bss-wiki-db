@@ -233,6 +233,10 @@ The cake's appearance before the player completes the quest (Beesmas 2025).
 
 The cake's appearance after the player completes the quest (Beesmas 2025).
 
+The cake's appearance before the player completes the quest (Beesmas 2026).
+
+The cake's appearance after the player completes the quest (Beesmas 2026).
+
 The GUI for a Robo Party.
 
 A Robo Party Blessing Token dropped by a Party Cogturret.

@@ -48,4 +48,8 @@ A [Bloom Shaker] Bloom Shaker token.
 
 A [Bloom Shaker] Bloom Shaker in a player's inventory.
 
+BShaker.ogg
+
+The sound that plays when using a Bloom Shaker.
+
 Items

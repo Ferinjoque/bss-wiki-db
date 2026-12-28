@@ -1,4 +1,3 @@
-{{Unobtainable}}
 {{Datamined|
 * Some of the planter's stats are corrected from the in-game description.
 * The probability of the planter spawning a puffshroom, and the probability of that puffshroom being a certain rarity.
@@ -84,7 +83,7 @@ When claimed, the planter gives up to 80 tokens worth of items. If the planter w
 |}
 
 == Ways to Obtain==
-'''Currently there is one way to obtain the {{Cost|Festive Planter|||0}}  and that is through the bee bear catalogue for 750 snowflakes'''
+*By purchasing a {{Cost|Festive Planter|||0}} from [[Bee Bear's Catalog]].
 
 ===Outdated Ways===
 {| class="mw-collapsible mw-collapsed article-table"

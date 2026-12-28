@@ -16,7 +16,7 @@ The probabilities of Royal Jelly transformations are following:
 |0%
 |-
 |Rare
-|{{Hover|~70%|69.996%}}
+|69.996%
 |-
 |Epic
 |27%
@@ -286,5 +286,5 @@ Total required for all single-purchase items: {{Cost|Royal Jelly|12}}
 * The plural for royal jelly is incorrectly spelled as 'Royal Jellys', rather than 'Royal Jellies'. This is a mistake that has happened with other items with a plural form that exchanges a 'y' for 'ies'.
 * Using a normal jelly on a gifted/mutated bee is almost '''CERTAIN''' to cause the bee to lose its gifted/mutated status. It is a 1/250 chance to get a gifted bee back and 1/5000 chance to get a mutated bee back. However, the bee will most likely have a different mutation.
 * If you attempt to use a royal jelly on a bee in between [[Robo Bear Challenge]] rounds, it will prompt you with the message: "⚠ Hatching or transforming a bee will end your Robo Bear Challenge. Continue?⚠". Choosing "Yes" will end your Robo Bear Challenge, and "No" will cancel it.
-* The rarest possible bee obtained from  Royal Jelly is a specific mythic bee that is gifted and has the mutation bee ability rate with a chance of 1/{{Hover|104T|104,445,190,000,000}}
+* The rarest possible bee obtained from royal jelly at a non-specific level & non-specific mutationstength<ref name="mutation">Bee level impacts the chance for specific mutations and their strengths. See [[Mutation/Probability]].</ref> is a non-radiactive specific gifted mythic bee with a Ability Rate mutation, at a chance of {{Hover|1/920T|919,520,000,000,000}}.<!--(1/25000)*(1/6)*(1/5000)*0.017241*(1/250)-->
 {{Items}}

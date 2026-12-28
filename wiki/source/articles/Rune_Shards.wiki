@@ -14,6 +14,7 @@
 * Opening the [[Gift Boxes/2026|Rainbow Gift Box]] awards {{Cost|Rune Shards|3}}.
 * Opening the [[Gift Boxes/2026|Mythic Gift Box]] awards {{Cost|Rune Shards|3}}.
 * Opening the [[Gift Boxes/2026|Corrugated Gift Box]] awards {{Cost|Rune Shards|3}}.
+* Completing [[Robo_Bear#Beesmas Quest - Robo Bear's Party Cake|Robo Bear's Beesmas 2026 Quest]] awards {{Cost|Rune Shards|4}}.
 * Purchasing the "Runes of Ruins" offer from [[Bee Bear's Catalog]] during Beesmas 2026 awards {{Cost|Rune Shards|10}}.
 * By donating [[Slot-Swapper|Slot-Swappers]] to the [[Wind Shrine]].
 
@@ -23,5 +24,6 @@ File:already an anomaly.png|The notification for when a player attempts to use a
 File:AnomalyIncompatible.png|The notification for when a player attempts to use a Rune Shard in a field without an anomaly assigned to it.
 </gallery>
 
+{{Items}}
 [[Category:Items]]
 [[Category:Inventory]]

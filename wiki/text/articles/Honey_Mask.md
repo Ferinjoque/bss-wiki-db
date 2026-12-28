@@ -26,7 +26,7 @@ A player must have at least one Ace badge to enter the interior store. The mask 
 
 The following audio plays, when Coin Scatter is activated:
 
-https://bee-swarm-simulator.fandom.com/wiki/File:Coinscatter.ogg
+http://bee-swarm-simulator.fandom.com/wiki/File:Coinscatter.ogg
 
 ## Stats
 

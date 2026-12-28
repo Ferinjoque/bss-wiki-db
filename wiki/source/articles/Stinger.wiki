@@ -3,7 +3,7 @@
 |description = Grants your bees x1.5 attack for 30 seconds.
 |cooldown = 1 second
 }}
-'''Stingers''' are an [[:Category:Inventory|inventory item]] added in the [[Updates#2018-09-10|2018-09-10 update]]. When used, it will grant x1.5 [[Bee Attack|Bee attack]] for 30 seconds. It can also be used to obtain [[Vicious Bee]] (costs {{Cost|Stinger|250}}). Stingers are also used in many crafting recipes.
+'''Stingers''' are an [[:Category:Inventory|inventory item]] added in the [[Updates#2018-09-10|2018-09-10 update]]. When used, it will grant x1.5 [[Bee Attack|Bee attack]] for 30 seconds. It can also be used to tame a [[Vicious Bee]] (costing {{Cost|Stinger|250}}). They are also used in many crafting recipes.
 
 == Ways to Obtain ==
 * Defeating [[Rogue Vicious Bee]] always grants stingers. The number of stingers dropped depends on the Rogue Vicious Bee's level, and whether it is gifted or not.

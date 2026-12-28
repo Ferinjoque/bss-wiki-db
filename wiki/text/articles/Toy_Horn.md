@@ -437,11 +437,91 @@ The tables below give the probability of a stat of Toy Horn falling within a giv
 
 For smaller ranges, see the linked subpage.
 
-The time allocated for running scripts has expired.
+Results are rounded to the 3rd-5th decimal digits. Note that the precise percentages may be off due to floating point errors.
+
+Show/hide tables
+
+**Base**
+
+**Bee Stats**
+
+**+Convert Amount**
+
+Note that this stat may be displayed as its rounded value in-game. It is not rounded internally, however.
+
+| Potential | Stat ranges | Stat ranges | Stat ranges | Average |
+| --- | --- | --- | --- | --- |
+| Potential | +30-+40 | +40-+50 | +50-+60 | Average |
+| 0 ★ | 69.954% | 23.744% | 6.302% | +37.5 |
+| 0.5 ★ | 64.832% | 28.05% | 7.118% | +39 |
+| 1 ★ | 57.223% | 34.596% | 8.18% | +40.5 |
+| 1.5 ★ | 43.482% | 46.895% | 9.624% | +42 |
+| 2 ★ | 21.388% | 66.903% | 11.709% | +43.5 |
+| 2.5 ★ | 15.023% | 69.954% | 15.023% | +45 |
+| 3 ★ | 11.709% | 66.903% | 21.388% | +46.5 |
+| 3.5 ★ | 9.624% | 46.895% | 43.482% | +48 |
+| 4 ★ | 8.18% | 34.596% | 57.223% | +49.5 |
+| 4.5 ★ | 7.118% | 28.05% | 64.832% | +51 |
+| 5 ★ | 6.302% | 23.744% | 69.954% | +52.5 |
+
+**+Ability Pollen%**
+
+| Potential | Stat ranges | Stat ranges | Stat ranges | Stat ranges | Stat ranges | Average |
+| --- | --- | --- | --- | --- | --- | --- |
+| Potential | +1% | +2% | +3% | +4% | +5% | Average |
+| 0 ★ | 38.493% | 35.788% | 17.594% | 7.309% | 0.816% | +2% |
+| 0.5 ★ | 21.459% | 48.646% | 20.693% | 8.291% | 0.911% | +2.2% |
+| 1 ★ | 5.144% | 58.953% | 25.285% | 9.586% | 1.032% | +2.4% |
+| 1.5 ★ | 3.068% | 51.184% | 33.184% | 11.375% | 1.189% | +2.6% |
+| 2 ★ | 2.196% | 28.373% | 54.00013% | 14.028% | 1.403% | +2.8% |
+| 2.5 ★ | 1.712% | 18.459% | 59.657% | 18.459% | 1.712% | +3% |
+| 3 ★ | 1.403% | 14.028% | 54.00013% | 28.373% | 2.196% | +3.2% |
+| 3.5 ★ | 1.189% | 11.375% | 33.184% | 51.184% | 3.068% | +3.4% |
+| 4 ★ | 1.032% | 9.586% | 25.285% | 58.953% | 5.144% | +3.6% |
+| 4.5 ★ | 0.911% | 8.291% | 20.693% | 48.646% | 21.459% | +3.8% |
+| 5 ★ | 0.816% | 7.309% | 17.594% | 35.788% | 38.493% | +4% |
+
+**-Energy%**
+
+| Potential | Stat ranges | Stat ranges | Stat ranges | Stat ranges | Stat ranges | Stat ranges | Average |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Potential | -20%--19% | -18%--17% | -16%--15% | -14%--13% | -12%--11% | -10% | Average |
+| 0 ★ | 43.457% | 28.287% | 16.137% | 8.695% | 3.297% | 0.127% | -17.5% |
+| 0.5 ★ | 29.452% | 37.571% | 19.168% | 9.961% | 3.706% | 0.142% | -17% |
+| 1 ★ | 8.069% | 52.041% | 23.824% | 11.674% | 4.232% | 0.16% | -16.5% |
+| 1.5 ★ | 4.603% | 43.592% | 32.545% | 14.142% | 4.935% | 0.183% | -16% |
+| 2 ★ | 3.25% | 21.353% | 51.192% | 18.07% | 5.921% | 0.214% | -15.5% |
+| 2.5 ★ | 2.516% | 14.424% | 49.573% | 25.816% | 7.413% | 0.259% | -15% |
+| 3 ★ | 2.054% | 11.059% | 29.462% | 47.137% | 9.961% | 0.326% | -14.5% |
+| 3.5 ★ | 1.736% | 9.0038% | 21.153% | 52.065% | 15.599% | 0.442% | -14% |
+| 4 ★ | 1.503% | 7.605% | 16.813% | 35.216% | 38.178% | 0.685% | -13.5% |
+| 4.5 ★ | 1.326% | 6.588% | 14.03% | 26.18% | 50.342% | 1.534% | -13% |
+| 5 ★ | 1.186% | 5.813% | 12.068% | 21.275% | 39.679% | 19.979% | -12.5% |
+
+**Upgrade**
+
+**Bee Stats**
+
+**+Convert Amount**
+
+| Potential | Stat ranges | Stat ranges | Stat ranges | Stat ranges | Average |
+| --- | --- | --- | --- | --- | --- |
+| Potential | +3 | +4 | +5 | +6 | Average |
+| 0 ★ | 46.529% | 38.128% | 13.869% | 1.473% | +3.703 |
+| 0.5 ★ | 42.662% | 41.244% | 14.561% | 1.534% | +3.75 |
+| 1 ★ | 36.649% | 46.203% | 15.531% | 1.616% | +3.821 |
+| 1.5 ★ | 25.199% | 56.068% | 16.996% | 1.737% | +3.953 |
+| 2 ★ | 8.965% | 69.636% | 19.47% | 1.929% | +4.144 |
+| 2.5 ★ | 5.114% | 67.991% | 24.613% | 2.283% | +4.241 |
+| 3 ★ | 3.151% | 46.849% | 46.849% | 3.151% | +4.5 |
+| 3.5 ★ | 2.164% | 22.781% | 69.201% | 5.854% | +4.787 |
+| 4 ★ | 1.871% | 18.704% | 68.731% | 10.694% | +4.882 |
+| 4.5 ★ | 1.648% | 15.914% | 48.419% | 34.018% | +5.148 |
+| 5 ★ | 1.473% | 13.869% | 38.128% | 46.529% | +5.297 |
 
 ## Ways to Obtain
 
-There are currently no ways to obtain a The time allocated for running scripts has expired. without trading.
+There are currently no ways to obtain a Toy Horn without trading.
 
 ### Outdated Ways
 
@@ -464,8 +544,8 @@ A Toy Horn equipped to a Brave Bee.
 ## Trivia
 
 - This is one of three instrumental Beequips.
-  - The other two are The time allocated for running scripts has expired. and The time allocated for running scripts has expired..
+  - The other two are Toy Drum and Kazoo.
 - This is one of eight Beequips to give a negative stat.
-  - The other seven are The time allocated for running scripts has expired., The time allocated for running scripts has expired., The time allocated for running scripts has expired., The time allocated for running scripts has expired., Pink Eraser, Demon Talisman, and The time allocated for running scripts has expired..
+  - The other seven are Kazoo, Whistle, Beesmas Top, Toy Drum, Pink Eraser, Demon Talisman, and Lump Of Coal.
 
 Items

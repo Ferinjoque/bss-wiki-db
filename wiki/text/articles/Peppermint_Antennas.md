@@ -473,7 +473,7 @@ Note that this stat may be displayed as its rounded value in-game. It is not rou
 
 ## Ways to Obtain
 
-There are currently no ways to obtain a Peppermint Antennas without trading.
+- As a drop from the King Beetle.
 
 ### Outdated Ways
 
@@ -482,7 +482,6 @@ There are currently no ways to obtain a Peppermint Antennas without trading.
 - Giving Onett a Present.
 - As a reward for completing Bee Bear's "Festive Feast With the Whole Family" Beesmas 2020 quest.
 - From the Confectionery Gift Box.
-- As a drop from the King Beetle.
 
 ## Gallery
 

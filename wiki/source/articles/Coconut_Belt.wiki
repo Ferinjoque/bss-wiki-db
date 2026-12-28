@@ -19,7 +19,7 @@ The '''Coconut Belt''' is a belt that can be crafted in the [[Coconut Cave]].
 {{Cost|Refreshing Vial|3}}
 |}
 
-==Stats ==
+==Stats==
 *+350,000 [[Capacity]].
 *+75% Capacity.
 *+120 [[System Page#Convert Amount|Convert Amount]].
@@ -34,18 +34,24 @@ The '''Coconut Belt''' is a belt that can be crafted in the [[Coconut Cave]].
 **Every 40th Coconut you drop onto a field (through items or abilities) becomes a Combo Coconut. When caught by any player. Combo Coconuts are kicked and fall again, onto your own field if caught on the first drop within the blue circle, or onto another players field. Every time they are kicked, they speed up, and gain stacks of Coconut Combo. Many more stacks are granted if caught by other players in fields with different colors. Catching the Coconut grants a buff that grants between 25% to 75% Unique Instant Conversion, between x1.2 to x2 Pollen, Red Pollen, Blue Pollen, White Pollen, Bee Attack, and Honey From Tokens. When the Coconut fails to be caught it despawns and reapplies the buff to all players who caught it at least once.
 
 ==Audio==
-*'''Intro'''
-[[File:Cococombo_intro.ogg]]
-*'''Combos'''
-[[File:Cococombo1.ogg]]
-[[File:Cococombo2.ogg]]
-[[File:Cococombo3.ogg]]
-[[File:Cococombo4.ogg]]
-*'''Basses'''
-[[File:Cococombo_bass1.ogg]]
-[[File:Cococombo_bass2.ogg]]
-[[File:Cococombo_bass3.ogg]]
-[[File:Cococombo_bass4.ogg]]
+===Intro===
+<gallery>
+File:Cococombo_intro.ogg
+</gallery>
+===Combos===
+<gallery>
+File:Cococombo1.ogg|Sound 1
+File:Cococombo2.ogg|Sound 2
+File:Cococombo3.ogg|Sound 3
+File:Cococombo4.ogg|Sound 4
+</gallery>
+===Basses===
+<gallery>
+File:Cococombo_bass1.ogg|Sound 1
+File:Cococombo_bass2.ogg|Sound 2
+File:Cococombo_bass3.ogg|Sound 3
+File:Cococombo_bass4.ogg|Sound 4
+</gallery>
 ==Gallery==
 <gallery>
 CoconutBeltIcon.png|The Coconut Belt's icon.

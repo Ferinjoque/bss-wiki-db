@@ -676,7 +676,7 @@ Completing the quest would grant the player access to Dapper Bear's [[Samovar]].
 * Discover the "Leafy Landmines" Hive Combo.
 * Obtain [[Sticker]]s to give to Dapper Bear. Sticker requirements may vary between players.
 ** Confirmed assignments:
-*** 5 Elliptic Leaf Stickers, 5 Hastate Leaf Stickers, 5 Lyrate Leaf Stickers, 5 Spatulate Leaf Stickers, or 5 Rhomboid Leaf Stickers
+*** 5 Elliptic Leaf Stickers, 5 Hastate Leaf Stickers, 5 Lyrate Leaf Stickers, 5 Spatulate Leaf Stickers, 5 Cunate Leaf Stickers, or 5 Rhomboid Leaf Stickers
 *** 1 Flying Rad Bee Sticker, 1 Flying Brave Bee Sticker, 1 Drooping Stubborn Bee Sticker, or 1 Wobbly Looker Bee Sticker
 *** 1 Yellow Coffee Mug Sticker
 {{!}}

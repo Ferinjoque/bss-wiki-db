@@ -1,12 +1,12 @@
-'''Emoticons''' are a mechanic for showing a bee's mood. The mood can affect how much [[bond]] a [[Bees|bee]] gets when it collects [[pollen]]<ref name="happy_buff"/>, bee movespeed<ref name="happy_buff"/>, and can even enable some bees to find certain [[sticker]]s when collecting. It does not affect other [[stats]], such as [[Stats#Gather Amount|pollen collection rate]] or [[Stats#Production Amount|honey conversion speed]].
+[[File:Very Happy.png|thumb|A very happy Basic Bee.]]'''Emoticons''' are a mechanic for showing a bee's mood. The mood can affect how much [[bond]] a [[Bees|bee]] gets when it collects [[pollen]]<ref name="happy_buff"/>, bee movespeed<ref name="happy_buff"/>, and can even enable some bees to find certain [[sticker]]s when collecting. It does not affect other [[stats]], such as [[Stats#Gather Amount|pollen collection rate]] or [[Stats#Production Amount|honey conversion speed]].
 
 == Bee Moods ==
 [[File:Happy.png|left|thumb|85x85px]]
-A bee will express happiness if it is fed a [[Treats|treat]] or if it is working (or most recently was working) in a [[fields|field]] that it likes. Bees gain extra bond from gathering when working in a field they like and also move slightly faster than usual<ref name="happy_buff"/>. [[Precise Bee]] will also express happiness when it shoots all the targets during its Target Practice ability.
+A bee will be very happy if it is fed a [[Treats|treat]] or if it is working (or most recently was working) in a [[fields|field]] that it likes. Bees gain extra bond from gathering when working in a field they like and also move slightly faster than usual<ref name="happy_buff"/>. [[Precise Bee]] will also express happiness when it shoots all the targets during its Target Practice ability.
 
 {{Clear}}
 [[File:Sad.png|left|thumb|85x85px]]
-A bee will express unhappiness if it is working in a field it dislikes or if the last field it worked in was one it dislikes. Bees gain less bond from gathering in fields they dislike, but do not move slower than usual.
+A bee will be upset if it is working in a field it dislikes or if the last field it worked in was one it dislikes. Bees gain less bond from gathering in fields they dislike, but do not move slower than usual.
 {{Clear}}
 == Field Preferences  ==
 '''Note:''' Bee preferences will remain unchanged after leaving a field, only updating after entering another.
