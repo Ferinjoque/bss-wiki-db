@@ -1,7 +1,7 @@
 # Blue hive builds
 By: bssmeta  
 Original: https://bssmeta.org/guides/hive-builds-blue  
-Text copy saved on 2026-12-28 and shared with the author's permission. It belongs to them.  
+Text copy saved on 2026-12-28. It belongs to them.  
 Pictures are missing, and the original may be newer.
 
 New since Beesmas 2026

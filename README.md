@@ -75,7 +75,7 @@ Git ignores the `my` folder, so your account never ends up in a commit. To revie
 
 ## Read the guides
 
-[GUIDES.md](GUIDES.md) lists 29 community guides by hive color, with their authors. Each has a text copy here with its authors' permission, and `bss search` covers them together with the wiki.
+[GUIDES.md](GUIDES.md) lists 29 community guides by hive color, with their authors. Each has a text copy here, and `bss search` covers them together with the wiki.
 
 ## Commands
 

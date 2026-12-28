@@ -1,6 +1,6 @@
 # Guides worth reading
 
-These community guides cover what the wiki doesn't, which is what to do with your hive. They belong to their authors, and the links go to the originals, where you get the newest version. Each has a text copy here, shared with the authors' permission, without the pictures.
+These community guides cover what the wiki doesn't, which is what to do with your hive. They belong to their authors, and the links go to the originals, where you get the newest version. Each has a text copy here, without the pictures.
 
 If a guide is yours and you want it added or removed, open an issue.
 

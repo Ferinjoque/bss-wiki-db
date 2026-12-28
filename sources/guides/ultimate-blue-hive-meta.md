@@ -1,7 +1,7 @@
 # Ultimate Blue Hive Meta
 By: Acid, Meta Bee  
 Original: https://meta-bee.com/ultimate-blue-hive-meta/  
-Text copy saved on 2026-12-28 and shared with the author's permission. It belongs to them.  
+Text copy saved on 2026-12-28. It belongs to them.  
 Pictures are missing, and the original may be newer.
 
 Welcome to the Ultimate Blue Hive Meta Guide. We will be talking about basic hive composition, beequips, amulets, and other things. So let’s get started. LAST UPDATED: BEESMAS 2026

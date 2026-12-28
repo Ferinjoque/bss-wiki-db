@@ -1,7 +1,7 @@
 # Bee Bear's Catalog 2026
 By: cixgaming  
 Original: https://cixgaming.com/articles/bee-swarm-bee-bear-catalog-2026/  
-Text copy saved on 2026-12-28 and shared with the author's permission. It belongs to them.  
+Text copy saved on 2026-12-28. It belongs to them.  
 Pictures are missing, and the original may be newer.
 
 ## What to buy first in Bee Bear’s Catalog for Beesmas 2026, with a tier list of all 32 items

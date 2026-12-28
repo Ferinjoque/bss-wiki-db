@@ -1,7 +1,7 @@
 # The Ultimate Endgame White Hive Guide
 By: Acid, Meta Bee  
 Original: https://meta-bee.com/the-ultimate-white-hive-guide-for-endgame/  
-Text copy saved on 2026-12-28 and shared with the author's permission. It belongs to them.  
+Text copy saved on 2026-12-28. It belongs to them.  
 Pictures are missing, and the original may be newer.
 
 Welcome to the Ultimate Endgame White Hive Guide. This is explained in a simple way! By the best (acid) for the best (you)

@@ -1,7 +1,7 @@
 # The Ultimate Red Hive Guide 2026
 By: Acid, Meta Bee  
 Original: https://meta-bee.com/red-hive-guide/  
-Text copy saved on 2026-12-28 and shared with the author's permission. It belongs to them.  
+Text copy saved on 2026-12-28. It belongs to them.  
 Pictures are missing, and the original may be newer.
 
 This is explained in a simple way. This is the best red hive you could run and everyone should work towards this. Last updated: BEESMAS P2 2026

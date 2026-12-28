@@ -1,7 +1,7 @@
 # Who to give Presents to
 By: cixgaming  
 Original: https://cixgaming.com/articles/bee-swarm-who-to-give-presents/  
-Text copy saved on 2026-12-28 and shared with the author's permission. It belongs to them.  
+Text copy saved on 2026-12-28. It belongs to them.  
 Pictures are missing, and the original may be newer.
 
 ## Who to give your Beesmas presents to in Bee Swarm Simulator, for every hive color

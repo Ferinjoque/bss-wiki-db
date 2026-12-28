@@ -1,7 +1,7 @@
 # High balloon blessing through RBC
 By: Meta Bee  
 Original: https://meta-bee.com/how-to-get-a-high-balloon-blessing-through-rbc/  
-Text copy saved on 2026-12-28 and shared with the author's permission. It belongs to them.  
+Text copy saved on 2026-12-28. It belongs to them.  
 Pictures are missing, and the original may be newer.
 
 This guide explains performing a glitch blue hives use to gain capacity by robo bear challenge to decrease the deflation rate of your balloon so that a higher blessing can be achieved.

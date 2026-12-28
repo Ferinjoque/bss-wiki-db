@@ -1,7 +1,7 @@
 # Best hive by stage
 By: Output Lag  
 Original: https://outputlag.com/guides/bee-swarm-best-hive-by-stage/  
-Text copy saved on 2026-12-28 and shared with the author's permission. It belongs to them.  
+Text copy saved on 2026-12-28. It belongs to them.  
 Pictures are missing, and the original may be newer.
 
 ## Best Bee Swarm Simulator Hive by Stage at a glance
