@@ -1,0 +1,808 @@
+The Complete Alt Account Guide
+By: anthrox0 and riot003
+Original: https://docs.google.com/document/d/1YBr50HjItMv-AC0C61tDR9zqZiTXXx0Dq9JcUbKoY6c/edit
+Text copy saved on 2026-12-28 and shared with the author's permission. It belongs to them.
+Pictures are missing, and the original may be newer.
+
+The Complete Alt Account Guide
+by anthrox0 & riot003
+For the best current Spreadsheets, Tools, and Guides:
+Abyssal Trench Network
+
+
+Last Updated: 7 March 2026
+
+
+☆ 1.0 Progression
+♢ 1.1 Commando Chick
+♢ 1.2 Transition
+☆ 2.0 Traditional alts
+♦ 2.1 Tad alts
+♦ 2.2 Guide alts
+♦ 2.3 Fuzzy alts
+♦ 2.4 Balloon alts
+♦ 2.5 Attack alts
+☆ 3.0 Composite alts
+♢ 3.1 Fuzzy-Guiding
+♢ 3.2 Buoyant-Guiding
+♢ 3.3 Hybrid Alts
+♢ 3.4 Centralisation
+☆ 4.0 Account Arrangement
+♦ 4.1 Blue Hives
+♦ 4.2 White Hives
+♦ 4.3 Red Hives
+Credits
+
+
+ ☆ 1.0 Progression
+[credits to Flat_pancake000 for writing this section]
+
+
+Once you start a new profile, you can choose to either manually progress said account individually or grind Commander Chick kills with your main to have a slower, yet less menial flow through earlygame.
+
+
+💡Universal Progression:
+1. Redeem the following codes:
+* Beesbuzz123
+* Crawlers
+* Connoisseur
+	* Roof
+* Wax
+* Nectar
+	* Bopmaster
+* 38217
+	* Gives: 10k honey, 30 tickets, 15 gumdrops, 1 magic bean, misc
+2. Use the following guides to aid in progression pre-SSA:
+   * Complete Earlygame Progression Guide For all alt accounts
+   * Complete Early Red Progression Guide ONLY FOR ‘Blue Guiding alts’.
+3. Post-SSA, either rush to level 15 and transition into your desired alt, or continue through to level 20 [greatly recommended]
+   * The Definitive Blue Hive Guide For post-SSA progression
+
+
+‼️Important Reminders:
+If you are planning on making a ‘Mini Guiding Alt’, you can stop progressing at 40 Bees and Diamond Star Amulet [1/200 Chance for ‘Guiding Star’ Passive on a DSA], although you can keep progressing on these accounts if you want them to be more complete.
+
+
+If you are making a ‘Guiding Alt’,  then there is no need to go past lvl 15 on your bees [excluding Buoyants / Events] as the benefit of lvl 20 stops being noticeable for Boost-producing Bees [that Guiding alts primarily use].
+
+
+‼️Do not confuse ‘Guiding Alt’ with Fuzzy-Guiding Alt or Fuzzy-Buoyant Alt, those DO need lvl 20 as the mythics’ tokens require so.‼️
+
+
+♢ 1.1 Commando Chick
+
+
+Simply use the codes listed above, buy the ‘Clippers’, cut the vines next to the Wealth Clock, then AFK with your main to kill Commando [drops are auto-collected].
+
+
+This strategy is really dependent on the progression of your main account - the higher the level, the more captures you can complete for alts.
+
+
+➕ Pros
+	➖ Cons
+	* Can progress multiple accounts at the same time
+* Requires very little effort
+* Gives great loot for head start on progression
+	* Much slower than manual progression
+* Requires a decent-ish main account
+* Needs RDP on 2+ accounts
+   * Bad for slower computers
+
+
+50 Captures {lvl 13}
+	 75 Captures {lvl 16}
+	100 Captures {lvl 18}
+
+350M Honey
+
+146 Tickets
+* Mythic egg, Star jelly, Gold egg
+
+2.7B Honey
+
+173 Tickets
+* Mythic egg, Star jelly, Gold egg
+
+30B Honey
+
+196 Tickets
+* Star Treat, Mythic egg, Star jelly, Gold egg
+
+
+‼️Important Note:
+Please try getting Gifted Honey Bee before doing the 100th kill [gives 12.5B for last kill]
+* Multiplies honey by x1.5 though gifted hive bonus of 50% HFT
+
+
+♢ 1.2 Transition
+
+
+Switching Cost:
+
+
+Lvl 15 alts
+* ~1-10t worth of RJ for all the required bees
+   * This covers the cost of BMS on all non-mythic bees
+   * This does NOT include the cost for gifting any non-Tadpole Mythics
+      * Regardless, it shouldn't be too expensive if you have used the ticket shop sparingly [~20T for 25 Star Treats is standard]
+* 5t worth of RJ to switch back in the future
+   * Out of beesmas, it’s worth to keep leveling alts if you’re not doing honey on main
+   * Forget the bitterberries if you’re not staying as lvl 15 alt for a long time
+* ~500+ Polar Power to switch with
+   * It's not a strict requirement to only switch after 500 since the rest can be grinded after switching. HOWEVER you must start as early as possible
+   * Do NOT slack off on Polar and think that switching with 100 Polar is gonna yield any impressive results.
+
+
+Lvl 20 alts
+* ~500t worth of RJ for all the required bees
+   * Includes all gifted mythics / mutations on non-mythic bees
+   * You can turn into an alt with less if you plan on farming fruits for gifting; however, it is not recommended to go below 100t
+   * Does not include cost for reaching lvl 20 [~900t]
+* Bitterberries for mutations
+   * Including the cost of BMS / BAR on Mythics and Events
+   * Reminder that ‘Attack alts’ require much fewer Berries since you aim for +%Attack, not BMS / BAR for mythics
+   * Keep in mind, this is a lowball figure; actual cost may be higher
+   * The higher the alt level is, the better the chance of hitting higher mutations
+   * However, it is not required to get these at the moment of switching; you can get them after with the use of planters
+* ~1500+ Polar Power to switch with
+   * Its not a strict requirement to only switch after 1500 since the rest can be grinded after switching. HOWEVER you must start as early as possible
+      * Takes ~2 month of macroing from 0
+      * Use MRT from Stickbug and Vicious to reduce the time [Vicious is not an option after switching unless expressly stated so]
+   * Do NOT slack off on Polar and think that switching with 300 Polar is gonna yield any impressive results.
+
+
+Equipment Requirements:
+1. Bomber + Hasty guards
+   * Crimson / Cobalt guards for ‘Attack Alts’
+2. Diamond Mask
+   * Gummy Mask for any on-field Red / White alts
+   * Demon Mask for ‘Attack Alts’
+3. Petal Belt + Coconut Canister
+4. Coconut Belt optimally
+   * A very strong recommendation for any alts used for boosting as Red / White that thrive on Coconut Combos
+   * Honeycomb Belt for Tad Alts
+5. Gummy Boots optimally
+   * Coconut Boots work fine
+6. Porcelain Dipper / Petal Wand
+   * Bubble Wand for Tad alts
+   * If you need any specific ‘tool’ stickers, you can make your alt run them
+
+
+Amulet Guidance:
+
+
+‼️Important Note:
+Attack Alts need any sort of Attack, Crit Power, Crit Chance… etc. These amulets are to reduce fill on all other alts!
+
+
+Ant Amulet needs +3 PMS above all else
+   * The rest of the stats should be as low as possible to minimise fill
+
+
+Cog Amulet only requires Ability Token Lifespan [Diamond+ Cog only stat]
+
+
+Stick Bug Amulet prefers Monster Respawn Time {Polar} + high Convert Rate
+
+
+Moon Amulet should have Bond From Treats + Instant Conversion
+
+
+Supreme Star Amulet [DSA works the same] = BAR > IC > CR >> BGP + BP/WP/RP
+   * Color-specific pollen% should be the opposite of the field you gather in
+   * E.g., Tad alts should have WP / RP to minimise fill
+   * SSA Passives will be covered inside the alt’s respective section
+
+
+________________
+
+
+ ☆ 2.0 Traditional alts
+
+
+📜Layout:
+
+
+Each alt will have its own respective explanation, comp[s], SSA passives, changes to Bees / Beequips, and specific setup instructions for alt syncs.
+* Keep in mind that a lot of this will be copied and pasted from each section
+
+
+Most comps will only include a lvl 20 version. However, a few select ‘early game’ alts will have their respective lvl 15 counterpart if the alt is deemed to be common enough were people may not be willing to grind them to lvl 20 [i.e., Fuzzy / Tad alts].
+
+
+More ‘endgame’ alts will not have said privilege, as I assume if you require said alt, then you most likely also have the dedication to get them to lvl 20 [e.g., Attack / Buoyant / all Composite alts]
+
+
+Regardless, if you want to turn a lvl 20 alt back to lvl 15, simply replace all mythic mutations with +%Energy and leave Tadpoles ungifted to reduce cost. Obviously, there are alt-specific changes that occur when downgrading to lvl 15, but they will not be covered.
+
+
+♦ 2.1 Tad alts
+
+
+* Tadpole alts are the most important kind of alts for blue hives.
+   * Tad alts allow for much bigger Popstars + pollination
+   * Makes macro servers redundant, meaning lower lag
+   * Allows for Tadpole Alt Sync {big boost in hourly}
+* Red and White hives rely on Fuzzy alts instead
+* Reminder: Tad Alts can work below level 20, but it is really recommended not to go Tad on your Alts until lvl 20 unless you don’t have enough time to grind them {such as HD nearing}
+
+
+🎖️ SSA Passives:
+* Scorch + Pop Star is the norm to maximise time on the field
+* Solo Pop can be run for lvl 15 alts, but is not recommended
+
+
+Tadpole Comps
+
+
+Comps for 2 Tad alts
+
+
+	Ratio: 15 Fuzzies [11+4] / 10 Buoyants [5+5] / 47 Tadpoles [20+27]
+
+
+Comp for 1 Tad alt
+Lvl 15 Comp
+	Lvl 20 Comp
+
+
+Ratio: 13 Fuzzies / 5 Buoyants / 20 Tadpoles
+
+
+Ratio: 13 Fuzzies / 5 Buoyants / 18 Tadpoles
+
+
+🍯Hive changes:
+* Shocked doesn’t need to be gifted unless you have coco belt and can code detection
+* If you cannot get BMS / BAR on Mythics, use Energy instead
+* Bumble + Bucko can be used as the Snowglobe holders for extra capacity if fill is too high [i.e. lvl 15 with solo Popstar that can't drain backpack]
+* Ninja is added past lvl 18 [otherwise base BMS is too low]
+* Digital is run for Map corruption [use Blue Drive on it]
+   * Sub out for another Tadpole / Fuzzy if you don't have it unlocked
+
+
+🎀 Beequip changes:
+* Bead Lizard needs Token Link
+* Paperclip needs Token Link + Token Lifespan
+   * Paperclips run on Shocked only need Token Lifespan
+* Antennas need Bee Ability Rate
+* Use bubble lights for any extra Beequip slots
+
+
+Tadpole Alt Sync
+
+
+🐸Tadpole Alt Sync {Tad sync} is then your Tad alt follows your main to any boosted blue field to gather with a constant 100-300% field pollen increase.
+* This allows you to turn on ‘Gather in Boosted Field’ while still keeping Popstar and pollination the same as in Pine.
+* Will substantially boost fill and hourly honey
+
+
+📐 Setup instructions:
+* Keep in mind Revolution Macro has native Tad sync
+
+
+📐 For Natro:
+1. Set up RDPs for all accounts.
+2. Install Natro Alt Synchronization
+3. Create a new channel for Tad Sync
+4. Go to Natro -> Misc -> Field Following
+5. Insert channel ID
+6. ‘Follow Mode’ for your main should be set to ‘Leader’, alts set to ‘Follower’.
+7. ‘Max Time’ for alts should be at 900s
+* Tad sync on the newest version of natro for more info
+
+
+♦ 2.2 Guide alts
+
+
+❓Guide Alts spawn Guiding Stars in the fields your main is grinding on.
+* This gives your main x1.25 Capacity, Convert Rate, and Pollen
+* Also used for main support {clouds, parties, gifts, coco catchers, etc}
+* These specific comps are for off-field alts, meaning they don't gather in the field they support [easier to maintain least-gathered fields]
+   * On-field Guiding alts can be found in 3.0 Composite alts
+
+
+♣️ Order of least gathered fields:
+* Red main = Pepper > Rose > Any
+* White main = Spider > Dandelion / Coconut
+* Blue main = Pine > Bluf > Bamboo
+* The lowest field has a 33.33% chance of being picked
+* Second lowest field has a 26.66% chance of being picked
+* Third lowest field has a 20% chance of being picked
+
+
+🎖️ SSA Passives:
+* Scorch + Guiding is the norm to maximise time on the field
+* Guiding Star is the only thing we care about [solo Guiding must be run for Mini Guiding alts with DSA]
+* ‘Combo-Guiding Comp’ must run Shower + Guiding as the main utility of the comp is to spawn Coconut Combos quickly, and thus requires the extra inspire tokens
+
+
+Guiding Comps
+
+
+Combo-Guiding Comp
+	Standard Guiding Comp
+	Mini Guiding Comp
+
+
+39 Boost Producers / 0 Buoyants
+
+
+40 Boost Producers / 0-5 Buoyants
+
+
+30 Boost Producers / 0-5 Buoyants
+
+
+‼️Diamond bees vs Cool bees vs Riley Bees
+* Diamonds are slower boost producers than Cools; however, they can get you to the Honey Gift LB [star signs income].
+   * However, you need 50 bees to get to LB. This means higher lag + slower guiding [forget about getting to LB with a mini-guiding, and even with 50 slots it’s still really competitive]
+   * BLUE GUIDING COMP WITH DIAMONDS DOES NOT GUARANTEE LB
+   * Not to mention the high RJ cost for getting Mutations on all Diamonds [and they need BAR for more Honey Gift, which is not optimal for Boost Tokens]
+* Riley Bees are faster than Diamonds and slower than Cools; however, they have more energy, and have a better chance at hitting Inspire than Cool Bees due to their Gather Time being 2s. They are also gifted to hit ‘Inspire coconuts’ for spawning Coco Combos [Coco Belt exclusive]
+   * Reminder that the main reason you would run this comp is as a Coco Combo passer and spawner, otherwise use ungifted Cool Bees instead
+   * Cool Bees still spawn a little more Boost Token as 3s Gather Time syncs better than 2s with Boost Tokens
+
+
+🍯Hive changes:
+* It is recommended you level up Buoyants, Festive, Windy, and Digital to lvl 18/20
+* 35/45 bee mini-guides cause less lag if you run more than 1 guide alt.
+* Rage bees are interchangeable with Shocked bees [test difference]
+   * Usually not beneficial unless you desperately require the haste uptime
+   * Required for Combo-Guiding alts to catch Combo-Coconuts
+* Windy is used to send clouds to your main that buffs 25/50% Pollen + 10/20% UIC.
+* Alternative Boost token producers
+   * Cool = fastest Boost token production
+   * Riley = Slightly slower tokens, but +attack and x1.25 energy
+   * Diamond = Slower, but can get you to Honey Gift LB
+   * Shy = Slower than Diamond, but can grow planters much faster.
+   * Precise = Inconsistent token production, used for attack-guide hybrids
+
+
+🎀 Beequip changes:
+* Bead Lizard needs Token Link
+* Paperclip needs Token Link + Token Lifespan
+* Antennas need Bee Ability Rate
+* Paper Angels need Token Link [and Token Lifspan if possible]
+* Use bubble lights for any extra Beequip slots
+
+
+Guide Alt Rotation
+Although not public, Guiding Alt Rotation can be coded easily:
+The way it mainly works is by having 2 VIPs, one for Charging Guides, and one for the main macros:
+* First, Guide alts will macro in the Charging VIP, until their Guiding Star is at ~240
+* Then, Guide alts will move to the Main VIP to spawn their Guiding Star.
+* If their Guiding Star hits on Pine Tree, or any field you want it to hit, then it stays for 10 minutes.
+* Otherwise, it returns to the Charging VIP, and so the cycle starts again.
+
+
+This is the simplest way of doing Guide Alt Rotation, and it allows more than 3 Guiding Alts to spawn Guides while leaving a lot of spots free in the main server, to reduce lag and to have more consistent Guiding Stars. There are more complex and complete ways of coding these, but they’re exponentially harder to code.
+
+
+♦ 2.3 Fuzzy alts
+
+
+❓Fuzzy alts aim to fully pollinate the entire field with Tier 5 Flowers
+* Lead to 2.5x increase in pollen from flowers [Tier 3 -> Tier 5]
+* ~24 Fuzzies across all alts are needed to fully pollinate
+* Try not to go over 24, as otherwise the Buzz Bombs will destroy the field unnecessarily [26 Max for lvl 15]
+* Also gives some on-field support to main {Clouds / Goo / Festive Mark / …}
+
+
+🎖️ SSA Passives:
+* Scorch + Guiding is the norm to maximise time on the field
+* Shower + Guiding can be run to trigger ‘Inspire Coconuts’ if you have coco belt and are willing to risk the alt needing to return to the hive.
+
+
+Solo Fuzzy Comps
+
+
+Lvl 15 Comp
+	Lvl 20 Comp
+
+
+Ratio: 25 Fuzzy
+
+
+Ratio: 24 Fuzzy
+	🚩Important Reminder:
+* This specific ‘Solo Fuzzy Alt’ should only be used if you don't have many alts / are looking to centralise Fuzzies for RBC utility. When boosting, ‘Fuzzy-guiding’ outperforms this comp almost always.
+
+
+🍯Hive changes:
+* Rage / Cool / Shy should remain ungifted unless you have coco belt
+* If you cannot get BAR on Fuzzies, use Energy instead
+* Vicious / 6 Precise are run to get all the needed Cloud Vials from 1 Windy
+* Fuzzies should be fully gifted for ‘Pollen Haze’.
+* Vector is optimal to buff Festive Mark duration
+* Digital is run for Map corruption [use White / Red / Blue Drive on it]
+   * If you don't have it, run another Bee of your choice [usually Shocked / Rage]
+
+
+🎀 Beequip changes:
+* Bead Lizard needs Token Link
+* Paperclip needs Token Link + Token Lifespan
+* Antennas need Bee Ability Rate
+* Paper Angels need Token Link [and Token Lifspan if possible]
+* Use bubble lights for any extra Beequip slots
+
+
+♦ 2.4 Balloon alts
+
+
+❓Balloon alts aim to provide your main with balloons on fields
+* This gives your main 8-10x Balloon Aura consistently
+* 1.2x Pollen and 20% Honey From Tokens
+* ~80 Buoyants across all alts are needed for constant 10x, but 45 Bouyants is standard
+* Also gives some on-field support to main {Clouds / Goo / Festive Mark / …}
+
+
+🎖️ SSA Passives:
+* Scorch + Guiding is the norm to maximise time on the field
+* Realistically, any passives can be run given that you have Scorch for drain. Aim high stats on SSA instead [i.e., 7% BAR]
+
+
+Balloon Comp
+
+
+Ratio: 36 Buoyants
+
+
+🚩Important Reminders:
+* This comp complements very well with ‘Fuzzy-Guiding’ since they don't run any Buoyants
+* Generally, ‘Buoyant Guiding’ alts outperform this comp for honey-making, so use this as a temporary solution for Balloons.
+
+
+🍯Hive changes:
+* Rage should remain ungifted unless you have coco belt
+* If you cannot get BAR on Buoyants, use Energy instead
+* Vicious is run to get all the needed Cloud Vials from 1 Windy
+* Buoyants MUST remain ungifted, as ‘Surprise Party’ is very inconsistent and not worth the increase in lag
+* Vector is optimal to buff Festive Mark duration [change for another Buoyant]
+* Windy is only run to help with fruit collection for crafting gumdrops
+   * Must be removed when boosting
+* Digital is run for Map corruption [use White / Red / Blue Drive on it]
+
+
+🎀 Beequip changes:
+* Bead Lizard needs Token Link
+* Paperclip needs Token Link + Token Lifespan
+* Antennas need Bee Ability Rate
+* Use bubble lights for any extra Beequip slots
+* Beequip slots are really flexible for Balloon alts, so feel free to run whatever you prefer for QoL
+
+
+♦ 2.5 Attack alts
+
+
+There are 2 main Attack alt Comps which specialise in different things:
+
+
+❓Mondo Killer alts are accounts that specialise in killing Mondo every hour
+* This gives your main x5-10 Mondo blessing
+* 1.1-1.2x Convert rate at hive + Capacity; 10% pollen
+* Allows for attack alt sync {attack hive leaves in between Mondo kills to reduce lag}
+
+
+❓General Attack alts are accounts that specialise in helping your main in challenges such as Retro + Stickbug
+* Allows you to push the score in Stick bug challenges way past normal
+* Makes getting 5/5 Stick bug amulets with high stats much easier
+* Retro Leaderboard runs mean free daily Trupentines
+
+
+🎖️ SSA Passives:
+* Scorch + Saw is the norm to kill Mondo the fastest
+
+
+Attack Comp
+
+
+Ratio: 25 Precise / 13 Spicy
+
+
+General Attack Comp
+	Mondo Killer Comp
+
+
+Ratio: 26 Precise / 13 Spicy
+
+
+Ratio: 25 Precise / 13 Spicy
+
+
+🍯Hive changes:
+* Hive should be a minimum lvl 20 to achieve decent blessing/scores
+* Digital should have high Red and Glitched drives
+   * Red Drives increase Digital’s Personal Damage {low priority}
+   * Glitched Drives increase the Damage Dealt to Mind Hacked mobs, and the duration of the buff {high priority, but a lot harder to obtain}
+
+
+🎀 Beequip changes:
+* Bead Lizard needs Token Link
+* Paperclip needs Token Link + Token Lifespan
+* Pink shades need Super Critical Chance / Power
+* Whistle needs Melody + Super Critical Power
+
+
+Attack Alt Sync
+Although not widespread, Attack Alt Sync can be coded easily:
+The way it mainly works is similar to Guide Alt Rotation, but takes much less complexity and resources:
+* The Attack Alt has to be running its own Natro Macro, and have a designated pattern such as “smartatk” {find it in Natro Macro server}, running in Mountain Top Field.
+* When it’s about time for Mondo Chick to spawn, {so :57 to :58 of each hour}, send the following commands:
+   * ?set PrivServer “Main Macro VIP”
+   * ?close Roblox
+* Then wait until Mondo Spawns {you can make it use Stingers via “?send n”, corresponding to the hotbar placement}, then after Mondo dies:
+   * ?set PrivServer “Secondary VIP”
+   * ?close Roblox
+
+
+This is the simplest way of doing Attack Alt Sync. It will allow you to get x5-x8 Mondo Blessing, or even higher if you optimize hive, mutations, Digital Bee... There are more complex and complete ways of coding these, but they’re exponentially harder to code, and if you want to get x10 Mondo Blessing consistently, you will need to also use more than 1 Attack Alt {or have it be powerful enough to kill Mondo Chick in <5 seconds}
+
+
+________________
+
+
+ ☆ 3.0 Composite alts
+
+
+📜Layout:
+
+
+Each alt will have its own respective explanation, comp[s],  changes to Bees / Beequips
+* Keep in mind that a lot of this will be copied and pasted from each section
+
+
+All comps here are solely lvl 20, since these alts are considered ‘endgame-only’, since multiple alts are required to even consider running these comps
+
+
+All comps can also become Coco Combo producers with the Coconut belt and regifting of all ungifted bees in the comp
+
+
+SSA Passives for all composite alts are: Guiding / Shower [Coco Combos] or Scorch
+
+
+♢ 3.1 Fuzzy-Guiding
+
+
+❓Fuzzy-Guiding has the dual ability to both pollinate [for Tier 5 Flowers] and spawn Guiding Stars
+* Pollination = 2.5x increase in pollen from flowers [Tier 3 -> Tier 5]
+   * ~24 Fuzzies across all alts are needed to fully pollinate
+   * Try not to go over 24, as otherwise the Buzz Bombs will destroy the field unnecessarily [26 Max for lvl 15]
+* Guiding Star = gives your main x1.25 Capacity, Convert Rate, and Pollen
+   * Requires that you maintain the fields you want to boost in as the least gathered
+
+
+♣️ Order of least gathered fields:
+* Red main = Pepper > Rose > Any
+* White main = Spider > Dandelion > Coconut
+* The lowest field has a 33.33% chance of being picked
+* Second lowest field has a 26.66% chance of being picked
+* Third lowest field has a 20% chance of being picked
+
+
+* Also gives some on-field support to main {Clouds / Goo / Festive Mark / …}
+
+
+💡Functionality:
+All fuzzy-guiding alts must have ‘Petal Planter’ to place on all other non-boosting fields to maintain the fields you want as the least gathered. If you do not do this, you render your alt useless, as it can no longer properly hit the fields
+* Each Petal Planter collects 100B per harvest, so given you don't actively boost in the field you want at least gathered, you should be good to go
+* 2 alts are required to run this comp. If you do not meet this basic criterion, you need to run a standard ‘Fuzzy alt’.
+
+
+Dual Fuzzy-Guiding Comp
+
+
+Ratio: 12 Fuzzzy / 24-27 Boost Producers
+
+
+🍯Hive changes:
+* Rage / Cool / Shy should remain ungifted unless you have coco belt
+* If you cannot get BAR on Fuzzies, use Energy instead
+* Vicious / 4 Precise are run to get all the needed Cloud Vials from 1 Windy
+* Fuzzies should be fully gifted for ‘Pollen Haze’.
+* Vector is optional to buff Festive Mark duration [change for another Boost Prod]
+* Digital is run for Map corruption [use White / Red / Blue Drive on it]
+   * If you don't have it, run another Bee of your choice [usually Shocked / Rage]
+* Alternative Boost token producers
+   * Cool = fastest Boost token production
+   * Riley = Slightly slower tokens, but +attack and x1.25 energy
+   * Diamond = Slower, but can get you to Honey Gift LB
+   * Shy = Slower than Diamond, but can grow planters much faster.
+   * Precise = Inconsistent token production, used for attack-guide hybrids
+
+
+🎀 Beequip changes:
+* Bead Lizard needs Token Link
+* Paperclip needs Token Link + Token Lifespan
+* Antennas need Bee Ability Rate
+* Paper Angels need Token Link [and Token Lifspan if possible]
+* Use bubble lights for any extra Beequip slots
+
+
+♢ 3.2 Buoyant-Guiding
+
+
+❓Buoyant-Guiding has the dual ability to both spawn Balloons [for 10x Aura] and Guiding Stars
+* Balloons = gives your main 8-10x Balloon Aura consistently
+* 1.2x Pollen and 20% Honey From Tokens
+* ~80 Buoyants across all alts are needed for constant 10x, but 45 Bouyants is standard to reduce lag
+* Guiding Star = gives your main x1.25 Capacity, Convert Rate, and Pollen
+   * Requires that you maintain the fields you want to boost in as the least gathered
+
+
+♣️ Order of least gathered fields:
+* Red main = Pepper > Rose > Any
+* White main = Spider > Dandelion > Coconut
+* The lowest field has a 33.33% chance of being picked
+* Second lowest field has a 26.66% chance of being picked
+* Third lowest field has a 20% chance of being picked
+
+
+* Also gives some on-field support to main {Clouds / Goo / Festive Mark / …}
+
+
+💡Functionality:
+All Bouyant-guiding alts must have ‘Petal Planter’ to place on all other non-boosting fields to maintain the fields you want as the least gathered. If you do not do this, you render your alt useless, as it can no longer properly hit the fields
+* Each Petal Planter collects 100B per harvest, so given you don't actively boost in the field you want at least gathered, you should be good to go
+* 2 alts are required to run this comp. If you do not meet this basic criterion, you need to run a standard ‘Balloon alt’.
+
+
+Dual Buoyant-Guiding Comp
+
+
+Ratio: 22 Buoyant / 14-17 Boost Producers
+
+
+🍯Hive changes:
+* Rage / Cool / Shy should remain ungifted unless you have coco belt
+* If you cannot get BAR on Fuzzies, use Energy instead
+* Vicious / 4 Precise are run to get all the needed Cloud Vials from 1 Windy
+* Buoyants MUST remain ungifted, as ‘Surprise Party’ is very inconsistent and not worth the increase in lag
+* Vector is optional to buff Festive Mark duration [change for another Buoyant]
+* Digital is run for Map corruption [use White / Red / Blue Drive on it]
+   * If you don't have it, run another Bee of your choice [usually Shocked / Rage]
+* Alternative Boost token producers
+   * Cool = fastest Boost token production
+   * Riley = Slightly slower tokens, but +attack and x1.25 energy
+   * Diamond = Slower, but can get you to Honey Gift LB
+   * Shy = Slower than Diamond, but can grow planters much faster.
+   * Precise = Inconsistent token production, used for attack-guide hybrids
+
+
+🎀 Beequip changes:
+* Bead Lizard needs Token Link
+* Paperclip needs Token Link + Token Lifespan
+* Antennas need Bee Ability Rate
+* Paper Angels need Token Link [and Token Lifspan if possible]
+* Use bubble lights for any extra Beequip slots
+
+
+♢ 3.3 Hybrid Alts
+
+
+❓Hybrid alts basically juggle all 3 important buffs to boosting in 3-4 comps:
+* Pollination = 2.5x increase in pollen from flowers [Tier 3 -> Tier 5]
+   * ~24 Fuzzies across all alts are needed to fully pollinate
+   * Try not to go over 24, as otherwise the Buzz Bombs will destroy the field unnecessarily [26 Max for lvl 15]
+* Balloons = gives your main 8-10x Balloon Aura consistently
+* 1.2x Pollen and 20% Honey From Tokens
+* ~80 Buoyants across all alts are needed for constant 10x, but 45 Bouyants is standard to reduce lag
+* Guiding Star = gives your main x1.25 Capacity, Convert Rate, and Pollen
+   * Requires that you maintain the fields you want to boost in as the least gathered
+
+
+♣️ Order of least gathered fields:
+* Red main = Pepper > Rose > Any
+* White main = Spider > Dandelion > Coconut
+* The lowest field has a 33.33% chance of being picked
+* Second lowest field has a 26.66% chance of being picked
+* Third lowest field has a 20% chance of being picked
+
+
+* Also gives some on-field support to main {Clouds / Goo / Festive Mark / …}
+
+
+💡Functionality:
+All Hybrid alts must have ‘Petal Planter’ to place on all other non-boosting fields to maintain the fields you want as the least gathered. If you do not do this, you render your alt useless, as it can no longer properly hit the fields
+* Each Petal Planter collects 100B per harvest, so given you don't actively boost in the field you want at least gathered, you should be good to go
+* Do NOT use this for RBC, good luck syncing all 3/4 alts to go to a specific field, each with their own pattern and location on-field
+
+
+Tri-Hybrid Comps
+	Tetra-Hybrid Comps
+
+
+Ratio: 8 Fuzzy /18 Buoyant / 13 Boost Producers
+
+
+Ratio: 6 Fuzzy / 20 Buoyant / 13 Boost Producers
+
+
+🍯Hive changes:
+* Rage / Cool / Shy should remain ungifted unless you have coco belt
+* If you cannot get BAR on Fuzzies, use Energy instead
+* Vicious / 4 Precise are run to get all the needed Cloud Vials from 1 Windy
+* Buoyants MUST remain ungifted, as ‘Surprise Party’ is very inconsistent and not worth the increase in lag
+* Vector is optional to buff Festive Mark duration [change for another Buoyant]
+* Boost producers / Buoyants are interchangeable, depending on what you need
+* Digital is run for Map corruption [use White / Red / Blue Drive on it]
+   * If you don't have it, run another Bee of your choice [usually Shocked / Rage]
+* Alternative Boost token producers
+   * Cool = fastest Boost token production
+   * Riley = Slightly slower tokens, but +attack and x1.25 energy
+   * Diamond = Slower, but can get you to Honey Gift LB
+   * Shy = Slower than Diamond, but can grow planters much faster.
+   * Precise = Inconsistent token production, used for attack-guide hybrids
+
+
+🎀 Beequip changes:
+* Bead Lizard needs Token Link
+* Paperclip needs Token Link + Token Lifespan
+* Antennas need Bee Ability Rate
+* Paper Angels need Token Link [and Token Lifspan if possible]
+* Use bubble lights for any extra Beequip slots
+
+
+♢ 3.4 Centralisation
+
+
+To help in managing all these accounts while boosting, along with timing for resource usage [i.e., during Scorch / Gummy star], it is recommended that you use Ayaan’s Boost Macro. You can buy it from @ayaanaa in Discord
+
+
+________________
+
+
+ ☆ 4.0 Account Arrangement
+
+
+♦ 4.1 Blue Hives
+
+
+As a general basis, Blue relies very heavily on alt accounts for boosts in hourly, so realistically, we should be utilising all 6 Server slots for alts
+
+
+Alt progression:
+1. 1 Tad alt
+2. 2 Tad alts + 1 Guide alt
+3. 2 Tad alts + 3 Guide alts + 1 Attack alt (Limit without Guide Rotation, a Guide is kicked for Attack to kill Mondo)
+4. 2/3 Tad alts + Any Guide alts + 1/2 Attack alts
+   * This setup requires Attack Sync and Guide Rot to open up slots for other alts to fit in the server.
+   * You can choose to run Puff passers, Utility alts, On/off field helpers, if you can properly centralise all your alts properly
+   * The Perfect Blue Hive Macro Setup for more info on these alts
+
+
+♦ 4.2 White Hives
+
+
+Regardless of which alts you run, a minimum of 5 people must be on-field at all times as gumdroppers [Main + 4 Gumdroppers]. These gumdroppers can be replaced by alts that bring more benefit for the server slot
+
+
+Alt progression:
+1. 1 Fuzzy Alt + 3/4 Gumdroppers (+1 Combo-Guiding)
+2. 2 Fuzzy-guiding + 2 Gumdroppers (+1 Combo-Guiding / Buoyant Alt)
+3. 2 Fuzzy-guiding + 2 Buoyant-guiding | 1 Combo-Guiding + 1 Buoyant Alt (+1 Combo-Guiding
+   * Alternativley you can run 3 Hybrid alts + Fuzzy / 4 Hybrid alts
+      * Fuzzy can be used to help with RBC
+   * You can also try 2 Buoyant-guiding + Fuzzy + alt of choice
+
+
+♦ 4.3 Red Hives
+
+
+Gumdroppers can also help in red, but they are not as essential, and usually having the on-field alts use gumdrops is enough.
+
+
+Alt progression:
+1. 1 Fuzzy Alt (+1 Combo-Guiding)
+2. 2 Fuzzy-guiding (+1 Combo-Guiding / Buoyant Alt)
+3. 2 Fuzzy-guiding + 2 Buoyant-guiding (+1 Combo-Guiding)
+   * Alternativley you can run 3 Hybrid alts + Fuzzy / 4 Hybrid alts
+      * Fuzzy can be used to help with RBC
+   * You can also try 2 Buoyant-guiding + Fuzzy + alt of choice
+
+
+Credits
+* anthrox0
+* riot003
+* Anglo for proofreading rq <3
+* veloll for proofreading 2

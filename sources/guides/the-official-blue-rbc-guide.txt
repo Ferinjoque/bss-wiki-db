@@ -1,0 +1,1235 @@
+The Official Blue RBC Guide
+By: riot003 and anthrox0
+Original: https://docs.google.com/document/d/1eaFV5GEiEsdN4xgNJI1ZqmuU-SlwyL7LmMT4U_I9be0/edit
+Text copy saved on 2026-12-28 and shared with the author's permission. It belongs to them.
+Pictures are missing, and the original may be newer.
+
+The Official Blue RBC Guide
+by riot003 & anthrox0
+For the best current Spreadsheets, Tools, and Guides:
+Abyssal Trench Network
+
+
+Last Updated: 3 April 2026
+
+
+♠ 1. Summary | Intro
+1.1 Requirements
+♠ 2. Setup Essentials
+2.1 Hive Building
+2.1 Amulets
+2.2 Beequips
+♠ 3.0 Blessing Boosting
+♠ 4.0 Colored Drive Runs
+♠ 5.0 Glitched Drive Runs
+5.1 Upgrades
+5.1a Standard Blue RBC
+5.1b Invested Blue RBC
+5.2 Bee Priority List
+5.3 Quests
+5.4 Alt Accounts
+5.5 Useful information
+Credits
+
+
+🛑 DISCLAIMER
+This guide is designed around RBC [Blessing / Rounds] for Blue Hives
+If you are Red / White Hive, check out the Proper RBC Guide
+{Considerable difference in gameplay}
+
+
+♠ 1. Summary | Intro
+There are 3 main topics this guide will cover:
+* RBC Blessing Boosting
+   * Hive Comp / Upgrade advice / Technique
+   * Used to attain 80-100x blessing for macroing
+   * Red hives can also RBC Blessing Boost the same as Blue hives before boosting for 33-66x instead.
+* Colored Drive Runs
+   * Technique / Tips / Round Recommendations
+   * Including Uninvested / Semi-Invested comps
+   * Do not run the ‘Invested’ comp for only colored drives
+* Glitched Drive Runs
+   * Technique / Upgrade Priority [Uncommitted / Invested ]
+   * Recommended to switch to ‘Invested’ comp if going for 100+ Glitched Drives since R25 = 2 daily drives, while R20 = 1 daily drive
+💡Quick Tip: Use Revolution Macro’s RBC Gather to sync alt to your quest
+
+
+Notably, this guide will not cover the process of unlocking Digital Bee [R20] as it's extremely trivial with experience, patience, and decent mats [i.e., Nectars / Dice / Glitter / Stinger / …]
+
+
+♢ 1.1 Requirements
+* 🐝 High Level Hive
+* While levels 16-17 can work for RBC, getting level 18+ is recommended to reduce material consumption and improve overall consistency in R25 wins.
+* 👥 Alt dependency
+      * Not a strict requirement, however, it is greatly advised if you plan on doing any amount of Glitched Drive runs
+      * Generally, it's best if you can centralise all Fuzzy Bees into 1 alt account; however, multiple Tad Alts synced to your main is sufficient for R25
+* 🏛️ Sticker Stack
+* Although not mandatory, it is highly recommended to obtain a high-powered Sticker Stack as it makes the runs significantly easier.
+* Aim for ×250 stack optimally {trade for any missing stickers}
+* 🛠️ Dedication
+* While it may take you little to no time to max your Colored Drives, the real game starts with the Glitched Drive Grind.
+* It will take you about 250 Daily r25s to Max Glitched Drives [2 guaranteed/day] - you can choose to do multiple per day, however, you are only assured 1, with a low chance for 2.
+* Remember, nothing is forcing you to grind the drives, so take it easy and don’t let it consume you, prioritise your health over dumb bee game drives ;_;
+
+♠ 2. Setup Essentials
+
+
+♦  2.1 Hive Building
+
+
+Use this hive as a BASELINE.
+These comps can be copied when first starting RBC, but be open to adjusting the composition based on your playstyle after gaining experience and confidence in the ability to judge upgrades, quests, and bee choices.
+
+
+Uninvested Comp
+	Semi-Invested Comp
+	Invested Comp
+
+
+Ratio: 16 Buoyants | 9 Tadpoles
+
+
+Ratio: 16 Buoyants | 8 Tadpoles | 4 Precise
+
+
+Ratio: 10 Buoyants & Vectors | 7 Tadpoles & Precise |
+5 Spicy
+	Hive Functionality:
+Simply trying to maintain 10x Red Boost while making as few changes as possible
+
+
+If you want to resume macroing, add back Diamonds and 2 Music Bees.
+
+
+Notable Bees:
+
+- 15% PMS / Haste / Red Boost [Lei] = more cogs per round / faster frogs / QoL. Sub out for Riley if you don't have Lei.
+
+
+- Red Boost / TL [Angel holder] / BAP
+
+
+- Can hold Pink Shades if needed
+
+
+ - enough to maintain 4x Rage {in ~40s} / TL / Melody [Horn]
+
+
+- White Boost / Cloud Buff / Tornado - Token uptime / Bubbles - requires a lot of haste producers to run
+
+
+ - Crowd control / makes RBC easier as you can gather resources more easily for boosting materials - optional if experienced with R25
+
+
+	Hive Functionality:
+More Focus / TL / Boost producers means better fill and uptime.
+
+
+The addition of Precise bees = Precise Marks that greatly increase CC / SCC, meaning faster and easier rounds
+
+
+Keep in mind, Precises are dead slots when macroing, so there is increased commitment [must be gifted]
+
+
+Notable Bees:
+
+- 1.1x WP / Haste / TL [preferred over Photon], can also hold Kazoo for Melody
+
+
+- Great attack/boost in SCC, should preferably be Gifted to run
+	Hive Functionality:
+This comp is essentially an amalgamation of all broken mechanics in BSS compressed into a ‘Blue Hive’ shell.
+It's also advised that you run Dark Scythe to buff flames.
+
+
+Component Utility:
+Flames (Flame Heat, Dark Heat):
+* 2x Red Pollen
+* +25% Bee Attack
+* Decent source of conversion
+* Flame Fuel = +duration
+* Dark Scythe = refreshes flames/buff to SCP
+Marks:
+* 2.5x Pollen
+* 2.5x Convert Rate
+* +21% Super-Crit Chance
+* +21% Critical Chance
+* Flame Linking = +Flame Heat
+* Mark Surges = extended duration
+Targets:
+* 4x Power (Buff from max Flame Heat)
+* Great source of Focus / Boost
+* Good source of conversion
+
+
+Notable Bees:
+
+
+ -Can be exchanged for Riley / Bucko to reduce the risk from damage debuffs. Leads to loss of Capacity + Boost token
+
+
+ - brought back as a Bead Lizard holder and to help with Triangulates and bubble popping
+
+
+- 6-8 is required to maintain 10x Precision + 3x Precise Marks. High flame heat makes pollen from shots a nice buff. Reduces instafilling as Super crits = 100% IC
+
+
+- pollen / conversion / damage buff with flames [best with Scythe for dark flames]. 4-6 is enough to maintain heat.
+
+
+- Great pollen collectors [pollen marks / triangulates] makes white quests trivial. 10+ should be run to prevent mark islands.
+
+
+♦  2.1 Amulets
+This section assumes the player intends to swap to RBC Amulets solely to speed up runs. It is never worth swapping out a high-quality version of ANY amulet.
+* Supreme Star Amulet should only be changed if the player plans to max Digital Bee’s Glitched Drives fully and does not already have a 5/5 amulet.
+* Generally, pre-Glitched Drive running, you most likely won't have a good enough Supreme Cog Amulet worth keeping [work towards a 5/5 RBC Cog until you find a 5/5 Blue Cog you are happy with]
+* You can skip this part entirely if you aren't transitioning to ‘Invested’ RBC Blue.
+* Generally, standard amulets are enough for R25.
+
+
+Key of amulets:
+* Stats in blue = Most important stat [required for the amulet]
+* Stats in green = Good stat [should be sought after]
+* Stats in orange = Filler stat [decent buff]
+* Stats in red = Hurtful [avoid entirely]
+* Stats in gray = Guaranteed [get as high as possible]
+* Any stats not listed mean it doesn't matter whether you run it or not.
+
+
+Star Amulet
+
+
+Stat range:
+        up to +20% Pollen
+up to +70% Red Pollen
+up to +7% Critical Chance
+up to +70% Bee Gather Pollen
+up to +70% White Pollen
+PASSIVES: Pop + Saw / Shower
+Shower = Struggle with pollen
+Saw = Struggle with attack
+
+Ant Amulet
+
+
+Stat range:
+up to +50% Critical Power
+up to +3% Critical Chance
+up to +30% Red Pollen
+up to +30% White Pollen
+up to +3 Player Movespeed
+PMS = counteract upgrade debuffs
+
+Cog Amulet
+
+
+Stat range:
+        up to +30% Bubble Pollen
+        up to +10% Pollen
+up to +25% Super Crit Power
+up to +15% Bee Attack
+up to +5% Instant Conv [all colors]
+Mark Ability Pollen > EBP > BGP
+Bubble Pol > Pol > SCP > BA
+
+King Beetle Amulet
+
+
+Stat range:
+        up to +100% Convert Rate
+        up to +1 Bee Attack
+        up to +100% Mushroom
+        up to +100% Straw/Bluf/Clover
+Bluf = +Round Speed Bonus Cogs
+Straw = If you struggle with Red Fields
+Clover = Not affected by upgrades
+
+Stick Bug Amulet
+
+
+Stat range:
+        up to +10% Pollen
+        up to +10% Bee Attack
+        up to +2 Blue Bee Attack
+        up to +1 Bee Attack
+
+Moon Amulet
+
+
+Stat range:
+        up to +50% White Pollen
+        up to +25% Bee Gather Pollen
+Movement collection - DO NOT RUN
+
+Shell Amulet
+
+
+Stat range:
+        up to +15% Goo
+        up to +10% Goo Conversion
+        up to +5% Pollen / 40% White Pollen
+
+
+♦  2.2 Beequips
+💡Note: Besides a few vital Beequips [i.e., Sweatband / Lip Balm], all mandatory Beequips are only used for their +Token Abilities.
+
+
+Optional Beequips are only there to make RBC easier and are not a requirement for completing R25. More expensive options are marked as ‘Invested only’ to indicate to only be considered if doing 100+ Glitched Drive runs.
+
+
+MANDATORY BEEQUIPS
+
+
+	Sweatband
+	Approximate Cost: ? ♎
+	* Can be bought in Dapper Shop
+* Most important Beequip for RBC Blue [use any extra signs on this Beequip]
+* +% Gather Amount {HB} [all colors] aim for 20%+
+      * Prioritise higher White / Red GA%
+* Run on Digital
+
+
+	Pink Shades
+	Approximate Cost: ? ♎
+	* Honey Bee’s Beesmas Questline
+* Good source of Focus / Super Crits - must have HB to run in ‘invested’ comp
+* +Focus [uninvested], +%SCC/SCP {HB} [invested]
+* Run on Basic
+
+
+	Camphor Lip Balm
+	Approximate Cost: 0-1 ♎
+	* Easily buyable from Dapper Shop
+* Great buff to bubbles for blue quests
+* Needs high +% Bubble Pollen {HB} and +% Gold Bubble Pollen {HB}
+      * GBP becomes more valuable with alts [2BP: 1GBP]
+* Run on Bubble
+
+
+	Kazoo
+	Approximate Cost: 0 ♎
+	* Can be bought in Dapper Shop / Stickbug
+* Simply used for Melody, no other use
+* +Melody / +%SCP {HB} [completely optional]
+* Run on Buoyant
+
+
+	Whistle
+	Approximate Cost: 0 ♎
+	* Can be bought in Dapper Shop
+* Simply used for Haste, no other use
+* +Haste / +%SCP {HB} [completely optional]
+* Run on Commander
+
+
+	2 Toy Drums 🎄
+	Approximate Cost: ~0.5 ♎
+	* Simply used for Haste, no other use
+* +Haste / +%BAP {HB} [completely optional]
+* Run on Bucko + Riley
+
+
+	1-2 Toy Horns🎄
+	Approximate Cost: ~0.5 ♎
+	* Simply used for Melody, no other use
+* +Melody / +%BAP {HB} [completely optional]
+* Run on Lion / Rage
+
+
+________________
+
+
+OPTIONAL BEEQUIPS
+
+
+	Poinsettias🎄
+	Approximate Cost: ? ♎
+	* Easily Tradeable / Ant Challenge
+* Great buff to BGP for better Smileys
+* +% Bee Gather Pollen {HB} / +% Red Pollen {HB}
+* Run on 2 Tadpoles
+
+
+	Smiley Sticker {Invested Only}
+	Approximate Cost: ? ♎
+	* Decently expensive option
+* Great source for Honeymark. Provides a buff to Triagulates.
+* +Honey Mark is required; +%Mark Duration  [optional]
+* Run on 2 Vectors
+
+
+	Charm Braclet {Invested Only}
+	Approximate Cost: still a lot ♎
+	* Insanely expensive and end-game only option
+* Used for Melody uptime. Many use cases besides RBC [i.e., Popgum]. Allows you to drop 1 Music
+* +Melody is the only stat that matters
+* Run on Carpenter
+
+
+	Lei
+	Approximate Cost: 0 ♎
+	* Decently cheap when trading
+* Simply used for Red Boost, no other use
+* +Red Boost / +%Any Field Pollen {HB} [fully optional]
+* Run on Hasty / Basic
+
+
+	Bead Lizard
+	Approximate Cost: 0 ♎
+	* Can be bought in Dapper Shop / Traded
+* Kinda cheap source of TL and other useful buffs for RBC
+* +Token Link / +%BAP and +%Bubble Pollen {HB} [optional]
+* Run on Looker / Hasty
+
+
+	1-2 Paper Angel🎄
+	Approximate Cost: ~0.5 ♎
+	* Decently cheap to trade / Stick bug challenge
+* Primary use for ATL. TL and possible BAP as a nice bonus
+* +%Ability Token Lifespan / +%BAP {HB} [optional]
+* Run on Shy
+
+
+	Paperclip
+	Approximate Cost: ~0.5 ♎
+	* Can be bought in Dapper Shop
+* Great buff to ATL, making Smiley lineups easier. Optional Token link and BAP source
+   * +%Ability Token Lifespan / +%BAP {HB} [optional]
+* Run on leftover Epic or Rare Bees
+
+
+💸 Cheaper Alternatives:
+
+Single Mittens - can be run for their +% Red Pollen {HB} if you really struggle with red quests.
+
+Beesmas Top - very cheap source of +%Critical Power {HB} for extra slots
+
+
+♠ 3. Blessing Boosting
+
+
+♢ 3.1 Hive Composition
+
+
+Blessing Boost Composition
+
+
+24-30 Buoyants | 7-9 Tadpoles
+
+
+🔄️Hive Changes:
+* Berets can be replaced with Warm Scarves / Rose Headband if you can't afford BFC on them
+   * Sweatband can be added if you REALLY struggle with fill
+   * Try improving technique first before removing vital Beequip slots
+* If you struggle with filling all balloons, add the following bees:
+   * Fuzzy (solo) > Cool > 1-3 Tadpoles > Looker > Any other Gifted Blue Type.
+
+
+♢ 3.2 Upgrades
+* Make sure to take ALL capacity buffing upgrades that you are given - aim for 500B-1T capacity before ending RBC.
+   * You can try rerolling for more upgrades, but be wary of cog cost
+* Make sure you still have enough attack/pollen buffing upgrades to reach ~R20
+Defragment
+	1.5x - 6x Capacity
+	Expansion
+	1.25x - 26x Capacity
+	RAM
+	+75k - +750k Capacity
+	SSD: Blue
+	2x - 4x Blue Field Capacity
+	SSD: White
+	2x - 4x White Field Capacity
+	HDD
+	3x Capacity
+	Optimize
+	1.1x - 3.5x Capacity
+	The Cloud
+	2.5x - 5.5x Capacity
+
+
+♢ 3.3 Preparations
+Materials:
+3 Loaded Dice / Glitter
+	Only use glitter right after ending RBC
+	Smoothie / Purple Potion
+	1.5x Capacity / 1.25x Capacity
+	Marshmallow Bee
+	Generally reserved for big boosts [100x]
+	Colored Ballons
+	Only use Black balloon for 100x blessing
+	Jellybean / Winds / …
+
+
+	Items used solely for extra pollen to help fill all balloons
+
+
+Capacity Buffs [order of importance]:
+Bubble Bloat
+	6x Capacity
+	Guiding star[1]
+	1.25x / 2.5x Capacity
+	Double passive[2]
+	1.25x Capacity
+	Snowflakes
+	1.25x Capacity
+	Glit/White/Blue Drives
+	1.25x Cap | 1.25x Blue Cap | 1.25x White Cap
+	Mondo Blessing[3]
+	1.02-1.2x Capacity
+	Reindeer Guidance
+	1.1x Capacity
+	Beesmas Repentance
+	1.05x Capacity
+	Sticker Stack
+	Up to 59% Capacity + other buffs
+	Galentine Blessing
+	+50% Capacity
+	Robo/Gummy/BBM Ornaments
+	+30% total [+10% each]
+	Puffshroom Blessing
+	+10% Capacity
+	Festive Nymph Blessing
+	+1k-250k Capacity
+	Robo Party Blessing
+	+1k-100k Capacity
+	Balloon Blessing
+	75x+ is required to boost 100x
+	RBC upgrades
+	Main source of cap during boost
+
+
+* Guiding Star
+   * You can either choose to self-guide onto a field such as Stump for 2.5x Capacity
+      * Doesn't necessarily have to be a blue field; any field works fine. Just might struggle more to fill balloons
+   * Or you can have a Blue Guiding Alt spawn a Guiding Star in Pine for only 1.25x Capacity
+* Double Passive
+   * Both Guiding Star / Star Shower passives on SSA give a permanent 1.25x cap boost, which is why boosting 80x+ is reserved for lvl 17+, where you naturally run a Double Passive SSA
+* Mondo Blessing
+   * Should be done with a party for higher blessing, best with another Attack alt if you aim for 9x+ Blessing
+
+
+Other:
+Badges
+	Quest / Ability Token / Rose / Sunflower / Pine all give valuable buffs to Capacity
+	Coconut Belt
+	75% Capacity [+25% compared to Petal belt]
+	Amulets
+	Moon / Stick / Cog give minor cap buffs
+
+
+♢ 3.4 Technique
+
+
+Red Circle - Boosting location
+Purple ‘x’s - Alt locations [Fuzzy / Tad / Balloon]
+* You can also have an alt at hive to check when you hit your wanted blessing
+
+
+Goals once ending RBC:
+* Maintain 10x Blue boost, Focus, Baby love, Bear Morph, Melody, etc.
+* Stay underneath balloons to fill them
+   * During popstar, aim for 200+ pops
+* After ~2 minutes of boosting, you can start using Colored Balloons
+* You must stay on-field for the next 14 minutes before converting
+   * Use micro-converters to achieve this
+* Once 14 mins have elapsed, use a whirligig to start converting
+
+
+Extra Notes:
+* If you return before 15 mins elapse since ending RBC, you can make a decent chunk of honey from your balloon
+   * If you want, you can change Buoyants for Diamonds while converting for extra HaH / faster convert times = less deflation
+   * You can also switch to honey mask before converting but it will substantialy decreases the strength of Diamond bees as the primary converters since it buffs other bee’s convert a lot more
+* If you plan on chaining 2 blessing boost together [i.e. 80x -> 100x], instead of ending the RBC, you can instead complete the round to retain all your capacity upgrades
+   * Great if you get amazing capacity upgrade luck that you dont want to void
+   * It’s important that the quest has to be possible to be completed in the field you are planning to boost in.
+      * which is why what’s standard is doing the first boost r20 with blue pollen, or r19/21/22 (first one that asks for blue pollen / pine / honey / goo)
+
+
+♠ 4.0 Colored Drive Runs
+Generally, this is a short section of the guide, as maxing Colored Drives is not particularly difficult or time-intensive, since they can be done without editing your hive, beequips, or amulets.
+
+
+💰 Drive Costs:
+* ~9T Honey to max out a specific Colored Drive on Digi
+   * 27T Honey in total for max Red, Blue, and White drives
+* ~2Qd Honey is needed to max Glitched Drives on Digi [when crafting drives]
+   * This method isn't really recommended due to the crazy time cost
+   * Daily / R25 runs are much more viable
+
+
+📍Drive Purchasing Priority:
+1. White drives should be maxed first in basically all scenarios due to the buff to Digital’s gather amount
+   * Makes rounds easier / faster
+2. Blue drives should be next, only if staying blue lvl 20+, otherwise Red drives come next.
+   * Buff to Blue field corruption/dupes ability tokens makes Digital worth running while macroing.
+3. Red drives / Blue drives [whatever you have left to max] are done in conjunction with Glitched drives
+   * Use any extra cogs on drives at the end of R25 runs
+   * Red drives help in field corruption for any difficult red RBC quests
+* As a baseline, you should get at least 6 drives purchased by R14 completion
+
+
+🎖️ Drive Run Optimisations:
+
+
+Drive Run Length
+⏱️ Time Optimization
+	Round 9
+	🪙 Ticket Optimization
+	Round 17-21 [depending on skill]
+	⚖️ Time + Ticket Balance
+	Round 14
+	🧵 Materials Optimization
+	Round 19-21
+	🎋 General Recommendation
+	Rounds 12/14/16 [golden cogmower]
+
+
+💡 Important note:
+* Cogmower timings:
+   * If you find it on R12, try to make enough Cogs to craft another Drive, then quit after R13-R14 if you can’t make enough Cogs by R15
+   * If you find it in R14, only do R15 if it will yield enough Cogs for an extra Drive.
+   * If it’s not in R12 or R14, you can quit the RBC, but optionally, you can go to R16, kill the Golden Cogmower, then quit for an extra Drive.
+* If you get really lucky with cog upgrades, it is strongly recommended to elongate the challenge as much as you can
+   * Even buying a bit of Sharpen (1-2) may be worth it to complete R20+.
+
+
+Bees, Upgrades, and Rerolling
+* Never reroll bees unless you are close to ending the run, and still haven't found Digital Bee.
+* Only ever purchase upgrades with a cog bonus.
+   * Make sure to calculate if the upgrade will pay itself off by the time you finish the run [rough approximate]
+* Do NOT reroll and upgrades besides during R1-2 ONCE to find early cog upgrades [optional too]
+
+
+Extra: Golden Cogmowers
+* They spawn on R3/4/6, R12/14/16, R21/22 for a max of 3 per run.
+* Each one spawns in Pumpkin Patch, Clover Field, Mountain Top Field, or Pineapple Patch.
+* Always kill 1st spawn; however, killing 2nd spawn is preferential [3rd is almost always unreachable unless doing Glitched Drive runs]
+
+♠ 5.0 Glitched Drive Runs
+Glitched Drive grinding is the longest part of progression in the whole game. Which is why it's imperative we try to optimise every step.
+
+
+♢ 5.1 Upgrades
+* Any other upgrades not covered fall in this category and are not worth considering.
+* Quality of Life! Upgrades are arranged alphabetically and by rarity per tier to make them easier to find while running. Additionally, tiers will be colour-coded along with a table of all upgrades at the end of all upgrade explanations.
+
+
+5.1a Standard Blue RBC
+
+
+S-tier | Upgrades that should always be taken without question.
+	Botnet
+	Free cog per round and a slight buff to Digital Bee
+	Credit
+	Free cogs per round without any downside.
+	Homepage
+	Works best with Fuzzy Alts as it buffs the pollen from Starting Fields.
+Nevertheless, it is still a great upgrade without any alts.
+	Multithread
+	Makes quests easier to finish, especially on mob rounds.
+Enables other upgrades to be viable.
+	SSD: Blue
+	Good to prevent Overfill and to do Blessing Boosts, as well as giving a massive Convert Rate Buff.
+	Nullify
+	Really strong damage buff and decent pollen increase.
+	Outsource
+	Huge buff on Smiley ☺ without losing anything, as the tool pollen downside is irrelevant.
+	Router
+	Provides a lot of utility for late-round multi-field quests.
+	SSD: Red
+	Helps negate overfill in red fields with no real downside.
+	Saturate
+	Insanely good for damage, useful as a lot of attack loss is expected when doing RBC as Blue.
+	Inject
+	Really good for damage, useful as a lot of attack loss is expected when doing RBC as Blue.
+	Pop-Up
+	Insane buff to bubbles, their lifespan, and blue bee attack. Worth the cog loss due to how big the buff is.
+	HDD
+	Overpowered for Blessing Boosts, trivializes Convert at Hive Quests.
+	Invert
+	Trivializes Red Pollen and Red Field Quests.
+	RGB
+	Really good Bubble Pollen buff, at the cost of a slight Digi Smiley nerf, which can be negated easily with upgrades like Outsource.
+	Virtual Pet
+	Free 10% BMS, which alleviates one of the downsides of Stack Overflow runs. Tadpoles also really appreciate it.
+	Bruteforce
+	Really good for damage, pollen, and best to not struggle in red pollen/fields.
+	Corrupt
+	Self-explanatory upgrade, makes Duped Ability Tokens extremely strong.
+	Fluid Simulation
+	Really good for pollen, goo, and best to not struggle in white pollen/fields.
+	Bluetooth
+	Insane upgrade for pollen and damage.
+	Stack Overflow
+	Always take the best cog upgrade, and the debuffs can be mitigated easily. It drastically increases your score for a better Cog Amulet.
+	The Cloud
+	A huge capacity source that fixes filling issues.
+
+
+A-tier | Great upgrades that are worth taking but not as strong as S-tier.
+	Overfit: Blue
+	Downsides are usually easily combatted, so take to have a better time doing Blue Pollen Quests. Too many might give Player and Bee Movespeed issues. Works best if you get Client-Side and Virtual Pet, and if you pick Haste Producers early on.
+	Overfit: Red
+	Downsides are usually easily combatted, take to speed up Red Pollen and Pollen / Honey / Goo Quests. Too many might give Capacity issues. Works best if you get SSDs of all colours, and other Capacity Upgrades.
+	Overfit: White
+	Downsides are usually easily combatted, so take to have a better time doing White Pollen Quests. Too many might give midfield conversion issues. Downsides can be combatted if you get Optimize, Network, and other Convert Upgrades.
+	Expansion
+	Free capacity. Take if you already have too many capacity-reducing upgrades, massive for Blessing Boosts.
+	Blue Screen
+	Useful for a slight capacity buff without downsides. But it will not proc often unless you have multithread.
+	Crypto
+	Take 1, or 2-3 if aiming for better amulet quality from high score runs.
+	Subscribe
+	Free cog per round AND buffs Digital Bee massively.
+	Commit
+	Pairs extremely well with HDD, overall a good upgrade.
+	FOV
+	Always take until R20, at which point the costs outweigh the benefits.
+	Network
+	Can be really good for R21+ Convert at Hive Quests, however needs you to pick attack upgrades to negate the attack loss.
+	Client Side
+	Really useful to combat other upgrades and also move around the map faster. Can be paired with using a coconut as soon as you hit the field to reach to make your bees to the field much faster. Especially useful for blue if you don’t lack convert, as blue is painfully slow.
+	NFT
+	The good cog bonus makes it worth taking.
+	Torrent
+	+10% IC is very noticeable, especially when having capacity issues.
+	Codec
+	Generally risky, but really good if the attack is high.
+The tradeoff is usually worth it unless you have HDD.
+	Optimize
+	Always take, provides great buffs all-around.
+	Overclock
+	Always take it if capacity is not an issue.
+	Reboot
+	Always take - extremely good upgrade that can save basically dead runs, due to letting you skip impossible quests such as 2x Convert at Hive R21+.
+
+
+B-tier | Upgrades that are somewhat beneficial but should be taken situationally.
+	Defragment
+	Essential for Blessing Boosts, however, lackluster outside them, as the nerf to Critical Power becomes too much on higher Quests.
+	GPU
+	Not worth at lower rounds due to huge cog debuff. Very viable post-R20 unless doing Amulet Runs.
+	RAM
+	Small capacity buff and a free cog.
+	SSD: White
+	Good for overfill in any field, too many might heavily decrease your attack. Can be combined with other attack upgrades to come up with a higher capacity in White Fields.
+	VPN
+	Good to prevent lag, random Mechsquito chains, or random Cogmower hits.
+	Base-15
+	Nice to have one for the buffs.
+Also provides utility to speed runs, especially with ×4 Rose Field Boost.
+	Bandwidth
+	Convert at Hive buff is appreciated for Convert at Hive quests
+	F5
+	Not worth pre-R20 due to massive cog debuff unless you don’t want to risk losing to bad RNG R21-25.
+	Pseudo-RNG
+	Provides a massive buff to Clover Pollen.
+	Wifi
+	Useful to buff Mountain Top, as it is the only upgrade that buffs this field. Only buy if there are excess cogs or if the current quest asks for Mountain Top.
+
+
+C-tier | Upgrades that are preferential and have more conditions before being chosen.
+	Iterate
+	Take if cog surplus. Not worth locking, and overall not a good upgrade.
+	Sharpen
+	Ignore this upgrade if it’s a Blessing Boost, only useful if struggling with attack on early rounds, but even then, it’s extremely bad for capacity.
+	APM
+	The Tool Speed buff might come in handy with Gummyballer in late rounds.
+	Equalize
+	Only take if struggling with an attack, but there are usually better options.
+	beeBay
+	Can be useful if you want to avoid any bad RNG screwing up your bee choices without needing to spend rerolls. But overall really lackluster and only useful for score in early rounds.
+	Refractor
+	Pretty good Ability Pollen buff at the loss of Convert Rate, can be taken if you really struggle with pollen.
+	Proxy
+	Good to prevent lag, random Mechsquito chains, or random Cogmower hits, but as a lot of blue hives don’t run much Haste, uptime might be low.
+	Respec: Blue
+	Take R25 for free ×1.25 WP/RP, or if your overfit blue is high enough.
+	Respec: Red
+	Take R23 onwards if you don’t see yourself doing any Red Pollen quests.
+Take R25 for free ×1.25 WP/BP.
+	Respec: White
+	Take R25 for free ×1.25 RP/BP, or if your overfit white is high enough.
+
+
+S-tier
+	A-tier
+	B-tier
+	C-tier
+	Botnet
+	Overfit: Blue
+	Defragment
+	Iterate
+	Credit
+	Overfit: Red
+	GPU
+	Sharpen
+	Homepage
+	Overfit: White
+	RAM
+	APM
+	Multithread
+	Expansion
+	SSD: White
+	Equalize
+	SSD: Blue
+	Blue Screen
+	VPN
+	beeBay
+	Nullify
+	Crypto
+	Base-15
+	Refractor
+	Outsource
+	Subscribe
+	Bandwidth
+	Proxy
+	Router
+	Commit
+	F5
+	Respec: Blue
+	SSD: Red
+	FOV
+	Pseudo-RNG
+	Respec: Red
+	Saturate
+	Network
+	Wifi
+	Respec: White
+	Inject
+	Client Side
+
+
+	Pop-Up
+	NFT
+
+
+	HDD
+	Torrent
+
+
+	Invert
+	Codec
+
+
+	RGB
+	Optimize
+
+
+	Virtual Pet
+	Overclock
+
+
+	Bruteforce
+	Reboot
+
+
+	Corrupt
+
+
+	Fluid Simulation
+
+
+	Bluetooth
+
+
+	Stack Overflow
+
+
+	The Cloud
+
+
+5.1b Invested Blue RBC
+
+
+S-tier | Upgrades that should always be taken without question.
+	Botnet
+	Free cog per round and a slight buff to Digital Bee
+	Credit
+	Free cogs per round without any downside.
+	Homepage
+	Works best with Fuzzy Alts as it buffs the pollen from Starting Fields.
+Nevertheless, it is still a great upgrade without any alts.
+	Multithread
+	Makes quests easier to finish, especially on mob rounds.
+Enables other upgrades to be viable.
+	Nullify
+	Really strong damage buff and decent pollen increase.
+	Outsource
+	Huge buff on Smiley ☺ without losing anything, as the tool pollen downside is irrelevant.
+	Router
+	Provides a lot of utility for late-round multi-field quests.
+	SSD: Red
+	Helps negate overfill in red fields with no real downside.
+	Bandwidth
+	Provides a huge buff to Mark Ability Pollen.
+	Demarcate
+	Insane upgrade with Multithread.
+	Network
+	Extremely strong with Multithread.
+	Virtual Pet
+	Free 10% BMS, which alleviates one of the downsides of Stack Overflow and Overfit: Blue.
+	Bruteforce
+	Good Super-Crit Chance and Red Pollen Buff.
+	Corrupt
+	Self-explanatory upgrade, makes Duped Ability Tokens extremely strong.
+	Fluid Simulation
+	Insanely good for high-round goo quests. Also helps with white pollen.
+	Pseudo-RNG
+	Provides a massive buff to Super-Crit Power and Clover Pollen.
+	Stack Overflow
+	Always take - best cog upgrade, and the debuffs can be mitigated easily. It drastically increases your score for a better Cog Amulet.
+	The Cloud
+	A huge capacity source that fixes filling issues.
+
+
+A-tier | Great upgrades that are worth taking but not as strong as S-tier.
+	Overfit: Blue
+	Downsides are usually easily combatted, take to speed up Quests. Too many might give Player and Bee Movespeed issues. Works best if you get Client-Side and Virtual Pet, and if you pick Haste Producers early on.
+	Overfit: Red
+	Downsides are usually easily combatted, take to have a better time in Red Pollen Quests. Too many might give Capacity issues. Works best if you get SSDs of all colours, and other Capacity Upgrades.
+	Overfit: White
+	Downsides are usually easily combatted, so take to have a better time doing White Pollen Quests. Too many might give midfield conversion issues. Downsides can be combatted if you get Optimize, Network, and other Convert Upgrades.
+	Blue Screen
+	1.3x Bee Attack with no downside, works best with multithread.
+	Crypto
+	Take 1, or 2-3 if aiming for better amulet quality from high score runs.
+	Subscribe
+	Free cog per round AND buffs Digital Bee massively.
+	FOV
+	Always take until R20, at which point the costs outweigh the benefits.
+	Pop-Up
+	Not as big of a buff as it is to regular Blue RBC, as bubbles aren’t as important in the Invested Comp. Usually still worth getting unless you’re going for a LB run.
+	NFT
+	The good cog bonus makes it worth taking.
+	Torrent
+	+10% IC is very noticeable, especially when having capacity issues.
+	Codec
+	Generally risk,y but really good if the attack is high.
+The tradeoff is usually worth it.
+	Optimize
+	Always take, provides great buffs all-around.
+	Overclock
+	Always take it if capacity is not an issue.
+	Reboot
+	Always take an extremely good upgrade that can save basically dead runs, due to letting you skip impossible quests such as 2x Convert at Hive R21+
+	Bluetooth
+	Better version of Overfit: Blue because of the movement debuff, except it’s a bit more pricey. Blue attack makes Vicious Bee deal more damage.
+
+
+B-tier | Upgrades that are somewhat beneficial but should be taken situationally.
+	Sharpen
+	Take 3-5 max unless there are no better attack upgrades, as too much causes capacity issues.
+	Expansion
+	Free capacity. Take when too many capacity-reducing upgrades were taken.
+	GPU
+	Not worth at lower rounds due to huge cog debuff. Very viable post-R20 unless doing Amulet Runs.
+	RAM
+	Small capacity buff and a free cog.
+	SSD: Blue
+	Good for overfill in Blue and Mixed Fields; however, too many might be harmful due to its Critical Chance nerf.
+	SSD: White
+	Good for overfill in any field, too many might heavily decrease your attack. Can be combined with sharpen to come up with a higher capacity in a lot of fields.
+	VPN
+	Good to prevent lag, random Mechsquito chains, or random Cogmower hits.
+	Base-15
+	Nice to have one for the buffs.
+Also provides utility to speed runs, especially with ×4 Rose / Pine Field Boost.
+	Client Side
+	Really useful to combat other upgrades and also move around the map faster. Can be paired with using a coconut as soon as you hit the field to reach to make your bees to the field much faster.
+	F5
+	Not worth pre-R20 due to massive cog debuff unless you don’t want to risk losing to bad RNG R21-25.
+	Furnace
+	Strong, take after round 20 unless doing Amulet Runs.
+	Proxy
+	Good to prevent lag, random Mechsquito chains, or random Cogmower hits.
+	Refractor
+	Pretty good Ability Pollen buff, slightly better Iterate.
+	Wifi
+	Useful to buff Mountain Top, as it is the only upgrade that buffs this field. Only buy if there are excess cogs or if the current quest asks for Mountain Top.
+
+
+C-tier | Upgrades that are preferential and have more conditions before being chosen.
+	Iterate
+	Take if cog surplus. Not worth locking, and overall not a good upgrade.
+	APM
+	Only take if Gummyballer is owned to do Goo quests above R23, or if Tide Popper is run. Still barely recommended.
+	Equalize
+	Only take if struggling with attack, but there are usually better options.
+	beeBay
+	Can be useful if you want to avoid any bad RNG screwing up your bee choices without needing to spend rerolls. But overall really lackluster and only useful for score in early rounds.
+	Invert
+	Can be somewhat useful if paired with furnace or if blue pollen production is lackluster. Other than that, it’s pretty useless.
+	Respec: Blue
+	Take R25 for free ×1.25 WP/RP, or if your overfit blue is high enough.
+	Respec: Red
+	Take R23 onwards if you don’t see yourself doing any Red Pollen quests.
+Take R25 for free ×1.25 WP/BP.
+	Respec: White
+	Take R25 for free ×1.25 WP/BP, or if your overfit white is high enough.
+
+
+S-tier
+	A-tier
+	B-tier
+	C-tier
+	Botnet
+	Overfit: Blue
+	Sharpen
+	Iterate
+	Credit
+	Overfit: Red
+	Expansion
+	APM
+	Homepage
+	Overfit: White
+	GPU
+	Equalize
+	Multithread
+	Blue Screen
+	RAM
+	beeBay
+	Nullify
+	Crypto
+	SSD: Blue
+	Invert
+	Outsource
+	Subscribe
+	SSD: White
+	Respec: Blue
+	Router
+	FOV
+	VPN
+	Respec: Red
+	SSD: Red
+	NFT
+	Base-15
+	Respec: White
+	Bandwidth
+	Torrent
+	Client Side
+
+
+	Demarcate
+	Pop-Up
+	F5
+
+
+	Network
+	Codec
+	Furnace
+
+
+	Virtual Pet
+	Optimize
+	Proxy
+
+
+	Bruteforce
+	Overclock
+	Refractor
+
+
+	Corrupt
+	Reboot
+	Wifi
+
+
+	Fluid Simulation
+	Bluetooth
+
+
+	Pseudo-RNG
+
+
+	Stack Overflow
+
+
+	The Cloud
+
+
+________________
+
+
+♢ 5.2 Bee Priority List
+
+
+Bee Priority Rounds 0-10
+S-tier
+
+
+	A-tier
+
+
+	B-tier
+
+
+	C-tier
+
+
+	Our main goal at <R10 is to finish rounds as quickly as possible for high cog multipliers that build up onto later rounds. This is why we prioritise instant-finish bees such as Tabby earlier.
+
+
+Bee Priority Rounds 10-20
+S-tier
+
+
+	A-tier
+
+
+	B-tier
+
+
+	C-tier
+
+
+	During rounds 10-20, we now aim to finish rounds quickly while also setting up upgrades for later rounds. As for token production, we need to focus on maintaining 10x Blue / Red Boost above all else.
+
+
+Bee Utility
+	Bee Priority Order
+	Token Uptime
+	Hasty > Music > Windy > Shocked > Bead Lizard holder > Paper angel holders >  Ninja > Toy Drum holders > Whistle holder > Digi [depends on drives] > Specific token producers
+	Boost token Production
+	Tadpole > Precise > Lei > Shy [with Angel] > Riley / Bucko
+	Attack Bonus
+	Vicious > Precise > Digi > Brave > Rage > Spicy
+	Pollen Collector
+	Digi > Precise > Vector > Tadpole > Bear > Basic > Bubble > Spicy > Tabby [better on early rounds]
+	Regardless, using a singular table is not enough to fully express the complexity of RBC. As you gain more experience and understanding of your own playstyle, you should move on from the basic ‘S to C Tier’ table to picking bees you need.
+* For example, if you personally don't struggle with attack [due to good attack buffs on amulets/upgrades], you can choose to skip Vicious / Brave for another Pollen collection / Token helper bee.
+* Above are listed the 4 main buffs a bee can bring, ordered in descending value
+
+
+________________
+
+
+♢ 5.3 Quests
+Treat this tier list of quests as a good baseline.
+Everyone will have their own specific tier list based on experience.
+
+
+1. Blue Pollen / Blue Fields
+2. Pollen / Honey
+3. Goo[1]
+4. Sunflower Field
+5. Dandelion Field
+6. White Pollen
+7. White + Blue Pollen[2]
+8. Spider Field
+9. Cactus Field
+10. Pumpkin Patch
+11. Montain Top Field
+12. Clover Field
+	13. Mushroom Field
+14. White Pollen + Goo
+15. Pineapple Patch
+16. Triple White
+17. Strawberry Field
+18. Pine Tree Field
+19. Red + White Pollen[3]
+20. Red Pollen
+21. Red + Blue Pollen
+22. Triple Red
+23. Red Pollen + Goo
+      ??. Convert[4]
+
+
+1. Goo Quests
+* Gummyballer is extremely useful as it is able to effectively one-shot if done properly.
+* It is not mandatory to own it, but it greatly reduces any difficulty in R23+ goo quests.
+* This type of quest is generally hard past R23 without 1-2 gumdropping alts.
+
+
+2. Blue Pollen + White Pollen Quests
+* Sunflower Field is by far the best as it enables the completion of both pollen at the same time.
+
+
+3. Red Pollen + White Pollen Quests
+* Always start on Mushroom to complete Red Pollen
+* Then move on to Dandelion for White Pollen
+
+
+4. Convert Quests
+* How easy Convert quests are for you depends on:
+      * Your Capacity / Buoyant Bee Amount
+      * Your Convert Rate at Hive
+      * Your Balloon Blessing [multiplies Buoyant convert amount]
+   * Different types of Blue Hives will struggle more / less, depending on their comp:
+      * Diamond Comp will need to get a decently high capacity, as Diamond Bees convert insanely quickly.
+      * Regular or Uninvested Blue will need to maximize their conversion to make sure they are able to complete later Convert rounds.
+      * Blessing Boost Blue hives will need to make sure their blessing is high enough for Buoyant Bees to convert fast + enough pollen to actually fill the balloons quickly.
+      * Invested Blue might have trouble doing this quest r22+; however, you can make convert quests completable if you add more Buoyants to the hive.
+         * This doesn’t matter too much, as Invested Blue performs well enough in any other quest, and Round Rerolls can be saved specifically for convert quests.
+   * An upgrade like HDD usually guarantees you win R25 Convert Quest if you play it right and don’t murder your Convert Rate any other way.
+
+
+________________
+
+
+♢ 5.4 Alt Accounts
+Alt accounts are basically a requirement for completing R25 as blue. Otherwise, pollination prohibits the use of a lot of fields [i.e., Mushroom / Sunflower / Dandelion], making runs much more luck-dependent.
+* As a baseline, 1 Fuzzy alt is required as a minimum
+* Optimally, 2-3 Fuzzy alts work best
+   * Make sure not to spread out Fuzzies over too many alts, as centralisation makes managing pollination much easier when moving through many fields.
+* Read The Complete Alt Account Guide for more info.
+* Reminder to use Revolutions Macro’s RBC Gather option to make syncing to fields that need pollination much easier
+
+
+Alt Compositioning:
+
+
+This part is extremely easy; just use the following rules as a baseline:
+* 24-26 Fuzzies is the recommended amount for full pollination
+   * More can be added for quicker pollination, but be wary of Bombs destroying flowers excessively.
+   * On any free slots, or if running multiple alts, place Tadpole Bees, as they’ll help with bubbles to grow your Pop Star.
+* Lvl 15 alts work decently fine, however, the extra fuzz bomb + movespeed bonus from lvl 20 is good for RBC
+* All Fuzzies should have BAR% / all other bees need +BMS [excluding Festive + Snowglobe holders + Digi]
+
+
+Standard Solo Fuzzy Comp
+
+
+♢ 5.5 Useful information
+* Golden Cogmowers
+* Spawns on R3/4/6, R12/14/16, and R21/22.
+* It spawns in Pumpkin Patch, Clover Field, Mountain Top Field, and Pineapple Patch.
+* Make sure to kill every spawn as it is really good for score and cogs.
+* Make sure passive abilities or tokens don’t activate; else, they might auto-complete the quest during the 1st spawn.
+
+
+* Material Management
+* Oil should be used at all times for extra movespeed.
+* Tropical Drink, Red Extract, and Blue Extract can be used to speed up White, Red, or Blue Pollen / Field quests, respectively.
+* Sticker Stack can also be activated as it is an extremely long and powerful buff, but it is not necessary, since if it’s maxed, it’ll take Tickets to activate.
+* Other base materials should only be used when necessary:
+         * Glue: Buffs Digi’s Smiley Token by x1.25
+         * Enzymes: Can help you save stingers thanks to +10% Instant Conversion and x1.25 Convert Rate
+* Unless going for a leaderboard run, materials should be conserved as much as possible.
+* Use Purple Potions, Super Smoothies, and Loaded Dice only if  R20+ is difficult.
+
+
+* Rerolling and Locking
+* In early rounds, you can reroll 6-8 cog cost rerolls to fish for an early cog upgrade.
+* Ideally, it is only viable to reroll if you have at least 12 cogs to ensure that a rare upgrade can be purchased if it appears.
+* Rerolling with no cogs left can be abused to try to snipe cog upgrades early on, but it is strongly RNG-dependent.
+* Try to avoid locking upgrades for longer than 2-3 rounds, as it could result in missing out on potentially better, rarer, and more powerful upgrades.
+
+
+* Speedruns and Glitched Drives
+* Golden Cogmowers can be skipped [saves ~60s per run] if really experienced and can afford to lose out on cogs
+         * Not really recommended unless you already have an amazing Cog Amulet, as choosing to skip Cogmowers will mean a loss of 50+ score, meaning worse Amulet RNG
+* Maintaining a permanent ×4 field boost—ideally Rose or Pine—also speeds up runs and can be done by alternating between field dice and Glitter.
+         * Preferably aim for maintaining 4x Pine or Rose
+* Every 20 hours, the Daily drive runs reset, meaning that:
+         * Completion of R20 = 1 guaranteed Glitched Drive
+         * Completion of R25 = 2 guaranteed Glitched Drive
+            * You are still guaranteed 1 by completing R25 outside of daily drive runs; however, a second is not.
+* Reminder to purchase Red Drives at the end of R25 with any spare cogs to save time.
+
+Credits
+
+
+* riot003
+* anthrox0

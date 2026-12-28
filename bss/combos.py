@@ -1,4 +1,4 @@
-"""Read the hand-typed hive combo table into something that can be queried."""
+"""Read hive combos from the wiki table and from mixante's site, and compare them with a hive."""
 import difflib
 import re
 from collections import Counter

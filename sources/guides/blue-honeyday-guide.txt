@@ -1,0 +1,175 @@
+Blue Honeyday Guide
+By: No author named
+Original: https://docs.google.com/document/d/12LLSKMxFF0XK1nBVk4tEKEcrZVBlOmrdLGw-Q20Qwl4/edit
+Text copy saved on 2026-12-28 and shared with the author's permission. It belongs to them.
+Pictures are missing, and the original may be newer.
+
+Blue Honeyday Guide
+This guide covers both manual and macro Blue Honeyday. If you want to skip to the manual section, click here.
+
+Preparation:
+5x wealth clock, 80%+ of all five nectars, lots of dice/general materials (with the assumption of 12m rotations, you would need 1,748 dice, with a MoE of 55 dice, meaning between 1,693 and 1,803 dice, alongside 115 glitter).
+
+
+Macro settings:
+Turn off everything but honey. All quests, beesmas machines, and dispensers should be off. Collect/Kill tab should have nothing checked (build 5x wealth clock before Honeyday), the same with the quest tab. You should be gathering in Pine Tree exclusively. Planters should stay on for nectar maintenance. The main thing that changes in Honeyday is that you should use Auto Field Boost (AFB). AFB uses dice, glitter, and the blue field booster to maintain a 4x field boost in Pine Tree. Settings for AFB can vary, but this is what I personally use:
+
+
+Ensure your hotbar slots are set to what slot your glitter and dice are in. I do not use the field booster because it takes some time to go there every 45m, and I tank the extra material usage for a little extra honey. I only recommend this if you have a ton of dice/glitter.
+For the rest of the Boost tab, use whatever you can that you know you will not run out of and can afford. These materials usually include blue extract, oil, enzymes, and tropical drinks. Still, you can substitute blue extract for purple potions or even smoothies if you are super rich. Note that you can add something else (usually jellybeans) if you run super smoothies. Still, it is most likely highly inefficient to run supers as they give marginally more than purps while being over 2x as expensive.
+
+
+Hive comp:
+There is no specific hive comp for Honeyday. The variance of how good people are is simply too big to put a specific hive comp everyone should use. In order to make a Honeyday comp for you, you need to understand how the mythic bees work to balance fill effectively. You will also have to test hive comps yourself to find your ideal one. Some things to take into account when deciding what to test are alt accounts, item usage, quality of amulets, and beequips.
+
+
+Hive composition will play an important role during honey day. The hive below should be referenced when adjusting your hive, but does NOT need to be copied. Following the structure of the hive below is EXPENSIVE, but mathematically, it will make more. With the buffs provided by Honeyday, the average size of your balloon will be larger. Depending on your average fill, your hive will need to be slightly shifted.
+For those who actively produce balloons above 60x blessing, they should add extra buoyants to the bottom of this hive.
+Larger Balloons have higher Hitboxes, shifting the effective slots on a hive.
+Bee placement will provide additional support to diamond bees, reducing the amount stolen.
+
+
+Below is a hive which only has the required bees:
+
+
+Potential Additions:
+Bouyant: If overfilling (more than 12-14 conversions an hour)
+Diamond: If conversions are over 33% of your hourly
+Gummy: If considering 13+ diamond bees, the addition of another diamond bee may be less useful than 5% HPP. More specifically, gummy becomes better than an additional diamond if you have over 14.3 diamonds worth of convert, with beequips like rose headband or snow tiara giving more.
+Bubble/Basic: If you are underfilling (less than 10 conversions per hour)
+Ninja: (no data available, results likely negligible)
+Hasty: If lacking severely in Player Move Speed (Results are negligible, but can be good, different per person)
+Windy: Kills haste and is not a huge filler during HD, will also affect balloon movement
+Digital: Only with 300+ glitched, digi stop pattern, and real knowledge of how it affects comp
+Stubborn: Can be good for low balloon token lifespan
+
+
+Ninja bee is still being tested, looking for people willing to sacrifice 4-8 hours of HD - avo was here.
+
+
+Example hive (MopingMicrowave):
+
+
+Beequips:
+I will rank the beequips on a scale of 1-10 in terms of effectiveness, with 10 being absolutely mandatory and 1 being barely noticeable/no buff.
+* Pinecones (x2) - Can give up to like a 1.4x cap buff to pine tree, probably the most important beequips for Honeyday in terms of raw buffs. Also gives some pine tree pollen and ar, although it is Honeyday, so it is not as important. (10/10)
+* Elf caps (x2) - Gives a ton of hah and crah, can also be put on diamonds for a bonus individual convert. (9/10)
+* Candy Ring - Gives a crazy amount of hah, can also be put on diamonds for bonus individual convert (and ar i guess). (9/10)
+* Snow Tiara - Gives a lot of bfc and wfc (up to like 8% total bfc when including wfc), and also alot of individual convert for a diamond. (8/10)
+* Rose Headband - Mainly used due to the insane amount of individual CR it gives, which can almost give you a whole bonus diamond. (7.5/10)
+* Beesmas Tree Hat - Gives a lot of crah, which can really help with convert timers, note, only useful on hd. (6.5/10)
+* Reindeer Antlers - Gives a much-needed focus producer, along with some bonus capacity and reindeer blessing, offering up to an additional 1.1x capacity. (7/10)
+* Autumn Sunhat - Grants a lot of WFC, which can actually increase your capacity by a decent amount, along with high individual ar. (6.5/10)
+* Toy Drum - Creates a haste producer, and gives some bap for bonus fill. (6/10)
+* Bead Lizard - Has TL and gives a bit of bubble pollen and maybe BAP, overall not very useful for hd as you are not running basic for the leaderboard anyways. (5/10)
+* Beret - Gives an okay amount of bfc. (6/10)
+* Whistle (only pre tad alt) - Gives haste, that is it. (4/10)
+
+
+Alts:
+So the standard alt lineup for a blue hive is 2 tad alts, 3 guide alts, and 1-2 attack alts (6-7 total), and although this doesn't really change for Honeyday, there are alot of notes/differences from normal alt lineups.
+
+
+A tad alt can be dropped if you fill too quickly and have no other ways of slowing it down (e.g. removed all fillers, went down to 5-6 tads, etc), then you can drop a tad alt (or maybe two although i highly doubt it’ll ever get that bad) for either another guide alt (probably not needed) or just nothing (less lag). Note that this usually will only happen without crucial cap upgrades like QGM/Cocobelt. The reason why you don't want to fill too quickly is due to the fact that you likely won't be able to finish many balloon cycles, and probably won't have a very big balloon at the hive, and you have to spend a bunch of time running to and from pine tree.
+
+
+Guide alts are extra important during Honeyday, as any way to improve capacity is extremely helpful. 3 guiding alts should be run for optimal uptime, although even just one helps tremendously. Having windy bee on them will also help, as they can summon clouds (put them in rose for the most clouds hitting pine tree), which gives a nice 20% uic if you have gifted windy in your (main’s) hive.
+
+
+Attack alts are also extra important during Honeyday, as they give a bunch of cap and crah (1.2x of each to be exact if 10x mondo). Note that CRAH is more important than usual, as you want to minimize time spent converting. Although 10x mondo obviously isn’t feasible, 8x mondo is easily possible with one alt, and 9x may be achievable (may require 2 alts). Also, since Mondo is a gather interrupt either way, since your gathers are shorter, this means that interrupting one gather isn’t as significant. You will need an attack alt macro. Note that those aren’t publicly available.
+
+
+Although beequips aren’t that important on alts, having them is still nice for slight optimization
+(Note: snowglobes are not needed for Honeyday)
+________________
+
+
+Manual Blue Honeyday Guide
+
+
+This guide will cover how to optimally perform during Honeyday as Blue when playing manually. You have the option to either boost manually a couple of times, or play for a couple of hours in a row. It will focus on “Diamond” Blue instead of “Gummy Pop” Blue, since overall Gummy Pop is not heavily tested and has higher requirements than expected of people reading this guide.
+
+
+Idea:
+When deciding hive composition, you should first try deciding how many fillers you want. If you feel you are considering adding Cobalt, due to overfilling, you should instead think to yourself which filler to remove instead. You rarely should be using Cobalt Bee, with the only time it is remotely useful is if you are playing for multiple hours manually on Honeyday and still are overfill consistently.
+
+
+Hive:
+The amount of fillers depends on your hive level and alts. This first hive is going to be for people level 16-18 roughly. If you are below that, I highly recommend watching this video for hive composition. I will be writing this guide assuming you understand basic Blue Boosting principles, so if you are not fully confident you should watch that video anyways. The video is great, the only thing it leaves out is “Diamond Composition” which when manually playing can be run super early. The video creator intentionally did not include this due to being concerned people will misinterpret how to run it, but I will trust that the readers of this guide will not, so make sure to read this fully.
+
+
+Bee Selection
+You have 50 slots in your hive, and although some hive slots are going to vary depending on the person, I will first start detailing the ones which are always consistent among every player.
+
+
+Mandatory:
+* Digital Bee: This bee is insane for manual play, this is due to the extra balloons which spawn. It is HIGHLY ESSENTIAL to max Blue Drives. If you need help with either obtaining Digital Bee or grinding Blue Drives follow this guide. I still would recommend maxing out White Drives also, as they are insanely useful for RBC, and a few other stuff. One thing to keep in mind is that this is a HONEY based hive composition, not a pollen based one. Digital Bee will not contribute too much pollen wise, so you should not run Sweatband for Manual play UNLESS you have no better beequip
+* Bear Bee: This bee is just generally good. 2x Pollen is extremely useful for fill and should always be run. If you do not have this bee, go trade for it.
+* Puppy Bee: This bee is useful for the Reindeer Blessing buff, so you should obtain this bee and get Reindeer Antlers. If you are not able to gift this bee, it is fine, since this is one of the few bees which do not benefit from being gifted.
+* Bumble/Bucko/Exhausted Bee: Free Capacity so should always be run in your hive.
+* Tadpole Bees: The amount varies heavily, but you should run at least 4 of these, although at the start I would recommend 8, you should be open to dropping them
+* Buoyant Bees: Buoyant bees are important due to spawning balloons. Roughly 90% of your honey will come from converting pollen in your balloons back at your hive. You should run at least 16 Buoyant Bees in your hive, as you will have enough space to do so. You can and likely will go over this limit, but this is a good starting baseline.
+* Diamond Bees: This bee is run for its Shimmering Honey Passive, which gives bonus honey when converting at hive. You should be running at least 12 of these bees, and they should be placed as close to the center as possible. This is one of the only bees whose mutation actually matters, and you should be looking for Convert% when mutating. One strategy is to roll Mutated Diamond Bees with Royal Jelly, then gift them with blueberries ( wait for radioactivity to expire before feeding blueberries ). This can be extremely resource intensive, so just ensure your Diamond Bees are gifted and you will be fine.
+
+
+Optional
+These bees are what you should fill out the rest of your hive for. Summing up the above bees, you should now have 38 of your 50 hive slots decided, and are now filling out the last 12. The sample composition I am assuming you do not have Tadpole Alts, so will design it around that, but stuff like better amulets as a result of being a higher level, better digital bee drives, using Tadpole Alts, should cause you to remove these bees for more Diamond or Buoyant Bees. When deciding which to add, you should do 2 Buoyants -> 1 Diamond -> 2 Buoyants -> 1 Diamond -> etc.. if you are unsure, but you can try a different order if you are more confident in your ability to properly judge which bees to add
+* Bubble Bee: You should start off running this bee, but it should be one of the first bees you remove when trying to add more Buoyant/Diamond bees
+* Tadpole Bee: You should start out running 4 additional Tadpole Bees ( for a total of 8 ) to help ensure you are filling properly. You can drop down to 7 Tadpole Bees pretty easily, and potentially down to even 6 if you feel extra confident in your ability to fill. You should likely remove Tabby next if you are considering removing an extra Tadpole before dropping to below 6 Tadpoles
+* Tabby Bee: Frequently run just because it's nice to have in general for fill. If you are at 6 Tadpoles and want to reduce your fill amount due to extreme overfill, then you can remove this bee
+* Music Bee: These bees are run for Token Link to ensure you are picking up all your tokens, and also due to giving roughly 2x fill via focus. These bees are some of the last bees you should remove since 2x fill off 3 bees is extremely important to use
+* Ninja Bee: This is run for extra Bee Movespeed which benefits Diamond Bees from extra convert. You can drop this bee pretty quickly, similar to Bubble Bee.
+* Gummy Bee: This bee overall is not too important to run in general for manual blue. If you are at 14 Diamond bees, it is worth not running this bee. If you do not have this bee in your hive in the first place, I would not recommend adding this bee to your hive and just add a different bee.
+* Festive Bee: Some people talk about dropping this bee due to having too much convert. I personally would say this should be the very last bee you should remove, as the 1.25x Convert is just useful in general to run.
+Beequips
+Mandatory
+* 2x Elf Caps & Candy Ring - Run on Diamond Bees, as they will give bonus convert to them and are run for Honey at Hive.
+* 2x Berets - Bonus Blue Field Capacity, run on Diamond Bees
+* Snow Tiara - Bonus Blue Field Capacity, run on Diamond Bee
+* Rose Headband - The amount of Bonus Convert Amount it gives Diamond Bee is always worth running, it effectively means you are running .6 of an extra Diamond Bee
+* 2x Pinecone - For Bonus capacity in Pine Tree. Run on Bear Bee, and either of Bucko or Bumble
+* Autumn Sunhat - Extra White Field Capacity and bonus convert on Diamond Bee is still always useful
+* Reindeer Antlers - A free 1.1x capacity buff. You should build up to 10x, and each time you reenter the field, refresh the blessing. You do not have to refresh every time fetch appears; just once every 10 or so minutes, which perfectly aligns with the collect pollen, convert, cycle blue has.
+Optional
+* Charm Bracelet - Can run this when you do not have any better beequip. If you do, try to get 1% Honey at Hive on it.
+* Camphor Lip Balm - Run it if you are using Bubble Bee
+* Bead Lizard - Can be useful for the extra token link source. If using this place it on Bumble and move Pinecone to Bucko
+* 3x Beesmas Tree Hats - Bonus Convert is still useful, along with the bonus capacity it gives. Although +15k capacity does not seem like much, it is 0.5% extra capacity, so it is always useful.
+* Toy Drum - Run on Bucko Bee, for the bonus fill via Bee Ability Pollen. Do note you cannot run both Toy Drum and Bead Lizard without adding an extra rare bee ( most likely Stubborn or Looker )
+* Peppermint Antennas - Should only be run if you have the hive bonus and if you have 15 slots with no better options to fill out the remaining ones.
+
+
+________________
+
+
+Hive
+
+
+Note: Try to place Diamond Bees as close to the center of your hive as possible, with the center being the sixth column, as it will mean they can convert as much as possible, which will help maximize honey gain. For leveling, the priority should be Diamond -> Buoyant -> Digital -> Tadpoles -> All other bees if it is strictly for honeymaking.
+________________
+
+
+Actual Boost
+You should make sure all capacity sources are activated. Order of triggering boost items
+* Do before boosts
+   * Snowflakes
+   * Ornaments - Bucko, Robo, Black, Science Ornaments are mandatory
+   * Micro-Converters - Kill Coconut Crab Between Boosts
+   * Robo Party
+   * Festive Nymph Blessing
+   * Mondo Blessing ( if you can solo get 3x or higher ) - Skip if hour long boosts and not 30 mins
+   * Puffshroom Blessing
+   * Sticker Stack
+   * Wealth Clock
+   * Use Glitter in Pine Tree
+* Donate to Wind Shrine a Purple Potion, not super important and it is fine if winds do not land in Pine Tree
+* After donating
+   * Super Smoothie
+   * Trigger Honey Bee Convert Buff from turning in quest
+   * 4x Field Boost via using up to 4 Loaded Dice, then when boost close to expiring, use glitter
+
+
+Optimal Fill is that you convert every 2-3 Pop Star Activations, with 3 being ideal. After 2-3 Pop Stars, go back to your hive ( use a whirligig if you have it ) and convert your balloon. You should use Inventory Balloons at the start of your boost if you are only boosting one to two times per Honeyday, as otherwise they are only used for Blessing Boosts, which you likely are not doing if you are reading this section of the guide. If you notice that you are filling up faster than this rate such that you are using more than 1 micro-converter per Pop Star cycle, remove bees from your hive for more Buoyant and Diamond bees until you reach optimal fill. An option is to swap to Honey Mask during boosts, this is not that too meaningful. If you feel you might fail any attempt at swapping from Honey to Diamond, do not bother with the parkour, if you feel you won’t then it might be worth it although it has not been tested yet. You should stand in one area of the field to ensure your balloons do not drift, preferably in the center in order to properly take advantage of the new Bloom mechanic
+
+
+For the new Blooms, in order to properly utilize them you should treat them as a way to mitigate back overfill more than anything. The Unique Instant Conversion does not reduce Balloon overfill in the slightest, so all it does is benefit you by not having to worry about micro-converters as much. Your goal during boosts is to maintain at least 1x of the blue petal buff. In order to properly obtain this buff, you should stand closer to the center, and quickly catch the blooms whenever you see them pop. Popping them itself should not be a major concern, as the 4x field buff along with the fact you are in a server with other players or Tadpole Alts, means they frequently will instantly pop. Although it is ideal to maintain 100x of blue petals consistently, due to the fact you have to go back to your hive to convert every few minutes it is not worth it as a result of being hard to maintain. This 40% Unique Instant Conversion should be enough to hopefully mitigate bag overfill, meaning you do not have to worry about micro converters. If you notice you are consistently overfilling even with blue petal active, remove an extra filler.

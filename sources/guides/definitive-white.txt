@@ -1,0 +1,353 @@
+The Definitive White Hive Guide
+By: riot003 and anthrox0
+Original: https://docs.google.com/document/d/1WwpRUvpM7i5LpxVoGzjgjVzy6da3xAOmZ9ZxHHL5qzk/edit
+Text copy saved on 2026-12-28 and shared with the authors' permission. It belongs to them.
+Pictures are missing, and the original may be newer.
+
+The Definitive White Hive Guide
+The Definitive White Hive Guide
+by riot003 & anthrox0
+For the best current Spreadsheets, Tools, and Guides:
+Abyssal Trench Network
+Last Updated: 26 March 2026
+⚜ 1. Setup Essentials
+♢ 1.1 Hive Composition
+♢ 1.2 Beequips
+♢ 1.3 Amulets
+⚜ 2. White Hive Function
+♦ 2.1 Transition
+♦ 2.2 Boosting Preparation
+♦ 2.3 Technique
+♦ 2.4 Fields Analysis
+⚜ 3. Alt Construction
+♢ 3.1 Guiding Alts
+♢ 3.2 Balloon Alts
+♢ 3.3 Fuzzy Alts
+♢ 3.4 Composite Alts
+♢ 3.5 Gumdroppers
+Credits
+
+# ⚜ 1. Setup Essentials
+
+## ♢ 1.1 Hive Composition
+✧ Standard White Hive Comp
+Ratio: 18-19 Vector / 7 Precise
+✦ Hive adjustments
+🗡️ Possible changes:
+- 8 Precise should be run if the other 7 don't have BMS mutations / if you are inexperienced / based on personal preference
+- Make sure you always maintain 3x Prec marks [~2 in a corner to build baller up] and 10x Precision
+- Tadpoles can replace 1-2 Babys if you are running Poinsettias [15 slot comps]
+- Keep in mind, Babies produce Baby Love faster than Tadpoles
+- 5 total baby love producers should be run, but some people prefer running 4, if they can abuse Duped Tokens to extend baby love (not recommended for beginners)
+- Photon can be removed for another Vector/Precise. However, it is not recommended.
+- Loss of Haste source, unique colorless type, and Paper angel holder
+- Bomber or Shy can be run for easier time with Blooms [can be used alongside Photon]
+- Becomes another holder of Paper Angel for Token Link
+- Bomber allows for an easier shot at getting to Rare Bee Leaderboard, as well as being a decent Honey From Token buff.
+- Shy’s 5% BAP buff applies outside of Gummy Star too making it slightly stronger.
+- Either is usually more of an Endgame option
+- Do not run Ninja for any reason. A colourless gifted type is almost always better!
+📑Quick notes:
+- Aim for +5 BMS on all Legendaries, Epics, and Rares [through RJ]
+- BAR + BMS is interchangeable for Precices [BMS overall better]
+- However, BMS is substantially better than BAR for Vectors
+
+## ♢ 1.2 Beequips
+🎀 Beequips are one of the most important parts of a good hive.
+- They provide unmatched buffs to fill, token production, capacity, and general boosting.
+- Currently, only 13 slots are available, which is why each slot must bring something valuable to your boosts
+- 14 and 15 slots are possible if you completed Bee Bear’s 2020 Beesmas quest
+- All comps include 15 Beequips along with what Beequips to remove comps with only 13 slots too
+- DO NOT SWITCH UNLESS YOU ARE CONFIDENT YOU CAN AFFORD MOST OF THE BEEQUIPS ON THIS LIST
+Due to sign inflation, prices can change rapidly so please refer to Tabby V for sign values for all stats
+You can find specific stats on Beequips in the Beequip Spreadsheet. Keep in mind that “weight” is not the same thing as CHANCE.
+RECOMMENDED BEEQUIPS
+ |  | 2 Smiley Stickers | Approximate Cost: 20-40 ♎
+Really important Beequip for White, as more marks = more pollen from Triangulate MUST have +Honey mark ; +%mark duration {HB} is optional if you have the signs for it Run on Honey + Stubborn ; if not available, any Vector / Precise with the highest BMS and level or Basic (if running shades on Honey).
+ |  | 2 Toy Drums 🎄 | Approximate Cost: 6-18 ♎
+Great source of Haste + BAP buff Minimum +2% BAP {HB} , preferably +4% Run on Demo + Brave
+ |  | Sweatband | Approximate Cost: 7-18 ♎
+Invaluable buff to White Gather Amount, heavily buffing Smiley Tokens Must have +26% WGA ; +%WP is optional 28%+ is recommended Run on Digital
+ |  | Whistle | Approximate Cost: 4-5 ♎
+Great boost to SCP and Haste uptime Minimum +3% SCP {HB} ; +Melody [for 5 total producers] is unnecessary Run on Commander
+ |  | Toy Horn 🎄 | Approximate Cost: 9-11 ♎
+Required for Melody uptime + BAP Aim for at least +2% BAP Run on Lion
+ |  | Paper Angel 🎄 | Approximate Cost: 12 ♎
+Great for lining Simleys up [ATL] and TL source Should have +1% ATL and +2% BAP ; you can aim for higher, but the cost scales rapidly. Run on Photon
+ |  | Kazoo | Approximate Cost: 4 ♎
+Nice for Melody and buff to SCP / CPower Aim for at least +1% SCP and 4-5%+ CPower Run on Shocked
+ |  | 2 Paperclips | Approximate Cost: 4-6 ♎
+Great for token uptime [ATL + TL] and BAP Optional but great for QoL Look for +4% ATL , any amount of +%BAP is fine Run on Looker + Hasty
+ |  | Pink Shades | Approximate Cost: 20-21 ♎
+Great boost to SCP + SCC; can help get to Common LB if it has high SCC green stat [optional] Aim for +3% SCP + any +1% SCC Run on Basic , or Honey (if running Smiley on Basic)
+Optional Beequips
+- Reindeer Antlers: Must have Baby Love to run [INSANLY EXPENSIVE]; on Puppy
+- Normally best to spend signs on other Beequips instead
+- Charm Bracelet:
+- Good for Melody uptime, and gives Carpenter Bee a bit of %Mark Duration and %Ability Rate stats.
+- Pretty mediocre, and usually outclassed by other beequips [2nd Paper Angel, 2nd Peppermint Antennas]
+- Peppermint Antennas: Can give BAR for more consecutive ‘White Boost’, on Windy
+- Can also give BAR HB, pretty cheap and decent placeholder
+- You can alternatively run this on Bear Bee for a slightly higher chance at Bear Morphs, but it is barely a buff, and it’s more recommended to run it on Windy
+- Bead Lizard: Washed down Paperclip, only run if it has BAP HB; on any rare bee
+- Candy Ring: Only run with HFT and 3%+ Honey per goo; on Gummy
+- Extremely rare and expensive - not worth going for
+- Pointsettias: Needs high BGP HB [buffs Digi]; on Windy / Tadpoles
+- Replace Baby Bees with Tads if running
+- Beesmas Tops: Last resort if you have no Beequips, get 8%+ CPower
+
+## ♢ 1.3 Amulets
+Key of amulets:
+- Stats in blue = Most important stat [required for the amulet]
+- Stats in green = Good stat [should be sought after]
+- Stats in orange = Filler stat [good for other parts of the game]
+- Stats in red = Hurtful [avoid entirely]
+- Any stats not listed mean it doesn't matter whether you run it or not.
+Star Amulet
+⭐5/5 - WP = Pollen > BGP = CC > BAR
+Stat range:
+up to +70% White Pollen
+up to +20% Pollen
+up to +70% Bee Gather Pollen
+up to +7% Critical Chance
+up to +7% Bee Ability Rate
+PASSIVE: Gummy Star + Star Saw
+- Keep in mind that if you are transitioning to White, 5/5 DP SSA is a strict requirement.
+Ant Amulet
+⭐4/4 - WP = CPower > PMS / CC / Pollen
+Stat range:
+up to +30% White Pollen
+up to +50% Critical Power
+up to +3% Critical Chance
+up to +3 Player Movespeed
+up to +30% Red Pollen
+- Pollen / PMS / CC are interchangeable. CC and PMS are slightly more effective. [Pollen is sometimes used as a replacement for CC when players abuse Precise Marks to get 100% Crit Chance on Triangulate. This comes with the downside that Digi’s Smileys will lose that CC.
+Stickbug Amulet
+⭐4/4 - HFT > WP > RBA > BA / MRT
+Stat range:
+up to +30% White Pollen
+up to +100% Honey from tokens
+up to +2 Red Bee Attack
+up to +1 Bee Attack / -10% Monster Respawn Time
+- MRT can help get better Snail / bugruns
+Moon Amulet
+Stat range:
+⭐2/2 - WP > BGP / Pollen
+up to +250k Capacity [guaranteed after 11 replaces]
+up to +50% White Pollen
+up to +25% Bee Gather Pollen / +5% Pollen
+Movement collection - DO NOT RUN [destroys flowers]
+- Pollen vs BGP hasn't been tested fully. Pollen is better for overall collection, but BGP is better for Smiley Token Lineups.
+Cog Amulet
+⭐5/5 - MAP = HFT > WP > WIC = BA
+Stat range:
+up to +30% White Pollen
+up to +20% Mark Ability Pollen
+up to +75% Honey From Tokens
+up to +5% Instant White Conversion
+up to +15% Bee Attack / +2 Red Bee Attack
+- Bee Attack% is better than +RBA or +CBA.
+Shell Amulet
+⭐5/5 - Goo Conv > HFT > Spider% = Dandelion%
+Stat range:
+up to +15% Goo [Guaranteed]
+up to +10% Goo Conversion
+up to +50% Honey From Tokens
+up to +30% Spider Field Pollen
+up to +30% Dandelion Field Pollen
+- Dandelion% / Spider% depends on boosting preference; White usually boosts on Spider.
+King Beetle Amulet
+⭐1/1 - BA
+Stat range:
+up to +1 Bee Attack
+up to +100% Bamboo Field Pollen
+up to +100% Blueflower Field Pollen
+- Field pollen% only matters for RBC.
+
+# ⚜ 2. White Hive Function
+
+## ♦ 2.1 Transition
+🚩 Requirements:
+- Gummyballer + Coconut belt
+- Decent amulets to switch with [Cog, Stick, etc]
+- 500 white / 300+ glitched drives
+- 2qd+ [5/5 DP SSA + unmuted gifted hive]
+- 20qd+ if rolling mythic mutations with RJ
+- At least 2 alt accounts and 2-3 gumdroppers
+- 2 Fuzzy-guiding / 1 Fuzzy + 1 Guiding
+- Gumdroppers can be other players [not too recommended]
+📑Side Notes:
+- To get the necessary drives on Digi, it is strongly recommended to go red or RBC comp before switching to white.
+- Proper RBC Guide
+- Make sure to have the Dark Scythe for QoL outside of boosting.
+
+## ♦ 2.2 Boosting Preparation
+Material preparations
+Quantity | Material | Notes/Purpose | 
+2 |  | Start of the boost before using Loaded Dice After ~14m 45s to extend ×4 field boost. | 
+4 |  | Guaranteed ×4 field boost | 
+2 |  | STAT STICK, but make it consumable!!! | 
+120-160 |  | 120 for 30 mins; 160 for 40 mins | 
+900-1.2k |  | 1,200 on main + on-field alts for 40 mins | 
+40-60 |  | 60 on main + on-field alts for 40 mins 1 Jelly Bean per Gummy Star if boosting multiple times. | 
+180-240 |  | Cycles Coconut Combo : provides haste . | 
+10 |  | 10 on Main + on-field alts | 
+1 |  | Optional , use during great lineups | 
+Buff preparation
+Buffs | Notes/Purpose
+ | ×5 | Wealth Clock | ×1.05 Honey Per Pollen
+ | 20h+ | Nectars | Minimum max Satisfying + Motivating
+ | ×100 | Puffshroom Blessing | Provides UIC, HFT, Pollen, and Capacity .
+ | - | Mondo Blessing | Mainly for 10% pollen , but also provides capacity.
+ | ×250 | Festive Nymph | Capacity, Bee Attack, HPP, and Instant Bee Gather Convert
+ | ×100 | Robo Party Blessing | Capacity, Crit Power, Red Pol, White Pol (& Blue Pol)
+ | - | Honey Wreath | Bonus Honey Bee
+ | - | Onett’s Lid Art | Extra bees
+ | - | Gummy Cannon | 3 Gummy Bees = a lot of Gummy Tokens , making Gummy Morph trigger insanely frequently.
+
+## ♦ 2.3 Technique
+‼️Important warning:
+- When first switching, your first few boosts will be, well, trash.
+- Even if you have done everything technically correct {lvl 20+, Drives, Fully Gifted, …}, you might still only make ~50T for your first boost. Don't get discouraged, stick with white and trust that it will get better!
+- Use the following info for help during your first few boosts. However, getting hands-on experience with boosting will be considerably more valuable and enriching than any guide or video could ever be
+Precise Bee
+🎯Hands down the most IMPORTANT part of White:
+- Maintaining 10x precision and 3x precise marks for SCC and CC
+- Ensure 2x+ precise marks next to eachother
+- Recommended to run 8 Precise at first while getting used to white
+Gummyballer
+Things to keep track of:
+- Precise mark locations [where you want to throw it]
+- Progress of ball [size]
+- Line up formations [Gummy + bear morphs, Gummy star, …]
+- Once mastered, the high goo conversion drastically reduces bag-filling issues.
+- Rebind Alignment Key [rebinds to side buttons for better throws]
+- Hotbar Extensions [QoL keyboard management]
+Corruption
+Driving force for lineups circle around Smiley token management:
+- Use Stubborn + Paperclips to delay the collection of Smiley tokens
+- Attempt timing Smiley with Gummy star and High Gummy Baller for best results
+- Delaying collection may also allow stacking of duped ‘Triagulates.’
+Coconut Combo
+- Up to 50% pollen / WP / HFT; 75% UIC; 1.5x pollen at 100x combo
+- Not too difficult to maintain combo once you get used to it
+- Remember that speed increases with catches, so high combo maintenance may be unreasonable to expect
+- If your combo catchers all have Coco belts, you can drop combo between Gummy stars [requires timing for pity star]
+- Coco combo catcher locations [for 1 catcher]
+Spider = Straw catcher
+Dandelion = Clover catcher
+Coconut = Pepper catcher
+- For 2 catchers, place 1 inside the field you are boosting in
+✧ Bonus: Winds
+- Gives a vital field-specific pollen and IC% stats that strongly buff whites
+- May determine the field you boost in, depending on luck
+- Remember to collect all winds for extra WP%
+Optimal donations:
+- Gifted Mythic Egg [save for HD boosts unless you have a lot]
+- These can be obtained by doing ‘GME Boosts’, which consist of replacing a few Bees in your Hive with Rare Bees to get in the Rare Bee leaderboard without much issue.
+- Turpentine [high winds but expensive]
+- Swirled [really good source of Spider Winds]
+How to improve
+Practice:
+- Make sure you record your boosts to rewatch + spot any mistakes
+- Precise drops, bad throws, bad timing, combo drops, etc.
+- Ask other players to review if you need assistance
+Watching others boost:
+- Attain personal insights into white boosting by watching how others play
+- FragileSilence
+- Smarti66
+- WR boost
+
+## ♦ 2.4 Fields Analysis
+ | Spider Field
+Pros: 100% White flowers Small field (Good field shape) Cons: Baby bees dislike this field. (bugged) Only 1 type of useful Bloom spawns (White) Hard to build a good stack of White Petals
+ | Coconut field
+Pros: Good blooms, with solid amounts of grey and white blooms, with the chance of violet, pink, and periwinkle Baby bees like this field (bugged) Small Cons: You might just fall off the field 😭 Bad visibility Have to kill crab on all accounts (and dedicate slots to damage) Reliant on blooms
+ | Dandelion field
+Pros: Grey blooms are very common here 2 more duped slots than Spider Combo is easier to build Cons: A large field may be problematic Reliant on blooms
+Consensus: Mainly boost in Spider, other fields may be worth boosting in if you don’t get Spider winds, or depending on your Shell Amulet.
+(choice is personal preference, after all)
+
+# ⚜ 3. Alt Construction
+Alt accounts play a massive role in how much honey you make. Do not skip out on them, or else you’ll make barely anything.
+Follow The Complete Alt Account Guide for more info!
+These alts utilise 4 mechanics to help support boosts:
+- Flower Pollination
+- Balloon Aura
+- Guiding Star
+- Other Support {misc}:
+- Gummy Bee, Gummy Mask, and Gummy Boots give goo
+- Festive Bee provides festive gifts and Festive Wreath
+- Digital Bee for Map Corruption
+- Inspire Coconuts and Coconuts starting Coconut Combos
+Note: If running 2 alts or more, they must have a dedicated pattern that’s stable and doesn’t move too much from their gumdropping spot, as it is really important to have the field full of goo at all times mid-boost.
+📑 Side Notes:
+- Precise Bees, Rage Bees, and Vicious Bees are used in every comp to kill Wild Windy Bee. Which allows you to prep all vials in 1 windy: critical for boosting back-to-back [i.e., HD]
+- Mutations should be emulated to the best of your ability
+- Boost producers need BMS for faster guide spawns
+- Vicious needs Attack% for QoL when killing Windy
+- If you are unable to mutate mythics properly [BAR/BMS], Energy% can be a decent placeholder for the time being
+- The rest of the mutations are self-explanatory.
+- Petal planter must be bought to maintain Spider / Coconut / Dandelion as the top 3 least gathered fields for any on-field guiding alts [i.e., Fuzzy Guiding / Hybrid alts]
+- It is highly recommended to get your alts to lvl 20, however lvl 15 works decently fine for the short-term.
+- As a general baseline, it is usually best to start with standard alts, then transition into composite alts [i.e., 1 Fuzzy + 1 Guiding -> 2 Fuzzy-guiding]
+- OBVIOUSLY, every alt is here for a reason, and all serve their purpose, so this rule of thumb does not hold up for everyone
+- For example, you may choose to use a solo guiding alt as a coco catcher, or a solo fuzzy for easier RBC runs, etc.
+
+## ♢ 3.1 Guiding Alts
+Solo Combo-Guide Alt
+(serves as a permanent off-field Coconut Catcher)
+Ratio: 0 Fuzzy Bees / 0 Buoyant Bees / 39 Boost Producers
+🚩Important Reminders:
+- This specific comp runs Guiding Star + Star Shower, so you can abuse ‘Inspire Coconuts’ to throw Coco Combos at insane rates.
+- Keep in mind this is an off-field coconut catcher as well [2.3 Techniques] for field locations for catchers
+Utility: Guiding Star
+- It gives other players a ×1.25 pollen/capacity bonus over the fields it is summoned on.
+- Alt accounts use this amulet passive, paired with boost-producing bees, to try to spawn this star in the field being boosted in.
+- Multiple alts out of sync cooldown can be used for guide spam
+- That also allows you to slip Fuzzies over multiple accounts [worse for RBC]
+.
+
+## ♢ 3.2 Balloon Alts
+Solo Buoyant Alt
+(serves as a balloon spammer to sub other alts)
+Ratio: 0 Fuzzy bees / 36 Buoyant Bees
+🚩Important Reminders:
+- This comp is used to complement Multi-Alt comps without Buoyants
+- Gifting Buoyants can be run for ‘Surprise Party’, but it is very inconsistent and usually not worth the cost + lag increase.
+- They will also be instantly filled, so token production from them is negligible.
+- Generally, Guide-Buo alts outperform this comp for honey-making, so use this as a temporary solution for Balloons.
+Utility: Balloon Aura
+- Standing under balloons grants an aura buff, up to ×1.2 pollen, and +20% Honey From Tokens from balloons spawned by alts.
+- While maintaining maximum balloon aura stacks can be difficult, about 80 Buoyant Bees across multiple on-field alts are enough to keep up max stacks most of the time.
+- ~45 is the recommended amount to maximize benefits.
+- Keep in mind that adding 80 more bees to the field will have a high cost in lag.
+
+## ♢ 3.3 Fuzzy Alts
+Solo Fuzzy Alt
+(Priorizes pollinating over making guiding alts)
+Ratio: 24 Fuzzy Bees / 0 Buoyant Bees / 15 Boost Producers
+🚩Important Reminders:
+- All Fuzzy alts should run Scorch + Guiding / Shower + Guiding.
+- All bees are gifted for ‘Inspire Coconuts’ for starting Coconut Combo {if the alt has Coconut belt}
+- This specific ‘Solo Fuzzy Alt’ should only be used if you don't have many alts / are looking to centralise Fuzzies for RBC utility. When boosting, ‘Fuzzy-guiding’ outperforms this comp almost always.
+Utility: Flower Pollination
+- Allows lower tiers to be upgraded up to a maximum of tier 5 star flowers using gifted Fuzzy Bees
+- Around 24 Fuzzy Bees are needed to fully pollinate Spider/ Coconut/ Dandelion {can change depending on pattern + lag}.
+
+## ♢ 3.4 Composite Alts
+ZOOM OUT FOR BETTER VISIBILITY!!!
+2 Guide-Fuzzy Alts (duo comp for full pollination with frequent guide spawns) | 2 Guide-Buo Alts (used alongside 1 fuzzy or 2 hybrid alts) | 3 Hybrid Alts (leaves space for 1 extra alt of your choice) | 4 Hybrid Alts (fully committing to splitting bees around)
+12 Fuzzy Bees { 24 Total } 0 Buoyant Bees 27 Boost Producers Inspire production is cut here, but can be re-enabled for Coco Combo. This comp doesn’t use Buoyants; it is recommended to instead run 1 Fuzzy + 2 Guide-Buo. 2 Guide-Fuzzy + 2 Buo-Guide, or 3-4 Hybrid Alts. Token Link Producers 4 Rage + 2 P.Angel + 2 P.clip + 1 Bead Lizard | 0 Fuzzy bees 22 Buoyant Bees { 44 Total } 17 Boost Producers This comp relies on pollination by other alts, so it can focus purely on throwing balloons while also spawning guiding stars frequently. A third one can be run for better Balloon Aura. Token Link Producers 4 Rage + 2 P.Angel + 2 P.clip + 1 Bead Lizard | 8 Fuzzy Bees { 24 Total } 18 Buoyant Bees { 54 Total } 13 Boost Producers This is a decent comp to run if you’re running 3 clone alts; however, having bees so decentralized can be annoying for stuff like RBC, but it still works well to boost with. Balloon and Boost Producers are interchangeable. Token Link Producers 4 Rage + 2 P.Angel + 2 P.clip + 1 Bead Lizard | 6 Fuzzy Bees { 24 Total } 20 Buoyant Bees { 80 Total } 13 Boost Producers The more hybrid comps you run, the harder it is to optimise them. This is just the 3 Hybrid Alt comp with adapted pollination. Running more claimed alts is ill-advised. Balloon and Boost Producers are interchangeable. Token Link Producers 4 Rage + 2 P.Angel + 2 P.clip + 1 Bead Lizard
+
+## ♢ 3.5 Gumdroppers
+- You are required to run 3-4 Gumdroppers to keep complete goo upkeep and growth of Gummy Star.
+- This can either be on-field alts [Hybrid / Balloon / Fuzzy / …] or friends/helpers
+- Gumdroppers can choose not claim their hive to reduce lag, usually if the gumdroppers are other players / underdeveloped alts / already claimed 4 hives.
+- They must have Gummy mask and 900-1200 gumdrops per boost
+- Each alt/player has its own position + unique pattern to maintain full coverage
+Gummdropper Positions
+
+# Credits
+- riot003
+- anthrox0

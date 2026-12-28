@@ -3,7 +3,7 @@ import re
 import sys
 from pathlib import Path
 
-from bss import combos, db, fetch
+from bss import combos, db, fetch, guides, player
 
 
 def find_page(con, name):
@@ -29,7 +29,7 @@ def cmd_show(con, a):
     page = find_page(con, a.title)
     if not page:
         sys.exit(f"no page called {a.title!r}, try: bss search {a.title}")
-    print(f"# {page['title']}\n{page['url']} (edited {page['updated'][:10]})\n")
+    print(f"# {page['title']}\n{page['url']} ({'saved' if page['ns'] == 'guides' else 'edited'} {page['updated'][:10]})\n")
     print(page["text"])
 
 
@@ -56,6 +56,8 @@ def cmd_combos(con, a):
     everything = list(load_combos(con))
     hive = None
     if a.hive:
+        if not Path(a.hive).exists():
+            sys.exit(f"{a.hive} does not exist. `bss start` makes the files.")
         known = {r["title"] for r in con.execute("select distinct title from facts where template='Bee'")}
         hive, bad = combos.read_hive(Path(a.hive).read_text(encoding="utf-8-sig"), known)
         if bad:
@@ -92,6 +94,11 @@ def cmd_combos(con, a):
     print(f"{shown} of {len(everything)} combos")
 
 
+def cmd_report(con, a):
+    for line in player.report(con, list(load_combos(con)), Path(a.folder)):
+        print(line)
+
+
 def cmd_sql(con, a):
     for r in con.execute(a.query):
         print(" | ".join(str(v) for v in r))
@@ -115,9 +122,14 @@ def main():
     s.add_argument("-n", "--limit", type=int, default=30)
     s = sub.add_parser("combos", help="list hive combos, optionally against your own hive")
     s.add_argument("find", nargs="?", help="bee, combo name or bonus text")
-    s.add_argument("--hive", help="text file with one bee per line, like '4 gifted spicy bee'")
+    s.add_argument("--hive", nargs="?", const=player.FOLDER / "hive.txt",
+                   help="compare with a file that has one bee per line, my/hive.txt by default")
     s.add_argument("--missing", type=int, default=0, help="also show combos this many bees away")
     s.add_argument("--shape", metavar="COMBO", help="only combos shaped like this one, to match a rune")
+    sub.add_parser("start", help="make the my folder, where your own hive, items and goals go")
+    s = sub.add_parser("report", help="review the hive in the my folder")
+    s.add_argument("--folder", default=player.FOLDER, help="review another player's folder")
+    sub.add_parser("guides", help="download the text of the guides in GUIDES.md")
     s = sub.add_parser("sql", help="run a read-only query")
     s.add_argument("query")
     a = p.parse_args()
@@ -126,6 +138,12 @@ def main():
         db.build()
     elif a.cmd == "build":
         db.build()
+    elif a.cmd == "guides":
+        guides.fetch_all()
+        db.build()
+    elif a.cmd == "start":
+        made = player.start()
+        print(f"{player.FOLDER}: " + (", ".join(made) + " added" if made else "everything is already there"))
     else:
         con = db.connect()
         globals()["cmd_" + a.cmd](con, a)

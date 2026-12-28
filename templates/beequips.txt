@@ -1,0 +1,3 @@
+# One beequip per line with the numbers you see in the game.
+# A stat with a % and one without are different stats.
+# Pinecone: convert amount 44%, pine tree forest pollen 9%

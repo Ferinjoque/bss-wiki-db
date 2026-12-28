@@ -1,0 +1,226 @@
+Complete Earlygame Progression Guide
+By: riot003 and anthrox0
+Original: https://docs.google.com/document/d/12wvnfNINTc5qElT0T_BcK2i1IWv7_Vv58yTifcFQxc4/edit
+Text copy saved on 2026-12-28 and shared with the authors' permission. It belongs to them.
+Pictures are missing, and the original may be newer.
+
+Complete Earlygame Progression Guide
+
+# Complete Earlygame Progression Guide
+by riot003 & anthrox0
+For the best current Spreadsheets, Tools, and Guides:
+Abyssal Trench Network
+Last Updated: 2 March 2026
+Complete Earlygame Progression Guide
+🏵 1. Initial Guidance
+♦ 1.1 Saving Resources
+♦ 1.2 Quest Advice
+♦ 1.3 Beequips
+♦ 1.4 Amulets
+♦ 1.5 Macro
+🏵 2. Earlygame Progression
+♢ 2.1 Buying / Gifting Order
+♢ 2.2 | 0-25 Bees
+♢ 2.3 | 25-35 Bees
+♢ 2.4 | 35-45 Bees
+♢ 2.5 | 45+ Bees
+Credits
+
+# 🏵 1. Initial Guidance
+Here's a list of common mistakes/ tips for progression.
+
+## ♦ 1.1 Saving Resources
+Don’t spend materials unnecessarily unless you are confident it won't affect progression. Here is a short list of important items to save. It's NOT exhaustive, so if you don't know if you'll need an item later, it's best to save rather than spend unnecessarily:
+- Star Eggs / Diamond Eggs [IMPORTANT]
+- Both will GREATLY improve progression flow, since you need 5 diamond eggs for the diamond mask and star eggs to help get SSA.
+- All other eggs can be used/ donated/ sticker printer
+- Fruits + Bitterberries
+- Needed for crafting of all important mats (oils, enzymes, blue/ red extracts)
+- Only use fruits on bees for gifting when close to reaching SSA
+- Likewise, don't waste bitterberries on useless mutations
+- Tickets
+- Unless you are confident in your next purchase, don't spend tickets on random bees you will never use (e.g., Photon/ Crimson)
+- Star jellies
+- You need 25 total for the Petal belt. Start saving after ~35 bees
+- Waxes
+- Required for all planters' recipes, which are essential to progression, save all caustic and swirled was especially- DON'T waste them on Beequips.
+- Boosting materials {Glitters, Super Smoothies, Balloons, Marshmallow bees, Codes, Festive sprouts, …}
+- Your boosts as early game will NOT produce any amount of meaningful honey, and you WILL regret wasting them so early on
+- Codes can be used if they are about to expire
+
+## ♦ 1.2 Quest Advice
+📊 Quest order:
+High Priority | 
+Low Priority | 
+Long Term | 
+📑 Important Note: Onett’s & Panda Bear’s ‘Star Treat’ questline can be delayed for a while. But they can be good sources of gifting for unique gifted bees when unlocking SSA.
+🚩 Quest details:
+Polar Bear- gives stacks of Polar Power that multiply bee energy. Crucial for token uptime, killing bosses, growing planters, and many other features.
+- The recommended amount is 1500+; the minimum is 500, so rush to get there immediately.
+- Should take a few weeks on Revolution macro with Polar quests turned on
+Dapper Bear- rewards valuable Beequip slots and a Diamond egg, which drastically improves progression
+- Complete at least 10 quests for the 4th Shop slot, the 10th Beequip slot, and the Diamond egg
+- However, all 16 quests should be finished regardless
+Science Bear- provides a total of 31x Science Enhancements, which buff convert rate greatly, along with 3 Translators to unlock Bucko, Riley, and Stickbug quests/challenge.
+- Translator order - Bucko > Riley ≥ Stickbug
+- Riley can be given the translator 2nd if you need extra stingers for Cobalt guard/ Crimson guard/ Vicious.
+- Stickbug, if you are not willing to ask others for spawning stickbug (29th quest requires stickbug defence totems).
+Spirit bear- gives ‘Spirit petals’ upon the completion of her 10th, 20th, and 30th quests. These spirit petals are vital for progression, allowing you to craft the Petal Belt, Petal Wand, and unlock Windy Bee.
+- Spirit petal order - Belt > Windy >> Wand
+- Petal Wand is usually skipped overall
+- Petal belt is crafted first as favour for Windy Bee, which can accumulate before donating a Spirit petal.
+- Favour is a mechanic of the wind shrine that increases the chance of getting the ‘Windy Bee Egg’.
+- ~4m favour for Windy Bee Egg is standard (~400 cloud vials), which will take a while if you donate your 1st Spirit petal
+- Keep in mind order isnt too important as you will complete all 30 quests regardless
+- Always maintain your focus on getting SSA before anything else
+
+## ♦ 1.3 Beequips
+Understandably, it's unlikely you will be able to collect good Beequips at this stage of the game [unless you are progressing an alt through earlygame]. With that said, it is still vital that you understand what to look out for.
+Sources of early Beequips:
+- Brown Bear’s Stockings
+- Dapper Bear Shop [complete 10 quests for most Beequips]
+- Bug runs [takes a while + low pot Beequips]
+- Beesmas Catalogue [expensive]
+- Bosses / Challenges [rare]
+Valuable Beequips to run:
+Kazoo Candy Ring Camphor Lip Balm | Peppermint Antennas Paper Angels Snow Tiara | Elf caps Pinecones Beesmas Tree hats
+- The red text indicates that it's only obtainable during Beesmas.
+
+## ♦ 1.4 Amulets
+King Beetle Amulet 1/7 chance per King Beetle kill, should be done daily to maximise change of getting a good amulet Stats to look for: High Convert Rate Bee Attack Bamboo / Blue Flower pollen% | Ant Amulet A great amulet to grind early on, simultaneously with completing Panda Bear quests Stats to look for: Blue Pollen / Red Pollen Critical Chance Critical Power High Convert rate%
+Moon Amulet You must replace the first 11 amulets, no matter what, to max out the ‘+Capacity’ stat at 250k, only then look for stats. Stats to look for: 250k Capacity [required] Honey Per Pollen Bond From Treats AVOID ‘MOVEMENT COLLECTION’ | Star Amulet Do not spend excessive honey on this pre-SSA, as it won't provide too much benefit. Stats to look for: Instant Conversion Blue Pollen / Red Pollen / Pollen Convert Rate Critical Chance
+Stick Bug Amulet You most likely don’t have the attack needed for a good stick amulet, but try joining a group to get a decent score for the time being Stats to look for: Pollen / Blue Pollen Monster Respawn Time Bee attack [any is fine] | Shell Amulet Provides very little to earlygame /blue, and is overall a decently big waste of time while you could be progressing Stats to look for: Pollen Goo Conversion
+
+## ♦ 1.5 Macro
+Macros are programs that repeat a task without a user present [e.g., collecting pollen/bug runs/material gathering].
+There are 2 primary macros you can choose to use:
+Revolution Macro | Natro Macro
+Pros: Best paths + lower travel time Amazing for loot collection Bugruns / Vicious High ceiling for improvement Mac compatibility Cons: AI gathering might not detect well if the field is cluttered Less customisation | Pros: Easy to set up + very customisable You can add your own features [requires coding knowledge] Cons: Maximum potential reached Worse token collection Bad pathing to tasks [wastes time] Only available for Windows
+Consensus: As of now, use Revolution for everything, as it’s as good as Natro if not better
+{Natro is used for the following screenshots below}
+Nectar
+- Single-handedly, the most important buff for honeymaking
+- Follow Complete Planter & Nectar Guide for proper settings to maintain nectar based on hours spent macroing (requires Blue + Red clay planter, Tacky, and Pesticide)
+- Planter progression:
+- Use puffshrooms that spawn naturally at xx:15 and xx:45 of every hour for soft wax + neonberries
+- Buy Plastic planter [decently cheap]
+- place in Rose for a Caustic Wax
+- Rush to get RCP for hard/ soft waxes in Pumpkin [higher yields]
+- Use the waxes from RCP to buy BCP + Tacky Planter subsequently
+- RCP/BCP in Clover for 2 Caustic waxes
+- Buy Pesticide using the Caustic Wax from Plastic/RCP/BCP
+If you don't have the required planters to maintain proper nectar: Build max Moti va ting , then store in Nectar Pot Build max Com for ting using nectar sipping in pine Once Com for ting is maxed, bring Moti va ting back, then maintain using the settings on the right If you can, try building Ref res hing as well | 
+Macro Servers
+- Try server hopping to find other players to macro with (blue hives in Pine)
+- This is why you should only ever macro in pine for honeymaking, since leaching will GREATLY increase honey per hour.
+- More players = more pollination and bubbles
+- If you are unable to leech from other blues and don't have any pinecones, you can macro in bamboo instead (given that you have bamboo pollen% on the king beetle amulet)
+- Only turn on ‘MoveSpeed Correction’ if you or a person in your server has the ‘Supreme Saturator’
+Honeymaking Settings
+- Set gather time to 9999 and use kettle as your main pattern for Pine
+- Use e_lol pattern if you drift / outside of Pine Tree
+- You will most likely overfill [especially macroing with others] as you don't have SSA or Buoyants to drain your backpack
+- Focus on getting Instant Conversion + Capacity upgrades to boost hourly [Beequips + Amulets]
+Example of a standard earlygame hourly
+Notice the lack of nectar (will ~3-5x honey), rapid gather times (under 3 minutes),1-10x balloon blessing [6x here], indicating that you are macroing with another blue hive
+QoL / Misc Settings
+- Make sure you set up a webhook to get hourly reports, as seen above, + RDP to macro in the background.
+- How To Setup Discord webhook | Access hourly graphs! | Bee Swarm Simulator, Natro Macro
+- How to Macro While Using Your PC! | Remote Desktop Windows HOME and PRO
+- Use ‘Auto-Jelly’ in macro to speed up looking for unique gifted [i.e. looking for a gifted legendary, but don't want to skip over any mythics] / use ‘Gifted Basic Bee Auto-Hatcher’ to auto-use basic eggs for gifted Basic [1/~287 eggs]
+- The red border represents that it's unique to each player
+- Set hive slot before macroing {1 = closest to red cannon}
+- Bees, Movement Speed, Sprinkler Type
+- Don’t turn on ‘MoveSpeed Correction’ without Supreme Saturator
+- Input delay can be added for slower devices
+- Private link pasted in when joining macro servers
+- Make sure you reconnect every 12-24h to prevent lag
+
+# 🏵 2. Earlygame Progression
+
+## ♢ 2.1 Buying / Gifting Order
+Key of diagram:
+‼️= Requires luck with RJ [i.e. mythic]
+- If you get a mythic before you are meant to gift them, try using excess Fruits in the meantime
+- e.g. unlocked Tadpole, but only gifted Tabby, so use Blueberries until all other bees are gifted
+🔴= Order is flexible
+- If you need better loot = Festive → Bear → Gummy
+- If you need more honey = Bear → Gummy → Festive
+- If you want balance = Bear → Festive → Gummy
+
+## ♢ 2.2 | 0-25 Bees
+Before starting, ensure you use the following codes in the ‘Settings’ page
+Beesbuzz123 Crawlers Connoisseur | Roof Wax Nectar | Bopmaster 38217
+- Gives: 10k honey, 30 tickets, 15 gumdrops, 1 magic bean, misc
+[No comp is given as you don't have enough RJ to choose bees, keep any bees beside Bumble, Basic, Stubborn, and Brave]
+✨ Royal Jelly Token Locations for temporary sources of RJ✨
+🚩 = You can instantly buy both ‘Clippers’ and ‘Backpack’ using the honey given by codes
+- Clippers should be skipped for basic eggs if you aren't planning on doing Commando chick for honey
+🔵 {blue background} = order of purchasing is less strict - get whatever you are closest to
+‼️Important Bee progression note:
+- Black bear [6th / 15th quest] and Panda bear [8th / 12th quest] give 2 Silver + Gold eggs, meaning you don't need to buy 25 Basic Eggs for 25 Bees, as you should always hatch any non-Diamond Eggs
+- Quest completion may differ for each person; however, getting 2 Silver by 20 Bees and 2 Gold by 25 Bees.
+`
+
+## ♢ 2.3 | 25-35 Bees
+Assuming that by this point you have: Bubble wand, 25 Bees, Hiking Boots, Propeller Hat, and can choose any non-legendary bee.
+25 Bee Mixed Comp | 25 Bee Early Blue Comp
+📑Hive explanation:
+- Only use the ‘Mixed’ comp if you struggle with quests or can't macro at all; otherwise, going ‘Early Blue’ is always better.
+- Keep any gifted bees you may find [replace a frosty/shy for them]
+- Reminder to spend tickets on: Festive > Cobalt > Tabby
+- Use Ticket rewards from badges to speed up the process
+‼️Important notes:
+- Bear Bee should be bought/ traded for as quickly as possible
+- ~1.5x boost in overall honey, essential for progression in BSS
+- The same applies to the ‘2x Convert Rate’ voucher
+- Initially, you most likely won't have the Royal Jelly required to get Legendaries [~3%] consistently
+- Use these comps as a guideline on what to look out for
+- 5-6 Musics for Token Link, Focus, and Melody
+- 4-5 Baby Bees for Baby love {2x Pollen}
+- 5 Shy + Frosty for Red / Blue boost {3x Red / Blue pollen}
+- 2-3 Shocked for Token Link and Haste
+- Bubbles / Diamonds for Gather bubbles + Bombs + Honey at Hive
+🎯 = work on this item in the background [progression not fixed]
+🔵 {blue background} = order of purchasing is less strict - get whatever you are closest to
+🔖 Reminder to continue work on Planters + Sprinklers:
+- By 35 Bees, you should already have Candy and Red Clay planters
+- Keep grinding badges to upgrade sprinkler types [buy as soon as you unlock them]
+
+## ♢ 2.4 | 35-45 Bees
+Assuming that by this point you have: Porcelain Dipper / Port-o-hive, 35 Bees, Elite guards, Beekeeper’s boots/mask, Mondo belt, and the ability to choose all non-gifted bees
+35 Bee Mixed Comp | 35 Bee Early Blue Comp
+📑Hive explanation:
+- Only use the ‘Mixed’ comp if you struggle with quests or don’t want to fully commit to blue pollen yet; going ‘Early Blue’ is almost always better.
+- Once you finish buying all ticket event bees [Festive, Cobalt, Tabby] switch to buying Star Treats instead
+- These comps illustrate the most beneficial gifted bees to run. Generally, keep any gifted bees you get [excluding Rascal + Bomber].
+[IMPORTANT FORGOT TO ADD OILS TO PETAL BELT]
+🔵 {blue background} = order of purchasing is less strict - get whatever you are closest to
+🗡️{Stinger progression} = Cobalt Guard > Vicious > Crimson Guard
+- If you can kill Coco Crab in under ~5 minutes, then Crimson Guard becomes 2nd
+❓Hive slot order:
+Generally, hive slots are decentralised from tool progression, as the main barrier for crafting is no longer honey [especially if you macro]. However, as a baseline:
+- 40 slots after getting all gifted Rares
+- 45 slots after getting all gifted Epics
+- Mainly just buy more slots if you run out of space {Boost producers, Baby bees, Musics, etc…}
+
+## ♢ 2.5 | 45+ Bees
+Assuming that by this point you have: Porcelain Dipper, Coconut clogs/canister, Petal belt, Diamond mask, Cobalt/Crimson guards, and the ability to choose any non-legendary gifted bee
+45 Bee Mixed Comp | 45 Bee Early Blue Comp
+‼️Important notes:
+- These comps mainly aim to transition into ‘Pre-Star Egg Comp’ to use star eggs, then transition fully to early blue
+- If you get any gifted Legendaries/Epics, keep them as they will help reduce the waiting time to using star eggs
+- These comps just show the gifted bees that provide the most benefit to the hive; realistically, all unique gifted bees should be kept.
+- You should have gotten 3 Star Treats by now [tickets + mother bear] to gift Tabby, Festive, and Cobalt [ gift Bear / Buoyant / Gummy instead if you unlocked them first]
+Pre-Star Egg Comp | Post-Star Egg Comp
+📑Hive explanation:
+- To maximise the impact of Star Eggs, you need to fill your hive with all gifted Rares, Epics, and Legendaries to guarantee 2 gifted Mythics, helping greatly with SSA progression
+- You should still have enough space to fit all events + 4 Baby / Musics with a few slots to spare
+- After using star eggs, fully commit to early blue, as nothing is holding you back anymore
+- If you really struggle with progression, you can choose to remain mixed until SSA to help with badges and quests
+- However, it’s largely unnecessary since the honey boost from early blue far outweigh slight struggle with quests
+From this point on, use The Definitive Blue Hive Guide for progression + tips once you unlock SSA and full transition to blue hive.
+
+# Credits
+- riot003
+- anthrox0

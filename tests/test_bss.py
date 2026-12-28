@@ -1,9 +1,10 @@
 import json
+import sqlite3
 from collections import Counter
 
 import pytest
 
-from bss import cli, combos, db, fetch, render
+from bss import cli, combos, db, fetch, guides, player, render
 
 KNOWN = {"Lion Bee", "Vector Bee", "Diamond Bee", "Basic Bee", "Baby Bee", "Stubborn Bee", "Demo Bee"}
 HEAD = '{| class="x"\n!Name\n!Image\n!Bees Required\n!Mutation\n!Reward\n!Bonus\n'
@@ -106,6 +107,8 @@ def fake_wiki(tmp_path, monkeypatch):
     monkeypatch.setattr(db, "DB", tmp_path / "bss.sqlite")
     monkeypatch.setattr(fetch, "fetch_combo_site", lambda: None)
     monkeypatch.setattr(db, "COMBO_FILE", tmp_path / "none.json")
+    monkeypatch.setattr(guides, "SHARED", tmp_path / "shared")
+    monkeypatch.setattr(guides, "LOCAL", tmp_path / "guides")
     return wiki, calls, tmp_path
 
 
@@ -179,3 +182,69 @@ def test_site_combos_are_checked_against_the_wiki():
     merged = combos.merge(site(), [other, extra])
     assert merged[0]["notes"] == ["the wiki lists 1 Demo Bee, 2 Lion Bee"]
     assert merged[1]["name"] == "B" and merged[1]["slots"] == []
+
+
+def test_amounts_read_every_way_the_wiki_writes_prices():
+    assert player.amounts("7.5 Trillion Honey, 500 Coconuts, 1500 Tropical Drinks, 200 Hard Wax") == {
+        "honey": 7_500_000_000_000, "coconut": 500, "tropical drink": 1500, "hard wax": 200}
+    assert player.amounts("77 Honey, 1 Micro-Converter, and 7 7-Pronged Cogs.") == {
+        "honey": 77, "micro-converter": 1, "7-pronged cog": 7}
+    assert player.amounts("(Needs 250 quests) 1,500 Blue Extracts, 50 Super Smoothies, 2.5T") == {
+        "blue extract": 1500, "super smoothy": 50, "honey": 2_500_000_000_000}
+    assert player.amounts("100B Honey; 25 Star Jellies; and 1 Vial") == player.amounts("1 vial, 25 star jelly and 100b honey")
+    assert player.amounts("Free") == {}
+
+
+@pytest.fixture
+def con():
+    con = sqlite3.connect(":memory:")
+    con.row_factory = sqlite3.Row
+    con.executescript(db.SCHEMA)
+    for bee, color, rarity in (("Lion Bee", "Colorless", "Legendary"), ("Buoyant Bee", "Blue", "Mythic"), ("Rad Bee", "Red", "Rare")):
+        con.executemany("insert into facts values(1,?,'Bee',?,?)", [(bee, "color", color), (bee, "rarity", rarity)])
+    con.execute("insert into facts values(1,'The Red Hat','Accessory','cost','2T Honey, 10 Oils')")
+    rows = [["Stat", "", "", "", "", "", "Range"], ["+Convert Amount%", "100%", "", "1", "", "20", "+20% - +70%"],
+            ["+Convert Amount", "100%", "", "1", "", "20", "+5 - +10"]]
+    con.execute("insert into tables(title,section,rows) values('Pinecone','Possible Stats > General',?)", (json.dumps(rows),))
+    return con
+
+
+def test_report_works_for_any_hive(con, tmp_path):
+    for name, text in {"hive.txt": "2 gifted lion bee\n3 buoyant bee  # new\n1 rad bee\n4 zzz bee",
+                       "items.txt": "500B honey\n1.2T honey\n12 oil", "goals.txt": "red hat\nSlot: 1T honey\nMoon",
+                       "beequips.txt": "pinecone: convert amount 45%, convert amount 10, luck 3%"}.items():
+        (tmp_path / name).write_text(text)
+    combo = {"name": "Trio", "size": 3, "bonus": "+1", "mutation": None,
+             "bees": [("Lion Bee", False, 1), ("Buoyant Bee", False, 1), ("Rad Bee", True, 1)]}
+    out = "\n".join(player.report(con, [combo], tmp_path))
+    assert "6 bees, 3 blue, 2 colorless, 1 red." in out and "Could not read: 4 zzz bee." in out
+    assert "Star Treats go to: 3 Buoyant." in out and "from jellies: 1 Rad." in out
+    assert "Gifted Rad Bee opens 1: Trio" in out
+    assert "convert amount% 45, possible 20 to 70, 50% of the way" in out and "convert amount 10," in out
+    assert "no stat called 'luck%'" in out
+    assert "The Red Hat: still 300B Honey\n" in out and "Slot: you can afford it" in out and "Moon: no price" in out
+
+
+def test_start_never_overwrites(tmp_path):
+    (tmp_path / "hive.txt").write_text("mine")
+    assert "hive.txt" not in player.start(tmp_path) and (tmp_path / "hive.txt").read_text() == "mine"
+    assert player.start(tmp_path) == []
+
+
+def test_missing_hive_file_is_explained(fake_wiki, monkeypatch, capsys):
+    run(monkeypatch, capsys, "sync")
+    with pytest.raises(SystemExit, match="does not exist"):
+        run(monkeypatch, capsys, "combos", "--hive", str(fake_wiki[2] / "none.txt"))
+
+
+def test_guides_are_listed_downloaded_and_searchable(fake_wiki, monkeypatch, capsys):
+    tmp = fake_wiki[2]
+    (tmp / "GUIDES.md").write_text("| [Red one](https://a.example/x) | Ann | Red |\n| [Clip](https://www.youtube.com/watch?v=1) | Bo | Video |\n")
+    monkeypatch.setattr(guides, "LIST", tmp / "GUIDES.md")
+    monkeypatch.setattr(fetch, "_open", lambda url: b"<main><h2>Start</h2><p>Use peppers</p><script>no</script></main>")
+    run(monkeypatch, capsys, "sync")
+    out = run(monkeypatch, capsys, "guides")
+    assert "saved         Red one" in out and "video         Clip" in out
+    assert "Red one" in run(monkeypatch, capsys, "search", "peppers")
+    shown = run(monkeypatch, capsys, "show", "red one")
+    assert "https://a.example/x" in shown and "By: Ann" in shown and "(saved " in shown and "no" not in shown.split("peppers")[1]

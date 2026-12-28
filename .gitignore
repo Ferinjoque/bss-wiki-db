@@ -5,6 +5,7 @@ __pycache__/
 *.sqlite
 *.sqlite-*
 # Notes about your own account
+/my/
 my-*.txt
 my-*.md
 /guides/

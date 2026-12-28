@@ -6,7 +6,7 @@ from pathlib import Path
 
 import mwparserfromhell
 
-from bss import combos, render
+from bss import combos, guides, render
 from bss.fetch import CACHE, COMBO_FILE, COMBO_PAGE, ROOT, WIKI, load_index, write
 
 DB = ROOT / "bss.sqlite"
@@ -55,6 +55,19 @@ def template_facts(source):
             key, value = str(p.name).strip(), combos.clean(str(p.value).strip())
             if p.showkey and value and not key.isdigit():
                 yield name, key, value
+
+
+def pieces(text, size=1500):
+    """Cut a guide into parts of whole lines, so search points at the right place."""
+    for heading, body in sections(text):
+        part = ""
+        for line in body.splitlines():
+            if part and len(part) + len(line) > size:
+                yield heading, part.strip()
+                part = ""
+            part += line + "\n"
+        if part.strip():
+            yield heading, part.strip()
 
 
 def known_bees(index):
@@ -110,6 +123,11 @@ def build():
         con.execute("insert into pages values(?,?,?,?,?,?,?,?)",
                     (pid, ns, p["title"], p["revid"], p.get("timestamp"),
                      URL + p["title"].replace(" ", "_").replace("?", "%3F"), p["file"], text))
+    for n, (title, author, url, saved, text) in enumerate(guides.saved(), 1):
+        con.execute("insert into pages values(?,?,?,?,?,?,?,?)",
+                    (-n, "guides", title, None, saved, url, None, f"By: {author}\n\n{text}"))
+        con.executemany("insert into sections(page_id,title,heading,body) values(?,?,?,?)",
+                        [(-n, title, h, b) for h, b in pieces(text)])
     con.executemany("insert or ignore into redirects values(?,?)", index["redirects"].items())
     con.execute("insert into search(search) values('rebuild')")
     known = known_bees(index)
