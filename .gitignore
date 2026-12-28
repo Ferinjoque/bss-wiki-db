@@ -7,4 +7,4 @@ __pycache__/
 # Notes about your own account
 my-*.txt
 my-*.md
-guides/
+/guides/

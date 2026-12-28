@@ -1,0 +1,420 @@
+Beating R20 as Blue Hive
+By: PineCheese (main author), Dale, Pw2m, Baspas and Hammyy
+Original: https://docs.google.com/document/d/18tFgoq3kG-6K5pSmmndsEH98uUcHLBKOMcvKwxJO5oc/edit
+Text copy saved on 2026-12-27 and shared with the authors' permission. It belongs to them.
+Pictures are missing, and the original may be newer.
+
+----------
+
+Credits:
+PineCheese - Main author, Dale - Proofreading/Refining, Pw2m - Primary guide tester
+Baspas - Made image for tier list of bees, Hammyy - Final Proofreading
+BSGH join link for more in depth guides to help with progression:
+https://discord.gg/HjFRVKDU
+If looking for a R25 guide check
+here
+Prerequisites
+These are things which the guide will assume you have
+Full level 18 hive ( level 17 can work it just makes it twice as hard )
+Also have minimum half gifted Tadpole / Buoyant Bees and most Buoyants having convert mutation to help with convert at hive quests
+Either a 5/5 Single Passive Pop Star or 4/5 Double Passive Pop Star
+If you are running 5/5 Pop Star you will likely have a slight problem with capacity as this guide requires you to sacrifice capacity upgrades for higher pollen and attack
+If your running 4/5 Guiding Pop Star you will do slightly worse than 5/5 Pop Star in Pollen/Attack depending on what you are missing
+With Star shower you will outperform 5/5 Pop easily
+Do not worry about getting Star Saw for this, it is preferable if you have your standard SSA over Star Saw as you are more likely to lose via pollen then via damage.
+Does not require a Tadpole or Fuzzy Alt, but expects you to have 1 gifted Fuzzy if you don’t have any helpers
+Running the standard Blue Hive Pollen comp
+Vicious only matters for R16-R19 convert quests or if your lvl 17 hive ( make sure it's either gifted or lvl 18 though if you are running it )
+Rage/Brave is not required, but is potentially needed if your level 17 hive
+Assumes no Digital Bee
+Expects Bear Bee & Convert Speed Voucher redeemed
+A few standard Beequips which are meta for Blue currently and cheap
+( will be listed )
+A decent enough sticker stack with all cheap stickers stacked
+Quest Master for capacity
+Preferably Gummy Boots, Tide Popper/Coconut Belt not required
+Use
+DIAMOND
+mask, you need pollen boost,
+DO NOT
+use Demon
+Note:
+Honeyday
+DOES NOT
+work for RBC
+Stickers
+It is important to grind out sticker stack due to effectively being free buffs which can push you over the edge, and you should be grinding for these stickers anyways for properly running blue. A guide can be found
+here
+,
+which although old is still good to follow,
+but I will highlight some important stickers which are relatively cheap and are especially crucial for RBC. You should ideally be at roughly 150 stickers in Sticker Stack when attempting to beat R20, and have at minimum all high priority stickers.
+High Priority
+All leaves and other easy to get capacity upgrades
+Any easy to get critical power upgrades
+Bubble pollen/Blue pollen/White Pollen boosting upgrades
+All the cheap stickers which are easily found around map ( these add up )
+Medium Priority
+All Nectar icons and any sticker which boosts Bee Ability Pollen and Bee Ability Rate
+Star Signs
+Orange Step Array and Orange Green Tri Deco
+Dandelion Stamp
+Low Priority
+Flying Brave Bee
+Stick Nymph
+Mushrooms
+Non-Dandelion field stamps
+Materials
+Drives for consistency
+Not mandatory to beat R20 but can help push you over the edge, red drives are likely the most important color to have 1 or 2 spare in case you get a red quest that you are concerned you will not beat.
+12+ ( preferably 24 ) hours of Motivating / Comforting / Satisfying
+Refreshing is not mandatory but will help with convert at hive quests
+Invigorating does help with damage but in most cases damage is not truly an issue unless you get a run with horrible upgrades. The chances where Invigorating will truly come into play is roughly 5% of all runs at most
+Standard Balloon Blessing, nothing too crazy ( Roughly 40x is fine, although obviously higher means less concern about micro converters )
+Stingers if you are concerned about attack ( should have 2k attack by R20, 3k if lvl 17 )
+Whirligig for fast teleportation to hive and temporary boosted conversion
+Micros - Can collect micros between runs if you are running low from sources like Coconut Crab or Memory Match
+Always use whirligigs when you return to your hive as it means your bees will have a few seconds of boosted conversion, and you will have a few second break from Meshquitoes attacking you due to them needing to travel back towards you
+I would recommend using blue extract / oil / tropical drink so that it can result in quicker rounds, meaning extra cogs via speed bonus, and sticker stack if you can afford it.
+I recommend your hotbar being: Sprinkler, Whirligig, Micro Converter. You can run any combination of coconuts/gumdrops/jelly beans/cloud vial/stinger/dice to fill out your last 4 slots
+Beequips
+Overall Beequips for blue hives will rarely matter, the only time Honey at Hive will matter is if you get a Make Honey quest in rounds 16 to 19 and you are close to beating it. All of these are cheap Beequips, and due to how much value they provide relative to their cost, it is always worth running. Stats do not matter too much
+Mandatory -
+Have these, especially since they are cheap
+Camphor Lip Balm ( Bubble )
+Kazoo ( Buoyant which is apart of a Combo )
+Whistle ( Commander )
+Toy Drum ( Bucko )
+Snow Tiara ( Windy )
+Autumn Sunhat ( Looker )
+Make sure that this one has ability rate ( green one ) as a base stat so that your looker gains 10%+ ability rate
+Nice to have
+- If you have these you can use them, if not it doesn’t really matter
+2 Pinecones ( Bear and Bumble ) - 4-6 levels of homepage means blue flower should outperform pine tree in terms of pollen, even without a Fuzzy alt
+Reindeer Antlers - focus and reindeer blessing for cap boost
+Focus Pink Shades on Basic Bee ( SCC always helps but not as important )
+Any beequip which boosts Blue capacity
+Any beequips which boosts convert at hive ( will rarely come into play )
+Beesmas Tree Hat and Elf Caps are main source, and even then I would recommend not running these two in most cases
+Toy Horn if you are running Rage/Brave
+Charm Bracelet if it has Melody ( expensive )
+Paper Angel/Bead Lizard as token link source and buffing ability pollen
+Peppermint Antennas ( Bear or Windy, if Windy move snow tiara to Cool )
+Beesmas Tops if you do not have any other good beequips
+Remove
+Candy Ring - It does not do anything for blue rbc, as you are actively avoiding gummy and you are not completing make honey quests by converting from hive most of the time
+Festive Wreath - You will rarely ever pick Festive bee and the same logic applies as Candy Ring
+Snow Globe - You should not be running this anyways
+Non SSA Amulets
+Overall Amulets do affect the likelihood that you beat rbc r20, but I know that they are frequently viewed as hard to get/people are being lazy, so I will focus on the important aspects which I would expect if you are reading this guide
+Ant
+Ant Amulet is the only one I would say you need to change if you have a poor one, I would recommend having these stats for rbc
+Critical Chance (
+Have 3%
+)
+Critical Power
+Any of the other three buffs can work in this slot depending on what you want. PMS can help you counteract the move speed debuff by overfit blue allowing you to dodge mobs easier, and help reduce the amount of meshquito poison you build up since that also reduces pollen in addition to movespeed. +1 bee attack is better suited if you are lvl 17 and need the damage increase for round 20. Pollen is still fine if you want to use the current amulet you use for macroing, but is the worst option.
+Blue Pollen
+White Pollen ( Yes White pollen is expected for this guide )
+The chance at fulfilling all requirements that I listed is 1/15 ( 1/30 for a specific option between Bee Attack and Pollen ).
+Shell
+For RBC, stats on Shell Amulet do not matter too much, but fields do. Dandelion is the best field for white pollen in RBC for blue, due to Homepage and having a higher % of white flowers than Sunflower. Sunflower could theoretically be better with both Autumn Sunhat and Sunflower on Shell Amulet, but you would run into capacity issues as sometimes roughly 60% of the pollen from that field you collect will be blue pollen. The other fields do not come into play too much, but if possible Spider 3rd is likely the best 3rd option in case you get a R16-19 quest in that field. I would
+not recommend replacing
+S
+hell Amulet purely for RBC.
+King Beetle
+The main thing you would want on King Beetle amulet is the +1 Bee attack so prioritize that. For fields there are two ways to view it, either you can try buffing blue fields so you're stronger in them, or buff the other 3 weak fields so you can do R16-19 in them. Mushroom is likely to come into play the most as Homepage makes it the best red field for red pollen. Strawberry is likely the toughest of the three so buffing that would make it so you can save your reroll for that round. Clover’s difficulty is likely not going to come into play for an R20 run too much, but buffing that field in the off chance you get that field to be safe can be useful.
+Stick
+You should already have a Diamond stick bug amulet with blue pollen if you are reading this guide, and I would recommend looking for an amulet which has both
+blue pollen
+and at least
+1 stat which buffs attack
+for you ( chances are 1 / 6 ). Bomb pollen does not come into play too much during RBC.
+Moon
+For Moon Amulet you can keep your current amulet if you are concerned about the cost, as this guide does not expect you to have white pollen on it. You can change it if you desperately want, or already plan on upgrading your moon amulet in the near future and fine losing your current anyways.
+Hive Changes for RBC
+Combos are a useful mechanic, due to providing buffs which helps with being versatile. For a combo to work
+all bees must be active
+in RBC, so make sure to prioritize unlocking them.
+Tough Crowd (Looker, Commander, Rage)
+Battle Momentum (Lion, Ninja, Hasty)
+Emboldening Song (Bumble, Buoyant, Music)
+Evaporhate (Cool, Demon, Bucko)
+Furry Friends (Tabby, Bear, Puppy)
+Limit Breakers (Diamond, Windy, Shy)
+For this guide I will recommend using the composition recommended above. List of changes you should make to your regular hive
+Remove Stubborn due to not being that useful for RBC
+Remove Unmutated Diamond Bees if you have more than one to fit in more support bees.
+Remove Exhausted Bee if you are using it for Shocked Bee, as the extra White Pollen boost is more useful than White Field Capacity.
+Remove 4th Music Bee for Looker Bee
+Add in 1 Fuzzy Bee.
+Have a combination of 7 Tadpoles + 2 Precise Bees or 9 Tadpole Bees
+Can drop 2 Tadpoles for Precise Bees if you are Manual Blue, they are roughly the same pollen wise.
+Add in Demon, Lion, Hasty, and Shy bee, for useful Combos
+Some additional notes regarding a few choices made regarding hive composition
+Vicious Bee is heavily recommended as it serves as a significant damage source. You should ensure that it is lvl 18, or lvl 17 and gifted, such that it has 100% accuracy on lvl 18 mobs.
+Windy Bee is recommended due to being a White Boost source. Although not mandatory it significantly helps with R15 White, thus is included here. It is not mandatory to gift Windy Bee, so if you do not run it while making honey, just add it to your hive without gifting it.
+A single rage, paired with the Hive Combo, is added due to being nearly 1.5x damage
+You can optionally run Brave Bee
+(Highly recommended if lvl 17 hive)
+if you do so, drop down to 16 Buoyants and ensure that you are running 2 Toy Drums ideally.
+If you have a Gummy Bee, you can keep it while running RBC, just avoid picking it.
+Bees
+The main thing with bee selection is that each bee dynamically gets better/worse depending on which stage of the run you are in. There are effectively 2 major stages for rbc in terms of bees, up to round 10, and post. The optimal bee differs based on which section you are in, and for the case of Focus producing bees, how many you own. Also prioritize having a minimum of 3 Tadpole bees before focusing on taking bees for combos to boost Monetize. Bees apart of combos take priority over all bees in A tier or below.
+For time being no visual graphic is present
+*= used in combo
+Up to R10: Vicious, Precise, Basic (Focus Shades), Music, Commander, Looker, Puppy (Antlers)
+S: Bear, Vicious, WIndy, Precise, Basic, Tabby, Tadpole, Bubble, Fuzzy
+A: Shocked, Commander, Looker, Cool, Rage, Music
+B: Shy, Lion, Bucko, Ninja, Hasty, Demon, Bumble
+C: Puppy (Antlers), Brave, Diamond
+D: Buoyant, Festive
+F: Puppy, Gummy
+Up to R10
+Your main goal up to round 10 in terms of bees should be getting Focus producers and Vicious.The Basic Bee and Puppy Bee shown in the picture only count if those have Focus Shades or Antlers respectively. You ideally want 4 focus producers by R10, but you can survive if you only have 2 to 3, although it makes the round way more difficult in the form of higher chances of losing focus. Vicious only shines in R10 and R16-20,. Once you have 4 focus producers, follow the regular tier list.
+Always
+pick focus producers ( unless you see vicious pre R10 ) until you have 4 over any other bee.
+S - A
+The bees are overall self-explanatory. One thing to keep in mind is when you have roughly 3-4 Tadpoles and if you have the option of Bubble vs Tadpole, pick the Bubble to gain access to Camphor Lip Balm. Music Bee’s placement assumes you have 4 focus producers already. Shocked is S tier because it assumes you have kazoo on it and already have 4 focus producers and is one of the best bees due to helping quite a bit with R15 white, along with serving as an additional haste source..Fuzzy’s placement assumes you are not running a Fuzzy alt and you only have 1, but if you do have alts, Fuzzy is roughly bottom of C tier. Music is below Commander/Looker due to their hive bonuses and because you should have 4 focus producers before considering Commander/Looker vs Music, frequently having 2 melody sources when you consider this also.
+B - F
+B tier is overall self explanatory, Shy is placed higher than Lion due to it providing red boosts tokens which speeds up Pop Star, and can be useful when doing red pollen quests. In most runs you should not be considering bees in C through F tier, as their impact for R20 runs is minimal. Diamond/Festive main purpose is to help with convert at hive quests which are overall not the hardest before R20. Buoyant is ranked D tier purely because you should pretty much take almost every bee over Buoyant, as in RBC its only useful R21 onwards, and you frequently will have a bee selection of 3 Buoyants, which you will obviously take.
+DO NOT REROLL
+3 Buoyant bees, you should never be rerolling bee selection. Puppy is relatively useless in RBC without Digital Bee and Gummy isn't great either.
+Upgrades
+This is where the central aspect of the guide comes into play, maximizing your odds by performing risk assessment in terms of upgrades. The central problem for Blue RBC is that it is prone to horrible luck relative to the other 2 hive colors, especially in round 16-20 without proper gear. Following this guide will not guarantee you beat R20 on any given attempt as even if you do follow everything you can get unlucky via poor upgrade selection ( like some readers might genuinely need multithread to beat R20 ) or quests
+Reroll/Locking Upgrades
+Rerolling is probably the most important skill in RBC. The main idea you want to remember is that you want to cycle through as many upgrade selections as possible due to providing more chances of upgrades which you need. For rerolling, only reroll if you have
+12 cogs post reroll
+so that it minimizes the chances you have to lock upgrades, as locking an upgrade does mean that you can buy it the next round, but it means that you also lose out on 1 possible upgrade roll, which does add up if you keep on rerolling stupidly. You can always reroll the following round if you do not have enough cogs to afford what you may want. Overall most upgrades you would normally get are worth locking if you do see them and cannot afford them, but there are rare scenarios where you should avoid them, like iterate due to being useful, but the boost being minimal and in my opinion not worth one less upgrade you see.
+Main Difference from Round 25 Runs
+As stated, this guide is purely for
+beating round 20
+, you will not be able to beat round 25 following this guide without some changes to your strategy. You will be sacrificing capacity upgrades ( which are needed for r25 ) in exchange for more pollen/attack upgrades. In addition, for R25 runs you will need either a Fuzzy alt or
+BOTH
+high white drive digital bee + Star Shower ( I am unsure if just one of those two is enough but my guess is no if you want consistency )
+, to have a good chance of beating it, along with a level 20 hive compared to this guide’s recommended lvl 17-18.
++/-
+Cog Upgrades
+Managing Attack
+Your goal when determining whether your attack is good is to hit the benchmark of 2k in settings, found at the bottom of it. This usually should be enough to kill all Cogmowers on R20 in two and half minutes ( two and half minutes of collecting pollen should be enough to get 60B blue). You will likely need about 3k attack if your lvl 17 with vicious meeting the reqs I laid out on page 1. You can go higher attack if you want.
+Use Common Sense
+I will not detail every single scenario where some upgrades are better than others, so just use logic. If your on R19, and you get a pure pollen quest, don’t take upgrades like Overfit:White if your not going to be doing R20 white
+Upgrades
+Any upgrade I do not mention is an upgrade you should never take outside of the most obscure circumstances like VPN.
+Common
+Botnet
+- Always take up to R14
+Credit
+- Always take up to R15
+Defragment
+- Take R13 onwards if no HDD/Cloud/SSD Blue
+Homepage
+- Mandatory, main reason you can beat R15 White. Always take
+Iterate
+- Take if you can afford, never lock this upgrade though as it means one less chance of an upgrade which you genuinely want
+Overfit: Blue
+- Always take up until 4-6 levels, then focus on other upgrades
+Overfit: White
+- Always take, especially if you want to try beating R20 white
+Sharpen
+- Always take until you hit the attack benchmark.
+Rare
+Blue Screen
+- Always take
+Commit
+- Always take
+Equalize
+- Always take
+GPU
+-  Take R16 onwards
+Monetize
+- Always take, prioritize taking bees apart of combos once you have at least 3 Tadpole Bees.
+MultiThread
+- Best upgrade for Blue in RBC
+Nullify
+- Always take
+RAM -
+Take up to R5 only
+Router -
+You can take to help with r16-19 Spider or Pineapple, but if you want you can skip this upgrade
+Saturate
+- Always take
+SSD: Blue
+- Always take, helps with capacity and R16-19 Convert quests
+SSD: White -
+if you are solid on attack and have decent white pollen collection but low cap, take, otherwise it is your discretion, however if low attack, do not take. If planning on doing R20 white you can take.
+Subscribe
+- Take up to R15 due to being 1 level only
+Virus
+- Almost never take, if you are nowhere close to meeting attack benchmark post R15, and you feel your pollen is fine you can take, 95% of runs should not have this problem.
+Epic
+Base-15
+- Waste of cogs. Almost all of your blue pollen quests should be done in blue flower due to homepage, and you rarely ever get quests in cac/pump. You shouldn't be struggling in pine, 14 cogs to buff 2 fields isn't really justified for an R20 run.
+F5
+- Always take after R10.
+FOV
+- Great upgrade, means more chances of getting other upgrades later on, always take up to R15
+HDD
+- Always take as it helps with convert quests also
+Inject
+- Always take
+Invert
+- Take it your confident you can do R16-19 red pollen quests, would not recommend usually
+Malware
+- Almost always take, but keep in mind it makes Convert at Hive quests harder, and you overall do not need this upgrade for beating R20
+Pop-Up
+- Always take but be cautious about the -4 cog debuff because it will hurt A LOT. If it's R5 or earlier you're better off skipping it, after that you can take it but the later you get it the better.
+Refractor
+- Always take, bee ability pollen affects bubble pollen
+Respec Red
+- Never take this before R14, you can take it after if you want, but it runs the risk of red pollen quests destroying you. If it is R19 or R20 always take if you can afford
+Respec White
+- Only take if no white pollen needed on R19 or if R20
+RGB
+- Always take
+Trojan
+- Rarely take, your bees are already getting movespeed debuffed.
+Virtual Pet
+- Always take
+Legendary
+Bluetooth
+- Always take
+Bruteforce
+-  Optional, its roughly a 1.01x attack increase, 1.03x pollen increase, and 3% unique IC due to the 6% SCC, can take to be safe
+Corrupt
+- Overall not that useful assuming no Digital Bee, rarely take
+Fluid Simulation
+- Always take
+Multi-Core
+- Always take
+Optimize
+- Always take
+Overclock
+- Always take
+Pseudo-RNG
+- Decent upgrade to take but not mandatory, main purpose is Clover quests or if you have Bruteforce
+Reboot
+- Always take
+Stack Overflow
+- Take up to R13, use oil once you do take it
+The Cloud
+- Always take unless you have either SSD Blue or HDD
+Example decision
+This is a sample decision which could occur in a run. It may seem like the choice you have to make is debatable, but in reality there is only one correct choice. There are 3 possible upgrades to consider, Nullify, Homepage, and Bluetooth. You can only afford at max 2 of the 3, with the added restriction you cannot choose Nullify + Bluetooth. In this scenario you should be taking Nullify and Homepage without a second thought. You're on round 12, meaning your attack shouldn’t be a problem yet so there's no pressure to take Bluetooth. In addition, Bluetooth only has max 1 lvl, but Nullify and Homepage are both not at max yet. By taking Nullify and Homepage here, both of which are great upgrades for blue, you are effectively allowing one extra opportunity to appear again, which could sometimes make or break a run. Bluetooth cannot appear again once you take it, so if you did here it would effectively be pointless and would have cost you an extra chance at Nullify/Homepage later on in the run for absolutely no gain.
+The Actual Rounds
+The Best way to summarize blue RBC is that it can be broken down into 6 segments, each with their own slight variation
+Rerolling
+A central concept to this guide is saving your reroll. Your goal is to try to see if you can get your reroll to R20. R20 has a 2/3 chance of giving blue pollen, which you will need as white is almost always going to be too difficult with lack of experience, but Star Shower could make this possible. Rerolling on R20 means you have a 8/9 chance of obtaining a blue pollen quest. You never reroll until you reach R16 minimum, yes you take white pollen R15 if you see it.
+R1 - R9
+These rounds are a cakewalk, you should be beating these easily. Your main goal is to go for as many cogs as possible here. One thing to keep in mind is the Speed Bonus you get from completing quests. If you think you can get more cogs from completing a specific quest when you factor in speed bonus, always do it. Goo quests are the best for speed bonus.
+Golden Cogmower
+There will be a Golden Cogmower which will appear on either round 3, 4, or 6. It can spawn in either Pumpkin, Mountain Top, Pineapple, and Clover. At the start of those rounds, always check to see if you can spot the Golden Cogmower. When you find it, disable your cub buddy so that it does not accidentally pick up any tokens which may auto complete a round ( tabby scratch, windy tornado ). Make sure to re-enable cub buddy once you defeat the golden Cogmower. A way to check is to take the red cannon up to Mountain Top and land on the Top shop. Look down at Pumpkin, then glide over to Pineapple. Once at Pineapple, check Clover, and then if it does not spawn go and complete the round..
+R10
+The main reason why I emphasize 4 focus producers is entirely for this round, as with them it is usually enough to defeat all Cogmowers ( experienced players can take no upgrades at all and beat this round following a strategy similar to this ). There are 3 sets of Cogmowers which spawn, one in Pine Tree/Pumpkin/Cactus, one in Strawberry/Dandelion/Sunflower, and the third in Clover/Bamboo/Pineapple. Make sure to be looking out for where these spawn, and do your best to not lose focus. The image above shows a strategy which you could employ to find out where the Cogmowers are quicker, and remember if you do not see a spawn in Bamboo or Clover, the last set will always be in Pineapple
+R11 - R14
+These rounds are where it gets a bit difficult, but overall it should still be manageable. You should still try being greedy in terms of choosing quests which give the most cogs, but you can avoid ones which require red fields. If you get double red, use boosting items, such as red extract, glitter, and potentially a red drive if needed. Another golden Cogmower will spawn on rounds 12, 14, and 16. This one is
+not mandatory,
+do not risk a run to defeat it, as you can still beat R20 if you ignore this one.
+R15
+If you get white pollen,
+do not reroll
+( unless no multithread but I still would not recommend, just use boosting items )
+,
+you are effectively throwing your chances down the drain, even if you have a spare reroll from one of the upgrades. If you want you can use a white drive to help with white pollen but it's overall not needed, or donate something to the wind shrine since winds give bonus white pollen now. Also use a trop drink/enzyme(if no HDD) if you get white pollen. Also start activating sticker stack from here on out if you are not already. There will be roughly 10% of runs which lack good damage upgrades or desperately need multithread for this round, keep that in mind, so do not be scared to use stingers.
+R16 - R19
+This is the point where RBC becomes difficult. Always take the
+easier quest
+. The difficulty of these quests means that you likely will get a bad set, like double red, and have to take one of them or burn a reroll. Remember Red Field > Red Pollen since you can get a good percentage of the pollen from white flowers, but more often than not you're not completing any red quest which appears here due to lack of experience, unless its mushroom which is possible via homepage. If you are not confident that you can beat either quest, you can burn your reroll here. Along with this, this is where your capacity issues are going to become noticeable. You will need micros for these rounds onwards. You can use any spare drives for these rounds, but make sure you keep a blue drive for R20. Also convert at hive can be a hard quest here, but you still should be able to do it. Buoyant bees’ main purpose is purely for that quest alone and to help with capacity issues. One thing to keep in mind is you convert faster when converting from balloons due to Buoyant bee’s passive, so it might be worth it to use a micro when your converting to empty your bag if you know you have enough pollen in balloons. Also Refreshing nectar purely comes into play in these rounds via artificially giving you more capacity by unique ic, and speeding up conversion.
+R20
+Welp congrats on making it here. Just hope you get blue pollen, due to white needing experience. Effectively treat this round as a boost in terms of consumables ( you can use smoothie and loaded dice on your first attempt, but chances are you will need at max glitter + blue field booster and cheap boosting items like blue extract ), also make sure to use the blue drive that you prepared for this round, even though you most likely won’t need it, the capacity and damage boost it provides makes this round safer. This round is where the difference between lvl 17 and lvl 18 hives matter, as the Cogmowers are all lvl 18. You can beat this round as lvl 18 blue sometimes with over 2 minutes remaining, meaning that lvl 17 can beat it, but is way more difficult as your damage is effectively half. If you are lvl 18 blue and made it all the way here with a blue pollen quest, unless your damage is in the lowest 5% of runs you should find this round extremely easy.
+Note: This round says 20 Cogmowers, and they spawn in 4 fields with 5 in each of them. They spawn in 4 of 10 random fields, the 9 I mentioned for R10 + Rose.
+Quests
+For R1 - R9 your goal should be to get as many cogs as possible and not really focus on which quest is the easier one, as a result this section will purely start from R11 onwards.
+General
+The best order for deciding a quest is listed below, when deciding your quest, consider which of the two quests has the lowest ranked option and choose the other. If a quest has two low rank options, and the other has one that is only ranked slightly below, then do the one with only one obviously. When I am referring to convert at hive quests, I am heavily factoring in other parts of the quest. Take into account whether it requires you to also farm in a red/blue/white field, as frequently in red/white fields you might need to use a micro or two to make sure you get the pollen, at the expense of less pollen to convert.
+Goo ( Up to R14 for speed bonus only if no red/white pollen/fields )
+Blue Pollen / Blue Field / Pollen
+Clover ( if Pseudo-RNG )
+Cactus / Mountain Top
+Convert at Hive ( if solo / pollen / blue pollen for R16-19 )
+Goo ( R16 onwards, can be ranked 3rd if you have poor conversion / low Buoyant bee count)
+Sunflower / Dandelion
+Convert at Hive ( if solo / pollen / blue pollen for R11-14 )
+White Pollen
+Clover ( If no Pseudo-RNG )
+Pumpkin
+Pineapple
+Spider
+Convert at Hive ( if white pollen is also on quest )
+Mushroom ( can be ranked up to 9th potentially depending on skill / Fuzzy alt but assuming low skill and no Fuzzy alt for this placement )
+Rose / Strawberry
+Red Pollen
+Convert at Hive ( if red pollen is also on quest )
+General Tips
+When starting out, RBC is frequently luck based but once you become more experienced you can heavily reduce luck required to win. For your first few runs, just trial and error, and eventually you should be able to beat R20, as eventually you should become skilled enough to the point where you do not find that it requires much luck to beat R20.
+Make sure you're watching the mobs closely. Blue attack is good enough to the point where it can beat R20, but it will not be good enough to clear mobs on the field quickly. Pay attention to Cogmowers and cogturrets as they will be able to launch a few attacks at you before you kill them. Also if you have built up too much Meshquito poison, use the glider to help dodge, as they shoot where you are, not where you will be. Cogmowers may not seem like the biggest threat, but you will be frequently overloaded with information and might run into them by accident, which sometimes can deal over half your health in terms of damage.
+For R15 onwards make sure you have your Pop Star at 27-29/30 if you do not have multithread, and 20-22/30 if you do have multithread, before the round starts. You want to make sure it's extremely close to activating if you don’t have multithread since it can be difficult to get the boost tokens which you need. If you do have multithread, you can build up blue boost tokens easily so have it such that it activates when your close to 10x blue boost for optimal usage.
+Also for R15 onwards if you have Star Shower, have it roughly at 28/40 if you have multithread, 35/40 if you do not, Star Shower is more important to have close to activation then Pop Star in a noticeable portion of cases.
+Lastly, by this point you should have convert mutation on Buoyants, which will help with R16-19 convert quests quite a bit, as their main purpose for R20 runs is Convert at Hive quests. Keep in mind it's quicker to convert from balloon compared to backpack because of Buoyant Bee passive, so you can use a micro-converter to empty your backpack if you know you have enough pollen in your balloons. A way to dodge Meshquito poison is running around in circles on the convert platform.
+Running R25
+Overall the difference between R20 and R25 in terms of upgrades isn't the biggest, so I do not plan on creating a separate guide for that. Instead I will just add this section here to list changes I would make for those runs in terms of recommendations for what to change between running R20 and R25. The most important aspect to run R25 is experience, you need to understand how your hive functions and what quests you can do, and you will likely come up with a list of upgrades you prefer that is different from what I list here,
+use this as a baseline
+.
+Gear
+Have lvl 20 hive ( or at minimum all important bees lvl 20 )
+Preferably have good digital bee ( try to have near max white drives, blue drives are helpful but not mandatory )
+Either have Star Shower double passive or Fuzzy alt
+You need the pollen boost they provide, also if no Fuzzy alt likely will need dice R23 onwards
+Loadeds are preferred due to taking max 4 tries to land correctly
+Refreshing nectar is now mandatory, Invigorating is optional but preferred             ( mandatory if doing R25 750B convert )
+Upgrades
+Take
+MAX
+5 sharpen, take
+MAX
+2 if your running double Rage
+Take roughly 4 levels of defragment if 50x blessing, roughly 2 if 100x
+Can take as much overfit:blue as you want
+Take GPU R21 onwards
+Always take Outsource and Router
+Take VPN if your concerned about Meshquitos, would not recommend usually
+NEVER
+take virus
+Pretty much always take SSD White if you can afford bee damage loss
+Can take Bandwidth if you plan on doing R21-R25 convert, I rarely take
+Take FOV up to R20
+Do not recommend Malware too much, only take if low damage ( Need 4k for R25 but can go for 6-8k for insurance ) - Also hurts R25 750B convert
+Almost always take every legendary upgrade except Codec / WIFI / Stack Overflow
+Can take Codec if super poor capacity and don’t have HDD
+Cog boosting upgrades
+Take credit up to R20
+Always take botnet and subscribe
+Take Crypto up to R5, can take even up to R12 but that requires experience
+Take RAM up to R10
+Take NFT if you can afford attack loss up to R15
+Take Stack Overflow up to R20
+Hive
+Double Rage is highly recommended, but you can drop if you want extra buoys for R25 750b convert
+Add back Diamond unless you seriously do not want to do late convert quests
+Can run multiple red boost producers if you want to do red pollen quests, such as Riley bee with a good toy drum, Shy bee, red boost lei, or Precise bee, but I do not recommend this until you have beaten R25 multiple times before.
+If possible remove Buoyants, usually can get away with roughly 12-15 range but only do this if you do not plan on doing late convert.
+Keep in mind your pollen collecting bees are purely Tadpoles and Digital
+Diamond comp only works if you have Star Shower, and even then its niche and not recommended, only purpose is for R25 750b Convert at hive, which you can do with standard comp still.
+Bga sweatband is horrible, you shouldn’t lose to blue pollen, focus on Wga primarily on sweatband when choosing what to buy to help with white quests.
+Rounds
+Make sure to do 2nd golden Cogmower, 3rd is not mandatory (spawns R21-R22)
+Never use reroll until R21 minimum, be ready to do R20 white, if really needed donate something to wind shrine before round starts as winds now give bonus white pollen
+Late convert quests can be inconsistent at times as blue. You need to have a high buoyant count ( like 18 ) to do them, and you need to make sure you have all nectars maxed, tide blessing, and mondo blessing. Also taking hdd and ssd blue helps quite a bit. If you do not plan on doing anything 400B or above, you can drop some buoyants but do not drop to below 14. You can limit overfit white also if you plan on doing these convert quests.
+Should be able to always do any blue field, Mountain Top, Cactus, and Sunflower, and be able to do Dandelion, Cactus, and Clover depending on runs on R25
+Should be able to mushroom up to R22, and red pollen itself is sometimes possible on R21
+R23+ Goo can be a bit dangerous if no Fuzzy alts and you have an overreliance on Digital bee carrying your pollen collection
+If you were to change your Moon Amulet for R25 runs, change it to Pineapple Patch as the 2nd stat, the field becomes viable to do.
+Drive Running
+A good thing to consider when Drive Running is which round you plan on going to. I recommend either planning to go to R14, since that will result in 6+ drives alongside the random colored drive on every run, and is overall a good balance in terms of speed and tickets, though you can go to roughly R17 for a seventh or eighth purchasable drive in every run. During runs, make sure to kill the first Golden Cogmower, with the second Cogmower being optional. You can afford six drives after completing R14 without the second Cogmower, but you might be a few cogs off, so it is up to you on whether you plan on killing it. Make sure when driving grinding, you grind White, then Blue, then Red, as that is the best order for RBC. You can skip White Drives if your plan is purely to grind RBC for blessing boosts.
+Things to consider:
+If Bucko Bee does not have a good mutation, you can drop it for Brave to help with killing R15 Mega Mechsquitos. This is not mandatory, just an option.
+I highly recommend double Rage Bee for this, as the +4 Bee Attack from Rage tokens helps immensely on R15.
+Buy upgrades that will make a profit. Another benefit of double Rage is that you can offset the attack loss caused by NFT, although for people who are not level 20, it is not recommended to buy NFT due to lack of experience.
+Speed bonus is a key reason why you can hit six drives purchased by R14. Use materials such as Oil for movespeed increase, and Coconuts, which collect a significant amount of pollen on the early rounds, to help maximize speed bonus.
+If you get Stack Overflow on R2-5, consider turning it into an R25 run. Early stack is one of the most overpowered upgrades, and can single-handedly carry an entire run.
+It is not worth changing your hive to fit as many combos into it as possible, just prioritize taking bees apart of combos in the first place.
+Golden Cogmower spawns on R3/4/6, R12/14/16, R21/22 only.

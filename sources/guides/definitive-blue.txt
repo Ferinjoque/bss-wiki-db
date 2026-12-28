@@ -1,0 +1,3434 @@
+The Definitive Blue Hive Guide
+By: Shared through Abyssal Trench Network
+Original: https://docs.google.com/document/d/1i9rz9mGYeVQQD7j2PaBB5p2gZPp_PX1HP-0GltTlWgA/edit
+Text copy saved on 2026-12-27 and shared with the authors' permission. It belongs to them.
+Pictures are missing, and the original may be newer.
+
+----------
+
+For the best current
+Spreadsheets
+,
+Tools
+, and
+Guides
+:
+Abyssal Trench Network
+YouTube Guide
+by
+AG gaming
+Last Updated:
+6 Jun 2026
+Definitions
+⚜ Hive Setup
+⬖ 1.1 Baseline Blue
+⬙ 1.2 Hive Editing
+⬗ 1.3 Blue Progression
+⬘ 1.4 Honeyday Format
+⚜ Blue Essentials
+⬖ 2.1 Beequips
+⬙ 2.2 Amulets
+⬗ 2.3 Mutations
+⬘ 2.4 Levels / Gifting
+⚜ Macro Optimisations
+⬖ 3.1 Understanding Reports
+⬙ 3.2 Improving Honey
+⬗ 3.3 Macro Settings
+⬘ 3.4 Blessing Boosts
+⚜ Alt Construction
+⬖ 4.1 Tadpole Alts
+⬙ 4.2 Guiding Alts
+⬗ 4.3 Mondo Alts
+⬘ 4.4 Buoyant Alts
+⯁ 4.5 Alt Arrangement
+⚜ Disambiguation
+‡ 5.1 Bee/Beequip Placement
+‡ 5.2 Bee Power
+‡ 5.3 Blue Resources
+‡ 5.4 Bluf Comps
+‡ 5.5 Quest Comps
+Definitions
+BP
+= Blue Pollen
+HaH
+= Honey at Hive
+SSA
+= Supreme Star Amulet
+HPP
+= Honey Per Pollen
+BubP
+= Bubble Pollen
+TL
+= Token Link
+HD
+= Honeyday
+ATL
+= Ability Token Lifespan
+Tad Sync
+= {
+explanation
+}
+BFB
+= Blue Field Booster
+BMS
+= Bee Movespeed
+PMS
+= Player Movespeed
+HB
+= Hive Bonus
+CRaH
+= Convert Rate at Hive
+Bamb
+= Bamboo
+Bluf
+= Blue Flower
+Blue Ex
+= Blue Extract
+Glit Ex
+= Glitter Extend
+DP
+= Double Passive
+BAP
+= Bee Ability Pollen
+MRT
+= Monster Respawn Time
+In all cases of abbreviation use outside of context, which some readers may struggle to recognise, the word will link back to this section as a look-up table.
+🛑 DIS
+C
+LAIM
+ER
+It's strongly recommended that you read this
+entire guide
+as many sections are linked to each other and ordered in a way to
+compact as much info
+while staying
+comprehensible to new players
+.
+IF YOU AREN'T WILLING TO READ THIS WHOLE GUIDE, SKIP TO THE FOLLOWING SECTIONS WHICH ARE MOST IMPORTANT:
+Blue Progression
+Blue Essentials
+Improving Honey
+Macro Settings
+⚜ Hive Setup
+⬖ 1.1 Baseline Blue
+16 Buoyants | 7 Tadpoles
+=
+Bee can be removed under certain circumstances
+Possible Bee Removals
+F
+i
+l
+l
+B
+e
+e
+s
+T
+ap
+ol
+es
+Bu
+oy
+a
+nt
+s
+Can be dropped during severe overfilling for more Diamonds
+Try increasing cap before killing fill bees {e.g. Blessing / Beequips}
+Read
+Hive Editing
+for more info on the order of removal of fill bees
+You can go as low as 6 Tadpoles with 1500+ Polar during extreme overfill
+Generally, only go down to 6 during HD / with 200+
+Glit
+che
+d D
+riv
+es
+on Digi
+You can go as low as 14 during severe underfill [generally during early blue]
+You can realistically go lower, but always use 16 buoyants as a goal to aim for
+Gu
+mm
+y
+Ni
+n
+j
+a
+Fo
+cu
+s Pro
+duc
+ers
+Killed if running more than 6 but less than 13 Diamonds {
+why?
+}
+Removed during very rare cases such as Honeyday / endgame comps with 13+ Dias
+If your focus uptime is perfect [i.e. <2 per drops per hour], then you can drop a producer for another Diamond.
+Commander is always killed first
+Looker / 1 Music is removed next
+If you run TL Lizard, then dropping 1 Music is normally better, keeping Looker for better focus production +
+25%
+CritP
+When can I drop
+Fo
+cu
+s Pro
+duc
+ers
+?
+<500 Polar
+500-1000 Polar
+1500+ Polar
+5f
+= horrible
+6f
+= pretty bad
+5f
++ Stub
+= still horrible
+6f
++ Stub
+= good enough
+5f
+= horrible
+6f
+= decent
+5f
++ Stub
+= still horrible
+6f
++ Stub
+= ! good !
+5f
+= not good
+6f
+= good
+5f
++ Stub
+= ! good !
+6f
++ Stub
+= slight overkill
+— ‘
+f’
+stands for
+Focus Producers
+—
+Notable Bees
+B
+ea
+r
+Pu
+p
+p
+y
+Di
+gi
+ta
+l
+Single-handedly provides
+~1.5-2x increase
+in honey via
+bear morphs
+Owning it is not optional,
+buy or trade
+for it [
+currently 11-12 signs
+]
+Provides
+20% Bond From Treats
+//
+1.1x Capacity
+and +
+Focus
+via
+Reindeer Antlers
+If you don't have
+Reindeer Antlers
+, only run Puppy
+past lvl 16
+Is viable with 500 Blue + White drives for extra token uptime via corruption
+Only run if you have patterns for Bluf + Bamb with Digi stops
+Dia
+mo
+nd
+s
+Ex
+hau
+st
+ed
+Stu
+bbo
+rn Be
+e
+Via its passive ‘Shimmering Honey’, each Dia gains a
+50%
+Honey at Hive
+[+5% per lvl] bonus when converting
+With proper
+Mutations
++
+Beequips
+, you can effectively double your hourly honey with 3-6 Diamonds
+This is why all comps contain an increasing amount of Diamonds, as you should always push to add as many Diamonds as possible
+Gives
+20%
+White Field Capacity
++ best Token Link source
+Since Exhausted has infinite energy + only produces Token Link, making it considerably better than its alternative [Shocked] with mediocre TL + Haste
+Additionally, 20% WFC = 3% Pine Tree cap | 5% Bamb cap | 6% Bluf cap
+Provides
+15%
+ATL
+, giving the strongest boost to token uptime over any other bee
+Stubborn can occasionally be swapped for Hasty with
+15%
+PMS
++ best Haste production; however, this needs to be tested individually [Stubborn better as a rule of thumb]
+Additionally, comps with Digi means 15% ATL is substantially boosted in value
+Free Slot Utilisation
+Dia
+mo
+nd
+s
+T
+ap
+ol
+es
+Bu
+oy
+a
+nt
+s
+Vi
+cio
+u
+s
+Should always fill any free slots not being actively utilised, for example
+Buoyants when underfilling
+Tadpoles when overfilling
+Babies after gifting 6 Tadpoles
+…
+–
+Always push for as many Dias as possible
+–
+Up to 12 Tadpoles
+can be used if you underfill
+Past 12, another Diamond will provide more honey than a 13th Tad {
+why?
+}
+Up to 18 Buoyants
+can be used during overfill
+However, this is only really done during HD after killing all other fill bees, as a Diamond is almost always more effective for honey than a Buoyant past 16
+Used for the
+15%
+MRT
+reduction to slightly increase the rate of Polar Bear quest completion, along with
+high attack
+to help with Amulet grinding {
+Ant, Cog, and Stick
+}. Remove past 500 Polar, then add back when grinding for
+Gold
++ Cog
+Wi
+n
+d
+y
+Fu
+zzi
+es
+Ba
+bi
+e
+s
+Great utility bee, whose tornado ability helps greatly with fruit collection, and adds more pops
+on star
+. Additionally, its HB buff to clouds comes in handy if you have Guiding alts with Windy that spawn clouds for your main
+Windy should always be run unless:
+You have bought Tide / Hydro
+You are fully gifted
+You have access to Tad alts
+You don't have any Guiding alts
+Or if your macro server bans it
+1-2 Fuzzies must be run
+for pollination if you have 0 alts
+A total of 8 Fuzzies across 6 players is required to maintain full pollination
+This means each player in a macro server needs to run at least 1 fuzzy to maintain decent pollination
+Fuzzy is a filler bee and should be removed as soon as you develop alts
+4 Babies must be run
+until you have finished gifting 6 Tadpoles
+Both Baby + gifted Tads produce Baby Love [2x Pollen for 30s]
+You may remove 1 Baby per 1.5 gifted Tadpoles following the
+Gifting Order
+‼️
+Never run Shy / Lion / Frosty / Cobalt
+‼️
+— A Diamond will always provide more honey for that slot —
+⬙ 1.2 Hive Editing
+✧ Bee Classes
+Essentially, ‘Bee classes’ are roles a bee can perform within the hive.
+For example:
+Shocked
+=
+Token Link
+and
+Haste Producer
+;
+Looker
+=
+Fill Bee
+and
+Focus Producer
+1 Bee can provide multiple roles through classes; however, some bees are more efficient at completing said roles than others {e.g.,
+Looker
+is a faster focus producer than
+Commander
+}
+Bee classes are ordered from T0 {most efficient} to T5 {least efficient}, so use these to decide what bees to keep or remove
+Keep in mind, this list is not exhaustive; however, all the major changes to Blue Hives are listed
+Classes exclude bees that are deemed necessary by default {
+Festive
+/
+Bear
+/
+Diamond
+/
+Puppy
+}
+Honey Buffers
+Fi
+ll
+{
+They collect pollen
+}
+Recommended Amount:
+regulate based on fill
+Ca
+pac
+ity
+{
+They store pollen
+}
+Recommended Amount:
+as many as possible, regardless of fill
+Con
+ver
+t
+{
+They convert pollen
+}
+Recommended Amount:
+N/A, read below
+T0:
+=
+=
+>
+6th
+T1:
+>
+7th
+T2:
+>
+{solo}
+>
+8th
+=
+T3:
+=
+>
+>
+9-12th
+T4:
+>
+=
+{with people}
+T5:
+>
+=
+T0:
+>
+>
+=
+T1:
+>
+>
+T2:
+>
+17-18th
+T3:
+>
+>
+T4:
+{drains your bag}
+Recommended ratio: 16 Buoyants
+T0:
+//
+T1:
+{
+500 Blue Drives
+}
+//
+>
+T2:
+>
+>
+//
+=
+>
+Bee/Beequip Placement
+for more info
+Token Producers
+To
+ke
+n Li
+nk
+Recommended Amount:
+4-6
+Fo
+cu
+s
+Recommended Amount:
+5-7
+Has
+te
+Recommended Amount:
+1-3
+Me
+lo
+dy
+Recommended Amount:
+3-4
+T0:
+=
+T1:
+Basic
+T2:
+Cool
+>
+T3:
+Any Bee
+T4:
+Photon
+>
+Shy
+TL
+= strongest buff to
+token uptime
+T0:
+=
+T1:
+>
+T2:
+T0:
+T1:
+Bucko
+>
+T2:
+Cool
+T3:
+>
+T0:
+T1:
+Diamond
+=
+Cool
+T2:
+>
+Cobalt
+T3:
+Any Bee
+💡 Additional Hive Changes
+Stu
+bbo
+rn Be
+e
+Stubborn Bee is an essentially mandatory token uptime bee, but can be replaced by Hasty depending on each player {test for yourself}
+If you have a high number of Token Link Producers [6+] / 5%+ Token Lifespan in your Cog Amulet / running Paperclip, then you can consider removing it from your hive or substituting it for Hasty.
+However, Stubborn’s usefulness increases for high drive Digital comps [max coloured, 100+ glitched]
+For 90% of players, Stubborn is a must-have
+Win
+dy B
+ee
+Very valuable utility bee that is essentially mandatory for all of Blue
+Tornado
+= fruit collection [gifting / tide / hydro / blue ex] and more pops per popstar in a macro server
+Tornado will move randomly, and thus pop bubbles outside where players can reach [uncontested bubbles]
+Irrelevant if you run Tad alts since you should be hitting the 250 pop cap regardless
+Gifted bonus
+= buffs clouds substantially when running guiding alts with Windy
+You should only drop windy if you meet the following conditions:
+Fully gifted with
+Tide
++
+Hydro
+Don't run
+2+ Guiding alts
+Windy should 100% be dropped after tad alts
+Always drop Windy during HD / if your Macro Server doesn't allow it
+Di
+git
+al B
+ee
+An amazingly versatile bee that will serve to greatly buff both fill and token uptime with the correct drives
+In its current state, Digi provides a very minor buff to blue hives, even with decent drives
+This is mainly due to Digi patterns for Bluf and Bamb being gatekept, meaning Digi is basically degraded into a wasted slot
+With that said, if you play actively at all, Digi is a must-have. Start doing coloured drive runs as soon as possible, that way if you want to blessing boost / transition to another colour, you will have a much easier time doing so.
+If and when Bluf + Bamb Digi patterns become public, Digi is worth running with 500 Blue + White drives
+Use
+BAR
+Mutation as smileys won't be strong enough due to low drives
+Only run
+GA%
+with ~200+
+Glit
+che
+d D
+riv
+es
+/ whenever you active-play
+⬗ 1.3 Blue Progression
+Assumptions:
+You continually work on improving Amulets and Beequips
+This includes learning how to trade + wax more value, and constantly doing Ant / Stick / RBC for better stats
+Set individual goals for endgame tools
+E.g., Petal, Hydro, Heat-Treated, and colour-specific collectors should be obtained ASAP without a strict timeline.
+More info on tool progression below
+You are competent enough to make personal decisions
+- test everything, do not rely on this progression to get you through Blue.
+Development of alts should always be occurring independently of the progress in your main
+Reds
+need 3-4 on-field alts + coconut helpers
+Whites
+need 4 on-field alts + coconut helpers
+Blues
+need 2 Tad alts + 2 guide alts + 1 attack alt
+WARNING
+: comps here are generalised progression, do not copy these 1:1 without a proper understanding of what each Bee/Beequip contributes
+Test what works best for you and develop based on what your macro tells you
+e.g., keeping 6 Focus producers because you have worse uptime; running whistle instead of Bead lizard because you can't afford it; using more/less Tadpoles based on how you fill [same with Buoyants], etc…
+✧ Stage 1:
+Earlygame Blue
+13-14 Bubbles | 5 Diamonds
+⚜️ Hive Explanation
+📝  Bee Changes
+💡 Progression
+As we are unable to roll for Mythics [due to lack of honey], we use Bubbles as placeholders for Tadpoles + Buoyants. Bubble Bees allow us to independently build bloat, as you most likely don't have access to a macro server with Blues, you can rely on. Additionally, Bubble Bees produce both Bubbles + Bombs which makes it considerably more impactful for fill compared to Frosties or Ninjas. Diamonds are run for extra HaH when converting + source of Blue Boost.
+/
+: Can be removed once all Bubbles are replaced with mythics
+/
+: Should be gifted but not required
+: Normally overkill for token uptime when coupled with Stubborn, test for yourself
+If your uptime is fine, kill Hasty for another Bubble
+: Run since you most likely have <500 Polar + need it for Amulet grinding
+Get any SSA with Popstar [stats don't matter for now]
+Replace Bubbles with mythics [12 Tadpoles + any Buoyants]
+2/5 Popstar [with Blue pollen and Convert rate]
+48 Bees
+Level up to 15
+✧ Stage 2:
+Transition Blue
+10 Buoyants | 12 Tadpoles | 2 Diamonds
+15-13 Buoyants | 10-12 Tadpoles | 3 Diamonds
+14 Buoyants | 10 Tadpoles | 5 Diamonds
+⚜️ Hive Explanation
+📝  Bee Changes
+💡 Progression
+This section of Blue is used to bridge the gap between Early Blue and Honeymaking Blue at lvl 18+. We aim to maximise our hourly to speed up progression through gifting, levelling, and rolling for SSA, while maintaining utility bees such as Windy + Vicious for Amulet + tool grinding [which should be done continuously].
+: Can be killed as soon as you hit 500+ Polar [normally ~lvl 17]
+Add back when grinding for Gold+ Cog Amulet
+: 12 are run at lvl 15 as a baseline, but lowered to 10 as fill improves [Amulets / Beequips]
+: Required for Baby Love since 0 Tads are gifted, remove 1 per 1.5 gifted Tads
+: Takes up any extra slots, aim for ~13-16 at this stage but don’t worry too much about Buo count
+: Decent buff to honey but not monumental since we're only running 2-5
+Mutate with CA% as soon as you get them using Bitterberries [aim 15%+ CA]
+Follow
+Bee/Beequip Placement
+for positioning
+: Replaces Whistle as a more effective Beequip, but for a higher sign cost [~4-6]
+50 Bees [don't level above 15 before this]
+4/5 Popstar [with BP, CR, BAR/CC/Pollen]
+Level up to 16
+Gift 6 Tapoles [to replace Baby bees]
+Improve SSA [either high stat 4/5 or decent stat 5/5]
+Level up to 17
+Gift all Buoyants
+3/5 Double passive SSA [With BP and CR]
+Level up to 18
+✦ Stage 3:
+Honeymaking Blue
+Full Diamond Comp
+[can maintain
+80x+]
+Semi Diamond Comp
+[can’t maintain 80x+]
+16-17 Buoyants | 8 Tadpoles | 8-9 Diamonds
+17 Buoyants | 9 Tadpoles | 6 Diamonds
+—DISCLAIMER—
+Past this point, all comps will assume you have at least 1 Tad alt.
+Full Diamond comp works fine without alts, but is substantially worse as you can't rely on Tad sync for fill / hit 250 pops per star.
+⚜️ Hive Explanation
+📝  Bee Changes
+💡 Progression
+Now that we are lvl 18 and fully gifted, we should be able to RBC boost for 80x+ blessing comfortably, meaning we can push past the limit for Diamond count to maximise our honey per hour. If you are unable to maintain blessing for long periods of time, we run Semi Dia comp until lvl 20, where we transition to another colour.
+: Removed as I’m assuming you can maintain perfect focus uptime with 6 producers
+If you begin to drop focus 2+ times per gather, add it back
+: If you can't maintain 80x, 6 Diamonds are the limit since, if you run any more, you will need to drop them when blessing boosting [i.e., during HD]. If you can maintain 80x+, then there is no limit. In this comp, 8 Diamonds are run as your fill won't be strong enough to run more while maintaining 7-8min gather times.
+: Is dropped as I'm assuming your alts have enough fuzzies to fully pollinate without your main’s help.
+: Removed its usefulness decreases dramatically once your hive is fully gifted and you no longer need the extra blueberries
+Finish gifting all Bees
+Mutations of
+Musics
+,
+Bear
+,
+Bubble
+, and
+Diamonds
+[remember to mutate Musics + Bubble + Diamonds with RJ]
+Diamonds should already be mutated with
+~15%+ CA
+using Bitterberries, so now you can improve the Mutations to
+25%+ CA
+using RJ and Blueberries [be wary of fruit costs]
+Improve DP SSA [either high stat 3/5 or decent stat 4/5]
+Transitioning to Blessing Boosting Blue [if you can maintain 80x blessing]
+Blessing Boosts
+can be performed now, as your capacity + fill should now be good enough to consistently boost 80-100x comfortably
+Once you boost 80x+, you should either:
+Transition to full diamond comp
+Boost again for higher blessing [100x]
+If you can't maintain blessing, ignore this section and just stay as semi-dia
+Level up to 20
+✦ Stage 4:
+Endgame Blue
+Standard Endgame Comp
+[Outside Beesmas
+]
+Glitter Extend Comp
+[Inside Beesmas]
+16 Buoyants | 7 Tadpoles | 10 Diamonds
+16 Buoyants | 6-7 Tadpoles | 12-13 Diamonds
+⚜️ Hive Explanation
+📝  Bee Changes
+💡 Progression
+These comps assume: you macro with 2 Tad alts + 1-3 Guiding alts, very high stat Amulets + Beequips, and have a decent chunk of bees fully mutated. Past this point is a long path of optimisation and a lot of alt-building to push to lvl 22 + any leaderboards.
+/
+4th
+: Can be dropped at 1500+ Polar, assuming that focus uptime remains perfect
+Even with high polar, 5 Focus producers may not be the best choice for your hourly, so please test for yourself
+Run Focus + 3 Musics if you struggle with fill and need the 25% CritP, if not, then just run 4 Musics [Lizard covers TL + Melody is ignored]
+Generally, Looker + 3 Music is better for most endgame comps, but 4 Music becomes optimal with Digi comps [500 Blue + White drives]
+/
+: Removed for Glit Ex comp, as fill should be good enough to allow you to do so
+/
+7th
+: Can be dropped if overfilling, but pretty rare unless you have ~250+ glitched drives / another good source of fill
+: Added back for Glit Ex comps with 13+ Dias, as it buffs Dia Power more than a 14th Dia [
+why?
+]
+: Is viable to replace with ATL on cog, test the difference for yourself
+Hasty becomes substantially worse with Digi comps that rely more strongly on a larger volume of tokens
+: Is added back only if you run 2+ Guiding alts while macroing
+: Replaces a Buoyant with 500 blue + white drives [only if you have a Digi pattern]
+: Replaced by Berets + Wreath for higher sign costs
+This stage is under the assumption that you stay Blue:
+Mutations on all bees [high CA on Diamonds]
+Blessing boosting + maintaining 100x
+Progression of Glitched Drives on Digi [daily R20/25]
+The Official Blue RBC Guide
+Moving to lvl 21 [Diamonds first]
+Getting 200+ Stickers on the stack to macro with
+Finalisation of alts, Amulets, Beequips, and tools
+If you have coding knowledge or you’re planning to learn how to make your own macro or macro features, check out:
+The Perfect Blue Hive Macro Setup
+Tool Progression:
+🟦
+Blue Border
+= Get
+Tide
+before
+Petal
+if you macro for
+22h+
+per day /
+16h
++ and
+🟥
+Red Border
+=
+Hydro
+and
+Heat
+can be skipped for
+PoP
+directly
+◻️
+White Border
+=
+Petal
+/
+Hydro
+/
+Heat
+should realistically be bought before transitioning
+Extra:
+Work on it whenever possible for Amulet grinding.
+Buy once you have 500 glues from the daily dispenser.
+Good buff for blue, mandatory if switching.
+⬘ 1.4 Honeyday Format
+Section 1:
+Preparation
+Mandatory
+Optional
+80x+ blessing
+24h of all nectars
+5x wealth clock
+288+ Blue extracts / Oils / Enzymes
+100x Blessing
+192 Purple Potions
+~1750 Dice
+96 Glitter
+~105 Jelly Beans
+4-10 Loaded Dice
+Galentine Blessing
+Section 2:
+Macro Settings
+Turn Off
+Wealth clock
+Build 5x before turning off for extra x1.05 HPP
+Quests
+Dispensers
+Blue Field Booster
+[turn on if you aren't doing 4x]
+Any
+Collect / Kill
+tabs
+‘
+Nectar Sipping
+’ for
+Planters
+Keep On
+Planters
+Pine Tree Gather
+[
+Kettle
+]
+Material Usage
+:
+Always use
+Blue Ex
+,
+Enzymes
+, and
+Oils
+[
+every 10 mins
+]
+You can switch Blue Ex for
+Purple Pot
+[
+every 15 mins
+]
+You can add
+Jelly beans
+[
+every ~28 mins
+]
+Make sure to already have the bonus maxed before macroing
+Always keep 2 slots available for
+Dice + Glitter
+if you are doing AFB
+Auto Field Boost
+[only if you are planning to do HD with 4x Pine]
+AFB cycles between dice + glitter to maintain 4x boost constantly
+Optimal settings are shown below
+Make sure to set Dice + Glitter to whatever slot they are in for you
+Section 3:
+Hive Composition
+15-16 Buoyants | 6 Tadpoles
+=
+Bee can be removed under certain circumstances
+Possible Bee Removals
+Free Slot Utilisation
+: can be killed if running less than 13 Diamonds {
+why?
+}
+: can be removed for another Diamond / Stubborn if uptime is good
+: If your uptime is perfect, you can drop 1 music for another Diamond / Looker
+Hi, can you like not read this pls
+7th
+: can be added if underfilling [less than 10 converts per hour]
+Order of addition: Bubble > 7th Tad > Cool > Basic > Tabby
+Aim to get 12 converts per hour
+: 1-2 can be added for severe overfill [
+14+ converts per hour]
+If you are only slightly over, it's usually better to just add more Dias instead
+: can be added for faster travel from Field -> Hive, test for yourself [usually worse]
+: should be added if you have 2+ Guiding alts that can spawn clouds for your main
+: run only if you have 500 Blue + White drives in place of a Buoyant
+Since 4x means we only gather in Pine, and Kettle has built-in Digi stops, this means Digi is viable for all players during HD
+: If you really struggle with focus uptime [2+ drops per gather], Looker can be added
+If all other token uptimes are fine, you can replace a 4th music with Looker, sacrificing a token link source for significantly better focus uptime
+Example Comps
+Lategame Honeyday Comp
+[No Guiding alts
+]
+Endgame Honeyday Comp
+[With Guiding alts]
+16 Buoyants | 7 Tadpoles | 11 Diamonds
+15-16 Buoyants | 6 Tadpoles | 14-15 Diamonds
+*Honeyday Example Hourly*
+Good
+Bad
+Max nectar
+Great mats [Super Smoothie, 4x]
+100x Balloon Blessing
+Galentine Shrine
+9x Mondo [attack alt]
+Good fill times [12 per hour]
+Good token uptime
+No jellybean love
+Bad reindeer blessing
+⚜ Blue Essentials
+⬖ 2.1 Beequips
+🎀
+Beequips
+are one of the most important parts of a good hive.
+They provide unmatched buffs to fill, token production, capacity, and general honeymaking.
+The following tables will outline what Beequips to run, along with their general range of stats [ranging from 0 to ~50 val each]
+Currently, only 13 slots are available, which is why each slot must bring something valuable to your hive
+14 and 15 slots are possible if you completed Bee Bear’s 2020 Beesmas quest
+All comps will assume you only have 15 slots. But, each comp will indicate which Beequips to remove for 13 slots.
+Beequip prices can change rapidly, so please refer to
+Tabby V
+for the updated sign values of all Beequips {and Stickers}.
+MANDATORY BEEQUIPS
+Run on:
+2 Pinecones
+🎄
+Most important Beequip for Blues
+Stats:
+15-19%
+Pine Tree Capacity
+8-11%
+Pine Tree Pollen
+1-2% Bee Ability Rate [run on Bear]
+Run on:
+Camphor Lip Balm
+Most impactful fill Beequip
+Stats:
+13-20%
+Bubble Pollen
+1-6%
+Gold Bubble Pollen
+{CAUSTIC}
+2
+BubP
+:
+~1
+GBP
+Run on:
+/
+2 Elf Caps
+🎄
+Source of HaH + little convert bonus. Do not run without HaH
+Stats:
+1-6%
+Honey at Hive
+20-30%
+Convert Rate at Hive
+2-7%
+Convert Rate at Hive
+[HB]
+Run on:
+Candy Ring
+Largest source of HaH
+Stats:
+5-10%
+Honey at Hive
+40-50%
+Convert Rate
+Run on:
+Snow Tiara
+🎄
+Double buff to Cap via BFC + WFC with CA%
+Stats:
+5-7%
+Blue Field Cap
+4-5%
+White Field Cap
+25-30%
+Convert Rate
+Run on:
+Reindeer Antler
+🎄
+1.1x Cap from Reindeer fetch. Focus source to help drop another producer.
+Stats:
++Focus
+|
++Reindeer Fetch
+{GUARANTEED}
+1-4%
+Capacity
+[HB]
+RECOMMENDED BEEQUIPS
+Run on:
+Rose Headband
+Highest source of CA of any Beequip, essentially a condensed-down Diamond
+Stats:
+60-80%
+Convert Rate
+You can ignore the
++Capacity
+stat
+Run on:
+Toy Drum
+🎄
+Guaranteed Haste with decently common BAP
+Stats:
++Haste
+1-5%
+Bee Ability Pollen
+Run on:
+Autumn Sunhat
+Decent source of Cap + CA; very good BAR
+Stats:
+10-14%
+White Field Cap
+15-20%
+Convert Rate
+10-15%
+Bee Ability Rate
+Run on:
+/
+Bead Lizard
+Great TL source with extra BubP on the side
+Stats:
++Token Link
+{CAUSTIC}
+1-3%
+Bubble Pollen
+[HB]
+10-15%
+Gather Bubble Chance
+OPTIONAL BEEQUIPS
+Paperclip
+Gives
++Token Link
++
+1-3% Ability Token
+Lifespan
+.
+Currently, the price is too volatile to consider
+Run on:
+/
+any
+Rare
+Bee
+1-2 Berets
+Can give
+1-4% BFC
+,
+1-2% Cap
+, and
+10-15% CA
+. An amazing source of decently cheap cap, usually run for 15 slot comps.
+Run on:
+Whistle
+Provides
++Haste
+for free, and nothing else. Generally, just a placeholder for better Beequips
+Run on:
+/
+Festive Wreath
+🎄
+Chance for
+1-3% HaH
+. Very valuable if you can afford the high cost.
+Run on:
+1-3 Beesmas Tree hats
+🎄
+Very cheap source of
+4-7% CRaH
+and
+10-20% CA
+. Amazing placeholder for Beequips like
+Wreath
+/
+Berets
+.
+Run on:
+Pink Shades
+Source of
++Focus
+can be used in some comps to drop Looker for another Diamond.
+SCC
++
+SCP
+is ignored since you can't maintain 10x Precision
+[
+20% SCC
+]
+Run on:
+[
+move
+Lizard
+to
+Stubborn
+]
+Beequip Management:
+Counting all 12 mandatory + recommended Beequips, we are left with 1-3 extra slots to fill with optional Beequips.
+Generally, you should start with 1-3
+Tree hats
+, then remove them for
+Festive Wreath
++ 2
+Berets
+[might take you a while!]
+Keep in mind, Wreath is only better than Tree hats with ~3% HaH [100+ val] and Berets are only better than Tree hats with ~1-2% Cap + ~3% BFC [50+ val each]
+If you still have any extra slots [i.e., no signs at all], you can use a
+Whistle
+from
+Dapper Bear Shop
+You can find specific stats on B
+eequips
+in the
+Beequip Spreadsheet
+. Please keep in mind that “
+weight
+” is not the same as “
+chance
+”.
+⬙ 2.2 Amulets
+Key of Amulets:
+Stats in
+blue
+= Most important stat [required for the Amulet]
+Stats in
+green
+= Good stat [should be sought after]
+Stats in
+orange
+= Filler stat [decent buff]
+Stats in
+red
+= Hurtful [avoid entirely]
+Any stats not listed mean it doesn't matter whether you run it or not.
+Star Amulet
+⭐ 5/5 |
+BP = CR > BAR > CC = Pol
+Stat
+range:
+up to
++70% Blue Pollen
+up to
+1.25x Convert Rate
+up to
++7% Bee Ability Rate
+up to
++7% Critical Chance
+up to
++20% Pollen
+PASSIVES:
+Popstar
++
+Shower
+/
+Guiding
+Shower
+=
+much better for active play [RBC]
+Guiding
+=
+used to self-guide blessing boost
+Both give 1.25x Capacity
+4/5
+high stats
+> 5/5
+low stats
+3/5
+CR and BP
+= 4/5
+CR or BP
+Ant Amulet
+⭐ 5/5 |
+BP > CC = CritP >> PMS > WP
+Stat
+range:
+up to
++30% Blue Pollen
+up to
++3% Critical Chance
+up to
++50% Critical Power
+up to
++3 Player Movespeed
+up to
++30% White pollen
+[
+R
+B
+C
+]
+PMS
+>
+Pol
+>>
+Attack
+|
+WP
+=
+RP
+PMS
++
+WP
+=
+most
+optimal
+Pol
+=
+only
+slightly worse
+than PMS
+Attack
+=
+helps with
+RBC
+These stats don't matter too much. Focus on getting higher
+BP
+/
+CC
+/
+CritP
+instead
+Cog Amulet
+⭐ 5/5 |
+BubP > BP > ATL >> BIC > BA
+Stat
+range:
+up to
++30% Blue Pollen
+up to
++30% Bubble Pollen
+up to
++15% Ability Token Lifespan
+up to
++5% Blue Instant Convert
+up to
++15% Bee Attack
+[
+R
+B
+C
+]
+Stick Bug Amulet
+Stat
+range:
+up to
++300k Capacity
+up to
+1.25x Convert Rate
+up to
++30% Blue Pollen
+up to
+-15% Monster Respawn
+up to
++2 Blue Bee Attack
+[
+R
+B
+C
+]
+up to
++30% Blue Bomb Pollen
+King Beetle Amulet
+Stat
+range:
+up to
++100% Convert Rate
+up to
++1 Bee Attack
+up to
++100% Bamboo Pollen
+up to
++100% Any Field Pollen
+[
+R
+B
+C
+]
+Blue Flower Pollen
+- DO NOT RUN
+will cause insta-fill during Tad Sync
+Only run as a
+Bluf Comp
+Moon Amulet
+Stat
+range:
+up to
++250k Capacity
+up to
++8% Honey Per Pollen
+up to
++10% Bond From Treats
+Movement collection
+- DO NOT RUN
+Destroys flowers for no reason.
+Always replace your first
+11 Amulets
+to max out the
+capacity
+stat.
+Shell Amulet
+Stat
+range:
+up to
+15% Goo
+up to
+65%
+Stump Field Pollen
+up to
+5% Pollen
+up to
++25 Convert Amount
+up to
++30% Any Field Pollen
+[
+R
+B
+C
+]
+⬗ 2.3 Mutations
+Key of Mutations:
+BMS
+=
+Bee Movement Speed
+up to
++5
+BAR
+=
+Bee Ability Rate
+up to
++4%
+CA/Convert
+=
+Convert Amount
+up to
++28%
+GA/Gather
+=
+Gather Amount
+up to
++28%
++6
+BMS
+| +5%
+BAR
+| +29%-30%
+CA
+/
+GA
+are
+possible
+, but it’s extremely rare
+Convert
+/
+Gather
+Mutations should always be
++% NOT +#
+❗
+higher level Bees
+= larger chance for
+higher level Mutations
+❗
+Important notes:
+Mutations on
+Rare
+,
+Epic
+, and
+Legendary
+bees should be rolled with
+Royal Jelly
+instead of bitterberries [do NOT turn ‘until gifted’]
+You can then gift them with Fruits instead
+You CAN also roll mythic Mutations with RJ, but the cost will be insane
+~872T per unique mythic with either
+BMS
+/
+BAR
+, reserved for lvl 21+
+If you don't plan to stay blue long-term, don't bother with Mutations on mythics.
+With that said, mutating
+Musics
+,
+Diamonds
+, and
+Events
+temporarily may be worth getting regardless of whether you stay Blue
+Mu
+tati
+on O
+r
+der
+Key of colours:
+Dark Blue
+= Instant mutate [
+get in conjunction with bee]
+Blue
+= highest priority [
+get at lvl 18
+]
+Red
+= high priority
+Orange
+= lower priority
+Bitterberry
+Mutation
+order:
+Diamonds
+>
+Digi
+>
+Bear
+>
+Tadpoles
+>
+Event Bees
+>
+Buoyants
+RJ
+Mutation
+order:
+Diamonds
+>
+Bubble
+=
+Musics
+>
+Token link & Focus Producers
+>
+Rest
+—
+Rares
+,
+Epics
+, and
+Legendaries
+can be obtained at any time past lvl 18 {
+be wary of fruit cost
+} —
+BMS
++ all other
+Rare
+/
+Epic
+/
+Leg
+BAR
+CA
+GA
+[for active-play / 100+
+Glit
+che
+d D
+riv
+es
+]
+Buoyant
+,
+Tabby
+, and
+Festive
+should
+NOT
+hold
+CA%
+Mutations, as they steal convert opportunities from
+Diamonds
+.
+This table shows
+optimal
+Mutations. However,
+BAR
+/
+BMS
+is interchangeable for Mythic / Event bees; just aim for high stats [i.e.
+3%+
+BAR
+/
+4+
+BMS
+]
+This doesn't apply to
+Rare
+/
+Epic
+/
+Leg
+Mutations. Stick to
+4+ BMS
+exclusively.
+💡
+How should I mutate Dias?
+Mutate with
+Bitterberries
+Mutate with
+RJ
++
+Blueberries
+Mutate with only
+RJ
+– Roll for mutations manually –
+Advantages
+No honey cost at all
+Helpful during early-blue when you have 0 honey to spend on RJ
+Disadvantages
+Extremely inefficient when rolling for high CA%
+Takes forever and costs ~10k for
+25%+ CA
+Bitterberries are better spent on Events / Mythics that cannot be rolled using RJ
+– Roll for dias using Auto-jelly set to ‘
+Legendary
+’ and ‘
+Mutation
+’ –
+Advantages
+Much cheaper on honey [
+only
+~5t per
+]
+Allows you to push to
+25%+ CA
+easily
+Useful early-on when you don't have trillions to spend
+Disadvantages
+Very heavy on Blueberry usage [
+1/12k
+gifting chanc
+e]
+May not be worth using if mutating a lot of Dias
+Can interfere with purchasing Tide / Hydro / Gifting / …
+– Roll for dias using Auto-jelly set to ‘
+Legendary
+’, ‘
+Gifted
+’,  and ‘
+Mutation
+’ –
+Advantages
+No fruit cost [
+Dias are gifted
+when rolling
+]
+Useful when bulk-mutating / when not concerned about getting high mutations on Dias
+Disadvantages
+Way more expensive in comparison [
+~100t+ per
+]
+High CA% isn't guaranteed meaning you can spend hundreds of trillions and never get nothing good
+Consensus
+For levels 13-17:
+Mutate with
+Bitterberries
+IMPORTANT: do not go overboard looking for high CA%, at this stage just stick with the first mutation you get
+You should only be running 1-6 Dias so it shouldn't cost more than ~2k bitterberries
+For levels 18-20:
+Mutate with
+RJ
++
+Blueberries
+at this stage you do not have enough honey to consider mutating with only RJ but you also need high mutations to increase honey [especially if going full-dia comp]
+You should already be fully gifted so you should have the blueberries spare to use this method
+For levels 20+:
+Mutate with only
+RJ
+//
+RJ
++
+Blueberries
+both methods are viable as you have the fruits + honey needed to use both
+your choice is up to preference / depending on if you'd rather spend honey or fruits
+⬘ 2.4 Levels / Gifting
+Levelling
+Past lvl 18, once you are
+fully gifted
+with a good
+4/5 Double Passive SSA
+, the remainder of your honey will be poured exclusively into levels, which is why optimisation is key to
+maximise the level buffs
+with the
+least amount of honey.
+You may choose to directly skip levelling filler bees [
+only used for Hive Bonus
+] to instead prioritise other, higher value bees [i.e. Dias + Digi]
+Each subsequent increase in level provides the following for a bee:
+10%
+Convert Amount
+5%
+Gather Amount
+5%
+Max Bee Energy
+3%
+Bee Movespeed
+Plus any additional bee-specific level buff
+Order of levelling
+Diamonds
+{+
+2.5% HaH level bonus
+}
+Digital
+{
++
+1s corruption | +5% dupe token lifespan
+}
+Bear
+Musics
++
+Bubble
+Tadpoles
+{
++2s frog lifespan | +2% gifted chance
+}
+Buoyants
+{
++2s balloon time | +0.5% gold chance
+}
+Focus
+/
+Haste
+producers
+Rest
+Gifting
+Between lvl 15-18, you will be primarily focused on gifting. This will be done via the
+Ticket Shop
+, which you will use to convert
+Honey -> Tickets -> Star Treats
+to feed to your bees. Simultaneously, you will use the
+Wealth Clock + Blueberries
+to help with the grind.
+Gifting can be done using RJ. This
+should only be done if the cost of
+500 Tickets exceeds 15T
+📝 Note: Level-specific timing for gifting is included in
+Blue Progression
+Each bee you gift receives the following buffs:
+1.5x
+Attack
+1.5x
+Convert Amount
+1.5x
+Gather Amount
+Unique Gifted Hive Bonus
+[doesn't stack]
+Plus any additional bee-specific gifting buff
+Buoyant
+= +5% Golden Balloon Chance |
++Surprise Party
+Tadpole
+= +10% Gifted Frog Chance | +20% Gather Bubble Chance |
++Baby Love
+Fuzzy
+= +4 Flower Gather Pollination |
++Pollen Haze
+Order of gifting
+1 Buoyant
+{1.2x Capacity
+}
+1 Fuzzy
+{
+1.1x Bomb Power | +Pollen Haze
+}
+1 Tadpole
+{
+25% Bubble Duration
+}
+6 Tads
+[
+to remove Baby bees
+]
+8 Tads
++
+10 Buos
+14 Buos
+Rest Tads
+[
+10-12 Tads
+]
+Rest Buos
+[
+15-16 Buos
+]
+⚜ Macro Optimisations
+⬖ 3.1 Understanding Reports
+Section 1:
+reading fill
+💧
+Underfilling
+🌊
+Overfilling
+Balloons fill under 75% during Popstar
+Results in low backpack% when gathering and flat lines in honey/sec
+Fill time:
+8-10 minutes
+Examples:
+Warning:
+Underfilling may be caused by lag, frequent drops in uptime, or bad macro configuration.
+Balloons completely fill up.
+Results in returning to the hive prematurely, and bumps in honey/sec during Popstar
+Fill time:
+<6 minutes
+Examples:
+Warning:
+Really short gathers might result in converting your Hive Balloon before balloons can reach your hive [i.e. during HD].
+Section 2:
+indicators
+*Endgame Example Hourly*
+Macro Server:
+Balloon Aura
+= a lot of
+balloons
+on the field
+1-3x = macroing along
+3-6 = macroing with 3-4 bad players
+6-8 = macroing in full server /
+Buoyant alt
+8-10 = 6 fully gifted players / 2+
+Buoyant alts
+[and a lot of luck]
+Very reliable indicator to see if a person is in a good / bad macro server
+Honey
+/
+Pollen Marks
+= a lot of
+surprise parties
+Mainly noticeable in fully gifted servers, not too reliable
+In the hourly example, there is a
+Buoyant
+alt; however its ungifted, thus the lack of marks from surprise parties
+Planters:
+A very good way of realising if your macro has
+broken
+When max planters are auto-set to 2
+Show when macro timings have
+desynced
+Indicated progress of the player + knowledge about settings
+Candy planter
+usage = bad settings
+Using macro time and comparing it to nectars, you can get an idea of whether the player has good or bad macro settings.
+Buffs:
+Mondo Blessing
+Indicates bad settings [only turn on if you can get
+6x+
+]
+Leads to a loss of 1 gather attempt that isn't worth 10% pollen
+Example hourly is with a
+Mondo
+Alt that allows for 8x blessing
+Wealth Clock
+Should be at 5x at all times, then turned off unless you are really ungifted / need the extra tickets for stack uptime.
+Balloon Blessing
+Shows if a player is willing to put any effort into improving hourly
+If blessing is set by macro, you can get a good estimate for how strongly you deflate / how little capacity upgrades you have [higher blessing = stronger deflation]
+Bubble Bloat
+Indicates progression + if macro has broken or started drifting
+Inability to build 6x
+bloat
+quickly means the person is either lagging or is macroing solo with a horrible comp [i.e. using
+frosties
+instead of
+bubbles
+]
+Section 3:
+token uptime
+Baby Love
+/
+Inspire
+Shows very reliably how gifted a hive is, since its tokens can be produced without bounds
+Focus
+Shows a lack of producers [i.e. dropping Commander prematurely]
+If running 6+ producers and still dropping 5+ per hour means lag or very low Polar
+Blue Boost
+Both Diamonds + Tadpoles produce Blue boost, meaning that any drops indicate high server lag.
+Haste
+Constant rhythmic drops in
+haste
+can show the usage of Windy
+Haste should automatically return to 10x after a tornado; there may be a lack of haste-producing Bees/Beequips
+— Use the example hourly as a guide of how token uptime should look —
+⬙ 3.2 Improving Honey
+Section 1:
+Base Techniques
+Nectar
+By far the most important buff in the game, giving multiplicative boosts to many vital stats, providing ~
+2-5x increase in honey
+Aim to maximise the number of max nectars you can maintain by ensuring you have the
+best settings
+for your time spent macroing, and by buying as many
+endgame planters
+as possible.
+Max Nectar Stats:
+1.5x Honey at Hive
+[
+]
+1.27x Honey Per Pollen
+[
+1.05x per max nectar
+]
+2x Convert Rate at Hive
+[
+]
+2.25x Convert Rate
+[
+1.5x
+| 1.5x
+]
+20% Unique Instant Convert
+[
+]
+5% Bee Ability Rate
+[
+]
+1.1x Bee Attack
+[
+]
+2.25x Blue Pollen
+[
+1.5x
+| 1.5x
+]
+2x Blue Convert Rate
+[
+]
+2x White Pollen
+[
+]
+2x White Convert Rate
+[
+]
+2.25x Red Pollen
+[
+1.5x
+| 1.5x
+]
+2x Red Convert Rate
+[
+]
+Balloon Blessing
+Gives a multiplicative buff to both Capacity and Honey at Hive
+up to
+4x Capacity
+|
+2.5x HaH
+at
+100x Blessing
+Increasing blessing will ALWAYS serve to increase your
+honey per hour
+,
+regardless of fill / comp
+, and becomes monumentally important with
+alts + full diamond comp
+, as getting
+80x+
+is the only way to fix overfill with
+Tad sync
++ incredible buff to
+Diamond Power
+.
+If your reaction to reading this is ‘
+I can't macro 24/7, so it doesn't apply to me
+’, don't think like that! Unless you lose your blessing multiple times a day, you should NEVER let your macro set your blessing - too often do people with 45x blessing asking why they don't make enough with diamonds.
+You can easily push to 50x+ with ~15m of work / 80x+ with ~1h of work
+Read
+Blessing Boost
+for more info on boosting technique
+Polar Power
+Provides a multiplicative stat to max bee energy per Polar Bear quest completed
+1.05x Max Bee Energy
+per stack with no limit
+Bees sleep less, stay on the field longer, produce more tokens, and substantially boost
+token uptime
+,
+fill
+, and
+hourly honey
+100-200:
+DANGER ZONE
+200-500:
+Really Bad
+500-1000:
+Acceptable
+1000-1500:
+Good
+1500-3000:
+Excellent
+DON'T STOP MACROING POLAR UNTIL YOU REACH
+QUEST GRANDMASTER
+[
+2.25x Capacity
+]
+I cannot emphasise this enough:
+start macroing polar now
+! Don't wait any longer, as the last thing we want is going
+full diamond comp with 500 polar
+and needing to continue macroing it when optimally we shouldn't be wasting time on that.
+There really is no ‘
+correct
+’ time to start macroing. If you can do the quests, then you're already starting too late.
+Your minimum goal is 1500 to avoid being limited by polar. Keep in mind that
+Vicious
+=
+~5% increase in polar
+/
+gather interrupt
+=
+~16% increase in polar
+Macro Settings
+Wrong patterns, paths, or priorities can make or break an hourly report
+Common setting errors:
+Mondo
+killing should always be turned off
+Steals
+1 gather attempt per hour
+Make sure that your
+nectar goals
+are
+correct
++
+unique
+to your account
+Always keep ‘
+Gather Interrupt
+’ turned off for
+quests
+Blue Extracts
+should always be used unless you really need the extra blueberries
+Ensure your patterns + paths for Pine, Bamb, and Bluf are optimal
+links to
+all paths + patterns
+are listed in
+Blue Resources
+Use
+Skillet
+/
+Plate
+instead of
+Kettle
+for pine if you lag a lot
+Gather time
+should be set to
+7-10 mins
+[
+10 is fine for most
+]
+Read
+Macro Settings
+as an example of correct settings
+Macro Servers
+Macroing with other people will substantially buff your fill / hourly through:
+More
+balloons
+= higher
+balloon aura
+.
+More
+frogs
+= more
+pops on Popstar
+.
+More
+fuzzy bees
+= better
+pollination
+.
+❓
+How to find a good Macro Server
+Make sure the server is in your
+region
+{Asia, Africa, NA, etc.}
+Not a strict requirement, but it will lower your hourly
+Check that the server
+resets regularly
+{to prevent lag}
+Every
+6-24h
+preferably
+Ensure that the server has
+4-6 active Blue hives
+macroing
+With
+8 total Fuzzies
+across all players for pollination
+Players should be at around your level of progression, if not higher
+Preferably, a DM-only server with the
+same players
+Allows for easier coordination of players + more consistent hourlies
+To find these servers, try joining big
+BSS Discord servers
+{
+Natro, BSS official, Revolution
+, etc.} and use the ‘
+search
+’ bar to find appropriate macro servers for you to join
+Make sure you get at least
+150+ pops per Popstar
+,
+preferably 200+
+, along with a
+5x+ balloon aura
+constantly
+Obviously, a server's ability to meet this criterion is directly based on its lvl requirement, meaning you shouldn't expect a lvl 15 server to reach this
+Simply try to always be the worst / close to the worst person in a server
+❗
+Keep in mind, having alts instead of a macro server will be much more efficient and effective for lag, pops, and pollination than a lobby full of players
+Alt Accounts
+Words really can't overstate how important and integral alts are to blue. A singular Tad alt will single-handedly buff your hourly by
+2-3x
+Start building alts now
+! There really is no putting it off, nor is there a ‘
+too early
+’ when it comes to building them. The sooner the better, always.
+Without any Tad alts, you are extremely limited to what fill you can achieve.
+Even with perfect Amulets + Beequips, you will struggle to fill as a full diamond comp with 80x blessing.
+Visit
+Alt Construction
+for more info on building alts + what they provide
+Alt Arrangement
+also details the
+order of alt creation
++
+RAM requirements
+Material Usage
+❓
+For regular, non-HD macroing, 3 materials are viable to use:
+[
+1.2x Blue Pollen
+]
+Unless you are actively going for
+Tide
+/
+Hydro
+[
+i.e. 70%+ of materials complete
+], or if you are completely ungifted, there is no reason not to macro with
+Blue extracts
+[
+1.25x Convert Rate
+]
+Not as mandatory as
+Blue extracts
+, but should be used constantly during
+B
+e
+e
+s
+m
+a
+s
+unless you desperately need the extra pineapples
+Keep in mind, you will not be able to 100% maintain enzymes like you can with blue ex, since your
+pineapple
+income
+is considerably lower than
+blueberries
+.
+Mainly save them for macroing in
+B
+e
+e
+s
+m
+a
+s
+/ with
+Glitter Extend
+[
+Glitter Extend BFB
+]
+Can be used to extend the duration of Blue Field Booster by
+15 minutes
+and gives
+100%+ Boosted Field Pollen
+, meaning an insane increase in honey
+Keep in mind the 100% extra pollen will drastically change fill, so make sure you change your hive to maintain close to
+7-minute fill times
+[
+remove more fill bees for dias
+]
+Glitter extend costs
+1.33 glitter per hour
+[
+4 per 3 hours
+], meaning constant glitter ex is pretty unsustainable
+Generally, Glit Ex is only done during
+B
+e
+e
+s
+m
+a
+s
+, where honey per hour has a much higher ceiling.
+Sticker Stack
+Serves to basically double honey per hour with a decent stack
+Sticker Priority Guide (for all Hives)
+for
+Blue Hive priority
+These only include
+133
+of the most important stickers for Blue
+Each sticker is
++10s
+to
+15m timer
+up to
+1h
+[
+240 stickers
+]
+However, you should only consider running Stack with
+200+
+Otherwise, Stack would not last long enough to properly upkeep
+Max [blue] Stack Stats:
+Capacity
+Convert
+Pollen
+Instant Convert
+Misc
++325,000 Capacity
++56% Capacity
++5% White Field Capacity
++2% Blue Field Capacity
++10% Blue Bee Convert Rate
++175% Convert Rate
++30% Convert Rate at Hive
++10 Convert Amount
+x1.01 Pollen
+x3 Common Bee Pollen
++7.5% Pollen
++11% White Pollen
++10% Blue Pollen
++2.5% Gifted Bee Pollen
++8% Event Bee Pollen
++2% Mythic Bee Pollen
++15% Legendary Bee Pollen
++20% Epic Bee Pollen
++35% Rare Bee Pollen
++25% Common Bee Pollen
++21% Bee Gather Pollen
++0.5% Bee Ability Pollen
++3% Duped Ability Pollen
++6% Bubble Pollen
++10% Bamb/Bluf/Pine Field Pollen
++10% Rare Bee IC
++1% Unique IC
++5% Event Bee IC
++5% White Bee IC
++3% Gifted Bee IC
++20% Bee Gather IC
++4.5% Honey Per Pollen
++12% Honey At Hive
++15% Critical Power
++1% Ability Token Lifespan
++0.5% Bee Movespeed
++1% Tool Swing Speed
++1% Ticket Chance
++0.25% Bee Ability Rate
+Section 2:
+Hive Changes
+Fixing fill
+First read
+Understanding Reports
+to know what ‘
+overfill
+’ and ‘
+underfill
+’ mean and look like
+💧 Underfilling
+🌊 Overfilling
+Fixes:
+Amulets
+[higher
+BP
+,
+CC
+,
+CritP
+]
+Beequips
+[Lip balm, Toy drum, etc.]
+Macro servers
+[bigger
+Popstars
+]
+Tad alts
+[
+Tad sync
+= carries fill]
+Hive changes
+10-12 Tadpoles
+Remove
+Buoyants
+[
+12-14
+]
+Gifting
+Don't add
+Frosty
+/
+Shy
+/
+Lion
+/
+Cobalt
+Fixes:
+Blessing
+[up to
+4x Capacity
+]
+Double Passive SSA
+[
+2.5x Capacity
+]
+Beequips
+[
+Sunhat
+,
+Tiara
+,
+Pinecones
+, etc.]
+Sticker Stack
+[
+50%+ Capacity
+]
+Hive changes
+16 Buoyants
+Remove
+Tadpoles
+[
+6-8
+]
+Remove
+filling bees
+[for Diamonds]
+Cool
+,
+Basic
+,
+Tabby
+, etc.
+‼️
+IMPORTANT NOTE:
+Overfilling or underfilling is NOT a bad thing; it's just part of progression. You aim to get your hourly as high as possible, not to make your fill look nice
+You cannot expect your fill capabilities at
+lvl 13
+to be as strong as a
+lvl 17
+hive with the same Buoyant count.
+Underfilling
+can be good, as it indicates you run too many
+Buoyants
+, meaning you can remove a few for more
+Diamonds.
+Overfilling
+can also be good, as it indicates you run too many
+filling bees
+, meaning you can remove a few for more
+Diamonds
+.
+Progression
+A straightforward way of increasing honey per hour is simply
+progressing in the game
+Read
+Blue Progression
+for more info on the order of events
+Make sure you have completed
+all previous steps
+before moving on to the next
+Additionally to this, you should constantly be improving
+Amulets
++
+Beequips
+It's really hard to illustrate how significant these 2 buff your entire report and are almost always the reason you are unable to
+fill
+/ maintain
+good uptimes
+Each stage of progression contains its
+own comp based on level requirements
+. There's nothing wrong with copying them 1:1, but common changes that you should basically always change are:
+Tad:Buo ratio
+based on
+fill
+[
+look at table above
+]
+Running/dropping
+Commander
+based on
+focus uptime
+[
+make sure it’s perfect
+]
+More specific changes are listed in the hive explanation of each comp
+Common Hive errors
+Mutations
+Mutations on
+Musics
+,
+Bubble
+, and
+Bear
+considerably buff their effectiveness for the slot,
+producing tokens
+/
+gather bubbles
+at a much faster rate.
+Seldom do I see people mutate properly, and at the correct time
+As soon as you hit lvl 18
+, nothing is stopping you from instantly getting
+4+
+BMS
+on
+4
+Musics
++
+Bubble
+.
+It should only take
+~10t
+and a
+few hours
+of RJ rolling [
+which can be automated with
+Natro Auto-jelly
+]
+Diamonds
+It's very common to ignore/misinterpret how many Diamonds you should be running and at what stage, which can greatly harm your hourly earnings
+Instead, try following these
+3 guidelines
+:
+always try to
+run as many Diamonds
+as possible at all times
+If you are
+underfilling
+, remove
+Buoyants
+for more Dias
+If you are
+overfilling
+, remove
+fill bees
+for more Dias
+Unless there is something astronomically wrong with your set-up, more dias should always increase your hourly
+At 80x+ blessing
+, there is
+no cap for how many Dias
+you can run
+At <80x blessing,
+you are capped at
+6 Dias max
+Token Producer
+Disclaimer:
+This guide has no idea what your token uptime looks like
+Comps include the number of token producers I believe you should be running based on
+average
+Polar
++
+Amulets
++
+Beequips
+for that point in progression
+E.g. if you see
+semi-dia comp removing Commander
+, but your focus uptime is horrible [
+low polar / no antlers
+],
+then don't remove it!
+An
+extra token producer
+during bad uptimes will provide more honey / fill for the slot than another
+Tad
+/
+Buo
+/
+Dia
+can.
+This is true for all tokens besides
+Haste
++
+Bombs
+Baby Bees
+Baby love provides a
+2x Pollen
+for
+30s
+, making it a
+non-negotiable
+token that
+must
+be sustained
+to maintain a decent level of uptime.
+4
+Babies
+or
+6 gifted
+Tadpoles
+must be run
+IMPORTANT
+: You should only remove
+1 Baby for every 1.5 Tads
+you gift.
+DO NOT
+make the mistake of dropping babies before you should, as it will
+substantially lower your hourly
+As stated above,
+this guide doesn't know your token uptime
+, so some people may need as
+many as 8
+or as
+few as 5
+gifted Tads
+to maintain good uptime. It's up to you to be able to differentiate when to stop
+As a rule of thumb
+,
+6 gifted Tads
+are enough for most
+Section 3:
+Miscellaneous
+Lag Management
+🖥️ PC lag
+⏳Ping lag
+📊 Server lag
+Low / unstable FPS
+;
+Check with
+F5 + Shift
+Fixes:
+Lower graphics settings
+Run fewer RDPs
+High ping + input delay
+;
+Check with
+F3 + Shift
+Fixes:
+Macro in your region
+Add
+input delay
+Occasional freezing
+;
+Check with drops of
+Blue Boost
+Fixes:
+Reset server/group disconnects
+Every 6-12h in a full server
+Examples of lag:
+🎯Points to look out for:
+2+ drops in Blue Boost per hour
+Bad focus uptime (with 6+ producers)
+Haste drops without Windy
+IMPORTANT
+: these drops may also be caused by
+low Polar Power
+Make sure you have at least 500 Polar before considering lag
+Drift Prevention
+❓Drift is the over/undercompensation of movements from your macro, causing you to move outside the field over time
+Fixes:
+Reduce lag [explained above]
+Turn on ‘
+Drift Comp
+’ in Natro Settings [requires
+Supreme Saturator
+]
+If your camera is buggy, disable ‘
+Gather with Shift Lock
+’, or try going in/out of
+Fullscreen
+Use
+Plate / Skillet
+instead of
+Kettle
+as a pattern
+Settings can be found in the Natro Discord Server
+Use an R6 Roblox character model
+Deflation Issues
+🎈Deflation is a mechanic of balloons where they lose pollen over time. The amount of pollen deflated per tick depends on your balloon's size relative to your bag.
+For example, if your balloon holds the same amount of pollen as your bag size, you will lose
+3.33…% of your pollen in 10 minutes
+. In contrast, if your balloon is 100x larger than your bag, you will lose
+99.9% of your
+pollen in 10 minutes
+.
+This means deflation is a bigger issue for later-game players with great fill.
+Contrary to popular belief, deflation is constantly occurring, not just over a certain threshold, meaning everyone is affected constantly.
+🛑 Prevention/assistance to deflation:
+Set gather time to 7-10 mins
+Maximise capacity upgrades to increase backpack size {even if you underfill}
+Beequips, Bees, Blessing…
+Use Diamonds as filler slots for extra HaH without increasing fill.
+Token Uptime Perfecting
+Main factors affecting uptime:
+Polar Power:
+bees sleep less and produce more tokens
+The main driving force for uptime, aim for 1500+
+Bees
+: Stubborn, Hasty, Shocked, and Digi all help the lack of buff uptime
+Stubborn
+is the baseline for every hive but may be substituted for
+Hasty
+Test the difference for yourself
+Both Hasty and Stubborn can be run simultaneously, but it is not recommended [option for <200 Polar]
+Shocked
+can be added to combat any lack of Beequips as an early-game blue
+Should be treated as a temporary solution and be removed as soon as possible
+Digital
+with
+500 Blue + White drives
+should be run instead of a 16th Buoyant for token uptime via corruption
+Additionally, a high Glitched Drive count allows for much higher uptime with fewer producers [meaning more dias]
+However, running Digi for token uptime requires patterns for Bluf and Bamb with Digi stops, which aren't publicly available yet.
+Additionally, increasing the number of token sources [e.g. Commander for focus] / TL producers [i.e. Exhausted / Musics] also helps
+Beequips
+: Bead lizard, Toy Drum, Whistle, and Paperclip all provide extra uptime tokens [Haste / TL]
+Bead lizard and Toy Drum should be run either way
+Whistle and Paperclip are more early-game options with low Polar Power
+Amulets
+[Ant & SSA],
+Nectar
+[
+Motivating
+/
+Refreshing
+], and
+Mutations
+[
+BMS
+/
+BAR
+] can serve as additional buffs to token uptime and production
+Test what options work best for you and adjust as you see fit!
+Keep in mind that if your uptime is perfect for a specific token, it may mean you can remove some producers of that token for more Tadpoles / Diamonds / Buoyants
+E.g., Focus uptime is perfect, indicating that you may be able to drop Commander in place of another Diamond.
+It is generally not recommended to remove all token uptime bees [i.e., no Hasty / Stubborn / Shocked] unless your uptime is perfect across all tokens.
+An exception to this may be during Honeyday, where token uptime is degraded, but even then, Hasty’s 15% PMS is valuable enough to run.
+⬗ 3.3 Macro Settings
+🖱️
+Revolution
+vs
+Natro
+:
+Currently,
+Revolution Macro
+can
+match
+Natro Macro
+’s performance and outperform it in several aspects.
+Additionally, Revo offers native Tad Sync, Vic Hop, and Global Relay services.
+However, it is considerably more hardware-intensive than Natro
+The Guide will cover Natro Settings as it's the most common, but Revolution can be configured the same way.
+Keep in mind, patterns are currently better for Honeymaking than AI Gather
+Gather
+Collect
+Kill
+Boost
+These are the optimal settings you should be running at all times
+Changes:
+Kettle
+can be swapped for
+Skillet/Plate
+if you have high lag
+[bluf + bamb batterns will only activate if you Tad sync]
+Pattern + Path downloads can be found in
+Blue Resources
+Changes:
+Clock:
+permanently on {except during HD}
+Mondo:
+ALWAYS off {even if the server asks to}
+Glue Dispenser:
+run until you buy
+Gummy Boots
+Robo Pass:
+turned on until max
+Blue + White drives
+Blender:
+permanent to maintain Blue Ex while macroing
+Beesmas:
+Feast
+,
+Samovar
+, and
+Stocking
+should be perma-on
+—
+Rest is self-explanatory
+—
+Changes:
+Monster Respawn Time:
+unique to each player
+Sum of
+Vicious
++
+Stick Bug
+Amulet
+Turn off ‘
+Gather Interrupt
+’ during bug runs
+Vicious:
+provides very bad rates; if you do turn off
+Clover
+King + Tunnel:
+optional for extra
+glitter
++
+loot
+, rest off
+Stump Snail:
+seldom worth turning on
+If Snail is dead = Stump field is added to
+BFB rolls
+Snail Amulet is not worth the time cost for
+~3-5% pol
+—
+Rest is self-explanatory
+—
+Changes:
+Gather in Boosted Field:
+ONLY if you Tad sync
+Sticker Stack:
+only for endgame with 200+ Stickers
+Make sure you can keep up with tickets
+Wind Shrine:
+for Galentine Blessing during Beesmas
+Material Usage
+Slot 2:
+Blue Extracts
+- always on unless you're saving berries
+Slot 3:
+Enzymes
+- only on during HD / Glit Extend
+Quests
+Planters
+Status
+Settings
+Changes:
+Polar:
+turn on permanently unti
+l Quest Grandmaster
+Bucko:
+turn on when grinding for
+Hydro
+/
+Tide
+Riley:
+requires sources of
+Rage
++
+Red Boos
+t to macro
+—KEEP ‘GATHER INTERRUPT' OFF—
+DO NOT COPY THESE SETTINGS BLINDLY
+—Follow this guide to optimise your planter settings—
+Complete Planter & Nectar Guide
+Changes:
+Nectar Sipping:
+turn off during HD
+—Follow this guide to set up hourly report—
+How To Setup Discord webhook | Access hourly graphs! | Bee Swarm Simulator, Natro Macro
+Changes:
+Reset your webhook every few days to prevent issues
+Read
+Understanding Reports
+for more info on reading reports
+Red Border
+=
+Unique to each player
+Changes:
+Convert Balloon:
+set to ‘
+Always
+’ during HD
+Key Delay:
+increase if you have
+high lag
+MoveSpeed Correction:
+only if you have
+Supreme Saturator
+Extra Tips / Tricks
+—Notable Features—
+Auto jelly when getting Mutations for
+Rares/Epics/Legs
+Click ‘F4’ for a built-in autoclicker
+‘Auto-Hatcher’ when getting Gifted Basic
+Remote Desktop Protocol {RDP}
+RDP allows a player to macro on multiple accounts simultaneously / in the background
+Follow this guide to set it up:
+How To Macro In The Background | Bee Swarm Simulator
+Natro Extension Settings
+WIP WILL BE ADDED SOON, READ
+BLUE RESOURCES
+FOR MORE INFO
+⬘ 3.4 Blessing Boosts
+Balloon Blessing can give a multiplicative buff to the 2 most important stats for blue: Honey at Hive + Capacity. Increasing blessing will always lead to a substantial buff in hourly, while being the only form of balancing fill from Tad sync lategame.
+Stan
+dar
+d
+Ble
+ss
+ing
+If you can't maintain your blessing,
+RBC blessing boosts
+may be a waste of resources.
+Instead, you can do a Standard Blessing Boost before starting to macro for 50-60x blessing.
+This can be done with
+3-4x Pine Tree boost
+,
+Purple Potion
+, and
+Sticker Stack
+while remaining on the field for 15 minutes  [use micro converters to achieve this]
+Make sure to stay under balloons as much as possible
+Boost on the side facing the ace shop + in a full macro lobby to ensure you fill all balloons fully
+Pros
+Cons
+Easy to set up + boost
+Low cost
+Accessible to most macroers
+Lower blessing [not as effective]
+Long-term higher cost
+Loaded dice, Purp potion, Micros
+Consensus
+:
+use if you can't maintain blessing for 30+ days but can for 2-3 days at a time
+Only let your macro set your blessing if you lose it multiple times per day
+RB
+C
+B
+less
+ing
+Due to the soft-cap placed on balloons past 25x your capacity on the field, to push past ~55x+ blessing, we need to abuse the RBC capacity upgrades to spawn balloons much larger than normal and get to 80x+
+Read
+The Official Blue RBC Guide
+for more info on
+R
+B
+C
+Blessing Boosts!
+⚜ Alt Construction
+Refer to
+The Complete Alt Account Guide
+for more info on alts!
+⬖ 4.1 Tadpole Alts
+Tadpole alts are the
+most important
+kind of alts for
+blue hives
+.
+Tad alts allow for much
+bigger Popstars
++
+pollination
+Makes macro servers redundant, meaning
+lower lag
+Allows for
+Tadpole Alt Sync
+{~50-100% boost in honey + fill}
+Red
+and
+White
+hives rely on
+Fuzzy alts
+instead
+Reminder
+: Tad Alts can work below level 20, but are substantially less effective. You can choose to transition during Honeyday, then keep progressing them outside of
+B
+e
+e
+s
+m
+a
+s
+.
+🎖️ SSA Passives:
+Scorch
++
+Pop Star
+is the norm to maximise time on the field
+Solo Pop
+can be run for lvl 15 alts, but is not recommended
+Tad Alt Comps
+Comps for
+2 Tad alts
+Comps for
+1 Tad alt
+15 Fuzzies
+[11+4] |
+10 Buoyants
+[5+5] |
+47 Tadpoles
+[20+27]
+13 Fuzzies | 5 Buoyants | 18 Tadpoles
+13 Fuzzies | 5 Buoyants | 18 Tadpoles
+🍯Hive changes:
+Shocked should remain ungifted unless you have
+a Coco belt
+If you cannot get
+BMS
+/
+BAR
+on Mythics, use
+Energy
+instead
+Ninja is added past lvl 18 [otherwise base
+BMS
+is too low]
+Bucko + Bumble is replaced by Cool bees if the alt runs a double passive
+Digital is run for Map corruption [use
+Blue Drive
+on it]
+Drop for another Tadpole if not unlocked / low drives
+🎀 Beequip changes:
+Bead Lizard
+needs
+Token Link
+Paperclip
+needs
+Token Link + Token Lifespan
+Antennas
+need
+Bee Ability Rate
+Use bubble lights for any extra Beequip slots
+⬙ 4.2 Guiding Alts
+❓Guide Alts spawn
+Guiding Stars
+in the fields your main is grinding on.
+This gives your main x1.25 Capacity, Convert Rate, and Pollen
+Also used for main support {clouds, parties, gifts, etc.}
+Guiding Alts with
+Windy Bee
+will macro on the same field to prevent Clouds from spawning on fields other than your main’s. Attack alts should not sit in Mountain Top 24/7 for this reason.
+Ensure that
+Pine Tree
+,
+Blue Flower
+, and
+Bamboo
+are your top 3
+least gathered fields
+[in that order] for Guiding Star to land more frequently
+The lowest field has a
+33.33%
+chance of being picked
+The second-lowest field has a
+26.66%
+chance of being picked
+The third-lowest field has a
+20%
+chance of being picked
+This is only possible if you go early red with your alt
+Complete Early Red Progression Guide
+🎖️ SSA Passives:
+Scorch
++
+Guiding
+is the norm to maximise time on the field
+Guiding Star
+is the only thing we care about [solo Guiding must be run for Mini Guiding alts with DSA]
+‘Combo-Guiding Comp’ must run
+Shower
++
+Guiding
+as the main utility of the comp is to spawn Coconut Combos quickly, and thus requires the extra inspire tokens.
+Guide Alt Comps
+Standard Guiding Comp
+Mini Guiding Comp
+40 Boost Producers / 5 Buoyants
+30 Boost Producers / 5 Buoyants
+‼️Diamond bees vs Cool bees
+Diamonds are slower boost producers than Cools; however, they can get you to the Honey Gift LB [star signs income].
+However, you need 50 bees to get to LB. This means higher lag + slower guiding. Mini-guides are guaranteed not to get to LB.
+Even with multiple Diamond guiding alts, you may still struggle to reach LB, which is why comps include Cool bees for faster guide rot.
+🍯Hive changes:
+It is recommended you level up
+Buoyants
+,
+Festive
+,
+Windy
+, and
+Digital
+to lvl 15/20
+Rage bees
+are interchangeable with
+Shocked bees
+[test difference]
+Usually not beneficial unless you desperately require the haste uptime
+Windy
+is used to send clouds to your main that buffs
+25/50% Pollen
++
+10/20% UIC
+.
+Alternative Boost token producers
+Cool
+= faster Boost token production
+Riley
+= Slightly slower tokens, but +attack and x1.25 energy
+Diamond
+= Slower, but can get you to Honey Gift LB
+Shy
+= Slower than Diamond, but can grow planters much faster.
+Precise
+= Inconsistent token production, used for attack-guide hybrids
+35/45 bee mini-guides cause less lag if you run more than 1 guide alt
+🎀 Beequip changes:
+Bead Lizard
+needs
+Token Link
+Paperclip
+needs
+Token Link + Token Lifespan
+Antennas
+need
+Bee Ability Rate
+Use bubble lights for any extra Beequip slots
+⬗ 4.3 Mondo Alts
+❓Mondo alts are accounts that specialise in killing Mondo every hour
+This gives your main x5-10 Mondo blessing
+1.1-1.2x
+Convert rate at hive
++
+Capacity
+;
+10%
+pollen
+Allows for
+Attack alt sync
+{attack hive leaves in between Mondo kills to reduce lag}
+🎖️ SSA Passives:
+Scorch
++
+Saw
+is the norm to kill Mondo the fastest
+Mondo Alt Comp
+Ratio: 25 Precise / 13 Spicy
+🍯Hive changes:
+Hive should be a
+minimum lvl 20
+to achieve good blessing
+Digital
+should have high
+Red
+and
+Glitched
+drives
+[with
+Blue drive
+equipped]
+Red Drives
+increase Digital’s Personal Damage {low priority}
+Glitched Drives
+increase the
+Damage Dealt
+to
+Mind Hacked
+mobs, and the duration of the buff {high priority, but a lot harder to obtain}
+🎀 Beequip changes:
+Bead Lizard
+needs
+Token Link
+Paperclip
+needs
+Token Link + Token Lifespan
+Pink shades
+need
+Super Critical Chance / Power
+Whistle
+needs
+Melody + Super Critical Power
+⬘ 4.4 Buoyant Alts
+❓Balloon alts aim to provide your main with balloons on fields
+This gives your main 8-10x Balloon Aura consistently
+1.2x
+Pollen
+and
+20%
+Honey From Tokens
+~80 Buoyants
+across all alts are needed for constant 10x, but
+45 Buoyants
+is standard to prevent lag + maximise space
+You can choose to run a 3rd Tad alt instead of a Buoyant alt if you struggle hitting 250 pops per star [i.e. very high lag]
+Also gives some on-field support to main {Clouds / Goo / Festive Mark / …}
+🎖️ SSA Passives:
+Scorch
++
+Guiding
+is the norm to maximise time on the field
+Realistically, any passives can be run given that you have Scorch for drain. Aim high stats on SSA instead [i.e., 7% BAR]
+Balloon Alt Comp
+Ratio: 37 Buoyants
+🍯Hive changes:
+Rage should remain ungifted unless you have
+coco belt
+If you cannot get
+BAR
+on Buoyants, use
+Energy
+instead
+Buoyants
+MUST
+remain ungifted, as ‘Surprise Party’ is very inconsistent and not worth the increase in lag
+Vector is optional to buff Festive Mark duration [change for another Buoyant]
+Digital is run for Map corruption [use
+Blue
+Drive
+on it]
+🎀 Beequip changes:
+Bead Lizard
+needs
+Token Link
+Paperclip
+needs
+Token Link + Token Lifespan
+The 1 Paperclip on
+Rage
+should only have
+Token Lifespan
+Antennas
+need
+Bee Ability Rate
+Use bubble lights for any extra Beequip slots
+Beequip slots are really flexible for Balloon alts, so feel free to run whatever you prefer for QoL
+⯁ 4.5 Alt Arrangement
+This section should serve to inform you on what alts you should develop in what order, as a general basis. Each increment shows the priority, including the required RAM to run that setup. If you don't have enough RAM to move onto the next setup, don't bother making more alts.
+Additionally, if you are planning on creating
+3+ lvl 20 alts
+, I'd recommend developing an initial
+lvl 15 Tad alt
+to help speed up progression for the alts.
+Alt progression:
+1 Tad
+[4 GB]
+2 Tad
+|
+1 Guide
+[8 GB]
+2 Tad
+|
+3 Guide
+|
+1 Attack
+[16 GB]
+2 Tad
+|
+1 Buo
+|
+3+ Guide
+|
+1/2 Attack
+[32 GB]
+Important note:
+Never run all RDPs on 60fps, as it's a complete waste of resources
+Main Account
+= 30-40fps
+Attack alts
+= 25-30fps
+Tad / Buo alts
+= 20fps
+Guiding alts
+= 15fps
+Account Synchronisations
+Allows for alts to react to in-game events, meaning:
+Tad Sync = Tad alts move to the main’s boosted field
+Guide Sync = Guiding alts follow to fields close to your main to spawn clouds
+Attack Sync = Attack alt leaves the server to a second VIP after killing Mondo
+On the newest Natro version, there is no working Tad / Guide / Attack sync; certain independently made Natro extensions do contain these syncs + Revo contains native Tad sync if you have the hardware to run.
+Currently, the best publicly available version is Ray’s Macro [
+link
+] with a working Guide + Tad sync, along with many more features than Natro.
+⚜ Disambiguation
+‡ 5.1 Bee/Beequip Placement
+In order to help optimise our hourly output, we need to maximise the conversion percentage of diamond bees to their fullest by strategically placing bees. Attempting to minimise distance from diamonds to hive balloon, while keeping high convert bees [
+Tabby
+,
+Festive
+,
+Gummy
+,
+Buoyants
+] further away.
+We begin by measuring the relative distance from a direct line to the balloon [x], and each subsequent increasing slot. Ensuring to take secondary measurements in between slots since the 2nd and 4th columns of the hive are elevated by half a slot. After that, we take head-on measurements of hive slots to measure the horizontal distance from the balloon to construct a triangle to measure the distance for each slot.
+Plotted on a hive comp, we get these values. Luckily, each measurement is a horizontal and vertical mirror, meaning we only need to measure ~12 slots rather than 50.
+In this graph, the
+darker the slo
+t, the
+closer it is to the balloon
+, and the
+more that slot is going to convert
+. The value ‘
+x
+’ is the
+point of conversion
+, while the multiplicative distance from that point is.
+We can see the
+top 2 slots
+of
+columns 2 and 4
+are the furthest, which is where we will put our
+highest-converting
+non-Dia
+bees.
+Conversely, the centre 2 slots are closest and thus will be used for the 2 highest mutated diamonds, and the 2 best
+CA%
+Beequips
+.
+DISCLAIMER
+: These calculations were performed on a small balloon [only ~100b], meaning for players with bigger balloons, the hitbox of the balloon will increase, and the point bees travel to will be higher.
+tl;dr the bigger the balloon = the higher you want to place Diamonds
+Convert Bee competition:
+We want high-converting non-diamond bees to be pushed as far from the hive balloon as possible. That way, diamonds can convert a higher % of the balloon through their HaH bonus.
+Tabby
+>>
+Digi
+[
+with max Blue Drives
+]
+>
+Gummy
+>
+Buoyants
+>
+Festive
+Diamond Beequip placement:
+Certain beequips will provide more
+CA%
+than others, since green stats on a beequip are multiplicative, we want the diamond with the highest CA% Mutation + closest to the centre of the hive to hold the beequip with the highest CA%.
+Rose Headband
+>>
+Candy Ring
+>
+Snow Tiara
+>
+Elf Caps
+=
+Tree Hats
+>
+Autumn Sunhat
+‡ 5.2 Bee Power
+Bee Power is a relatively simple way to find out how effective the next bee of the same type we add will buff the overall ‘Power’ of all the bees combined. To simplify, just how much the next bee we add will buff the total [percentage difference] using the equation:
+=
+the next bee you add [i.e. if I'm adding a
+12th Tad
+then
+x=12
+]
+=
+the % increase of the bee on the sum [i.e. a
+12th Tad
+means =
+~9% increase
+in Tad Power]
+Following this equation, we find that Bee Power decreases exponentially following a
+reciprocal graph
+, basically meaning Bee Power drops dramatically as you keep increasing bees [
+going from 100% increase with the 2nd bee -> 25% with the 5th bee
+]
+DIAMOND POWER
+We can apply this to our thinking to explain, for example, why we remove gummy past 13 diamonds, as a
+14th Dia
+=
++7.7% to overall Dia Power
+, while
+Gummy
+[
+with its
+5% HPP
+HB
+] provides a buff to
+all 13 previous Dias
+, that overall increases Dia Power more than a 14th Dia could for that slot.
+TADPOLE POWER
+Additionally, this can also help explain why the order of fill bee removal when overfilling is
+8th Tad
+>
+Basic
+>
+Tabby
+>
+7th Tad
+>
+Cool
+>
+6th Tad
+=
+Bubble
+. This is because:
+8th Tad
+=
+14.3%
+7th Tad
+=
+16.6%
+6th Tad
+=
+20.0%
+This means that the fill provided by
+Basic
++
+Tabby
+is greater than an
+8th Tad
+, but less than a
+7th Tad
+, which is why they are sandwiched in between [same with
+Cool
+]
+Keep in mind that
+Tad Power
+≠
+increase in fill,
+otherwise
+Bubble
+[
+with 1.25x bubble pollen
+] would be better than a
+6th Tad
+[
+with only +20% Tad Power
+], however, Tads also provide more than just bubbles [
+e.g. baby love + blue boost
+], making a 6th Tad roughly equal to a Bubble in fill overall
+BUOYANT POWER
+Finally, we can also apply this thinking to understand why all comps cap out at 16 Buoyants, even when overfilling
+16th Buo
+=
+6.67%
+17th Buo
+=
+6.25%
+18th Buo
+=
+5.88%
+This shows that past 16, the increase in Buoyant Power tapers off at ~5% for 17-20 Buos, meaning a Dia would provide more honey for the slot than a Buo past 16.
+‡ 5.3 Blue Resources
+For more Blue Hive resources:
+Blue Hive Central
+Patterns + Paths:
+Installation Guide
+Patterns:
+Honeymaking patterns:
+Main + Tad alts
+Dully Setup
+[
+Pine + Bamb + Bluf patterns for main + 2 Tad alts
+]
+Skillet
+in place of
+Kettle
+if you have high lag
+Guiding alts
+Use
+e_lol
+/ any other
+reliable pattern
+that won't drift for these alts
+If
+main
+in
+Pine
+=
+guiding
+in
+Pump
+/
+Cactus
+If
+main
+in
+Bamb
+=
+guiding
+in
+Pineapple
+If
+main
+in
+Bluf
+=
+guiding
+in
+Mush
+Rays macro
+is required for this, as it's the only public macro with
+Guiding Sync.
+Mondo alts
+Either use
+Diamonds
+or
+Revo’s
+AI gather
+[
+Pateron-exclusive
+] to maintain
+10x Precision
+Misc patterns:
+BestCactus
+Used during the development of
+Blue Guiding alts
+Complete Early Red Progression Guide
+for more info
+Paths:
+Dully Setup
+[
+Pine
++
+Bamb
++
+Bluf
+paths]
+Baspath
+[better
+Bamb
++
+Bluf
+paths]
+—Paths to fields where
+Guiding
++
+Mondo
+alts gather can be left as default—
+Macros:
+—each macro links back to its respective Discord server—
+– inside each server, contains an installation guide + troubleshooting –
+Natro Macro
+Not very hardware-intensive [can run many RDPs with Natro]
+Maintains good hourly honey
+Very customisable [open source]
+Limited features
+Rays Macro
+{
+custom extension of Natro
+}
+Same benefits as Natro
+With way more features + optimisations
+Force hourly
+Glitter Extend
+Tad Sync
+Better Sticker Stack
+Many more features coming + listed in Discord
+Revolution Macro
+Many more features than Natro
+AI gather for fruits
+Native Tad Sync
+Matches, and sometimes outcompetes Natro at honeymaking
+Way more hardware-intensive [need a very good computer to run RDPs with Revo]
+Consensus:
+I'd recommend starting with
+Revo
+if you have
+0 alts
+and need the extra features to progress faster, then switch to
+Ray’s
+if you run
+multiple RDPs with alts
+‡ 5.4 Bluf Comps
+As an endgame blue, you can decide if you want to main Blue Flower Field gathering, or if you want to be a general comp. Generally, bluf comps aren't really viable due to the extreme cost, but can provide extremely high hourlies with good luck.
+Blue Flower Comp
+15 Buoyants | 6-7 Tadpoles | 16 Diamonds
+‼️To main Blue Flower, you are pretty much required to run Glitter Extend‼️
+‼️Maining Bluf without running Glitter Extend will end up in a way worse hourly‼️
+🫐 Blue Flower Field Mains
+🌲
+General Comps
+Benefits:
+Will probably yield a higher amount of honey over time/can produce very impressive hourlies
+Less reliance on tokens like Focus, Melody; less need for Token Links and %ATL; no more need for Pinecones {more slots for Diamond Bees and convert beequips}
+Drawbacks:
+Your hourly depends 100% on BFB RNG [No Bluf Field Boost = Bad Hourly]
+Tide / Reindeer blessings are basically impossible to maintain
+More reliance on White Field Capacity buffs [Autumn Sunhat, Exhausted Bee]
+100% Reliance on Glitter Extend, and you are expected to run it non-stop
+Big commitment [Needs +%Blue Flower Field Pollen from KB, and KB is hard to replace]
+Benefits:
+Not reliant on RNG
+Some Important buffs are easier to upkeep {Tide Blessing, Reindeer Blessing}
+Hourly consistency no matter the field {Bluf, Bamb, Pine}
+Not reliant on Glitter Usage
+Drawbacks:
+Token uptime becomes a very high priority [fewer slots for Diamond Bees and convert beequips]
+You are pretty much forced to lose out on +%Blue Flower Field Pollen in KB [to prevent instafills]
+Will probably yield a lower amount of honey over time
+‡ 5.5 Quest Comps
+When trying to complete Riley quests for Heat-Treated / Dark Scythe, you will need to transition into a quest comp to speed up completion time. This is done via replacing Buoyants with Rage / Red boost producers [and field support].
+‼️Only transition to this comp if you are planning on doing 100+ Riley quests‼️
+‼️If you are planning on going red, you can just complete quests for Sycthe as red‼️
+comp inspired from:
+Blue Hive Guide
+Quest-Optimisted Comp
+4-6 Buoyants | 5 Tadpoles | 4-6 Diamonds
+Special thanks to:
+ditto
+, anglo
+,
+kris, crossfall, papo4kaa
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀
+⢀⠎⠉⢂⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⢀⠎⠀⡄⠈⡆⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⡎⠉⠀⠀⠀⠀⡰⢳⡀⠈⠉⠀⠀⠒⡄⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠈⠢⠀⠈⠫⡅⠀⠀⢈⠽⠋⠀⡠⠊⠁⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⢠⠃⢀⣇⠤⠤⣺⠀⠰⡏⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡰⠁⠀⠇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⡜⠀⠈⠀⣠⢄⠈⠁⠀⠇⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡠⠊⢀⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠣⠤⠒⠉⠀⠀⠁⠢⠀⠜⠀
+⠀⠀⡖⠐⠂⠠⠄⣀⠀⠀⠀⠀⠀⠀⡠⠊⠀⡠⠊⡇⠀⠆⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠑⡀⠀⢤⢀⣀⠀⠁⠐⠂⠠⠎⠀⡠⠊⠀⠀⠇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠐⡄⠈⢆⠀⠉⠑⠒⠠⠤⡠⠞⠀⠀⠀⠀⠀⠀⢠⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠄⠈⢢⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⠀⠘⠢⢄⡀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⢄⠀⢣⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠁⠒⠤⣀⠀⠁⠂⠄⡀⠀⠀⠀
+⠀⠀⠀⠀⠀
+⠀⠔⠂⠢⡀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡨⠂⢀⠇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠒⢤⡀⠀⠉⠂⡄
+⠀⠀⠀⠀⠀
+⠀⢀⠀⢀⠈⠢⠀⠀⠀⠀⠀⠀⠀⡀⠤⠀⢄⠀⠀
+⠀⠀⠀⡔⠁⢠⠊⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⠠⠔⠒⠉⠁⣀⠤⠄⠒⠁
+⠀⠀⠀⠀⠀
+⠀⢸⠀⢸⠳⢄⠀⠑⠄⠤⠐⠈⠁⢀⠀⢀⠎
+⠀⠀⠀⢀⠎⠀⡰⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡎⠉⢀⡀⠤⠐⠂⠉⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀
+⢸⠀⢸⠀⠀⠑⢄⣀⡠⠤⠒⢩⠃⠀⡌⠀
+⠀⠀⡠⠃⢀⣞⣀⠤⠤⠔⠒⠒⠉⠲⡀⠀⠀⠀⢠⠇⠀⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀
+⡀⠜⠀⢀⠀⠀⠀⠀⠀⠀⠀⢀⠆⠀⡜⠀
+⠀⠀⠔⠀⠀⠀⢀⣀⡀⠤⠄⠐⠒⠢⡀⠈⢆⠀⠀⢸⠀⢠⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⢀⠠⠒⠉⢀⡠⠔⠉⠀⠀⠀⠀⠀⠀⠀⣎⠀⠸⡁⠀
+⠀⠀⠈⠀⠉⠉⠀⠀⠀⠀⠀⠀⠀⠀⠈⢄⠀⠱⡄⠘⠀⢸⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⡎⠀⠀⠐⠪⠥⣀⣐⠀⠀⠀⠀⠀⠀⠀⠀⠈⠢⡀⠈⢂⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠑⡀⠈⠇⠀⡎⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠈⠀⠒⠢⠤⢀⣀⠀⠉⢱⠀⠀⠀⢀⠤⠤⠀⣀⣘⣄⠀⠑⠄⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⢂⠀⠀⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀
+⠀⠀⠀⠁⠀⠀⠘⡄⠀⡆⠀⡠⠃⢀⡀⢀⣀⡀⠀⠀⠀⠀⡆⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠑⠊⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀
+⠀⠀⠀⠀⠀⠀⠀⢃⠀⢡⡐⠁⢠⠎⠀⠀⠀⠀⠀⠀⠉⠁⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀
+⠀⠀⠀⠀⠸⠀⠈⠀⡠⠃⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⢇⠀⡔⠁
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀

@@ -71,6 +71,7 @@ Put `uv run` in front of each one. The first full `bss sync` on a new clone take
 | `wiki/source` | Original wikitext of articles, templates, categories and Lua modules |
 | `wiki/index.json` | Revision, last edit and categories of every page |
 | `sources/mixante` | Where each bee of a hive combo sits, from mixante's site |
+| `sources/guides` | Text copies of three blue hive guides |
 | `GUIDES.md` | Community guides, with their authors and links |
 | `bss` | The code, with the database tables defined at the top of `bss/db.py` |
 | `tests` | Run them offline with `uv run pytest` |
@@ -81,7 +82,7 @@ The wiki text is the work of the [Bee Swarm Simulator Wiki](https://bee-swarm-si
 
 Thanks to mixante, whose [hive combo site](https://hive-combos.mixante.workers.dev/) is where the combo positions in `sources/mixante` come from. The site states no licence, so the MIT licence here does not cover that file.
 
-The guides in [GUIDES.md](GUIDES.md) belong to the authors named there.
+The guides in [GUIDES.md](GUIDES.md) belong to the authors named there. The three copies in `sources/guides` are shared with their permission, and the MIT licence does not cover them.
 
 The code is under the [MIT licence](LICENSE).
 
