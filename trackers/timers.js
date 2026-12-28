@@ -1,0 +1,61 @@
+// Cooldowns in minutes, from each wiki page, read on 2026-12-27. Mobs return 15% faster with a Gifted Vicious Bee.
+const TIMERS = [
+  ["Bosses", [["king", "King Beetle", 1440, "mob"], ["tunnel", "Tunnel Bear", 2880, "mob"], ["crab", "Coconut Crab", 2160, "mob"], ["snail", "Stump Snail", 5760, "mob"], ["stickbug", "Free Stick Bug", 2160], ["mondo", "Mondo Chick", 60, "hour"]]],
+  ["Mobs", [["werewolf", "Werewolf", 60, "mob"], ["spider", "Spider", 30, "mob"], ["mantis", "Mantis", 20, "mob"], ["scorpion", "Scorpions", 20, "mob"]]],
+  ["Every hour or so", [["wind", "Wind Shrine", 60], ["printer", "Sticker Printer", 60], ["treat", "Treat Dispenser", 60], ["honeyd", "Honey Dispenser", 60], ["clock", "Wealth Clock", 60], ["redb", "Red Field Booster", 45], ["blueb", "Blue Field Booster", 45], ["fieldb", "Field Booster", 45]]],
+  ["A few times a day", [["ant", "Free Ant Pass", 120], ["memory", "Memory Match", 120], ["mega", "Mega Memory Match", 240], ["night", "Night Memory Match", 480], ["extreme", "Extreme Memory Match", 480], ["blueberry", "Blueberry Dispenser", 240], ["strawberry", "Strawberry Dispenser", 240], ["coconut", "Coconut Dispenser", 240], ["storm", "Honeystorm", 240]]],
+  ["Once a day", [["robo", "Free Robo Pass", 1320], ["jelly", "Free Royal Jelly", 1320], ["glue", "Glue Dispenser", 1320], ["meteor", "Mythic Meteor Shower", 1320]]],
+  ["Beesmas", [["wreath", "Honey Wreath", 30], ["stockings", "Stockings", 60], ["feast", "Beesmas Feast", 90], ["snowbear", "Snowbear Summoner", 90], ["snow", "Snow Machine", 120], ["cake", "Robo Party Cake", 180], ["candles", "Honeyday Candles", 240], ["samovar", "Samovar", 360], ["lid", "Onett's Lid Art", 480], ["beacon", "Gummy Beacon", 480]]],
+];
+const ALL_TIMERS = TIMERS.flatMap(([group, list]) => list.map(([id, name, min, kind]) => ({ id, name, min, kind, group })));
+// Each Beesmas machine appears once its quest is finished in the Beesmas tracker.
+const MACHINE_QUEST = { wreath: "black", stockings: "brown", feast: "polar", snowbear: "panda", snow: "bucko", candles: "riley", samovar: "dapper", lid: "onett", cake: "robo", beacon: "gummy" };
+const wait = (s, x) => x.min * 6e4 * (x.kind === "mob" && s.vicious ? .85 : 1);
+const backAt = (s, x, t) => x.kind === "hour" ? Math.floor(t / 36e5 + 1) * 36e5 : s.back[x.id] || 0;
+const long = m => m < 60 ? `${m} min` : m % 1440 === 0 ? `${m / 1440} day${m > 1440 ? "s" : ""}` : m % 60 === 0 ? `${m / 60} h` : span(m * 6e4);
+const every = m => m === 60 ? "Every hour" : m === 1440 ? "Every day" : `Every ${long(m)}`;
+const dayClock = (at, t) => `${new Date(at).toDateString() === new Date(t).toDateString() ? "" : new Date(at).toLocaleDateString("en", { weekday: "short" }) + " "}${clock(at)}`;
+let setting = null;
+const timers = {
+  id: "timers", name: "Timers", key: "bss-timers",
+  fresh: () => ({ v: 1, back: {}, hide: ["werewolf", "spider", "mantis", "scorpion", "treat", "honeyd", "strawberry"], vicious: false }),
+  read(text) {
+    const s = JSON.parse(text), ids = ALL_TIMERS.map(x => x.id);
+    if (s?.v !== 1 || !Array.isArray(s.hide) || typeof s.back !== "object" || !s.back) throw new Error("not timer data");
+    return { v: 1, back: Object.fromEntries(ids.filter(i => Number.isFinite(s.back[i])).map(i => [i, s.back[i]])), hide: s.hide.filter(i => ids.includes(i)), vicious: !!s.vicious };
+  },
+  list: s => ALL_TIMERS.filter(x => !s.hide.includes(x.id) && (!MACHINE_QUEST[x.id] || store.beesmas.done.includes(MACHINE_QUEST[x.id]))),
+  badge(s, t) { return this.list(s).filter(x => x.kind !== "hour" && s.back[x.id] && s.back[x.id] <= t).length; },
+  view(s, t) {
+    const list = this.list(s), ready = list.filter(x => backAt(s, x, t) <= t), waiting = list.filter(x => backAt(s, x, t) > t).sort((a, b) => backAt(s, a, t) - backAt(s, b, t));
+    const groups = Map.groupBy(ready, x => x.group);
+    const locked = Object.entries(MACHINE_QUEST).filter(([, q]) => !store.beesmas.done.includes(q)).length;
+    return `<section class="now"><div class="head"><div><h1>${ready.length ? `${ready.length} thing${ready.length === 1 ? "" : "s"} ready` : "Nothing ready yet"}</h1><p class="sub">Press Done after you use one in the game.</p></div></div>
+      <div class="split"><div><h2>Ready</h2>${[...groups].map(([g, xs]) => `<h3 class="when">${g}</h3><ul class="panel rows">${xs.map(x => `<li class="tick"><span class="what"><b>${x.name}</b><small>${every(Math.round(wait(s, x) / 6e4))}</small></span>
+          ${setting === x.id ? `<span class="btns"><input class="wide" id="left" data-enter="setleft" aria-label="Time left, like 1:20" placeholder="1:20"><button data-act="setleft" data-id="${x.id}">Set</button></span>`
+            : `<span class="btns"><button class="link" data-act="setting" data-id="${x.id}">Set time left</button><button class="main" data-act="done" data-id="${x.id}">Done</button></span>`}</li>`).join("")}</ul>`).join("") || `<p class="sub">Everything you track is on cooldown.</p>`}
+        ${locked ? `<p class="sub note">${locked} Beesmas machine${locked === 1 ? "" : "s"} will show up as you finish quests in Beesmas.</p>` : ""}</div>
+      <div class="stay"><h2>Coming back</h2><ul class="panel rows first">${waiting.map(x => `<li class="tick"><span class="what"><b>${x.name}</b><small>${x.kind === "hour" ? "On the hour" : `Around ${dayClock(backAt(s, x, t), t)}`}</small></span>
+          <span class="btns"><b class="time" data-left="${backAt(s, x, t)}">${span(backAt(s, x, t) - t)}</b>${x.kind === "hour" ? "" : `<button class="link" data-act="now" data-id="${x.id}">Ready now</button>`}</span></li>`).join("") || `<li class="sub">Nothing is on cooldown.</li>`}</ul></div></div></section>
+    <div class="more"><details data-keep="pick"><summary>Choose what to track</summary>
+      <div class="owned"><label><input type="checkbox" data-vicious="1"${s.vicious ? " checked" : ""}>I have a Gifted Vicious Bee, mobs return 15% faster</label></div>
+      ${TIMERS.map(([g, xs]) => `<h3 class="when">${g}</h3><div class="owned">${xs.map(([id, name]) => `<label><input type="checkbox" data-track="${id}"${s.hide.includes(id) ? "" : " checked"}>${name}</label>`).join("")}</div>`).join("")}</details></div>`;
+  },
+  act(s, d, t, change) {
+    const x = ALL_TIMERS.find(y => y.id === d.id);
+    if (d.act === "done") change(`${x.name} is back in ${span(wait(s, x))}.`, () => { s.back[x.id] = t + wait(s, x); });
+    if (d.act === "now") change(`${x.name} is ready.`, () => { s.back[x.id] = t; });
+    if (d.act === "setting") { setting = x.id; change("", () => {}); $("left").focus(); }
+    if (d.act === "setleft") {
+      const m = $("left").value.trim().match(/^(?:(\d{1,3}):)?(\d{1,4})$/), min = m ? (+m[1] || 0) * 60 + +m[2] : 0;
+      setting = null;
+      if (min && min <= x.min) change(`${x.name} is back in ${span(min * 6e4)}.`, () => { s.back[x.id] = t + min * 6e4; });
+      else { change("", () => {}); toast(`Write the time like 1:20, up to ${long(x.min)}.`); }
+    }
+  },
+  input(s, el, change) {
+    const { track, vicious } = el.dataset;
+    if (track) change("", () => { s.hide = flip(s.hide, track); });
+    if (vicious) change("", () => { s.vicious = el.checked; });
+  },
+};

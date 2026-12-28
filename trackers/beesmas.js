@@ -1,0 +1,83 @@
+let boxPicked = null;
+const helped = s => QUESTS.filter(q => s.done.includes(q.id)).length;
+const openable = s => BOXES.filter(([n]) => helped(s) >= n && !s.boxes.includes(n));
+const flip = (list, x) => list.includes(x) ? list.filter(y => y !== x) : [...list, x];
+
+function boxCell([n, name], s, picked) {
+  const got = s.boxes.includes(n), ready = !got && helped(s) >= n;
+  return `<li><button class="hexbox ${got ? "got" : ready ? "ready" : ""}" data-act="box" data-n="${n}" aria-pressed="${picked === n}" aria-label="${name} Gift Box, ${got ? "opened" : ready ? "ready to open" : `after ${n} characters`}">
+    <svg viewBox="-2 -2 324 284" aria-hidden="true"><path class="edge" d="${HEX}" transform="translate(0 4)"/><path class="fill" d="${HEX}"/><path class="base" d="${HEX}"/>${got || ready ? `<path class="ring" d="${HEX}"/>` : ""}
+    ${got ? `<path d="M105 142l38 38 74-80" fill="none" stroke="var(--ink)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>` : `<text x="160" y="180" text-anchor="middle">${n}</text>`}</svg>${name}</button></li>`;
+}
+// All of them share one spot, so the panel is always as tall as the longest and never moves the page.
+function boxInfo([n, name, place, items], s, count, on) {
+  const act = on ? ` data-act="open" data-n="${n}"` : "";
+  return `<div class="boxinfo"${on ? "" : " inert"}><div><h2>${name} Gift Box</h2><p>${place}</p><p class="sub">${items}</p></div>
+    ${s.boxes.includes(n) ? `<button${act}>Not opened yet</button>` : count >= n ? `<button class="main"${act}>Opened it</button>` : `<p class="sub">After ${n} characters</p>`}</div>`;
+}
+function questRow(q, s) {
+  const done = s.done.includes(q.id), n = done ? q.needs.length : q.needs.filter((_, i) => s.steps.includes(q.id + i)).length;
+  return `<li><details data-keep="q-${q.id}" class="quest${done ? " done" : ""}"><summary><b>${q.name}</b><span class="sub">${q.title}</span>
+      <span class="meter small"><i style="transform:scaleX(${n / q.needs.length})"></i></span><span class="num">${done ? "Finished" : `${n} of ${q.needs.length}`}</span></summary>
+    <div class="body"><ul class="checks">${q.needs.map((x, i) => `<li><label><input type="checkbox" data-step="${q.id + i}"${done || s.steps.includes(q.id + i) ? " checked" : ""}${done ? " disabled" : ""}>${x}</label></li>`).join("")}</ul>
+      <div class="gain"><p><b>Reward</b> ${q.reward}</p>${q.unlocks ? `<p><b>Unlocks</b> ${q.unlocks}</p>` : ""}
+      <button class="${done ? "" : "main"}" data-act="quest" data-id="${q.id}">${done ? "Not finished yet" : "Quest finished"}</button></div></div></details></li>`;
+}
+const beesmas = {
+  id: "beesmas", name: "Beesmas", key: "bss-beesmas",
+  fresh: () => ({ v: 1, done: [], steps: [], boxes: [], hive: "blue", given: [], want: [], bought: [], bears: 0, flakes: 0 }),
+  read(text) {
+    const s = JSON.parse(text), base = this.fresh();
+    if (s?.v !== 1 || !["done", "steps", "boxes", "given", "want", "bought"].every(k => Array.isArray(s[k]))) throw new Error("not Beesmas data");
+    const items = CATALOG.map(c => c[0]), only = (list, ok) => [...new Set(list.filter(x => ok.includes(x)))];
+    return { ...base, done: only(s.done, QUESTS.map(q => q.id)), steps: only(s.steps, QUESTS.flatMap(q => q.needs.map((_, i) => q.id + i))),
+      boxes: only(s.boxes, BOXES.map(b => b[0])), given: only(s.given, Object.keys(ORNAMENTS)), want: only(s.want, items), bought: only(s.bought, items),
+      hive: GIVE_FIRST[s.hive] ? s.hive : "blue", bears: whole(s.bears), flakes: whole(s.flakes) };
+  },
+  badge: s => openable(s).length,
+  view(s, t) {
+    const n = helped(s), ready = openable(s), next = BOXES.find(b => b[0] > n), days = Math.ceil((BEESMAS_END - t) / 864e5);
+    const pick = BOXES.find(b => b[0] === boxPicked) || ready[0] || next || BOXES.at(-1);
+    const title = ready.length ? (ready.length === 1 ? `Open the ${ready[0][1]} Gift Box` : `${ready.length} gift boxes to open`) : next ? `${next[0] - n} more to the ${next[1]} Gift Box` : "Every gift box is yours";
+    const order = [...GIVE_FIRST[s.hive], ...Object.keys(ORNAMENTS).filter(x => !GIVE_FIRST[s.hive].includes(x))];
+    const list = settle("catalog", "", CATALOG.map(c => ({ c, want: s.want.includes(c[0]), bought: s.bought.includes(c[0]) })).sort((a, b) => (a.bought - b.bought) || (b.want - a.want)), x => x.c[0]);
+    const sum = i => list.filter(x => x.want && !x.bought).reduce((x, y) => x + y.c[i], 0), needB = sum(3), needF = sum(2);
+    const purse = (k, name, need) => `<div class="goal other"><div><b>${name}</b><br><span class="sub">${need ? (s[k] >= need ? "Enough for your list" : `${(need - s[k]).toLocaleString("en")} more for your list`) : "Nothing on your list"}</span></div>
+      <div class="count"><input class="wide" type="number" min="0" data-num="${k}" aria-label="${name} you have" value="${s[k]}"></div><div class="meter"><i style="transform:scaleX(${need ? Math.min(1, s[k] / need) : 0})"></i></div></div>`;
+    return `<section class="now"><div class="head"><div><h1>${title}</h1><p class="sub">${n} of ${QUESTS.length} characters helped.</p></div>
+        <p class="left">${days > 1 ? `<b>${days}</b> days left` : days === 1 ? "<b>Last</b> day" : "Beesmas is over"}</p></div>
+      <ol class="path">${BOXES.map(b => boxCell(b, s, pick[0])).join("")}</ol>
+      <div class="panel boxes">${BOXES.map(b => boxInfo(b, s, n, b === pick)).join("")}</div></section>
+    <section><div class="head"><h2>Quests</h2><p class="sub">Quick ones first. Press one to see what it needs.</p></div>
+      <ol class="panel rows">${settle("quests", "", [...QUESTS].sort((a, b) => s.done.includes(a.id) - s.done.includes(b.id)), q => q.id).map(q => questRow(q, s)).join("")}</ol></section>
+    <section><div class="head"><div><h2>Who gets your Presents</h2><p class="sub">Press a character once you give it one. 2025 marks a bonus not seen yet this year.</p></div>
+        <div class="seg" role="group" aria-label="Hive color">${["blue", "red", "white"].map(h => `<button data-act="hive" data-v="${h}" aria-pressed="${s.hive === h}">${h[0].toUpperCase() + h.slice(1)} hive</button>`).join("")}</div></div>
+      <ol class="gifts">${order.map((x, i) => `<li><button data-act="give" data-id="${x}" aria-pressed="${s.given.includes(x)}"><span class="rank">${s.given.includes(x) ? "✓" : i + 1}</span><span><b>${x}</b><small>${ORNAMENTS[x]}${SEEN_2026.includes(x) || x === "Bubble Bee Man" ? "" : " (2025)"}</small></span></button></li>`).join("")}</ol></section>
+    <section><div class="head"><h2>Bee Bear's Catalog</h2><p class="sub">Each item sells once. Aged Gingerbread Bears don't count.</p></div>
+      <div class="goals two">${purse("bears", "Gingerbread Bears", needB)}${purse("flakes", "Snowflakes", needF)}</div>
+      <ul class="panel rows shop">${list.map(({ c, want, bought }) => `<li class="${bought ? "done" : ""}"><span class="what"><b>${c[0]}</b><small>${c[1]}</small></span>
+        <span class="price">${[c[3] ? `${c[3]} bears` : "", c[2] ? `${c[2].toLocaleString("en")} snowflakes` : ""].filter(Boolean).join("<br>")}</span>
+        <span class="btns"><button class="tog" data-act="want" data-id="${c[0]}" aria-pressed="${want}"${bought ? " disabled" : ""}>On my list</button><button class="tog" data-act="buy" data-id="${c[0]}" aria-pressed="${bought}">Bought</button></span></li>`).join("")}</ul>
+      <p class="sub note">Quest list thanks to <a href="https://bssmeta.org/guides/beesmas">bssmeta</a> and the wiki.</p></section>`;
+  },
+  act(s, d, t, change) {
+    const q = QUESTS.find(x => x.id === d.id), n = +d.n;
+    ({
+      box: () => { boxPicked = n; change("", () => {}); },
+      open: () => change(s.boxes.includes(n) ? "Marked as not opened." : `${BOXES.find(b => b[0] === n)[1]} Gift Box opened.`, () => { s.boxes = flip(s.boxes, n); boxPicked = null; }),
+      quest: () => change(s.done.includes(q.id) ? `${q.name} is open again.` : `${q.name} finished.`, () => { s.done = flip(s.done, q.id); boxPicked = null; document.querySelector(`[data-keep=q-${q.id}]`).open = false; }),
+      hive: () => change("", () => { s.hive = d.v; }),
+      give: () => change(s.given.includes(d.id) ? `${d.id} unmarked.` : `Present given to ${d.id}.`, () => { s.given = flip(s.given, d.id); }),
+      want: () => change("", () => { s.want = flip(s.want, d.id); }),
+      buy: () => change(s.bought.includes(d.id) ? `${d.id} unmarked.` : `${d.id} bought.`, () => {
+        const c = CATALOG.find(x => x[0] === d.id), back = s.bought.includes(d.id) ? 1 : -1;
+        s.bears = Math.max(0, s.bears + back * c[3]); s.flakes = Math.max(0, s.flakes + back * c[2]); s.bought = flip(s.bought, d.id);
+      }),
+    })[d.act]?.();
+  },
+  input(s, el, change) {
+    const { step, num } = el.dataset;
+    if (step) change("", () => { s.steps = flip(s.steps, step); });
+    if (num) change("", () => { s[num] = whole(el.value); });
+  },
+};
