@@ -1,0 +1,66 @@
+__NOTOC__<small>Click [[Project:Staff|here]] to see an expanded version.</small>
+<div class="staff-template-container">
+<h2 class="staff-template-header">Bureaucrats</h2>
+{{Staff|BSV001|_bsv|PetBow}}
+{{Staff|Martika14|martika14|Martika14}}
+{{Staff|RyanTheRyan|thelospass|thelospass}}
+{{Staff|RolledOut34|rolledout|marydo56}}
+{{Staff|DvH2|dvh2|Wireless_Bluestone}}
+
+<h2 class="staff-template-header">Administrators</h2>
+{{Staff|GalaxyGourmet|galaxygourmet|GalaxyGourmet}}
+{{Staff|Tahaym|tahaym|TahaymTheBigBrain}}
+{{Staff|JoshDaNoob|joshdanoob|JoshDaPro07}}
+
+<h2 class="staff-template-header">Content Moderators</h2>
+{{Staff|Demraw|demraw|Demraw}}
+{{Staff|Noobyguy775|noo.by|noobyguy775}}
+{{Staff|TsunamiTheWindyBee|tsuna_mi|YourLocalTsunami}}
+<!--{{Staff|Noobi IOIIO|egg_n_cheeseeee|chippythepigggy}}-->
+
+<h2 class="staff-template-header">Thread Moderators</h2>
+{{Staff|TheBulletDragon|thebulletdragon|TheBulIetDragon}}
+{{Staff|Luckyflower05|luckyflower_|luckyflower05}}
+{{Staff|1EjTheCoke|ejcola|ejchristopherjohnson}}
+{{Staff|Qrupafjzvm|qrupafjzvm1|qrupafjzvm1}}
+{{Staff|POWDERSHELL|wither.pig.|EvilUni1o}}
+{{Staff|XXTotallyProBeeSwarmPlayerXx|tabbr|uslessetiness}}
+
+<h2 class="staff-template-header">Rollbacks</h2>
+{{Staff|Roll7477|mar5200|roll7477}}
+
+<h2 class="staff-template-header">Community Manager</h2>
+{{Staff|OishiiOnIno|oishiionino}}
+
+<h2 class="staff-template-header">Bots</h2>
+{{Staff|Bambam Bot|_bsv||BSV001}}
+{{Staff|BSSWikiBot|qrupafjzvm1||Qrupafjzvm}}
+{{Staff|BeekeeperBot|tsuna_mi||TsunamiTheWindyBee}}
+
+<h2 class="staff-template-header">Former Staff</h2>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-formerStaff">
+{{Staff|AWSM1ANW|AWSM#1069}}
+{{Staff|Xelistren|Seifer Almasy (Xelistren)#1765}}
+{{Staff|Charisk Dreemurr|thinkpitz}}
+{{Staff|Ivan Clemente|clementine803}}
+{{Staff|RaidAll|TopSimPlayer#2210}}
+{{Staff|CapuchinoGaming|CapuchinoGaming#8987}}
+{{Staff|RegularChild|RegularChild#3913}}
+{{Staff|WorldJudgement|.justkeepitsimple}}
+{{Staff|Crystal98TR|Crystal98_TR#3352}}
+{{Staff|Number1riker|Number1Riker#6856}}
+{{Staff|Dark1amethyst|dark_amethyst#4380}}
+{{Staff|L1242092|N/A}}
+{{Staff|Manylce|enorstep}}
+{{Staff|JesseTheBeast|_cosmological}}
+{{Staff|Trigger the Rage Bee|triggertheragebee}}
+{{Staff|ElusiveIllusions1011|elusiveillusions1011}}
+{{Staff|OldLuckEE|oldluckee}}
+{{Staff|GumdropTheGummyBee|gumdropthegummybee}}
+{{Staff|Olphium|yellogrin}}
+{{Staff|Cbkguy|cbk_guy}}
+</div>
+<div class="mw-customtoggle-formerStaff" style="align-self: center; background-color: var(--theme-accent-color); color: var(--theme-page-background-color); border-radius: 10px; text-align:center; padding: 0 3px 0 3px; font-weight: bold">Hide/Show Former Staff</div>
+</div><noinclude>
+[[Category:Templates]]
+[[Category:Templates_used_on_any_main_page]]</noinclude>

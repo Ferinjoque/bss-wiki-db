@@ -1,0 +1,40 @@
+{{RemovedContent}}
+[[File:Completedsamovar.png|thumb|272x272px|The Samovar when completed.]]
+The '''Samovar''' is a [[:Category:Machines|machine]] that was added in [[Beesmas]] 2021 and has returned in Beesmas 2022, 2024, and 2025. This machine can be unlocked by completing [[Dapper Bear]]'s Beesmas quest, and when activated, it rewards a random [[Nectar]] type and [[items]] near the cup. The Samovar has a cooldown of 6 hours.
+
+If a player stands on the activation platform with Samovar without completing Dapper Bear's Beesmas 2021/2022 quest, the following message will appear:<br>{{Notification|Red|This strange thing is looking a little rusty...}}
+
+When a player uses the Samovar, the following messages appear '''(where 
+"nth" refers to the number of times you've used the Samovar previously)''': <br>
+{{Notification||This is your [nth] time using the Samovar.}}<br>
+{{Notification||Each time you use it, the brew gets stronger...}}<br>
+
+== Drops ==
+''It is important to note that despite what is said, the Samovar lists how many times it was used '''previously''', not how many uses it is on currently.<br>
+For example: If the message says you are on the 24th use, then you are actually on the 25th use.
+
+Every time the Samovar is used, the amount of Nectar received will increase by 5 minutes, capping at 4 hours and affected by nectar multipliers. {{Cost|Honeysuckle|}} increases by 1 each use, stopping at {{Cost|Honeysuckle|30}}.
+
+The Samovar has a fixed cycle of rewards: {{Cost|Oil|||0}} -> {{Cost|Enzymes}} -> {{Cost|Gumdrops}} -> {{Cost|Glitter|||0}} -> {{Cost|Ticket Planter|||0}}. 
+
+On the 25th use, a {{Cost|Turpentine|||0}} is rewarded instead.
+
+== Gallery ==
+<gallery>
+SamovarIncompleteText.png|The text that appears if you have not completed Dapper Bear's quest.
+IncompleteSamovar.jpg|The Samovar before it is completed.
+</gallery>
+
+== Trivia ==
+* This and the [[Robo Party Cake]] are currently the only Beesmas decorations not added in the Beesmas 2020 event.
+* It would take 36 uses to get the max amount of nectar from this machine, and therefore 216 hours of cooldown, or 9 days.
+* The nectar collected from the Samovar will contribute to quests requiring a specific type of nectar.
+<!--
+*Before the [[Updates|2026-01-16 update]], when using the Samovar, it would tell you the number of times you’ve used it previously, and not the current use.
+-->
+
+{{MapNav}}
+[[Category:Machines]]
+[[Category:Beesmas]]
+[[Category:Locations]]
+[[Category:Beesmas Decorations]]

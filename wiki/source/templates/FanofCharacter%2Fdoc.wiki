@@ -1,0 +1,24 @@
+== How to use the Template ==
+=== About ===
+If you're an fan of any character in [[Bee Swarm Simulator]] you can insert the template in your page
+Insert <nowiki>{{FanofCharacter}}</nowiki> to generate the template
+=== About This Template ===
+<tabber>
+|-|Use of Template=
+The template is used when you're an fan of a [[Bee Swarm Simulator]] character such as a bee or a bear.
+|-|Template Rules=
+The Template needs to have an image, color and character name
+|-|Description=
+This template is used to tell people which character (bee, enemy, bear, etc.) you are a fan of. Keep in mind that this template should only be used on User Pages.
+|-|Example=
+{{MessageBox
+|bgcolor = #ffd900
+|image   = Basic Bee.png
+|header  = 
+|type    = fan of basic bee
+|text    = ''This User is a fan of [[Basic Bee]]
+|comment = 
+|class   = notice hidden plainlinks
+|id      = fan of basic bee
+}}
+</tabber>

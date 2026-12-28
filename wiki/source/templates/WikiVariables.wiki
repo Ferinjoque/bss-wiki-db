@@ -1,0 +1,32 @@
+<includeonly>{{#invoke:WikiVariables|main}}</includeonly><noinclude>
+This template functions to keep numbers consistent across many pages with little hassle.
+
+== Usage ==
+<code><nowiki>{{</nowiki> WikiVariables | ''&lt;variable name&gt;'' | ''&lt;write in spoken form (optional)&gt;'' <nowiki>}}</nowiki></code>
+
+; First parameter
+The name of the variable. See [[#List of variables]] for a list of variables and their values.
+
+; Second parameter
+If this argument is assigned any value (including empty string) and the variable holds a number, the displayed value will be in its spoken form.
+For an example, please check [[#Example]].
+
+== Example ==
+{| class="wikitable"
+! Code !! Result
+|-
+| <code><nowiki>{{WikiVariables|LeaderboardCount}}</nowiki></code> || {{WikiVariables|LeaderboardCount}}
+|-
+| <code><nowiki>{{WikiVariables|LeaderboardCount|spoken}}</nowiki></code> || {{WikiVariables|LeaderboardCount|spoken}}
+|-
+| <code><nowiki>{{WikiVariables|This Variable Does Not Exist}}</nowiki></code> || {{WikiVariables|This Variable Does Not Exist}}
+|}
+
+== Editing ==
+Variables can be viewed and changed at [[Module:WikiVariables/data]].
+
+== List of variables ==
+{{#invoke:WikiVariables|docsList}}
+[[Category:Templates]]
+[[Category:Templates used on any main page]]
+</noinclude>

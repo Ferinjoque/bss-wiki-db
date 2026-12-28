@@ -1,0 +1,141 @@
+<div style="float:left">
+<div class="mw-collapsible" id="mw-customcollapsible-L11">
+<div class="mw-customtoggle-L11" style="background:red;width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-L11">
+<div class="mw-customtoggle-L11" style="background:green;width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible" id="mw-customcollapsible-L21">
+<div class="mw-customtoggle-L21" style="background:red;width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-L21">
+<div class="mw-customtoggle-L21" style="background:green;width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible" id="mw-customcollapsible-L31">
+<div class="mw-customtoggle-L31" style="background:red;width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-L31">
+<div class="mw-customtoggle-L31" style="background:green;width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible" id="mw-customcollapsible-L41">
+<div class="mw-customtoggle-L41" style="background:red;width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-L41">
+<div class="mw-customtoggle-L41" style="background:green;width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+</div>
+
+<div style="float:left">
+<div class="mw-collapsible" id="mw-customcollapsible-L12">
+<div class="mw-customtoggle-L12" style="background:red;width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-L12">
+<div class="mw-customtoggle-L12" style="background:green;width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible" id="mw-customcollapsible-L22">
+<div class="mw-customtoggle-L22" style="background:red;width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-L22">
+<div class="mw-customtoggle-L22" style="background:green;width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible" id="mw-customcollapsible-L32">
+<div class="mw-customtoggle-L32" style="background:red;width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-L32">
+<div class="mw-customtoggle-L32" style="background:green;width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible" id="mw-customcollapsible-L42">
+<div class="mw-customtoggle-L42" style="background:red;width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-L42">
+<div class="mw-customtoggle-L42" style="background:green;width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+</div>
+
+<div style="float:left">
+<div class="mw-collapsible" id="mw-customcollapsible-L13">
+<div class="mw-customtoggle-L13" style="background:red;width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-L13">
+<div class="mw-customtoggle-L13" style="background:green;width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible" id="mw-customcollapsible-L23">
+<div class="mw-customtoggle-L23" style="background:red;width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-L23">
+<div class="mw-customtoggle-L23" style="background:green;width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible" id="mw-customcollapsible-L33">
+<div class="mw-customtoggle-L33" style="background:red;width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-L33">
+<div class="mw-customtoggle-L33" style="background:green;width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible" id="mw-customcollapsible-L43">
+<div class="mw-customtoggle-L43" style="background:red;width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-L43">
+<div class="mw-customtoggle-L43" style="background:green;width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+</div>
+
+<div style="float:left">
+<div class="mw-collapsible" id="mw-customcollapsible-L14">
+<div class="mw-customtoggle-L14" style="background:red;width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-L14">
+<div class="mw-customtoggle-L14" style="background:green;width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible" id="mw-customcollapsible-L24">
+<div class="mw-customtoggle-L24" style="background:red;width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-L24">
+<div class="mw-customtoggle-L24" style="background:green;width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible" id="mw-customcollapsible-L34">
+<div class="mw-customtoggle-L34" style="background:red;width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-L34">
+<div class="mw-customtoggle-L34" style="background:green;width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible" id="mw-customcollapsible-L44">
+<div class="mw-customtoggle-L44" style="background:red;width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-L44">
+<div class="mw-customtoggle-L44" style="background:green;width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+</div>
+<br> <br> <br> <br> <br> <br> <br> <br> <br> 
+<div class="mw-collapsible {{#ifeq:{{{11|1}}}|0||mw-collapsed}}" id="mw-customcollapsible-L11">
+<div class="mw-collapsible {{#ifeq:{{{12|1}}}|0||mw-collapsed}}" id="mw-customcollapsible-L12">
+<div class="mw-collapsible {{#ifeq:{{{13|1}}}|0||mw-collapsed}}" id="mw-customcollapsible-L13">
+<div class="mw-collapsible {{#ifeq:{{{14|1}}}|0||mw-collapsed}}" id="mw-customcollapsible-L14">
+<div class="mw-collapsible {{#ifeq:{{{21|1}}}|0||mw-collapsed}}" id="mw-customcollapsible-L21">
+<div class="mw-collapsible {{#ifeq:{{{22|1}}}|0||mw-collapsed}}" id="mw-customcollapsible-L22">
+<div class="mw-collapsible {{#ifeq:{{{23|1}}}|0||mw-collapsed}}" id="mw-customcollapsible-L23">
+<div class="mw-collapsible {{#ifeq:{{{24|1}}}|0||mw-collapsed}}" id="mw-customcollapsible-L24">
+<div class="mw-collapsible {{#ifeq:{{{31|1}}}|0||mw-collapsed}}" id="mw-customcollapsible-L31">
+<div class="mw-collapsible {{#ifeq:{{{32|1}}}|0||mw-collapsed}}" id="mw-customcollapsible-L32">
+<div class="mw-collapsible {{#ifeq:{{{33|1}}}|0||mw-collapsed}}" id="mw-customcollapsible-L33">
+<div class="mw-collapsible {{#ifeq:{{{34|1}}}|0||mw-collapsed}}" id="mw-customcollapsible-L34">
+<div class="mw-collapsible {{#ifeq:{{{41|1}}}|0||mw-collapsed}}" id="mw-customcollapsible-L41">
+<div class="mw-collapsible {{#ifeq:{{{42|1}}}|0||mw-collapsed}}" id="mw-customcollapsible-L42">
+<div class="mw-collapsible {{#ifeq:{{{43|1}}}|0||mw-collapsed}}" id="mw-customcollapsible-L43">
+<div class="mw-collapsible {{#ifeq:{{{44|1}}}|0||mw-collapsed}}" id="mw-customcollapsible-L44">
+{{{Message|You found me!}}} <br> <br>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>

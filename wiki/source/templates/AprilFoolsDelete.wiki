@@ -1,0 +1,53 @@
+<!--Courtesy of [[User:TsunamiTheWindyBee]] -->
+<templatestyles src="Template:AprilFoolsDelete/styles.css"/><noinclude>
+</noinclude>
+{| class="AFDelete-mainTable"
+|-
+| class="AFDelete-RascalCell " |<div class="AFDelete-SPIN">[[File:Rascal Bee.png|125px|link=https://www.youtube.com/watch?v=xvFZjo5PgG0]]</div>
+| class="AFDelete-TextCell" |<span class="AFDelete-GloomyCub">[[File:Gloomy Cub.png|link=https://www.youtube.com/watch?v=XF8O--zCpRU]]help</span>'''''<span class="AFDelete-purpleColor">Sadly, the wiki is being <span class="AFDelete-colorCycle">deleted</span>. Now this page is a candidate for deletion.</span>'''''
+
+<span class="AFDelete-TabbedText AFDelete-brownColor">This page has been deemed USELESS.</span><br>
+<span class="AFDelete-TabbedText AFDelete-limeColor AFDelete-outline">'''Requested by:''' {{{User|{{{1|<includeonly><!--[[Category:AF25 Missing Input]]--></includeonly>}}}}}}</span><br>
+<span class="AFDelete-TabbedText AFDelete-whiteColor AFDelete-outline">'''Reason:''' {{{Reason|{{{2|<includeonly><!--[[Category:AF25 Missing Input]]--></includeonly>}}}}}}</span><br>
+<span class="AFDelete-TabbedText AFDelete-orangeColor">For more info, <span style="color:black">'''[https://bee-swarm-simulator.fandom.com/f/p/4400000000000790674 click here]'''</span>. Remember to '''[https://bee-swarm-simulator.fandom.com/wiki/Wiki_Rules follow the wiki's guidelines]'''. Please note that the event has concluded and '''<span style="color:black">this template should not be used on any more main articles.</span>'''</span>
+<!--{{#ifeq:{{NAMESPACENUMBER}}|0|<div class="AFDelete-TabbedText AFDelete-blackColor" style="font-size:1.3em">Voting has started!<br>To nominate this page for '''PERMANENT DELETION''', use >[https://docs.google.com/forms/d/e/1FAIpQLSddnjOV2Us2FHrDnJ2VzbKVg54b2DbSrs98GvJDulNrsEDvDw/viewform?usp=pp_url&entry.1422844265={{#invoke:String|replace|{{PAGENAME}}/{{{User|{{{1|Unnamed user}}}}}}| |_}} '''this form''']< and submit the following text:<br><span class="AFDelete-limeColor" style="font-size:1.2em">'''{{#invoke:String|replace|{{PAGENAME}}/{{{User|{{{1|Unnamed user}}}}}}| |_}}'''</span></div><br>|}}-->
+|}
+<noinclude>
+<templatedata>
+{
+	"params": {
+		"1": {
+			"description": "Not required if you're using Visual Editor"
+		},
+		"2": {
+			"description": "Not required if you're using Visual Editor"
+		},
+		"User": {
+			"aliases": [
+				"Username",
+				"Name"
+			],
+			"label": "Your Username Here",
+			"description": "MAKE SURE TO SIGN YOUR WORK",
+			"type": "wiki-user-name",
+			"required": true
+		},
+		"Reason": {
+			"aliases": [
+				"Message"
+			],
+			"description": "EXPLAIN WHY YOU WANT THIS PAGE GONE",
+			"type": "string",
+			"required": true
+		}
+	},
+	"description": "APRIL FOOLS! Mark a page for deletion with whatever reason you WANT!\nNote that this is a joke template, only used in April Fools, and does not indicate that the page should be deleted.",
+	"paramOrder": [
+		"User",
+		"Reason",
+		"1",
+		"2"
+	]
+}
+</templatedata>
+</noinclude>

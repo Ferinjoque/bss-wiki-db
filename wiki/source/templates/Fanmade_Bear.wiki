@@ -1,0 +1,40 @@
+<infobox>
+  <title source="title1">
+    <default>{{PAGENAME}}</default>
+  </title>
+  <image source="image1">
+    <caption source="caption1"/>
+  </image>
+  <data source="quest_number">
+    <label>Quest number</label>
+  </data>
+  <data source="species">
+    <label>Species</label>
+  </data>
+  <data source="location">
+    <label>Location</label>
+  </data>
+</infobox>
+<noinclude>
+Example usage:
+<pre>
+{{Fanmade Bear
+
+  | title1=Example
+
+  | image1=Example
+
+  | caption1=Example
+
+  | quest_number=Example
+
+  | species=Example
+
+  | location=Example
+
+}}
+</pre>
+<templatedata>
+{"params":{"title1":{"suggested":true},"image1":{"suggested":true},"caption1":{"suggested":true},"quest_number":{"suggested":true},"species":{"suggested":true},"location":{"suggested":true}},"sets":[],"maps":{}}
+</templatedata>
+</noinclude>

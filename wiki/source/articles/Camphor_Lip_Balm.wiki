@@ -1,0 +1,25 @@
+{{Beequip}}
+__TOC__
+The {{Color|Camphor Lip Balm}} is a [[Bond|level]] 12 [[Beequip]]. It has an equip limit of one. There is no color requirement. It can only be equipped to [[Cool Bee|Cool]], [[Stubborn Bee|Stubborn]], [[Commander Bee|Commander]], [[Bubble Bee|Bubble]] and [[Crimson Bee|Crimson]] Bees.
+{{clear}}
+== Possible Stats ==
+{{BeequipStatsTable}}
+== Probabilities ==
+The tables below give the probability of a stat of Camphor Lip Balm falling within a given range, and being upgraded within a given range by a wax point. Note that only stats that have a range of base/upgrade stats are shown. 
+
+For smaller ranges, see [[/Probability|the linked subpage]].
+
+{{#invoke:Beequip Stats|main|GetProbabilityTables|Camphor Lip Balm|true}}
+==Ways to obtain== 
+*Can be purchased from [[Dapper Bear's Shop|Dapper Bear's Beequip Shop]].
+*As a reward from the [[Ant Challenge]].
+*A very rare drop from the {{Cost|Blue Clay Planter|4=0}}, {{Cost|Red Clay Planter|4=0}}, {{Cost|Heat-Treated Planter|||0}} and {{Cost|The Planter Of Plenty|||0}}.
+
+== Trivia ==
+
+* The design of the Camphor Lip Balm is most likely based on [[Wikipedia:Carmex|Carmex]], a brand of lip balm, whose active ingredients include camphor.
+{{Items}}
+[[Category:Beequips]]
+[[Category:Items]]
+[[Category:Inventory]]
+[[zh-tw:樟腦護唇膏]]

@@ -1,0 +1,6 @@
+'''Gliding Tools''' are [[items]] that allow the player to glide through the air, which makes multiple [[royal jelly]] and [[ticket]] tokens that are scattered across the map obtainable. They also let the player get around the map easily, with the help of cannons.
+
+There are currently two gliding tools in the game: the [[Parachute]] (which is sold at the [[Pro Shop]]), and the [[Glider]] (which is sold at the [[Mountain Top Shop]]).
+
+[[Category:Items]]
+[[Category:Accessories]]

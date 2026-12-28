@@ -1,0 +1,98 @@
+The '''Starter Zone''' is the collection of places that do not need any [[Bees|bee]] prerequisites to access. Any player can access the Starter Zone, no matter how far they are into the game. This is also where the players' [[hive]]s are.<br>
+
+== [[Music]] ==
+{| class="fandom-table"
+|+
+!'''Title'''
+!'''Audio'''
+!'''Information'''
+|-
+|Wax
+|[[File:Wax.ogg|center|thumb]]
+|Plays during Daytime
+|-
+|Drone
+|[[File:Drone.ogg|center|thumb]]
+|Plays during Daytime (Beesmas Only)
+|-
+|Mountaincall
+|[[File:Mountaincall.ogg|center|thumb]]
+|Plays during Nighttime
+|}
+
+The Starter Zone consist of the following:
+
+{{Tabber
+|Fields
+|
+<tabview>
+Sunflower Field
+Dandelion Field
+Mushroom Field
+Blue Flower Field
+Clover Field
+</tabview>
+|Shops
+|
+<tabview>
+Basic Egg Shop
+Noob Shop
+Ticket Tent
+Treat Shop
+</tabview>
+|Gates
+|
+<tabview>
+Basic Bee Gate
+Ant Gate
+Windy Bee Gate
+</tabview>
+|Quest Givers
+|
+<tabview>
+Black Bear
+Brown Bear
+Mother Bear
+</tabview>
+|Mobs
+|
+<tabview>
+Ladybug
+Rhino Beetle
+King Beetle
+Chicks
+</tabview>
+|Other
+|
+<tabview>
+Hive|Hives
+Honey Dispenser
+Royal Jelly Dispenser
+Star Hall
+Instant Converter
+Wealth Clock
+Honeystorm|Honeystorm Summoner
+Slingshot
+Red Cannon|Red Cannon
+All-Time Top Honeymakers
+Daily Top Honeymakers
+King Beetle Lair
+Mazes|The Blue Maze
+Commando Chick's Hideout
+</tabview>
+|Event
+|
+<tabview>
+The Computer
+Honey Wreath
+Gingerbread House
+Stockings
+Gummy Beacon
+</tabview>
+}}
+
+==Trivia==
+*This is the only area that can get [[sparkles]] in all of its fields from non-[[Fireflies|firefly]] sources.
+*The Starter Zone has the most amount of [[Fields]] with 5 fields.
+[[Category:Locations]]
+[[Category:Starter Zone]]

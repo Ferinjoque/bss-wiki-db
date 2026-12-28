@@ -1,0 +1,71 @@
+{{Consumables|description=Grants 4 hours of Refreshing Nectar. (Boosts: Red Pollen, Blue Convert Rate, Bee Ability Pollen)|cooldown=1 Second|cap=10|image=Refreshingvial.png}}
+
+The {{Color|Refreshing Vial}} is a consumable [[Nectar Vial|nectar vial]] [[Items|item]] that was added in the [[Updates#2022-12-26|2022-12-26 update]]. Once used, it grants the player 4 hours of the [[Nectar|Refreshing Nectar]] [[Buffs & Debuffs|buff]] instantly. It can also be used to craft other [[:Category:Accessories|accessories]].
+
+== Ways to Obtain ==
+* Completing [[Dapper Bear|Dapper Bear's]] 7th and 14th quests each reward {{Cost|Refreshing Vial|1}}.
+* Using the [[Nectar Condenser]] to condense 12 hours of Refreshing Nectar.
+* Adding the Refreshing Nectar Icon to the [[Sticker Stack]] rewards {{Cost|Refreshing Vial|1}}.
+* Completing Dapper Bear's Beesmas quest rewards {{Cost|Refreshing Vial|1}} and other items.
+
+=== Outdated Ways ===
+{| class="mw-collapsible mw-collapsed article-table"
+|+
+|-
+|
+* From purchasing certain bundles from [[Bee Bear's Catalog]].
+** Purchasing the Tropical Bundle from Summer 2024 for {{Cost|Snowflake|2500}} and {{Cost|Gingerbread Bear|100}} granted {{Cost|Refreshing Vial|1}} and other items.
+** Purchasing the Refreshing Bundle from Beesmas 2022 for {{Cost|Snowflake|50}} and {{Cost|Gingerbread Bear|5}} granted {{Cost|Refreshing Vial|1}} and other items.
+** Purchasing the Hefty Honeyday Bundle from Beesmas 2022 for {{Cost|Snowflake|25000}} and {{Cost|Gingerbread Bear|50}} granted {{Cost|Refreshing Vial|5}} and other items.
+* Purchasing the Nighttime Nectar Pack in the [[Robux Shop]] for {{Cost|Robux|400}} granted {{Cost|Refreshing Vial|1}} and other items.
+* Opening the [[Gift Boxes#2022|Tropical Gift Box]] granted {{Cost|Refreshing Vial|1}} and other items.
+* Completing [[Onett#Beesmas Event 2022 - Yard Art on The Lid|Onett's Beesmas 2022 Quest]] rewarded {{Cost|Refreshing Vial|1}} and other items.
+|}
+
+== Crafting Uses ==
+Total required for all single-purchase items: {{Cost|Refreshing Vial|6}}
+{| class="mw-collapsible mw-collapsed article-table"
+|+
+! style="text-align: center" |{{Cost|Refreshing Vial}}
+!Other ingredients
+! style="text-align: center" |Result
+|-
+| <div style="text-align: center;">1
+|{{Cost|Honey|{{Hover|10B|10,000,000,000}}}}<br>
+{{Cost|Coconut|150}}<br>
+{{Cost|Tropical Drink|50}}<br>
+{{Cost|Glue|100}}<br>
+{{Cost|Oil|100}}
+|[[File:CoconutClogsShop.png|center|80px|center|80px|center|80px]]<div style="text-align: center;">[[Coconut Clogs]]
+|-
+| <div style="text-align: center;">2
+|{{Cost|Honey|{{Hover|25B|25,000,000,000}}}}<br>
+{{Cost|Red Extract|150}}<br>
+{{Cost|Blue Extract|150}}<br>
+{{Cost|Tropical Drink|150}}
+|[[File:CoconutCanister.png|center|80px|center|80px|center|80px]]<div style="text-align: center;">[[Coconut Canister]]
+|-
+| <div style="text-align: center;">3
+|{{Cost|Honey|{{Hover|7.5T|7,500,000,000,000}}}}<br>
+{{Cost|Coconut|500}}<br>
+{{Cost|Tropical Drink|1500}}<br>
+{{Cost|Purple Potion|200}}<br>
+{{Cost|Hard Wax|200}}<br>
+{{Cost|Turpentine|3}}
+|[[File:Coconut Belt.png|center|80px|center|80px|center|80px]]<div style="text-align: center;">[[Coconut Belt]]
+|}
+
+== Gallery ==
+<gallery>
+File:RefreshingVial1.png|A {{Cost|Refreshing Vial|||1}} Token from the Colorful Gift Box from Beesmas 2022.
+File:RefreshingVial2.png|A {{Cost|Refreshing Vial|||1}} in the Inventory Menu.
+File:RefreshingVial3.png|A {{Cost|Refreshing Vial|||1}} in the Refreshing Bundle with some other items in Bee Bear's Catalog from Beesmas 2022.
+</gallery>
+
+== Trivia ==
+* This was the only Nectar Vial to have a bundle in Bee Bear's Catalog named after its nectar type.
+{{Items}}
+[[Category:Items]]
+[[Category:Consumables]]
+[[Category:Nectar Vials]]
+[[Category:Inventory]]

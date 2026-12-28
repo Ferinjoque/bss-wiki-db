@@ -1,0 +1,3 @@
+This category houses all pages about '''NPCs'''. NPC is short for non-playable character. Most NPCs have dialogue and give out [[quests]], or in the case of [[Stick Bug]], can be used to activate the [[Stick Bug Challenge]]. A couple have no purpose, and are purely cosmetic.
+Hostile creatures are not included, as they are considered [[mobs]].
+[[Category:Bee Swarm Simulator]]

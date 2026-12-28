@@ -1,0 +1,352 @@
+[[File:Screenshot_2018-07-11_at_9.48.02_PM.png|thumb|A bee's level up notification.]]
+'''Bond''' is a [[Mechanics|mechanic]] that is equivalent to the leveling system found in many other games. When [[bees]] have a high enough bond with the player, they will level up, gaining the following boosts per level above 1: 
+<!-- 
+Source code as of Dec 19th, 2024:
+module_upvr.BonusesPerLevel = {
+    Gather = 0.05;
+    Conversion = 0.1;
+    Energy = 0.05;
+    Movespeed = 0.03;
+}
+-->
+* +5% [[Stats#Gather Amount|gather amount]].
+* +10% [[Stats#Production Amount|conversion amount]].
+* +5% [[energy]].
+* +3% [[Stats#Speed|movespeed]].
+
+Bond can be checked at any time by clicking on the bee's [[Hive Slot|hive slot]] and it will show the bee's bond and [[stats]].
+
+A bee will automatically gain bond when collecting [[pollen]] in a [[Fields|field]]. When collecting pollen, each bee type has different opinions of each field and either likes, is neutral toward, or dislikes any given field. If a bee has a sad [[Emoticons|emoticon]] over its head, it means that the bee does not like that field and will gain only minimal bond from collecting pollen in that field. If it has a happy emoticon instead, it likes the field and will gain extra bond. If it doesn't have an emoticon at all, it's neutral towards that field and will gain the usual amount of bond. Bees can be fed [[treats]] to increase the bee's bond by 10, 25, 50, 100, 250, 500, or 1000 depending on the type of treat the bee is fed. If the player feeds a bee its favorite treat, it will gain double the amount of bond it would otherwise get, as well as having a very low chance to become [[Gifted Bee|gifted]] or [[Mutation|mutated]]. Bond is also rewarded from defeating [[mobs]] and collecting a [[Ability Tokens#Puppy Love|Puppy Love]] token from [[Puppy Bee]].
+
+The amount of bond a bee can get from [[treats]] can also be increased via the gifted [[Puppy Bee|Puppy Bee's]] ability, giving a 20% boost to all bond, and one of the [[Moon Amulet|Moon Amulet's]] abilities to increase bond by 10% from treats. The [[Reindeer Antlers|Reindeer antler beequip]] also gives a 3% boost to all bond when equipped on the Puppy Bee. Having these buffs combined will give the player a total of a 33% boost to all bond for their bees, the max the player can achieve within the game.
+
+A bee's bond does '''not''' reset after a level up; however, the information window only shows the bond required for the next level, so it can appear as if the bond went down to zero. (This is why when feeding a bee a treat, the server message on the lower right of the screen and the chat will have a different number than the bee information window.) A bee's rarity does not affect how much bond it needs to level up. Both a [[Bees/Common|Common]] and [[Bees/Mythic|Mythic bee]] at level 1 would require 10 bonds to level up. Bond does not diminish when using {{Cost|Royal Jelly}} or replacing it with an [[egg]].
+
+Mobs also have levels, which affects whether a bee will hit, or miss its attack. If the bee has the same or a higher level than the mob, it is guaranteed to hit. If the bee is one level lower than the mob, it has a {{Hover|50%|1/2}} chance to hit the mob. If the bee is two levels down, it only has a {{Hover|25%|1/4}} chance to hit, and so on.
+
+The formula to calculate the chance of hitting a mob is: <math>1/[2^{(monster level - bee level)}]</math>
+
+The maximum level a bee can achieve is 25. It is generally difficult to reach levels above 20, but if a bee reaches the maximum level, the bee will still gain bond.
+
+== Bee Levels ==
+{| class="fandom-table article-table" border="0" cellspacing="1" cellpadding="1" style="height: 200px; width: 100%;"
+! rowspan="2" |Level
+! rowspan="2" |Bond required for level
+! colspan="7" |{{Cost|Honey}} cost for level (assuming each {{Cost|Treat|4=0}} is priced at 10K honey)
+|-
+!'''Base'''
+!With Moon Amulet Max '''(+10% BFT)'''
+!With Gifted Puppy Bee '''(+20% BFT)'''
+!Both '''(+30% BFT)'''
+!Base cost for 50 bees
+!Cost for 50 bees with Gifted Puppy Bee '''(+20% BFT)'''
+!Cost for 50 bees with Both '''(+30% BFT)'''
+|-
+|1
+|0
+|'''0'''
+|0
+|0
+|0
+|'''0'''
+|'''0'''
+|'''0'''
+|-
+|2
+|10
+|'''{{Hover|10K|10,000}}'''
+|{{Hover|9.09K|9,091}}
+|{{Hover|8.33K|8,333}}
+|{{Hover|7.69K|7,692}}
+|'''500K'''
+|'''416.7K'''
+|'''384.6K'''
+|-
+|3
+|40
+|'''{{Hover|40K|40,000}}'''
+|{{Hover|36.4K|36,364}}
+|{{Hover|33.3K|33,333}}
+|{{Hover|30.8K|30,769}}
+|'''2M'''
+|'''1.667M'''
+|'''1.538M'''
+|-
+|4
+|200
+|'''{{Hover|200K|200,000}}'''
+|{{Hover|182K|181,818}}
+|{{Hover|167K|166,667}}
+|{{Hover|154K|153,846}}
+|'''10M'''
+|'''8.333M'''
+|'''7.692M'''
+|-
+|5
+|750
+|'''{{Hover|750K|750,000}}'''
+|{{Hover|682K|681,818}}
+|{{Hover|625K|625,000}}
+|{{Hover|577K|576,923}}
+|'''37.5M'''
+|'''31.25M'''
+|'''28.846M'''
+|-
+|6
+|4,000
+|'''{{Hover|4M|4,000,000}}'''
+|{{Hover|3.64M|3,636,364}}
+|{{Hover|3.33M|3,333,333}}
+|{{Hover|3.08M|3,076,923}}
+|'''200M'''
+|'''166.667M'''
+|'''153.846M'''
+|-
+|7
+|15,000
+|'''{{Hover|15M|15,000,000}}'''
+|{{Hover|13.6M|13,636,364}}
+|{{Hover|12.5M|12,500,000}}
+|{{Hover|11.5M|11,538,462}}
+|'''750M'''
+|'''625M'''
+|'''576.923M'''
+|-
+|8
+|60,000
+|'''{{Hover|60M|60,000,000}}'''
+|{{Hover|54.5M|54,545,455}}
+|{{Hover|50M|50,000,000}}
+|{{Hover|46.2M|46,152,846}}
+|'''3B'''
+|'''2.5B'''
+|'''2.308B'''
+|-
+|9
+|270,000
+|'''{{Hover|270M|270,000,000}}'''
+|{{Hover|245M|245,454,545}}
+|{{Hover|225M|225,000,000}}
+|{{Hover|208M|207,692,308}}
+|'''13.5B'''
+|'''11.25B'''
+|'''10.385B'''
+|-
+|10
+|450,000
+|'''{{Hover|450M|450,000,000}}'''
+|{{Hover|409M|409,090,909}}
+|{{Hover|375M|375,000,000}}
+|{{Hover|346M|346,153,846}}
+|'''22.5B'''
+|'''18.75B'''
+|'''17.308B'''
+|-
+|11
+|1,200,000
+|'''{{Hover|1.2B|1,200,000,000}}'''
+|{{Hover|1.09B|1,090,909,091}}
+|{{Hover|1B|1,000,000,000}}
+|{{Hover|923M|923,076,923}}
+|'''60B'''
+|'''50B'''
+|'''46.154B'''
+|-
+|12
+|2,000,000
+|'''{{Hover|2B|2,000,000,000}}'''
+|{{Hover|1.82B|1,818,181,818}}
+|{{Hover|1.67B|1,666,666,667}}
+|{{Hover|1.54B|1,538,461,538}}
+|'''100B'''
+|'''83.333B'''
+|'''76.923B'''
+|-
+|13
+|4,000,000
+|'''{{Hover|4B|4,000,000,000}}'''
+|{{Hover|3.64B|3,636,363,636}}
+|{{Hover|3.33B|2=3,333,333,333}}
+|{{Hover|3.08B|3,076,923,077}}
+|'''200B'''
+|'''166.667B'''
+|'''153.846B'''
+|-
+|14
+|7,000,000
+|'''{{Hover|7B|7,000,000,000}}'''
+|{{Hover|6.36B|6,363,636,364}}
+|{{Hover|5.83B|2=5,833,333,333}}
+|{{Hover|5.38B|5,384,615,385}}
+|'''350B'''
+|'''291.667B'''
+|'''269.231B'''
+|-
+|15
+|15,000,000
+|'''{{Hover|15B|15,000,000,000}}'''
+|{{Hover|13.6B|13,636,363,636}}
+|{{Hover|12.5B|12,500,000,000}}
+|{{Hover|11.5B|11,538,461,538}}
+|'''750B'''
+|'''625B'''
+|'''576.923B'''
+|-
+|16
+|120,000,000
+|'''{{Hover|120B|120,000,000,000}}'''
+|{{Hover|109B|109,090,909,091}}
+|{{Hover|100B|100,000,000,000}}
+|{{Hover|92.3B|92,307,692,308}}
+|'''6T'''
+|'''5T'''
+|'''4.615T'''
+|-
+|17
+|450,000,000
+|'''{{Hover|450B|450,000,000,000}}'''
+|{{Hover|409B|409,090,909,091}}
+|{{Hover|375B|375,000,000,000}}
+|{{Hover|346B|346,153,846,154}}
+|'''22.5T'''
+|'''18.75T'''
+|'''17.308T'''
+|-
+|18
+|1,900,000,000
+|'''{{Hover|1.9T|1,900,000,000,000}}'''
+|{{Hover|1.72T|1,727,272,727,273}}
+|{{Hover|1.58T|1,583,333,333,333}}
+|{{Hover|1.46T|1,461,538,461,538}}
+|'''95T'''
+|'''79.167T'''
+|'''73.077T'''
+|-
+|19
+|7,500,000,000
+|'''{{Hover|7.5T|7,500,000,000,000}}'''
+|{{Hover|6.82T|6,818,181,818,181}}
+|{{Hover|6.25T|6,250,000,000,000}}
+|{{Hover|5.77T|5,769,230,769,230}}
+|'''375T'''
+|'''312.5T'''
+|'''288.462T'''
+|-
+|20
+|15,000,000,000
+|'''{{Hover|15T|15,000,000,000,000}}'''
+|{{Hover|13.6T|13,636,363,636,364}}
+|{{Hover|12.5T|12,500,000,000,000}}
+|{{Hover|11.5T|11,538,461,538,462}}
+|'''750T'''
+|'''625T'''
+|'''576.923T'''
+|-
+|21
+|475,000,000,000
+|'''{{Hover|475T|475,000,000,000,000}}'''
+|{{Hover|432T|431,818,181,818,182}}
+|{{Hover|396T|395,833,333,333,333}}
+|{{Hover|365T|365,384,615,384,615}}
+|'''23.75Qd'''
+|'''19.792Qd'''
+|'''18.27Qd'''
+|-
+|22
+|4,500,000,000,000
+|'''{{Hover|4.5Qd|4,500,000,000,000,000}}'''
+|{{Hover|4.09Qd|4,090,909,090,909,091}}
+|{{Hover|3.75Qd|3,750,000,000,000,000}}
+|{{Hover|3.46Qd|3,461,538,461,538,462}}
+|'''225Qd'''
+|'''187.5Qd'''
+|'''173.1Qd'''
+|-
+|23
+|95,000,000,000,000
+|'''{{Hover|95Qd|95,000,000,000,000,000}}'''
+|{{Hover|86.4Qd|86,363,636,363,636,364}}
+|{{Hover|79.2Qd|79,166,666,666,666,667}}
+|{{Hover|73.1Qd|73,076,923,076,923,077}}
+|'''4.75Qn'''
+|'''3.958Qn'''
+|'''3.654Qn'''
+|-
+|24
+|900,000,000,000,000
+|'''{{Hover|900Qd|900,000,000,000,000,000}}'''
+|{{Hover|818Qd|818,181,818,181,818,181}}
+|{{Hover|750Qd|750,000,000,000,000,000}}
+|{{Hover|692Qd|692,307,692,307,692,307}}
+|'''45Qn'''
+|'''37.5Qn'''
+|'''34.62Qn'''
+|-
+|25
+|9,000,000,000,000,000
+|'''{{Hover|9Qn|9,000,000,000,000,000,000}}'''
+|{{Hover|8.18Qn|8,181,818,181,818,181,818}}
+|{{Hover|7.5Qn|7,500,000,000,000,000,000}}
+|{{Hover|6.92Qn|6,923,076,923,076,923,076}}
+|'''450Qn'''
+|'''375Qn'''
+|'''346.2Qn'''
+|}
+
+Alternatively, you can use this formula to determine the cost to level up your bees:
+
+<math>(\tfrac{10(BondForNextLevel)(NumberOfBees)}{BondFromTreats}-TreatsInInventory)*10000</math>
+
+You can also use this [https://www.desmos.com/calculator/k4utvtdloz calculator].
+
+The following audio plays when a bee levels up:
+[[File:Level Up sound.mp3]]<br>
+This is the original audio file, the one in game is sped up by x1.05:
+[[File:Levellllup.ogg]]
+
+
+==Gallery==
+<gallery hideaddbutton="true">
+Capture65.png|(New) A bee's stat page.
+Screenshot 2018-07-11 at 9.35.43 PM.png|(Old) A bee's stat page.
+7AF8805A-E275-4AF4-8231-3DD43D86D966.jpeg|A Shy Bee gaining 10 bond, with the old design for gaining bond.
+BondIncreased.jpeg|The new design for gaining bond.
+</gallery>
+===Bee Wings===
+<gallery hideaddbutton="true">
+Wing2.png
+Wing3.png
+Wing4.png
+Wing5.png
+Wing6.png
+Wing7.png
+Wing8.png
+Wing9.png
+Wing10.png
+Wing11.png
+Wing12.png
+Wing13.png
+Wing14.png
+Wing15.png
+Wing16.png
+Wing17.png
+Wing18.png
+Wing19.png
+Wing20.png
+Wing21.png
+Wing22.png
+Wing23.png
+Wing24.png
+Wing25.png
+</gallery>
+* Level 1 Bee wings do not exist, as the wings will have no decal.
+
+== Trivia ==
+* The maximum Bond from Treats currently possible is 133%: 100% as a base, 20% from Gifted [[Puppy Bee|Puppy Bee's]] Hive Bonus, 10% from Moon Amulet and 3% from the {{Cost|Reindeer Antlers}} Beequip.
+* [[Bees#Summoned Bees|Temporary bees]] can still be leveled up.
+* Prior to the [[Updates#2018-11-25|2018-11-25 update]], the bee information page always showed the bee's total bond, not the current bond-to-next-level.
+* Leveling a full hive of 50 bees from level 0 to level 25 would cost {{Cost|Honey|{{Hover|500Qn|500,000,000,000,000,000,000}}}} (500 quintillion) honey in treats.
+** With the maximum Bond from Treats currently possible (133%), this cost could be reduced to about {{Cost|Honey|{{Hover|376Qn|375,939,849,624,060,150,380}}}} (376 quintillion) honey in treats.
+
+[[Category:Mechanics]]
+[[zh-tw:親密度]]

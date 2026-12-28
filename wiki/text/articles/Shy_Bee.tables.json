@@ -1,0 +1,368 @@
+[
+[
+"Stats > Abilities",
+[
+[
+"Pollen Collection",
+"",
+"",
+"",
+""
+],
+[
+"Flower Tier",
+"Bee Pollen",
+"Bee Pollen",
+"with Critical Hit",
+"with Critical Hit"
+],
+[
+"Flower Tier",
+"Base Value",
+"Red Flower",
+"without Melody",
+"with Melody"
+],
+[
+"Single",
+"10",
+"15",
+"20",
+"30"
+],
+[
+"Double",
+"20",
+"30",
+"40",
+"60"
+],
+[
+"Triple",
+"30",
+"45",
+"60",
+"90"
+],
+[
+"Large",
+"40",
+"60",
+"80",
+"120"
+],
+[
+"Star",
+"50",
+"75",
+"100",
+"150"
+]
+]
+],
+[
+"Stats > Abilities",
+[
+[
+"Pollen Collection with Boost Tokens",
+"",
+""
+],
+[
+"Boost Tokens ([Red Boost Token] or [Blue Boost Token] )",
+"Percentage Bonus",
+"Collected Pollen"
+],
+[
+"1",
+"15%",
+"11.5"
+],
+[
+"2",
+"30%",
+"13"
+],
+[
+"3",
+"45%",
+"14.5"
+],
+[
+"4",
+"60%",
+"16"
+],
+[
+"5",
+"75%",
+"17.5"
+],
+[
+"6",
+"90%",
+"19"
+],
+[
+"7",
+"105%",
+"20.5"
+],
+[
+"8",
+"120%",
+"22"
+],
+[
+"9",
+"135%",
+"23.5"
+],
+[
+"10",
+"150%",
+"25"
+]
+]
+],
+[
+"Stats > Abilities > Levels 1-8",
+[
+[
+"Science Enhancement",
+"Production Rate",
+"Number of Produced Honey"
+],
+[
+"1",
+"25%",
+"400"
+],
+[
+"2",
+"50%",
+"480"
+],
+[
+"3",
+"75%",
+"560"
+],
+[
+"4",
+"100%",
+"640"
+],
+[
+"5",
+"125%",
+"720"
+],
+[
+"6",
+"150%",
+"800"
+],
+[
+"7",
+"175%",
+"880"
+],
+[
+"8",
+"200%",
+"960"
+]
+]
+],
+[
+"Stats > Abilities > Levels 9-16",
+[
+[
+"Science Enhancement",
+"Production Rate",
+"Number of Produced Honey"
+],
+[
+"9",
+"225%",
+"1040"
+],
+[
+"10",
+"250%",
+"1120"
+],
+[
+"11",
+"275%",
+"1200"
+],
+[
+"12",
+"300%",
+"1280"
+],
+[
+"13",
+"325%",
+"1360"
+],
+[
+"14",
+"350%",
+"1440"
+],
+[
+"15",
+"375%",
+"1520"
+],
+[
+"16",
+"400%",
+"1600"
+]
+]
+],
+[
+"Stats > Abilities > Levels 17-24",
+[
+[
+"Science Enhancement",
+"Production Rate",
+"Number of Produced Honey"
+],
+[
+"17",
+"425%",
+"1680"
+],
+[
+"18",
+"450%",
+"1760"
+],
+[
+"19",
+"475%",
+"1840"
+],
+[
+"20",
+"500%",
+"1920"
+],
+[
+"21",
+"525%",
+"2000"
+],
+[
+"22",
+"550%",
+"2080"
+],
+[
+"23",
+"575%",
+"2160"
+],
+[
+"24",
+"600%",
+"2240"
+]
+]
+],
+[
+"Stats > Abilities > Levels 25-31",
+[
+[
+"Science Enhancement",
+"Production Rate",
+"Number of Produced Honey"
+],
+[
+"25",
+"625%",
+"2320"
+],
+[
+"26",
+"650%",
+"2400"
+],
+[
+"27",
+"675%",
+"2480"
+],
+[
+"28",
+"700%",
+"2560"
+],
+[
+"29",
+"725%",
+"2640"
+],
+[
+"30",
+"750%",
+"2720"
+],
+[
+"31",
+"775%",
+"2800"
+]
+]
+],
+[
+"Stats > Abilities",
+[
+[
+"[Basic Egg] Egg and Jelly Probability [Royal Jelly]",
+"",
+""
+],
+[
+"Item",
+"Base Probability",
+"Probability of getting a particular legendary bee."
+],
+[
+"Basic Egg",
+"0.5%",
+"0.0625%"
+],
+[
+"Silver Egg",
+"5%",
+"0.625%"
+],
+[
+"Gold Egg",
+"20%",
+"2.5%"
+],
+[
+"Diamond Egg",
+"95%",
+"11.875%"
+],
+[
+"Mythic Egg",
+"0%",
+"0%"
+],
+[
+"Royal Jelly",
+"3%",
+"0.375%"
+]
+]
+]
+]

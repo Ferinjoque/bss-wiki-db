@@ -1,0 +1,146 @@
+/* This stylesheet houses styles for Infoboxes.
+To add a color, please add a new color class for the template.
+Example:
+
+.infobox-(template)-template-bg-1 {
+	background-color: #8affa9;
+}
+
+.infobox-(template)-template-bg-2 {
+	background-color: rgba(121, 145, 127, 0.1);
+}
+
+.infobox-(template)-template-border {
+	 border-color: #35aa54;
+}
+
+USE RGBA FORMATTING FOR COLOR 2 AND SET THE ALPHA (A) VALUE TO 0.1
+
+The following classes require the color bg-1:
+· infobox-template-title
+· infobox-template-header
+
+The following classes require the color bg-2:
+· infobox-template-container
+
+The following class requires a border color:
+· infobox-template-container
+*/
+
+.infobox-template-container {
+	float: right;
+	border-radius: 20px;
+	border: 1px solid;
+	overflow: hidden;
+	/* Default */
+	border-color: #35aa54;
+	background-color: rgba(121, 145, 127, 0.1);
+	margin: 0 0 10px 10px;
+	width: 300px;
+}
+
+@media (max-width: 600px) {
+  .infobox-template-container {
+    width: 100% !important;
+  }
+}
+
+.infobox-template-title{
+	color: rgba(255, 255, 255, 1);
+	font-size: 20px;
+	height: 50px;
+	line-height: 50px;
+	text-align: center;
+	text-shadow:
+		#000 1px 0,
+		#000 -1px 0,
+		#000 0 1px,
+		#000 0 -1px,
+		#000 1px 1px,
+		#000 1px -1px,
+		#000 -1px 1px,
+		#000 -1px -1px;
+	/* Default */
+	font-weight: bold;
+	background-color: #4bc46b;
+}
+
+.infobox-template-img {
+	/* Default padding – remove top padding if using a tabber!!! */
+	padding: 25px 0 25px;
+	/* Ideal image size: 200px */
+}
+
+.infobox-template-header {
+	color: rgba(0, 0, 0, 0.8);
+	height: 28px;
+	line-height: 28px;
+	font-size: 13px;
+	text-align: center;
+	font-weight: bold;
+	/* Default */
+	background-color: #4bc46b;
+}
+
+.infobox-template-row {
+	line-height: 18px;
+	font-size: 12px;
+	padding: 4px;
+	text-align: center;
+	display: table-cell;
+	vertical-align: middle;
+	width: 100vh;
+}
+
+.infobox-template-row > p {
+  margin-bottom: 0;
+}
+
+.infobox-template-row ul,  .infobox-template-row ol{
+	display: inline-block;
+	margin: 0;
+}
+.infobox-template-row ul li, .infobox-template-row ol li {
+	text-align: left;
+	margin: 0;
+}
+
+.infobox-template-cell-container {/* Contains columns of cells*/
+	display: flex;
+}
+
+.infobox-template-half-cell { /* Goes inside cell-container; put headers and rows inside */
+	width: 50%;
+}
+
+.infobox-template-third-cell { /* Goes inside cell-container; put headers and rows inside */
+	width: calc(100%/3);
+}
+
+/* Add per-template rules below here – ADDING STYLES ABOVE THIS LINE MAY RISK BEING OVERRIDDEN BY DEFAULT STYLES */
+
+/* Template:Consumables */
+
+.infobox-consumables-template-bg-1 {
+	background-color: #69aaff;
+}
+
+.infobox-consumables-template-bg-2 {
+	background-color: rgba(69, 114, 173, 0.1);
+}
+
+.infobox-consumables-template-border {
+	 border-color: rgba(69, 114, 173, 1);
+}
+
+.infobox-field-template-bg-1 {
+	background-color: #4A8D47;
+}
+
+.infobox-field-template-bg-2 {
+	background-color: rgba(74, 141, 71, 0.1);
+}
+
+.infobox-field-template-border {
+	border-color: #377335;
+}

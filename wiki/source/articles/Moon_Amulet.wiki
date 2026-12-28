@@ -1,0 +1,43 @@
+{{Datamined|How many Moon Amulets needed to max out its quality.|December 19th, 2024}}
+[[File:Moon Amulet.png|thumb|150px|The Moon Amulet icon.]]
+The '''Moon Amulet''' is an [[amulet]] created by spending 100 [[Moon Charm]]s at the [[Moon Amulet Generator]]. 
+
+This amulet grants [[Buffs & Debuffs|buffs]] to the owner and allows the player to walk on the moon-shaped platforms (located at the back of [[Dapper Bear’s Shop]], in the [[Obstacle Courses#Diamond Room|Diamond Room]], and at the [[Bear Gate|30 Bee Zone Obby]]) at [[Day/Night Cycle|night]].
+
+The quality of the amulet increases linearly with the number of Moon Amulets the player has generated, up to 40 amulets, where its quality is maxed.
+
+When using the generator, a message will appear in the chat, saying: {{Notification|Honey|{{Emoji|Moon}} The moon seems to grow brighter... {{Emoji|Moon}}}}
+
+If the player has maxed out their capacity buff, the message will instead say: {{Notification|Honey|{{Emoji|Moon}} The moon seems happy! {{Emoji|Moon}}}}
+
+When the player generates a Moon Amulet, the following audio plays:
+
+[[File:MoonAmuletGet.ogg]]
+
+== Possible Buffs ==
+{{Redirect|For more information on how amulets generate, see [[Amulet#Generation]].}}
+
+{{#invoke:Amulet Stats|main|GetAmuletGeneralTable|Moon Amulet}}
+
+The amount of capacity the amulet gives increases by 25,000 with every new amulet, except for the 7th amulet, which does not increase the capacity. More specifically, the capacity is given by the formula <math>capacity = 25000 + 225000 * \min(1, \frac{quality}{0.24875})</math>, rounded to the nearest 25,000. 
+
+The tables below give the percentage of the other stats on the amulet having strength within a specific range, at a few quality milestones. To see the percentage of a certain stat having a specific strength value, see [[Moon Amulet/Probability|the designated subpage]].
+
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Moon Amulet|true}}
+
+== Gallery ==
+<gallery>
+File:Moon Amulet Generator.jpg|The Moon Amulet Generator.
+File:Anmerkung 2020-05-25 135807.png|A Moon Amulet's stats.
+File:Moon amulet glitch.png|A glitched Moon Amulet with the incorrect capacity.
+File:A Moon Amulet's stats with 3 buffs.png|A Moon Amulet's stats with four buffs.
+File:MC and TC at same time.png|A Moon Amulet with both movement collection and ticket chance.
+</gallery>
+== Trivia ==
+* This and the [[King Beetle Amulet]] are the only amulets that don't have different tiers.
+* While the current maximum Honey Per Pollen stat is +8%, it was briefly possible to receive +9%, although this is not possible anymore.
+
+{{Items}}
+[[Category:Amulet]]
+[[Category:Accessories]]
+[[zh-tw:月亮護符]]

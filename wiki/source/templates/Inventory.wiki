@@ -1,0 +1,75 @@
+{{clear}}
+<templatestyles src="Template:Items/styles.css" />
+{| class="mw-collapsible mw-collapsed NavTable"
+! colspan="3" class="NavTitle" | Inventory
+|-
+
+<!--     OTHER INV    -->
+! class="NavCategory" | Sub-Inventories
+| colspan="2" class="NavLinks NavLinksBasicOdd" | '''{{ILink|Smile sticker icon|Sticker|link=Sticker}} • {{ILink|Beequip Case|link=Beequip}}'''
+|-
+
+<!--    REGULAR    -->
+! rowspan="8" class="NavCategory" | Regular
+
+<!--UNGROUPED -->
+| colspan="2" class="NavLinks NavLinksBasicEven" | '''{{ILink|Sprinkler Builder|link=Sprinklers}} • {{ILink|Gumdrops}} • {{ILink|Coconut}} • {{ILink|Stinger}} • {{ILink|Micro-Converter}} • {{ILink|Honeysuckle}} • {{ILink|Whirligig}} • {{ILink|Jelly Beans}} • {{ILink|Magic Bean}} • {{ILink|Cloud Vial}} • {{ILink|Night Bell}} • {{ILink|Ant Pass}} • {{ILink|Robo Pass}} • {{ILink|Box-O-Frogs}} •  {{ILink|Turpentine}} • {{ILink|Basic Egg|Eggs|link=Egg}} • {{ILink|Royal Jelly}} • {{ILink|Star Jelly}}''' • {{ILink|Bloom Shaker}}'''
+|-
+<!--CRAFTING MATS -->
+! class="NavCategory" | Crafting Materials
+| class="NavLinks NavLinksBasicOdd" | '''{{ILink|Red Extract}} • {{ILink|Blue Extract}} • {{ILink|Glitter}} • {{ILink|Glue}} • {{ILink|Oil}} • {{ILink|Enzymes}} • {{ILink|Tropical Drink}} • {{ILink|Purple Potion}} • {{ILink|Super Smoothie}}'''
+|-
+<!--DICE -->
+! class="NavCategory" | Dice
+| class="NavLinks NavLinksBasicEven" | '''{{ILink|Field Dice}} • {{ILink|Smooth Dice}} • {{ILink|Loaded Dice}}'''
+|-
+<!--TREATS -->
+! class="NavCategory" | Treats
+| class="NavLinks NavLinksBasicOdd" | '''{{ILink|Treat}} • {{ILink|Star Treat}} • {{ILink|Atomic Treat}} • {{ILink|Sunflower Seed}} • {{ILink|Strawberry}} • {{ILink|Pineapple}} • {{ILink|Blueberry}} • {{ILink|Bitterberry}} • {{ILink|Neonberry}} • {{ILink|Moon Charm}}'''
+|-
+<!--DRIVES -->
+! class="NavCategory" | Drives
+| class="NavLinks NavLinksBasicEven" | '''{{ILink|White Drive|link=Drives#White Drive}} • {{ILink|Red Drive|link=Drives#Red Drive}} • {{ILink|Blue Drive|link=Drives#Blue Drive}} • {{ILink|Glitched Drive|link=Drives#Glitched Drive}} • {{ILink|Broken Drive}}'''
+|-
+<!--NECTAR VIALS -->
+! class="NavCategory" | Nectar Vials
+| class="NavLinks NavLinksBasicOdd" | '''{{ILink|Comforting Vial}} • {{ILink|Invigorating Vial}} • {{ILink|Motivating Vial}} • {{ILink|Refreshing Vial}} • {{ILink|Satisfying Vial}} • {{ILink|Nectar Shower Vial}}'''
+|-
+<!--BALLOONS -->
+! class="NavCategory" | Balloons
+| class="NavLinks NavLinksBasicEven" | '''{{ILink|Pink Balloon}} • {{ILink|Red Balloon}} • {{ILink|White Balloon}} • {{ILink|Black Balloon}}'''
+|-
+<!--WAXES -->
+! class="NavCategory" | Waxes
+| class="NavLinks NavLinksBasicOdd" | '''{{ILink|Soft Wax}} • {{ILink|Hard Wax}} • {{ILink|Caustic Wax}} • {{ILink|Swirled Wax}}'''
+|-
+
+<!--    KEY ITEMS/EVENT    -->
+! rowspan="5" class="NavCategory" | Limited<br>or Event
+<!--QUESTS -->
+! class="NavCategory" | Quest Exclusive
+| class="NavLinks NavLinksBasicEven" | '''{{ILink|Translator}} • {{ILink|Spirit Petal}} • {{ILink|Debug Wax}} • {{ILink|Nectar Tester}}''' • {{ILink|BBM's Apology}}'''
+|-
+<!--BEESMAS -->
+! class="NavCategory" | Beesmas
+| class="NavLinks NavLinksBasicOdd" | '''{{ILink|Present}} • {{ILink|Festive Bean}} • {{ILink|Snowflake}} • {{ILink|Gingerbread Bear}} • {{ILink|Gingerbread Bear|Aged Gingerbread Bear|link=Aged Gingerbread Bear}}'''
+|-
+<!--REMOVED -->
+! class="NavCategory" | Removed
+| class="NavLinks NavLinksBasicEven" | '''{{ILink|Eviction}} • {{ILink|Plastic Egg}}'''
+|-
+<!--UNOBTAINABLE -->
+! class="NavCategory" | Unobtainable
+| class="NavLinks NavLinksBasicOdd" | '''{{ILink|7-Pronged Cog}}'''
+|-
+<!--UNGROUPED -->
+! class="NavCategory" | Other
+| class="NavLinks NavLinksBasicEven" | '''{{ILink|Marshmallow Bee}}'''
+|-
+
+<!--    NON-EVENT CURRENCIES    -->
+! class="NavCategory" | Currencies
+| colspan="2" class="NavLinks NavLinksBasicOdd" | '''{{ILink|Brick}} • {{ILink|Cog}} • {{ILink|Ticket}}'''
+|}<noinclude>[[Category:Templates]]
+[[Category:Templates_used_on_any_main_page]]
+</noinclude>

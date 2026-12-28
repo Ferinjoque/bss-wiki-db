@@ -1,0 +1,63 @@
+/* Container logic */
+.compacttoc-wrapper-center {
+    text-align: center;
+}
+
+.compacttoc-main {
+    box-sizing: border-box;
+}
+
+.compacttoc-center {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.compacttoc-right {
+    clear: right;
+    float: right;
+}
+
+/* Title and Link Layout */
+.compacttoc-title {
+    text-align: center;
+}
+
+.compacttoc-inline {
+    display: inline-block;
+}
+
+.compacttoc-heading {
+    font-weight: bold;
+}
+
+/* Link area - desktop default */
+.compacttoc-links {
+    margin: auto;
+    white-space: nowrap;
+}
+
+/* --- MOBILE RESPONSIVENESS --- */
+@media screen and (max-width: 640px) {
+    /* Force the box to stop being a "table" and take full screen width */
+    .compacttoc-main {
+        display: block !important;
+        width: 100% !important;
+        float: none !important;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+    }
+
+    /* Allow letters to wrap to a new line so the box doesn't widen */
+    .compacttoc-links {
+        white-space: normal !important;
+        line-height: 1.8em; /* Adds space for fingers to tap links */
+        text-align: center;
+        display: block !important;
+    }
+
+    /* Stack title on top of links even if "side=yes" */
+    .compacttoc-inline {
+        display: block !important;
+        text-align: center !important;
+    }
+}

@@ -1,0 +1,3 @@
+This category houses all pages that have to do with '''dice'''. Dice are items that are used to randomly generate a [[Field Boost|field boost]]. There are currently 3 types of dice, being the Field Dice, Smooth Dice, and Loaded Dice.
+[[Category:Consumables]]
+[[Category:Items]]

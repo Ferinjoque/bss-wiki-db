@@ -1,0 +1,158 @@
+/*The actual CSS*/
+.templateToolDefault {
+	font-size: 13px; 
+	width: 300px; 
+	background: #e3dab0;
+	padding: 0; 
+	border: none !important; 
+	color: #000;
+}
+
+.templateToolDefault td,
+.templateToolDefault th,
+.templateToolDefault tr {
+    border: none !important; 
+}
+
+
+.templateToolDefault a {
+	color: #0099cc;
+}
+
+.templateToolDefault a:hover {
+	color: #00ccff;
+}
+
+.templateToolTitle {
+	background-color: #337800; 
+	font-size: 2vh; 
+	text-align: center; 
+	padding: 15px 0; 
+	color: #FFF;
+}
+
+.templateToolHeader {
+	font-size: 1.75vh;
+	text-align: center; 
+	background-color: #337800; 
+	color: #FFF;
+}
+
+.templateToolDefaultCell {
+    vertical-align: middle;
+	padding-left: 5px;
+}
+
+.templateToolFlowerField { 
+	height: 300px;
+	width: 300px; 
+	text-align: center; 
+	table-layout: fixed;
+}
+
+.templateToolStatsTable {
+	width:250px; 
+	text-align:center; 
+	background-color: #CCC49E;
+	background-color: rgba(0, 0, 0, 0.1);
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.templateToolStatsTable td,
+.templateToolStatsTable th,
+.templateToolStatsTable tr {
+	background-color: inherit !important;
+    border: 1px solid black !important;
+}
+
+/*Showing the collecting pattern*/
+.toolbackground tr:nth-child(n+1):nth-child(-n+11) td:nth-child(n+1):nth-child(-n+11) {
+    background:url(https://vignette.wikia.nocookie.net/bss-test-realm/images/d/d1/Flowerbright.png/revision/latest?cb=20200601214010) center;
+    background-repeat:no-repeat !important;
+    background-size:30px 30px !important;
+    border:none !important;
+}
+
+/*Line Collectors*/
+.toolTemplateScythe tr:nth-child(n):nth-child(-n+7) td:nth-child(6),
+.toolTemplateRake tr:nth-child(5) td:nth-child(6),
+.toolTemplateRake tr:nth-child(4) td:nth-child(6),
+.toolTemplateRake tr:nth-child(3) td:nth-child(6),
+.toolTemplateScooper tr:nth-child(5) td:nth-child(6),
+.toolTemplateScooper tr:nth-child(4) td:nth-child(6),
+/*Surround Fields*/
+.toolTemplateNine-Base tr:nth-child(n+5):nth-child(-n+7) td:nth-child(n+5):nth-child(-n+7),
+/*4-spike after nine-base*/
+.toolTemplateOne-Spike tr:nth-child(6) td:nth-child(4n),
+.toolTemplateOne-Spike tr:nth-child(4n) td:nth-child(6),
+/*Pulsar*/
+.toolTemplatePulsar tr:nth-child(n+4):nth-child(-n+8) td:nth-child(n+4):nth-child(-n+8),
+.toolTemplatePulsar tr:nth-child(n+3):nth-child(-n+9) td:nth-child(6),
+.toolTemplatePulsar tr:nth-child(6) td:nth-child(n+3):nth-child(-n+9),
+/*Honey and Porcelain*/
+.toolTemplatePorcelain tr:nth-child(n+3):nth-child(-n+9) td:nth-child(n+4):nth-child(-n+8),
+.toolTemplatePorcelain tr:nth-child(n+4):nth-child(-n+8) td:nth-child(n+3):nth-child(-n+9),
+.toolTemplatePorcelain tr:nth-child(6) td:nth-child(n+2):nth-child(-n+10),
+.toolTemplatePorcelain tr:nth-child(n+2):nth-child(-n+10) td:nth-child(6),
+/*Bubble Wand*/
+.toolTemplateBubble tr:nth-child(3n):nth-child(odd) td:nth-child(n+5):nth-child(-n+7),
+.toolTemplateBubble tr:nth-child(n+5):nth-child(-n+7) td:nth-child(3n):nth-child(odd),
+.toolTemplateBubble tr:nth-child(4n) td:nth-child(4n),
+/*Sticker-Seeker*/
+.toolTemplateSticker-Seeker tr:nth-child(n+3):nth-child(-n+5) td:nth-child(n+5):nth-child(-n+7),
+.toolTemplateSticker-Seeker tr:nth-child(4) td:nth-child(4n),
+.toolTemplateSticker-Seeker tr:nth-child(2) td:nth-child(6),
+.toolTemplateSticker-Seeker tr:nth-child(6) td:nth-child(6),
+/*Golden Rake*/
+.toolTemplateGoldenRake tr:nth-child(n+2):nth-child(-n+5) td:nth-child(3),
+.toolTemplateGoldenRake tr:nth-child(n+2):nth-child(-n+5) td:nth-child(5),
+.toolTemplateGoldenRake tr:nth-child(n+2):nth-child(-n+5) td:nth-child(7),
+.toolTemplateGoldenRake tr:nth-child(n+2):nth-child(-n+5) td:nth-child(9),
+/*Clippers*/
+.toolTemplateClippers tr:nth-child(5) td:nth-child(6),
+/*Petal Wand*/
+.toolTemplatePetal tr:nth-child(n+1):nth-child(-n+11) td:nth-child(6),
+.toolTemplatePetal tr:nth-child(6) td:nth-child(n+1):nth-child(-n+11),
+.toolTemplatePetal tr:nth-child(n+2):nth-child(-n+3) td:nth-child(n+5):nth-child(-n+7),
+.toolTemplatePetal tr:nth-child(n+9):nth-child(-n+10) td:nth-child(n+5):nth-child(-n+7),
+.toolTemplatePetal tr:nth-child(n+5):nth-child(-n+7) td:nth-child(n+2):nth-child(-n+3),
+.toolTemplatePetal tr:nth-child(n+5):nth-child(-n+7) td:nth-child(n+9):nth-child(-n+10),
+/*Tide Popper*/
+.toolTemplateTide tr:nth-child(n+4):nth-child(-n+10) td:nth-child(6),
+.toolTemplateTide tr:nth-child(n+6):nth-child(-n+10) td:nth-child(5),
+.toolTemplateTide tr:nth-child(n+6):nth-child(-n+10) td:nth-child(7),
+.toolTemplateTide tr:nth-child(10) td:nth-child(n+4):nth-child(-n+8),
+/*Gummyballer*/
+.toolTemplateGummyballer tr:nth-child(n+2):nth-child(-n+6) td:nth-child(n+4):nth-child(-n+8),
+.toolTemplateGummyballer tr:nth-child(n+1):nth-child(-n+7) td:nth-child(6),
+.toolTemplateGummyballer tr:nth-child(4) td:nth-child(n+3):nth-child(-n+9),
+/*Dark Scythe*/
+.toolTemplateDarkScythe tr:nth-child(2) td:nth-child(n+5):nth-child(-n+9),
+.toolTemplateDarkScythe tr:nth-child(3) td:nth-child(n+3):nth-child(-n+11),
+.toolTemplateDarkScythe tr:nth-child(4) td:nth-child(n+2):nth-child(-n+11),
+.toolTemplateDarkScythe tr:nth-child(5) td:nth-child(n+2):nth-child(-n+9),
+.toolTemplateDarkScythe tr:nth-child(6) td:nth-child(n+7):nth-child(-n+8),
+.toolTemplateDarkScythe tr:nth-child(6) td:nth-child(1)
+{
+    background:url(https://vignette.wikia.nocookie.net/bss-test-realm/images/0/07/Flowerfaded_%281%29.jpg/revision/latest?cb=20200601212849) center !important;
+    background-repeat:no-repeat !important;
+    background-size:30px 30px !important;
+ 
+}
+/*Spark Staff*/
+.toolTemplateSpark tr:nth-child(1) td:nth-child(6),
+.toolTemplateSpark tr:nth-child(11) td:nth-child(6),
+.toolTemplateSpark tr:nth-child(6) td:nth-child(11),
+.toolTemplateSpark tr:nth-child(6) td:nth-child(1),
+.toolTemplateSpark tr:nth-child(n+3):nth-child(-n+9) td:nth-child(n+2):nth-child(-n+10),
+.toolTemplateSpark tr:nth-child(2) td:nth-child(n+3):nth-child(-n+9),
+.toolTemplateSpark tr:nth-child(10) td:nth-child(n+3):nth-child(-n+9),
+/*One-pollen*/
+.toolTemplateScissors tr:nth-child(5) td:nth-child(6)
+{
+    background:rgb(63, 105, 63) center !important;
+    background-repeat:no-repeat !important;
+    background-size:30px 30px !important;
+ 
+}

@@ -1,0 +1,38 @@
+{{DISPLAYTITLE:Mythic Bees}}
+[[File:TheMythicSix.png|300px|The six mythic bees promoted in the [[Robux Shop|Choose-A-Mythic Egg]] pack during Beesmas 2025.|center]]
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|-
+! style="width:20%" |Bee
+! style="width:10%" |Icon
+! style="width:40%" |Description
+|-
+|[[File:Buoyant Bee.png|50px]][[File:Gifted Buoyant Bee.png|50px]] [[Buoyant Bee]]
+|{{Icon|Buoyant}}{{Icon|Buoyant|Gifted}}
+|Just like a balloon, nothing can keep this bee down. It's always ready to party.
+|-
+|[[File:Fuzzy Bee.png|50px]][[File:Gifted Fuzzy Bee.png|50px]] [[Fuzzy Bee]]
+|{{Icon|Fuzzy}}{{Icon|Fuzzy|Gifted}}
+| This unkempt ball of fluff is actually a bee. Its fur aids in the pollination of flowers.
+|-
+|[[File:Precise_Bee.png|50px]][[File:Gifted Precise Bee.png|50px]] [[Precise Bee]]
+|{{Icon|Precise}}{{Icon|Precise|Gifted}}
+|This sharpshooting bee is always on point and expects the same of you.
+|-
+|[[File:Spicy_Bee.png|50px]][[File:Gifted Spicy Bee.png|50px]] [[Spicy Bee]]
+|{{Icon|Spicy}}{{Icon|Spicy|Gifted}}
+|Some like it hot - this bee likes it scorching. Even the honey it makes is spicy.
+|-
+|[[File:Tadpole_Bee.png|50px]][[File:Gifted Tadpole Bee.png|50px]] [[Tadpole Bee]]
+|{{Icon|Tadpole}}{{Icon|Tadpole|Gifted}}
+|A tiny amphibious bee who wants to become a frog when it grows up.
+|-
+|[[File:Vector_Bee.png|50px]][[File:Gifted Vector Bee.png|50px]] [[Vector Bee]]
+|{{Icon|Vector}}{{Icon|Vector|Gifted}}
+|A bee brought to life by an extremely complex trigonometric equation.
+|}
+
+{{Stat/Egg|rarity = mythic}}
+The following audio plays when a mythic bee notification pops up:[[File:Mythic_Bee_Hatch.ogg]]
+[[Category:Bees]]
+[[Category:Mythic]]
+[[zh-tw:蜜蜂/神話蜂]]

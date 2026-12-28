@@ -1,0 +1,105 @@
+===Description===
+:This template is used to create user boxes.
+
+===Creating===
+[[User:A4OWikia Bot/Userbox/creator|Create your own userboxes]]
+
+{| class="wikitable" style="float: right;"
+|-
+!
+! scope="col" | Description
+! scope="col" | Left Inset
+! scope="col" | Main Box
+! scope="col" | Right Inset
+|-
+! scope="row" | Content
+| Content wiki code
+| lcontent=
+| content=
+| rcontent=
+|-
+! scope="row" | Background
+| color
+| lbg=
+| mainbg=
+| rbg=
+|-
+! scope="row" | Text color
+| color
+| lcolor=
+| color=
+| rcolor=
+|-
+! scope="row" | ''Width''
+| with units
+| lwidth=
+| width=<br/>(with insets)
+| rwidth=
+|-
+! scope="row" | ''Font size''
+| with units
+| lsize=
+| size=
+| rsize=
+|-
+| colspan="5"|
+* Italic parameters above default to sane values and should generally not be touched.
+* Sane defaults are provided for everything, only content has to be specified to display an infobox.
+* '''|bcolor=''' and '''|bwidth=''' specify the box border color and width respectively (both with units).
+|}
+<br style="clear:both;" />
+
+: {{t|userbox|bcolor|mainbg|lcontent|content|lsize}}
+
+===Syntax===
+:Type <code>{{t|userbox|p1|p2|p3|etc}}</code> on user page.
+:The box is formatted with the help of [[MediaWiki:Common.css]] - allowing the template to be used both with and without additional formatting information.
+:The box consists of three parts - left and right inserts as well as the main (text) cell; the cells are rendered if the relevant content parameters are provided.
+:The available parameters are listed in the box to the right.
+
+===Sample output===
+:<code><nowiki>{{userbox}}</nowiki></code> gives...
+{{userbox}}
+
+<br style="clear:both;" />
+: <code><nowiki>{{userbox|#aaa|#f8f8f8|id|info|1.6em}}</nowiki></code> gives...
+{{userbox|#aaa|#f8f8f8|id|info|1.6em}}
+
+<br style="clear:both;" />
+:<code><nowiki>{{userbox|rcontent=R|content=Box with one inset and no provided styling.}}</nowiki></code> gives...
+{{userbox|rcontent=R|content=Box with one inset and no provided styling.}}
+
+<br style="clear:both;" />
+:<code><nowiki>{{userbox|lcontent=L|rcontent=R|content=Box with both insets and no provided styling.}}</nowiki></code> gives...
+{{userbox|lcontent=L|rcontent=R|content=Box with both insets and no provided styling.}}
+
+<br style="clear:both;" />
+:<code><nowiki>{{userbox|rcontent=[[File:Wiki.png|50px]]|content=Box with one inset with a photo and no provided styling.}}</nowiki></code> gives...
+{{userbox|rcontent=[[File:Wiki.png|50px]]|content=Box with one inset with a photo and no provided styling.}}
+
+<br style="clear:both;" />
+:<code><nowiki>{{userbox|rcontent=BLU|content=Right inset, custom colors|mainbg=steelblue|rbg=lightsteelblue|rcolor=midnightblue|rsize=2em|color=#BBDDFF|bcolor=skyblue}}</nowiki></code> gives...
+{{userbox|rcontent=BLU|content=Right inset, custom colors|mainbg=steelblue|rbg=lightsteelblue|rcolor=midnightblue|rsize=2em|color=#BBDDFF|bcolor=skyblue}}
+<br style="clear:both;" />
+
+===See also===
+* [[w:c:templates:Template:Userboxes]]
+* [[Template:Userboxtop]]
+* [[Template:Userboxbottom]]
+* [[Template:Userboxbreak]]
+
+:[[w:c:templates:Template:User edits|Template:User edits]] on Wikia Template, a userbox using this template.
+:[[w:c:wow:Template:Userbox|Template:Userbox]] on WoWWiki, upon which this template was based.
+
+__NOTOC__
+<noinclude>[[Category:Template documentation]]</noinclude>
+<includeonly>
+[[Category:Templates|{{PAGENAME}}]]
+
+[[ca:Plantilla:Userbox]]
+[[de:Vorlage:Userbox]]
+[[es:Plantilla:Userbox]]
+[[ja:テンプレート:Userbox]]
+[[pl:Szablon:Userbox]]
+[[zh:Template:Userbox]]
+</includeonly>

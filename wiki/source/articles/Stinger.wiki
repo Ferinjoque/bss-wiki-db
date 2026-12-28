@@ -1,0 +1,231 @@
+{{Consumables
+|image = Stinger.png
+|description = Grants your bees x1.5 attack for 30 seconds.
+|cooldown = 1 second
+}}
+'''Stingers''' are an [[:Category:Inventory|inventory item]] added in the [[Updates#2018-09-10|2018-09-10 update]]. When used, it will grant x1.5 [[Bee Attack|Bee attack]] for 30 seconds. It can also be used to obtain [[Vicious Bee]] (costs {{Cost|Stinger|250}}). Stingers are also used in many crafting recipes.
+
+== Ways to Obtain ==
+* Defeating [[Rogue Vicious Bee]] always grants stingers. The number of stingers dropped depends on the Rogue Vicious Bee's level, and whether it is gifted or not.
+* A rare drop from a [[Aphid#Rage Aphid|Rage Aphid]], [[Aphid#Armored Aphid|Armored Aphid]], [[scorpion]], or [[spider]].
+* As a Stack Reward for adding certain [[Sticker]]s to the [[Sticker Stack]]:
+** Flying Brave Bee rewards {{Cost|Stinger|3}}.
+** Walking Stick Nymph rewards {{Cost|Stinger|3}}.
+** Coiled Snake rewards {{Cost|Stinger|3}}.
+** Dark Flame rewards {{Cost|Stinger|5}}.
+** Cyan Hilted Sword rewards {{Cost|Stinger|10}}.
+** Red Wailing Cry rewards {{Cost|Stinger|3}}.
+** Tough Potato rewards {{Cost|Stinger|3}}.
+* Capturing certain amounts of [[Commando Chick]]s:
+** 3 captures give {{Cost|Stinger|1}} and other [[items]].
+** 12 captures gives {{Cost|Stinger|3}} and other items.
+** 30 captures gives {{Cost|Stinger|10}} and other items.
+** 40 captures gives {{Cost|Stinger|10}} and other items.
+* Buying one for 10 tickets in the [[Stinger Shop]].
+* A rare drop from [[leaves]] in the [[Cactus Field]].
+* Shivering certain [[badges]] in the [[Wind Shrine]] by donating certain items (Battle, Clover, Spider, Cactus, and Rose badge rewards Stinger + other stuff).
+* Completing certain [[quests]] ([[Black Bear]], [[Gifted Riley Bee]], and [[Spirit Bear]]).
+* Winning it from the [[Memory Match#Mega Memory Match|Mega]], [[Memory Match#Night Memory Match|Night]] or [[Memory Match#Extreme Memory Match|Extreme]] [[Memory Match]]es.
+* Very rarely, as a [[Cub Buddy]] gift.
+* As a drop from [[planter]]s harvested in the [[Cactus Field]] or [[Rose Field]].
+* Fully growing a {{Cost|Red Clay Planter|||0}} in the [[Clover Field]], [[Spider Field]] and [[Cactus Field]] consecutively rewards {{Cost|Stinger|10}} (2 weeks cooldown).
+* Fully growing a {{Cost|Heat-Treated Planter|||0}} in the [[Cactus Field]] rewards {{Cost|Stinger|10}} (unknown cooldown).
+* Fully growing a {{Cost|The Planter Of Plenty|||0}} in the [[Cactus Field]] {{Cost|Stinger|10-15}} (unknown cooldown).
+
+=== Looting from Rogue Vicious Bee ===
+The Rogue Vicious Bee can be summoned by touching or being close to a spike in a field. It has a higher chance of spawn during the [[Day/Night Cycle|nighttime]], and is guaranteed to spawn when using a [[Night Bell|night bell]]. Depending on the level, if it's gifted, and if it's the first defeat of the day, a Rogue Vicious Bee can drop 1-20 stingers.
+
+====If Regular====
+{| class="sortable mw-collapsible article-table"
+|+
+!Level
+!{{Cost|Stinger}}
+|-
+| Level 1–3
+| 1
+|-
+|Level 4–6
+| 2
+|-
+| Level 7–9
+| 3
+|-
+|Level 10–12
+|4
+|}
+
+====If Gifted====
+{| class="sortable mw-collapsible article-table"
+|+
+!Level
+!{{Cost|Stinger}}
+|-
+|Level 1–3
+|6
+|-
+|Level 4–6
+| 9
+|-
+|Level 7–9
+| 12
+|-
+|Level 10–12 
+|15 
+|}
+
+A daily bonus of {{Cost|Stinger|5}} is also given for the first Vicious Bee defeated that day, with a cooldown of 22 hours after the daily reward. This also applies to Gifted Vicious Bees, having their own separate daily bonus.
+
+There are 6 fields where the [[Rogue Vicious Bee]] can spawn at. They are:
+*[[Clover Field]].
+*[[Spider Field]].
+*[[Cactus Field]].
+*[[Rose Field]].
+*[[Mountain Top Field]].
+*[[Pepper Patch]].
+
+===Outdated Ways===
+{| class="mw-collapsible mw-collapsed article-table"
+|+
+|-
+|
+* As a guaranteed reward from defeating all party mobs of your [[Robo Party]].
+*As a reward from certain quests:
+** Receiving [[Brown Bear#Egg Hunt Quest 2020|Brown Bear's Egg Hunt 2020 quest]] gave {{Cost|Stinger|5}} and other items.
+**Completing Bee Bear's 20th quest during Beesmas 2022 rewarded {{Cost|Stinger|100}} and other items.
+*By giving a [[present]] to:
+**[[Panda Bear]] or [[Stick Bug]] during the Beesmas 2018.
+** Panda Bear during Beesmas 2022.
+** Panda Bear or Stick Bug during Beesmas Summer 2024.
+* Opening certain [[Gift Boxes]]: 
+**The [[Gift Boxes#2021|Midnight Gift Box]] from Beesmas 2021 rewarded {{Cost|Stinger|6}} and other items.
+**The [[Gift Boxes#2022|Charcoal Gift Box]] from Beesmas 2022 rewarded {{Cost|Stinger|10}} and other items.
+*Purchasing certain bundles in [[Bee Bear's Catalog]]:
+**The Night Bundle granted {{Cost|Stinger|25}} and other items for {{Cost|Snowflake|1000}}.
+**The Anti-Ant Bundle granted {{Cost|Stinger|50}} and other items for {{Cost|Snowflake|1000}}.
+**The Robotic Bundle granted {{Cost|Stinger|100}} and other items for {{Cost|Snowflake|2500}} and {{Cost|Gingerbread Bear|50}}.
+** Purchasing the Super Snowman Bundle from [[Bee Bear's Catalog]] gives {{Cost|Stinger|25}} + other items.
+*Purchasing certain packs from the [[Robux Shop]]:
+**Purchasing the September Star Special for {{Cost|Robux|3500}} granted {{Cost|Stinger|100}} and other items.
+**Purchasing the Stars and Spikes offer for {{Cost|Robux|1500}} granted {{Cost|Stinger|100}} and other items.
+**Purchasing the Colossal Crafts Pack for {{Cost|Robux|3400}} granted {{Cost|Stinger|200}} and other items.
+**Purchasing the Extreme Extract Pack for {{Cost|Robux|1200}} granted {{Cost|Stinger|100}} and other items.
+** Purchasing the Winter Wonder Pack for {{Cost|Robux|3400}} granted {{Cost|Stinger|200}} and other items.
+**Purchasing the Spikey Spring Basket offer for {{Cost|Robux|2700}} granted {{Cost|Stinger|250}} and other items.
+**Purchasing the Gooey Goodies Pack for {{Cost|Robux|800}} granted {{Cost|Stinger|100}} and other items.
+**Purchasing the Silent Night Special for {{Cost|Robux|800}} granted {{Cost|Stinger|100}} and other items.
+**Purchasing the Precise Pack for {{Cost|Robux|1700}} granted {{Cost|Stinger|150}} and other items.
+**Purchasing the Honeyday Mega-Haul for {{Cost|Robux|4500}} granted {{Cost|Stinger|500}} and other items.
+**Purchasing the Mondo-Robo Bundle for {{Cost|Robux|4500}} granted {{Cost|Stinger|500}} and other items.
+** Purchasing the Cyber Monday Special for {{Cost|Robux|800}} granted {{Cost|Stinger|50}} and other items.
+*Redeeming certain codes:
+**Mocito100T (Gave {{Cost|Stinger|3}} + other stuff).
+**1MLikes (Gave {{Cost|Stinger|1}} + other stuff).
+**DarzethDoodads (Gave {{Cost|Stinger|1}} + other stuff).
+|}
+
+==Crafting Uses==
+Total required for all single-purchase items: {{Cost|Stinger|1,297}}
+{| class="mw-collapsible mw-collapsed article-table"
+|+
+! style="text-align: center" | {{Cost|Stinger}}
+!Other ingredients
+! style="text-align: center" |Result
+|-
+|<div style="text-align: center;">1
+|{{Cost|Honey|750,000}}<br>
+{{Cost|Strawberry|50}}<br>
+{{Cost|Royal Jelly|1}}
+|[[File:Red Guard.png|center|80px]]<div style="text-align: center;">[[Red Guard]]
+|-
+|<div style="text-align: center;">3
+|{{Cost|Honey|300,000}}
+|[[File:Brave Guard.png|center|80px]]<div style="text-align: center;">[[Brave Guard]] 
+|-
+|<div style="text-align: center;">3
+|{{Cost|Honey|440,000}}<br>
+{{Cost|Pineapple|50}}<br>
+{{Cost|Sunflower Seed|50}}
+|[[File:Belt Bag.png|center|80px]]<div style="text-align: center;">[[Belt Bag]]
+|-
+|<div style="text-align: center;">5
+|{{Cost|Honey|5,000,000}}<br>
+{{Cost|Red Extract|3}}<br>
+{{Cost|Strawberry|50}}<br>
+{{Cost|Royal Jelly|5}}
+|[[File:Elite Red Guard.png|center|80px]]<div style="text-align: center;">[[Elite Red Guard]]
+|-
+|<div style="text-align: center;">10
+|{{Cost|Honey|12,400,000}}<br>
+{{Cost|Soft Wax|1}}<br>
+{{Cost|Pineapple|150}}<br>
+{{Cost|Sunflower Seed|150}}
+|[[File:Mondo Belt Bag.PNG|center|80px]]<div style="text-align: center;">[[Mondo Belt Bag]]
+|-
+|<div style="text-align: center;">25
+|{{Cost|Honey|30,000,000}}<br>
+{{Cost|Red Extract|10}}<br>
+{{Cost|Strawberry|100}}<br>
+{{Cost|Glue|5}}
+|[[File:Riley Guard.png|center|80px]]<div style="text-align: center;">[[Riley Guard]]
+|-
+|<div style="text-align: center;">100
+|{{Cost|Honey|200,000,000}}<br>
+{{Cost|Red Extract|100}}<br>
+{{Cost|Oil|50}}<br>
+{{Cost|Glitter|25}}
+|[[File:Crimson Guard.png|center|80px]]<div style="text-align: center;">[[Crimson Guard]]
+|-
+|<div style="text-align: center;">100
+|{{Cost|Honey|200,000,000}}<br>
+{{Cost|Blue Extract|100}}<br>
+{{Cost|Enzymes|50}}<br>
+{{Cost|Glitter|25}}
+|[[File:Cobalt Guard.png|center|80px]]<div style="text-align: center;">[[Cobalt Guard]]
+|-
+|<div style="text-align: center;">150
+|{{Cost|Honey|{{Hover|2.5T|2,500,000,000,000}}}}<br>
+{{Cost|Red Extract|1500}}<br>
+{{Cost|Hard Wax|100}}<br>
+{{Cost|Caustic Wax|50}}<br>
+{{Cost|Super Smoothie|50}}<br>
+{{Cost|Invigorating Vial|3}}
+|[[File:Dark Scythe.png|center|80px]]<div style="text-align: center;">[[Dark Scythe]]
+|-
+|<div style="text-align: center;">150
+|{{Cost|Honey|{{Hover|2.5T|2,500,000,000,000}}}}<br>
+{{Cost|Blue Extract|1500}}<br>
+{{Cost|Tropical Drink|150}}<br>
+{{Cost|Swirled Wax|75}}<br>
+{{Cost|Super Smoothie|50}}<br>
+{{Cost|Comforting Vial|3}}
+|[[File:Tide Popper.png|center|80px]]<div style="text-align: center;">[[Tide Popper]]
+|-
+|<div style="text-align: center;">250
+| -
+| [[File:Vicious Bee.png|center|80px]]<div style="text-align: center;">[[Vicious Bee]]
+|-
+|<div style="text-align: center;">500
+|{{Cost|Honey|{{Hover|5B|5,000,000,000}}}}<br>
+{{Cost|Red Extract|250}}<br>
+{{Cost|Enzymes|150}}<br>
+{{Cost|Glue|100}}<br>
+{{Cost|Invigorating Vial|1}}
+|[[File:Demon Mask.png|center|80px]]<div style="text-align: center;">[[Demon Mask]]
+|}
+
+==Gallery==
+<gallery>
+Stingericon2.png|The Stinger buff.
+Stinger token.png|A stinger token.
+Stinger dropped from spider.png|A Stinger from a spider.
+File:StingerWindShrine.png|Stingers obtained by donating Ant Passes to the Wind Shrine
+</gallery>
+
+==Trivia==
+*The old hotkey for stingers, 'U', was removed a few days after the 2018-09-10 update because people were repeatedly unintentionally using them.
+*3 stingers are used to activate the [[Star Amulet|Supreme Star Amulet]] passive, "[[Passive Abilities#Star Saw|Star Saw]]". The passive also refunds 1 stinger.
+
+{{Items}}
+[[Category:Items]]
+[[Category:Consumables]]
+[[Category:Inventory]]

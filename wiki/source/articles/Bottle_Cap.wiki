@@ -1,0 +1,31 @@
+{{Beequip}}
+__TOC__
+The {{Color|Bottle Cap}} is a [[Bond|level]] 4 [[Beequip]]. It has an equip limit of two. There is no color requirement. It can only be equipped to [[Bees/Common|common]] or [[Bees/Rare|rare]] [[bees]]. It was released in the [[Updates|2022-04-01 update]].
+{{clear}}
+== Possible Stats ==
+{{BeequipStatsTable}}
+== Probabilities ==
+The tables below give the probability of a stat of Bottle Cap falling within a given range, and being upgraded within a given range by a wax point. Note that only stats that have a range of base/upgrade stats are shown. 
+
+For smaller ranges, see [[/Probability|the linked subpage]].
+
+{{#invoke:Beequip Stats|main|GetProbabilityTables|Bottle Cap|true}}
+==Ways to Obtain==
+*As a drop from certain [[planter]]s:
+**As a rare drop from {{Cost|The Planter Of Plenty|||0}}.
+**As a very rare drop from the {{Cost|Plastic Planter|||0}}.
+**As a very rare drop from the {{Cost|Candy Planter|||0}}.
+*Buying it from [[Dapper Bear's Shop]].
+*A very rare chance from the [[Ant Challenge]].
+===Outdated Ways===
+{| class="mw-collapsible mw-collapsed article-table"
+|+
+|-
+|
+* From the [[Gift Boxes|Vibrant Gift Box]].
+|}
+{{Items}}
+[[Category:Beequips]]
+[[Category:Items]]
+[[Category:Inventory]]
+[[zh-tw:瓶蓋]]

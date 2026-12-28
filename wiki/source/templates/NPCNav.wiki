@@ -1,0 +1,27 @@
+{{clear}}
+<templatestyles src="Template:Items/styles.css" />
+{| class="mw-collapsible NavTable"
+! colspan="3" class="NavTitle" | NPCs
+|-
+
+! rowspan="4" class="NavCategory" | [[Quest Givers]]
+
+! class="NavCategory" |Bears
+| class="NavLinks NavLinksBasicOdd" |[[File:Blackcloseup.png|35px|link=Black Bear]] [[Black Bear]] • [[File:Mothercloseup.png|35px|link=Mother Bear]] [[Mother Bear]] • [[File:Browncloseup.png|35px|link=Brown Bear]] [[Brown Bear]] • [[File:Pandacloseup.png|35px|link=Panda Bear]] [[Panda Bear]] • [[File:Sciencecloseup.png|35px|link=Science Bear]] [[Science Bear]]
+[[File:Dapperbearface.png|35px|link=Dapper Bear]] [[Dapper Bear]] • [[File:Polarcloseup.png|35px|link=Polar Bear]] [[Polar Bear]] • [[File:RoboBearFace.png|45px|link=Robo Bear]] [[Robo Bear]] • [[File:Spiritcloseup.png|35px|link=Spirit Bear]] [[Spirit Bear]]
+|-
+! class="NavCategory" |Traveling Bears
+| class="NavLinks NavLinksBasicEven" |[[File:Suncloseup.png|35px|link=Sun Bear]] [[Sun Bear]] • [[File:Gummycloseup.png|35px|link=Gummy Bear]] [[Gummy Bear]] • [[File:Beecloseup.png|35px|link=Bee Bear]] [[Bee Bear]]
+|-
+! class="NavCategory" |[[Translator]]
+| class="NavLinks NavLinksBasicOdd" |[[File:BuckoGiftedIcon.png|35px|link=Gifted Bucko Bee]] [[Gifted Bucko Bee]] • [[File:RileyGiftedIcon.png|35px|link=Gifted Riley Bee]] [[Gifted Riley Bee]] • [[File:Stick Bug.png|35px|link=Stick Bug]] [[Stick Bug]]
+|-
+! class="NavCategory" |Other
+| class="NavLinks NavLinksBasicEven" |[[File:HoneyIcon.png|35px|link=Honey Bee (NPC)]] [[Honey Bee (NPC)|Honey Bee]] • [[File:Beekeeper's Mask.png|35px|link=Onett]] [[Onett]] • [[File:BBMThumb.png|35px|link=Bubble Bee Man]] [[Bubble Bee Man]] • [[File:FlightofBumbleNPC.png|35px|link=Egg Hunt Info]] [[Egg Hunt Info]]
+|-
+! class="NavCategory" |Extras
+| colspan="2" class="NavLinks NavLinksBasicOdd" |[[File:Antchallengeinfo.png|35px|link=Ant Challenge Info]] [[Ant Challenge Info]] • [[File:Tutorialicon.png|35px|link=Mysterious Figure]] [[Mysterious Figure]] • [[File:DigitalIcon.png|35px|link=Digital Bee (NPC)]] [[Digital Bee (NPC)]]
+[[File:Smilecloseup.png|35px|link=Noob Bear]] [[Noob Bear]] • [[File:Smilecloseup.png|35px|link=Pro Bear]] [[Pro Bear]]• [[File:Smilecloseup.png|35px|link=Top Bear]] [[Top Bear]] • [[File:Nonfacecloseup.png|35px|link=Shadow Bear]] [[Shadow Bear]]
+|}<noinclude>[[Category:Templates]]
+[[Category:Templates used on any main page]]
+</noinclude>

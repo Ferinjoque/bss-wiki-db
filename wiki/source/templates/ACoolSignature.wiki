@@ -1,0 +1,5 @@
+<noinclude>
+This is a template for [[User:ACoolThing|ACoolThing]] so her template doesn't take too many bytes.‎
+
+</noinclude>
+- <span style="border:solid blue 2px;border-radius:20px 20px 20px 20px;"> <span style="text-shadow: 0 0 5px #00A36C; color: #00A36C;"> [[User:ACoolThing|ACoolThing]] | [[User_talk:ACoolThing|Talk]] | [[Special:Contributions/ACoolThing|Contribs]] | [[w:c:bee-swarm-simulator:User:ACoolThing/E | Profile on other wikis]] </span> </span> <span style="text-shadow: 0 0 5px #00A36C; color: #00A36C;"> || </span> <span style="border:solid blue 2px;border-radius:20px 20px 20px 20px;"> [https://osu.ppy.sh/users/17373725 <span style="text-shadow: 0 0 5px #00A36C; color: #00A36C;"> osu! <s> pls friend me </s> </span>] | [https://roblox.com/users/457116111/profile <span style="text-shadow: 0 0 5px #00A36C; color: #00A36C;"> Rblx </span>] | [https://www.youtube.com/channel/UC6UdpjnG7hXicCqRmdiPG3w <span style="text-shadow: 0 0 5px #00A36C; color: #00A36C;"> YT </span>] <br/> </span>[[w:c:bubble-gum-simulator:Special:RandomPage|random thing (dont press)]]

@@ -1,0 +1,197 @@
+local data = {
+	{
+		Name = "Yellow Umbrella", 	
+		MinQuest = 0,
+		Odds = { 1, 0.25 }
+	},
+	{
+		Name = "Green Check Mark",
+		MinQuest = 0,
+		Odds = { 0.6, 0.3 }
+	},
+	{
+		Name = "Green Plus Sign",
+		MinQuest = 0,
+		Odds = { 0.6, 0.3 }
+	},
+	{
+		Name = { "Yellow Left Arrow", "Yellow Right Arrow" },
+		MinQuest = 0,
+		Odds = { 1.5, 1 }
+	},
+	{
+		Name = { "Thumbs Up Hand", "Peace Sign Hand" },
+		MinQuest = 5,
+		["PlayerSpread"] = true,
+		Odds = { 1.5, 1 }
+	},
+	{
+		Name = "Simple Cloud",
+		MinQuest = 10,
+		Odds = { 1, 0.5 }
+	},
+	{
+		Name = "Lightning",
+		MinQuest = 20,
+		Odds = { 1, 0.5 }
+	},
+	{
+		Name = "Tough Potato",
+		MinQuest = 10,
+		Odds = { 0.4, 0.4 }
+	},
+	{
+		Name = "Doodle S",
+		MinQuest = 30,
+		Odds = { 0.4, 0.4 }
+	},
+	{
+		Name = "Coiled Snake",
+		MinQuest = 15,
+		Odds = { 0.2, 0.2 }
+	},
+	{
+		Name = "Grey Diamond Logo",
+		MinQuest = 20,
+		Odds = { 0.2, 0.2 }
+	},
+	{
+		Name = "Ionic Column Middle",
+		MinQuest = 100,
+		Odds = { 0.3, 0.3 }
+	},
+	{
+		Name = "Pink Chair",
+		MinQuest = 15,
+		Odds = { 0.1, 0.1 }
+	},
+	{
+		Name = { "Blue And Green Marble", "Orange Swirled Marble", "Yellow Swirled Marble" },
+		MinQuest = 25,
+		Odds = { 0.1, 0.2 }
+	},
+	{
+		Name = "Shining Halo",
+		MinQuest = 50,
+		Odds = { 0.1, 0.1 }
+	},
+	{
+		Name = { "Orange Step Array", "Orange Green Tri Deco" },
+		MinQuest = 40,
+		Odds = { 0.1, 0.2 }
+	},
+	{
+		Name = { "Prism Painting", "Banana Painting" },
+		MinQuest = 75,
+		Odds = { 0.1, 0.1 }
+	},
+	{
+		Name = { "Ionic Column Top", "Ionic Column Base" },
+		MinQuest = 100,
+		["PlayerSpread"] = true,
+		Odds = { 0.2, 0.2 }
+	},
+	{
+		Name = "Basic Red Hive Skin",
+		MinQuest = 20,
+		Odds = { 0.03, 0.03 }
+	},
+	{
+		Name = "Basic Blue Hive Skin",
+		MinQuest = 20,
+		Odds = { 0.03, 0.03 }
+	},
+	{
+		Name = "Standing Bean Bug",
+		MinQuest = 10,
+		Odds = { 0.02, 0.02 }
+	},
+	{
+		Name = "4-Pronged Vector Bee",
+		MinQuest = 30,
+		Odds = { 0.02, 0.02 }
+	},
+	{
+		Name = "Taunting Doodle Person",
+		MinQuest = 35,
+		Odds = { 0.02, 0.02 }
+	},
+	{
+		Name = "Squashed Head Bear",
+		MinQuest = 40,
+		Odds = { 0.02, 0.02 }
+	},
+	{
+		Name = "Stretched Head Bear",
+		MinQuest = 40,
+		Odds = { 0.02, 0.02 }
+	},
+	{
+		Name = "Wall Crack",
+		MinQuest = 50,
+		Odds = { 0.02, 0.02 }
+	},
+	{
+		Name = "Black Star",
+		MinQuest = 70,
+		Odds = { 0.02, 0.02 }
+	},
+	{
+		Name = "Abstract Color Painting",
+		MinQuest = 90,
+		Odds = { 0.02, 0.02 }
+	},
+	{
+		Name = { "Prehistoric Hand", "Prehistoric Boar" },
+		MinQuest = 80,
+		["PlayerSpread"] = true,
+		Odds = { 0.02, 0.02 }
+	},
+	{
+		Name = "Pearl Girl", 
+		MinQuest = 150,
+		Odds = { 0.02, 0.02 }
+	},
+	{
+		Name = "Royal Bear",
+		MinQuest = 160,
+		Odds = { 0.02, 0.02 }
+	},
+	{
+		Name = "Basic Pink Hive Skin",
+		MinQuest = 80,
+		Odds = { 0.015, 0.015 }
+	},
+	{
+		Name = "Basic Green Hive Skin",
+		MinQuest = 80,
+		Odds = { 0.015, 0.015 }
+	},
+	{
+		Name = "Auryn",
+		MinQuest = 50,
+		Odds = { 0.005, 0.005 }
+	},
+	{
+		Name = "Dapper From Above",
+		MinQuest = 100,
+		Odds = { 0.005, 0.005 }
+	},
+	{
+		Name = "Basic White Hive Skin",
+		MinQuest = 200,
+		Odds = { 0.007, 0.007 }
+	},
+	{
+		Name = "Basic Black Hive Skin",
+		MinQuest = 200,
+		Odds = { 0.007, 0.007 }
+	},
+	{
+		Name = "Nessie",
+		MinQuest = 18,
+		Odds = { 0.001, 0.001 }
+	}
+}
+
+return data

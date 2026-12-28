@@ -1,0 +1,6 @@
+.mw-parser-output .color-template-pineapple {
+  background: linear-gradient(90deg, #fff447, #dccb55);
+}
+.mw-parser-output .color-template-pineapple {
+  background: linear-gradient(90deg, #fff447, #dccb55);
+}

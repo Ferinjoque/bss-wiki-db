@@ -1,0 +1,45 @@
+{{Unobtainable}}
+{{Beequip}}
+An {{Color|Electric Candle}} is a [[Bond|level]] 6 [[:Category:Beesmas|Beesmas]] [[beequip]]. It has an equip limit of three. There is a red color requirement.
+__TOC__
+{{clear}}
+== Possible Stats ==
+{{BeequipStatsTable}}
+== Probabilities ==
+The tables below give the probability of a stat of Electric Candle falling within a given range, and being upgraded within a given range by a wax point. Note that only stats that have a range of base/upgrade stats are shown. 
+
+For smaller ranges, see [[/Probability|the linked subpage]].
+
+{{#invoke:Beequip Stats|main|GetProbabilityTables|Electric Candle|true}}
+==Ways to Obtain==
+'''There are currently no ways to obtain an {{Cost|Electric Candle|||0}} without trading.'''
+===Outdated Ways===
+{| class="mw-collapsible mw-collapsed article-table"
+|+
+|-
+|
+*Buying the "Waxy Bundle" from Bee Bear's Catalog for {{Cost|Snowflake|1,500}} and {{Cost|Gingerbread Bear|15}} granted {{Cost|Electric Candle|1}} + other stuff.
+*Completing [[Bee Bear|Bee Bear's]] Snow Cub Reformation (1/5) rewarded {{Cost|Electric Candle|1}} + other stuff.
+*Redeeming the [[Codes|code]], "WintersEnd" (Gave {{Cost|Electric Candle|1}} + other stuff).
+*Buying the "Candlelight Bundle" from Bee Bear's Catalog for 1,500 [[Snowflake]]s and 50 [[Gingerbread Bear]]s grants {{Cost|Electric Candle|1}} + other stuff.
+* Upon Completing [[Gifted Riley Bee|Gifted Riley Bee's]] 2024 Beesmas Quest.
+*Buying the "Candlewax Bundle" from [[Bee Bear's Catalog]] for {{Cost|Snowflake|333}} and {{Cost|Gingerbread Bear|3}} grants {{Cost|Electric Candle|1}} + other stuff
+*Completing [[Gifted Riley Bee]]'s 2024 Winter Beesmas Quest rewarded {{Cost|Electric Candle|1}} + other stuff.
+*As a reward from Brown Bear's [[Stockings]].
+*Completing [[Gifted Riley Bee]]'s 2025 Beesmas quest rewarded {{Cost|Electric Candle|1}} + other stuff.
+|}
+
+== Gallery ==
+<gallery>
+File:ElectricCandle1.png|Three Electric Candles in the Beequip Storage.
+File:ElectricCandle2.png|An Electric Candle equipped to a Fire Bee.
+File:ElectricCandle3.png|An Electric Candle token from the Stockings.
+</gallery>
+== Triva ==
+* [[Riley Bee]]'s Beesmas [[Ornaments|ornament]] has a similar design and shares the same name as this Beequip.
+{{Items}}
+[[Category:Beequips]]
+[[Category:Beesmas]]
+[[Category:Items]]
+[[Category:Red]]
+[[zh-tw:電動蠟燭]]

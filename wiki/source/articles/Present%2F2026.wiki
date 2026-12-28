@@ -1,0 +1,104 @@
+{{Stub}}
+{| class="mw-collapsible article-table"
+!NPC
+!Requirements
+!Reward
+|-
+|[[Black Bear]]
+| -
+|Honey Jar
+* +25% Convert Rate
+* +25% [[Sunflower Field]] Capacity
+* +5% Honey Per Pollen
+{{Cost|Snowflake|25}}<br>
+5 [[Smooth Dice]]<br>
+x3 [[Mountain Top Field|Sunflower Field]] Boost
+|-
+|[[Mother Bear]]
+| -
+|
+|-
+|[[Brown Bear]]
+| -
+|
+|-
+|[[Panda Bear]]
+| -
+|
+|-
+|[[Science Bear]]
+| -
+|
+|-
+|[[Polar Bear]]
+| -
+|[[File:Cast Iron Skillet Ornament.png|25px]] Cast Iron Skillet
+
+* +25% Convert Rate
+* +25% [[Pumpkin Patch]] capacity
+* +3% Colorless Bee Pollen
+
+{{Cost|Snowflake|25}}<br>
+{{Cost|Oil|3}}<br>
+{{Cost|Bitterberry|25}}<br>
+|-
+|[[Dapper Bear]]
+| -
+|
+|-
+|[[Onett]]
+| -
+|[[File:Candy Cane Reindeer Ornament.png|25px]] Candy Cane Reindeer Ornament:
+
+* +25% Convert Rate
+* +25% [[Mountain Top Field]] Capacity
+* +20% Tool Pollen [[Gingerbread Bear]]
+
+1 Slot Swapper<br>
+1 Rune Shard<br>
+{{Cost|Super Smoothie|4=0}} Buff<br>
+[[File:Mountain Top Field Icon.png|alt=Mountain Top Field|25x25px]]x3 [[Mountain Top Field]] Boost
+|-
+|[[Spirit Bear]]
+| -
+|
+|-
+|[[Robo Bear]]
+|Completing [[Robo Bear#Main Quest - Repairing Robo Bear|Robo Bear's Repairing Robo Bear]].
+|
+|-
+|[[Gifted Riley Bee]]
+|NPC must have been given a {{Cost|Translator|4=0}}.
+|[[File:Electric Candle Ornament.png|25px]] Electric Candle Ornament:
+
+* +25% Convert Rate
+* +25% [[Mushroom Field]] Capacity
+* +25% [[Rose Field]] Capacity
+* +15% Flame Pollen
+
+{{Cost|Gingerbread Bear|1}}<br>
+{{Cost|Red Extract|10}}<br>
+{{Cost|Honeysuckle|25}}<br>
+{{Cost|Red Extract|4=0}} Buff<br>
+[[File:Rose Field Icon.png|alt=Rose Field|25x25px]]x3 [[Rose Field]] Boost
+|-
+|[[Gifted Bucko Bee]]
+|NPC must have been given a {{Cost|Translator|4=0}}.
+|
+|-
+|[[Stick Bug]]
+|NPC must have been given a {{Cost|Translator|4=0}}.
+|
+|-
+|[[Honey Bee (NPC)|Honey Bee]]
+|Player must be wearing [[Honey Mask]].
+|
+|-
+|[[Gummy Bear]]
+|Player must have completed [[Gummy Bear#Beesmas Quest - Goo Years Beacon|Gummy Bear's Goo Years Beacon]].
+|
+|-
+|[[Bubble Bee Man]]
+|Player must have gifted every other NPC a Present.
+|
+|}

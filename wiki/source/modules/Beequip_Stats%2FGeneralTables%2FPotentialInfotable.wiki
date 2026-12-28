@@ -1,0 +1,271 @@
+local colorTemplate = require('Module:Color template')
+local averageValue = require('Module:RandomBias').averageValue
+
+local ModifiedResolve = require('Module:RQValue').ModifiedResolve
+local resolve = function(stat, quality, rng, oldRNG)
+	local errorMargin = 1E-6
+	local function equal(x1, x2)
+		return math.abs(x1 - x2) < errorMargin
+	end
+	local editRounded = function(block)
+		if (block.resolution and block.roundedMin) then
+			if (equal(block.roundedMin, block.minValue - block.resolution * 0.5)) then
+				block.roundedMin = block.roundedMin + block.resolution
+			end
+			if (equal(block.roundedMax, block.maxValue + block.resolution * 0.5)) then
+				block.roundedMax = block.roundedMax - block.resolution
+			end
+		end
+	end
+	
+	local rq = ModifiedResolve(stat, quality, rng, oldRNG)
+	if (rq.chance) then editRounded(rq.chance) end
+	if (rq.value) then editRounded(rq.value) end
+	return rq
+end
+-- local costTemplate = require('Module:Cost template')
+
+local utility = require('Module:Utility')
+local spairs = utility.spairs 
+local idpairs = function(t)
+	local __sortFunc = function(t, a, b) 
+		return t[a].NumberId < t[b].NumberId
+	end
+	return spairs(t, __sortFunc)
+end
+local defaultPrecision = -4
+local round = function(num, prec)
+	prec = prec or defaultPrecision
+	return utility.roundToDigit(num, prec)
+end
+
+local statParser = require('Module:StatParser')
+local getDesc = statParser.getDesc
+local getSignedValue = statParser.getSignedValue
+local getBaseResolution = statParser.getBaseResolution
+local getUpgradeResolution = statParser.getUpgradeResolution
+
+local function generateHover(displayText, hoverText)
+	return '<span title="' .. hoverText ..'" style="border-bottom:1px dotted;">' .. displayText .. '</span>'
+end
+
+local function boldText(text)
+    return "'''" .. tostring(text) .. "'''" 
+end
+
+function generatePotentialInfotableRow(tag, stat, quality, oldrng, isCaustic, weights)
+	local ret = {"|-"}
+	local doRet = false
+	
+	local getDataCell = function(rq, callType, isUpgrade)
+		if (rq == nil) then return "-" end -- should never happen
+		
+		local getValue = function(value, isInterval)
+			if (callType == 'Chance') then
+				return round(value * 100) .. "%"
+			else
+				return getSignedValue(stat, round(value), isUpgrade, isInterval)
+			end
+		end
+		
+		if (callType == "Chance" and isUpgrade) then
+			-- convert weight to chance, doing this later
+			local weight = weights[tag]
+			if (weights.hasRandomBias) then
+				local ret = {}
+				if (type(weight) == "table") then
+					local bestMin = weights.maxWeight - (weight[2] - weight[1])
+					local bestMax = weights.minWeight + (weight[2] - weight[1])
+					ret[#ret + 1] =  'A random value between ' .. boldText(getValue(weight[1] / bestMin)) .. "-" .. boldText(getValue(weight[2] / bestMax))
+					ret[#ret + 1] = 'Average value: ' .. getValue(weight[3] / weights.averageWeight)
+				else
+					ret[#ret + 1] =  'A random value between ' .. boldText(getValue(weight / weights.maxWeight)) .. "-" .. boldText(getValue(weight / weights.minWeight))
+					ret[#ret + 1] = 'Average value: ' .. getValue(weight / weights.averageWeight)
+				end
+				return table.concat(ret, '\n')
+			else
+				return boldText(getValue(weight / weights.sumWeight))
+			end
+		end
+		
+		if (not rq.randomBias) then
+			return boldText(getValue(rq.roundedValue or rq.value))
+		end
+		
+		local minValue = rq.roundedMin or rq.minValue
+		local maxValue = rq.roundedMax or rq.maxValue
+		if (minValue == maxValue) then
+			return boldText(getValue(minValue))
+		end
+		
+		local ret = {}
+		ret[#ret + 1] = 'A random value between ' .. boldText(getValue(rq.minValue)) .. 
+						'-' .. boldText(getValue(rq.maxValue))
+		if (rq.resolution) then
+			ret[#ret + 1] = 'Intervals of ' .. getValue(rq.resolution, true)
+		end
+		ret[#ret + 1] = 'Biased to values near ' .. getValue(rq.biasValue)
+		-- i just realized i made a fatal mistake here
+		ret[#ret + 1] = 'Average value: ' .. getValue(averageValue(rq.minValue, rq.maxValue, rq.biasValue, rq.influence, rq.resolution or 0.0001))
+		return table.concat(ret, '<br/>')
+	end
+	
+	local base = stat.Base
+	local upgrade = stat.Upgrade
+	
+	-- stat name
+	local name = getDesc(stat, true)
+	local causticString = ''
+	if (upgrade and upgrade.CausticOnly and isCaustic) then
+		causticString = '<br>' .. colorTemplate.span('Caustic Wax', 'Caustic') .. ' Points Only'
+	end
+	ret[#ret + 1] = '| ' .. name .. causticString
+	
+	
+	if (base) then
+		-- base chance
+		local rq = resolve(base, quality, nil, oldrng)
+		ret[#ret + 1] = '| ' .. getDataCell(rq.chance, 'Chance', false)
+		-- base value
+		ret[#ret + 1] = '| ' .. getDataCell(rq.value, 'Value', false)
+		doRet = true
+	else
+		ret[#ret + 1] = '| -'
+		ret[#ret + 1] = '| -'
+	end
+	
+	if (upgrade and ((not upgrade.CausticOnly) or isCaustic)) then
+		-- upgrade chance
+		local rqWeight = resolve(upgrade.Chance, quality, nil, oldrng)
+		ret[#ret + 1] = '| ' .. getDataCell(rqWeight.value, 'Chance', true)
+		-- upgrade value
+		local rqValue = resolve(upgrade.Value, quality, nil, oldrng)
+		ret[#ret + 1] = '| ' .. getDataCell(rqValue.value, 'Value', true)
+		-- upgrade max
+		ret[#ret + 1] = '| ' .. boldText((upgrade.Max or 1))
+		doRet = true
+	else
+		ret[#ret + 1] = '| -'
+		ret[#ret + 1] = '| -'
+		ret[#ret + 1] = '| -'
+	end
+	
+	if (doRet) then return table.concat(ret, '\n')
+	else return ""
+	end
+end
+
+local function getAllWeights(beequip, quality, isCaustic)
+	local ret = {}
+	local hasRandomBias = false
+	local baseHasRandomBias = false
+	local minWeight, maxWeight, averageWeight = 0, 0, 0
+	local addWeights = function(tbl)
+		if (next(tbl) == nil) then return end
+		for tag, stat in pairs(tbl) do
+			if (stat.Base) then
+				local base = stat.Base
+				local rq = resolve(base, quality, nil, beequip.OldRNG).chance
+				if (rq and rq.randomBias) then baseHasRandomBias = true end
+			end
+			if (stat.Upgrade and ((not stat.Upgrade.CausticOnly) or isCaustic)) then
+				local upg = stat.Upgrade
+				local rq = resolve(upg.Chance, quality, nil, beequip.OldRNG).value
+				if (rq.randomBias) then
+					hasRandomBias = true
+					local avg = averageValue(rq.minValue, rq.maxValue, rq.biasValue, rq.influence, rq.resolution or 0.0001)
+					ret[tag] = {rq.roundedMin or rq.minValue, rq.roundedMax or rq.maxValue, avg}
+					minWeight = minWeight + ret[tag][1]
+					maxWeight = maxWeight + ret[tag][2]
+					averageWeight = averageWeight + avg
+				else
+					ret[tag] = rq.roundedValue or rq.value
+					minWeight = minWeight + ret[tag]
+					maxWeight = maxWeight + ret[tag]
+					averageWeight = averageWeight + ret[tag]
+				end
+			end
+		end
+	end
+	
+	addWeights(beequip.Modifiers)
+	addWeights(beequip.HiveBonuses)
+	addWeights(beequip.Abilities)
+	
+	ret.baseHasRandomBias = baseHasRandomBias
+	if (hasRandomBias) then
+		ret.hasRandomBias = true
+		ret.minWeight = minWeight
+		ret.maxWeight = maxWeight
+		ret.averageWeight = averageWeight
+	else
+		ret.hasRandomBias = false
+		ret.sumWeight = minWeight
+	end
+	return ret
+end
+
+local function generatePotentialInfotable(beequip, quality, isCaustic)
+	-- part 2 of the pain
+	-- fun fact: it's 12 am
+	
+	local weights = getAllWeights(beequip, quality, isCaustic)
+
+	local ret = {[[{| class="wikitable" style="border:2px solid"
+| colspan="6" | <center> 
+All results are rounded to at most ]] .. -defaultPrecision .. [[ decimal digits.]] .. (((weights.hasRandomBias or weights.baseHasRandomBias) and [[<br/>
+Due to certain quirks within the game's generation, the probability of some of this beequip's stats are randomized between the 2 given values.]]) or "")..[[</center>
+|-
+! rowspan="2" | Stat <br>]] .. generateHover('Caustic Req.', 'Stats that can only be upgraded with points from a Caustic Wax. Note that this does not apply to the beequip\'s base stats.') .. [[&nbsp;
+! colspan="2" | ]] .. generateHover('Base', 'Stats the beequip can have without using any waxes.') .. [[&nbsp;
+! colspan="3" | ]] .. generateHover('Upgrades', 'Stats the beequip can get from using waxes.') .. [[&nbsp;
+|-
+! ]] .. generateHover('Chance', 'Probabiity of the beequip having the stat without using any waxes. Note that multiple of these stats can be picked.') .. [[&nbsp;
+! ]] .. generateHover('Value', 'The range of the strength of the stat without using any waxes.') .. [[&nbsp;
+! ]] .. generateHover('Chance', 'Probability for the stat to be upgraded from a wax point. Note that a wax point can only pick 1 of the listed stats.') .. [[&nbsp;
+! ]] .. generateHover('Value', 'The range of how much a wax point can upgrade the stat.') .. [[&nbsp;
+! ]] .. generateHover('Limit', 'Limit of how many wax points can upgrade the stat.')}
+	
+	local addRows = function(group)
+		local ret = {}
+		for tag, stat in idpairs(group) do
+			local row = generatePotentialInfotableRow(tag, stat, quality, beequip.OldRNG, isCaustic, weights)
+			if (row ~= "") then ret[#ret + 1] = row end
+		end
+		return table.concat(ret, '\n')
+	end
+	ret[#ret + 1] = addRows(beequip.Modifiers)
+	if (next(beequip.Abilities) ~= nil) then
+		local rows = addRows(beequip.Abilities)
+		if (rows ~= "") then
+			ret[#ret + 1] = [[|-
+! colspan="7" | Ability]]
+			ret[#ret + 1] = rows
+		end
+	end
+	if (next(beequip.HiveBonuses) ~= nil) then
+		local rows = addRows(beequip.HiveBonuses)
+		if (rows ~= "") then
+			ret[#ret + 1] = [[|-
+! colspan="7" | Hive Bonus]]
+			ret[#ret + 1] = rows
+		end
+	end
+	
+	ret[#ret + 1] = '|}'
+	return table.concat(ret, '\n')
+end
+
+local function sandbox()
+	local parse = require('Module:Beequip Stats/BeequipParser').parseBeequipData
+	local data = mw.loadData('Module:Beequip Stats/data')
+	local beequip = parse(data["Bang Snap"])
+	local quality = 0.5
+	
+	return generatePotentialInfotable(beequip, quality)
+end
+
+return {
+	sandbox = sandbox,
+	generatePotentialInfotable = generatePotentialInfotable,
+}

@@ -1,0 +1,81 @@
+<infobox>
+  <title source="title1">
+    <default>{{PAGENAME}}</default>
+  </title>
+  <data source="container:">
+    <label>Container:</label>
+  </data>
+  <data source="amulets:">
+    <label>Amulets:</label>
+  </data>
+  <data source="amount_of_bees:">
+    <label>Amount of Bees:</label>
+  </data>
+  <data source="collector">
+    <label>Collector</label>
+  </data>
+  <data source="boots:">
+    <label>Boots:</label>
+  </data>
+  <data source="top_honey">
+    <label>Top Honey</label>
+  </data>
+  <data source="(optional)_badges:">
+    <label>(Optional) Badges:</label>
+  </data>
+  <data source="mask:">
+    <label>Mask:</label>
+  </data>
+  <data source="guards:">
+    <label>Guards:</label>
+  </data>
+  <data source="belt">
+    <label>Belt</label>
+  </data>
+  <data source="amount_of_event_bees:">
+    <label>Amount of event bees:</label>
+  </data>
+  <data source="amount_of_gifted_bees:">
+    <label>Amount of Gifted bees:</label>
+  </data>
+  <data source="leader_board_stats(top_honey,_highest_ant_score,_fastest_crab_slayers,_etc):">
+    <label>Leader Board stats(Top honey, highest ant score, fastest crab slayers, etc):</label>
+  </data>
+  <data source="description:">
+    <label>Description:</label>
+  </data>
+  <data source="quest_line_progress">
+    <label>Quest Line Progress</label>
+  </data>
+  <data source="polar_power">
+    <label>Polar Power</label>
+  </data>
+  <data source="science_enhancement">
+    <label>Science Enhancement</label>
+  </data>
+  <data source="stump_snail_kills">
+    <label>Stump Snail Kills</label>
+  </data>
+  <data source="coconut_crab_kills">
+    <label>Coconut Crab Kills</label>
+  </data>
+</infobox>
+<noinclude>
+Example usage:<pre>
+{{(For Profile) In game progress
+|title1=Example
+|container:=Example
+|amulets:=Example
+|amount_of_bees:=Example
+|collector=Example
+|boots:=Example
+|top_honey=Example
+|(optional)_badges:=Example
+|mask:=Example
+|guards:=Example
+|belt=Example
+|amount_of_event_bees:=Example
+|description:=Example
+}}
+</pre>
+</noinclude>

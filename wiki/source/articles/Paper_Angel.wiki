@@ -1,0 +1,44 @@
+{{Unobtainable}}
+{{Beequip}}
+A {{Color|Paper Angel}} is a [[Bond|level]] 8 [[:Category:Beesmas|Beesmas]] [[beequip]]. It has an equip limit of two. There is no color requirement. It can only be equipped to [[Bomber Bee|Bomber]], [[Rascal Bee|Rascal]], [[Shy Bee|Shy]], or [[Photon Bee|Photon]] [[Bees]]. 
+__TOC__
+{{clear}}
+== Possible Stats ==
+{{BeequipStatsTable}}
+== Probabilities ==
+The tables below give the probability of a stat of Paper Angel falling within a given range, and being upgraded within a given range by a wax point. Note that only stats that have a range of base/upgrade stats are shown. 
+
+For smaller ranges, see [[/Probability|the linked subpage]].
+
+{{#invoke:Beequip Stats|main|GetProbabilityTables|Paper Angel|true}}
+== Ways to Obtain==
+
+* Purchasing the Lion's Royal Riches pack for 800 Robux.
+
+===Outdated Ways===
+{| class="mw-collapsible mw-collapsed article-table"
+|+
+|-
+| 
+*From the [[Gift Boxes|Pristine Gift Box]].
+*From the [[Gift Boxes|Paper Gift Box]].
+*From the Honeyday Mega-Haul pack in the [[Robux Shop]].
+*Buying the Angelic Bundle from [[Bee Bear's Catalog]].
+*Obtainable after completing Summer 2024's "Onett's Yard Art on The Lid" quest.
+*Purchasing the Starry Night Special pack for {{Cost|Robux|1,700}}.
+*As a rare drop from a [[Festive Nymph]].
+*A rare chance to get from [[Onett's Lid Art]].
+*As a reward for participating in the [[Stick Bug Challenge]].
+*From the [[Gift Boxes/2025|Crafty Gift Box]].
+|}
+==Gallery==
+<gallery>
+File:PaperAngel1.png|A Paper Angel in the Beequip Case.
+File:PaperAngel2.png|A Paper Angel equipped to a Shy Bee.
+File:PaperAngel3.png|A Paper Angel equipped to a Photon Bee.
+</gallery>
+{{Items}}
+[[Category:Beequips]]
+[[Category:Beesmas]]
+[[Category:Items]]
+[[zh-tw:紙天使]]

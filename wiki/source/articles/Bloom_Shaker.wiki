@@ -1,0 +1,45 @@
+{{Update}}{{Consumables
+|image=Bloom Shaker.png
+|description=Grows Blooms in the field you're standing in. Catch their Petals for Honey and boosts.
+|cooldown=3 minutes
+|cap=100
+}}
+A {{Color|Bloom Shaker}} is an [[:Category:Inventory|inventory item]] added in the [[Updates#2025-12-25|2025-12-25 update]]. When used, three [[bloom]]s will grow in the field the item is used in. It has a 3-minute cooldown. The blooms that are summoned by the bloom shaker will last for a minute, the default for any blooms. The only current renewable source for Bloom Shakers  are [[Riley Bee]]'s and [[Bucko Bee]]'s "Petals" [[quests]].  
+
+== Ways To Obtain ==
+* As a reward for completing certain [[quests]]:
+** Completing [[Gifted Bucko Bee|Bucko Bee]]'s "Petals" quest rewards {{Cost|Bloom Shaker|1|4=1}} and other items.
+** Completing [[Gifted Riley Bee|Riley Bee]]'s "Petals" quest rewards {{Cost|Bloom Shaker|1|4=1}} and other items.
+** Completing Dapper Bear's 16th quest rewards {{Cost|Bloom Shaker|1|4=1}} and other items.
+* There is a {{Cost|Bloom Shaker|||1}} token on top of the [[Dapper Bear's Shop]].
+* As a rare reward from [[Sunflower Beams]] and [[Bamboo Shoots]].
+===Outdated Ways===
+{| class="mw-collapsible mw-collapsed article-table"
+|+
+|-
+|
+*Beesmas 2025:
+** Purchasing the Merry Mythic Mondo-Haul from the [[Robux Shop]] for {{Cost|Robux|4,500}} granted {{Cost|Bloom Shaker|25}} and other items.
+** Purchasing the Festive Floral Bundle from [[Bee Bear’s Catalog]] for {{Cost|Snowflake|400}} granted {{Cost|Bloom Shaker|1}} and other items.
+** Giving a {{Cost|Present|||0}} to [[Onett]] rewarded {{Cost|Bloom Shaker|3|4=}} and other items.
+** Giving a {{Cost|Present|||0}} to [[Polar Bear]] rewarded {{Cost|Bloom Shaker|1|4=}} and other items.
+** Giving a {{Cost|Present|||0}} to [[Gummy Bear]] rewarded {{Cost|Bloom Shaker|5|4=}} and other items.
+** Completing [[Bee Bear]]'s 9th quest rewarded {{Cost|Bloom Shaker|1|4=1}} and other items.
+** Completing Bee Bear's 13th quest rewarded {{Cost|Bloom Shaker|3|4=}} and other items.
+** Completing Bee Bear's 14th quest rewarded {{Cost|Bloom Shaker|1|4=1}} and other items.
+** Completing Bee Bear's 15th quest rewarded {{Cost|Bloom Shaker|3|4=}} and other items.
+** Completing [[Gummy Bear]]'s Beesmas quest gave {{Cost|Bloom Shaker|10|4=}} and other items.
+** Completing [[Honey Bee (NPC)|Honey Bee]]'s Beesmas quest rewarded {{Cost|Bloom Shaker|9|4=}} and other items.
+** Completing [[Robo Bear]]'s Beesmas quest rewarded {{Cost|Bloom Shaker|2|4=}} and other items.
+** There was a {{Cost|Bloom Shaker|||1}} token on a cloud platform above the [[Pineapple Patch]].
+|}
+
+== Gallery ==
+<gallery>
+Bloomshakertokenn.png|A {{Cost|Bloom Shaker|||1}} token.
+Bloom shaker inv.png|A {{Cost|Bloom Shaker|||1}} in a player's inventory.
+</gallery>
+
+{{Items}}
+[[Category:Items]]
+[[Category:Consumables]]

@@ -1,0 +1,27 @@
+[
+[
+"Rewards",
+[
+[
+"Reward",
+"Amount"
+],
+[
+"Bond (per bee)",
+"100 / + / ⌊ / PolarPower / 1.5 / 10 / ⌋ / ⋅ / 10 / {\\displaystyle 100+\\left\\lfloor {\\frac {{\\text{PolarPower}}^{1.5}}{10}}\\right\\rfloor \\cdot 10}"
+],
+[
+"Treats (total)",
+"2 / ⋅ / ⌊ / 25 / + / ⌊ / PolarPower / 1.5 / + / 0.5 / ⌋ / 2 / + / 0.5 / ⌋ / {\\displaystyle 2\\cdot \\left\\lfloor {\\frac {25+\\left\\lfloor {\\text{PolarPower}}^{1.5}+0.5\\right\\rfloor }{2}}+0.5\\right\\rfloor }"
+],
+[
+"[Bitterberry] Bitterberries (total)",
+"2 / ⋅ / ⌊ / 10 / + / ⌊ / PolarPower / 0.4 / + / 0.5 / ⌋ / 2 / + / 0.5 / ⌋ / {\\displaystyle 2\\cdot \\left\\lfloor {\\frac {10+\\left\\lfloor {\\text{PolarPower}}^{0.4}+0.5\\right\\rfloor }{2}}+0.5\\right\\rfloor }"
+],
+[
+"One of the following: / [Strawberry] Strawberries / Pineapples / [Blueberry] Blueberries / Sunflower Seeds",
+"2 / ⋅ / ⌊ / 15 / + / ⌊ / PolarPower / 0.6 / + / 0.5 / ⌋ / 2 / + / 0.5 / ⌋ / {\\displaystyle 2\\cdot \\left\\lfloor 15+{\\frac {\\left\\lfloor {\\text{PolarPower}}^{0.6}+0.5\\right\\rfloor }{2}}+0.5\\right\\rfloor }"
+]
+]
+]
+]

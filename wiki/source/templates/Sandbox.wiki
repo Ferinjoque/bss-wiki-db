@@ -1,0 +1,44 @@
+<includeonly>
+<infobox>
+  <title source="Name"/>
+  <image source="Image">
+    <caption source="caption-Image"/>
+  </image>
+  <data source="Location">
+    <label>Location</label>
+  </data>
+  <data source="Cost">
+    <label>Cost</label>
+  </data>
+  <data source="Cooldown">
+    <label>Cooldown</label>
+  </data>
+  <data source="Size">
+    <label>Size</label>
+  </data>
+</infobox>
+</includeonly>
+<noinclude>
+Example usage:
+{{Sandbox
+  | Name=Example
+  | Image=Example.jpg
+  | caption-Image=Example
+  | Location=Example
+  | Cost=Example
+  | Cooldown=Example
+  | Size=Example}}
+<pre>
+{{Sandbox
+  | Name=Example
+  | Image=Example.jpg
+  | caption-Image=Example
+  | Location=Example
+  | Cost=Example
+  | Cooldown=Example
+  | Size=Example}}
+</pre>
+<templatedata>
+{"params":{"Name":{"suggested":true},"Image":{"suggested":true},"caption-Image":{"suggested":true},"Location":{"suggested":true},"Cost":{"suggested":true},"Cooldown":{"suggested":true},"Size":{"suggested":true}},"sets":[],"maps":{}}
+</templatedata>
+</noinclude>

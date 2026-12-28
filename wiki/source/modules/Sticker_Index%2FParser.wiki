@@ -1,0 +1,453 @@
+-- REMINDER: string.find USES LUA PATTERNS
+-- ESCAPE SPECIAL CHARS WHEN USING IT
+
+local p = {}
+
+local getArgs = require('Dev:Arguments').getArgs
+
+local str_gsub = string.gsub
+local str_lower = string.lower
+
+local chanceTitles = {
+	["Common"] = {'-Chance_Common'},
+	["Uncommon"] = {'-Chance_Uncommon'},
+	["Rare"] = {'-Chance_Rare'},
+	["Very Rare"] = {'-Chance_Very_Rare'},
+	["Extremely Rare"] = {'-Chance_Extremely_Rare'},
+	["Unbelievably Rare"] = {'-Chance_Unbelievably_Rare'},
+	["Unfathomably Rare"] = {'-Chance_Unfathomably_Rare'},
+	["Nearly Impossible"] = {'-Chance_Nearly_Impossible'},
+}
+
+local eggList = {
+	["Basic"] = {'-Egg_Basic'},
+	["Silver"] = {'-Egg_Silver',{'Gifted Silver'}}, 
+	["Gold"] = {'-Egg_Gold',{'Gifted Gold'}},
+	["Diamond"] = {'-Egg_Diamond',{'Gifted Diamond'}},
+	["Mythic"] = {'-Egg_Mythic',{'Gifted Mythic'}},
+	["Star"] = {'-Egg_Star'},
+	["Gifted Silver"] = {'-Egg_Gifted_Silver'}, 
+	["Gifted Gold"] = {'-Egg_Gifted_Gold'},
+	["Gifted Diamond"] = {'-Egg_Gifted_Diamond'},
+	["Gifted Mythic"] = {'-Egg_Gifted_Mythic'},
+	["Gifted Eggs"] = {'-Egg_Star -Egg_Gifted_Silver -Egg_Gifted_Gold -Egg_Gifted_Diamond -Egg_Gifted_Mythic'},
+}
+
+local puffList = {
+	["Common"] = {'-Puff_Common'},
+	["Rare"] = {'-Puff_Rare'},
+	["Epic"] = {'-Puff_Epic'},
+	["Legendary"] = {'-Puff_Legendary'},
+	["Mythic"] = {'-Puff_Mythic'},
+}
+
+local treatList = {
+	["Treat"] = {'-Treat_Treat',{'Star Treat'}},
+	["Strawberr"] = {'-Treat_Strawberry'},
+	["Blueberr"] = {'-Treat_Blueberry'},
+	["Sunflower Seed"] = {'-Treat_Sunflower_Seed'},
+	["Pineapple"] = {'-Treat_Pineapple'},
+	["Bitterberr"] = {'-Treat_Bitterberry'},
+	["Neonberr"] = {'-Treat_Neonberry'},
+	["Star Treat"] = {'-Treat_Star_Treat'},
+	["Moon Charm"] = {'-Treat_Moon_Charm'},
+}
+
+local fieldList = {
+	["very happy"] = {'-Field_Happy'}, -- check for gathering, collision should never happen
+	["upset"] = {'-Field_Upset'}, -- check for gathering, collision should never happen
+	["Sunflower Field"] = {'-Field_Sunflower'},
+	["Dandelion Field"] = {'-Field_Dandelion'},
+	["Mushroom Field"] = {'-Field_Mushroom'},
+	["Blue Flower Field"] = {'-Field_Blue_Flower'},
+	["Clover Field"] = {'-Field_Clover'},
+	["Spider Field"] = {'-Field_Spider'},
+	["Bamboo Field"] = {'-Field_Bamboo'},
+	["Strawberry Field"] = {'-Field_Strawberry'},
+	["Pineapple Patch"] = {'-Field_Pineapple'},
+	["Stump Field"] = {'-Field_Stump'},
+	["Cactus Field"] = {'-Field_Cactus'},
+	["Pumpkin Patch"] = {'-Field_Pumpkin'},
+	["Pine Tree Forest"] = {'-Field_Pine_Tree'},
+	["Rose Field"] = {'-Field_Rose'},
+	["Ant Field"] = {'-Field_Ant'},
+	["Hub Field"] = {'-Field_Hub'},
+	["Mountain Top Field"] = {'-Field_Mountain_Top'},
+	["Coconut Field"] = {'-Field_Coconut'},
+	["Pepper Patch"] = {'-Field_Pepper'},
+}
+
+local beeList = {
+	["Basic Bee"] = {'-Bee_Basic'},
+	["Bomber Bee"] = {'-Bee_Bomber'},
+	["Brave Bee"] = {'-Bee_Brave'},
+	["Bumble Bee"] = {'-Bee_Bumble'},
+	["Cool Bee"] = {'-Bee_Cool'},
+	["Hasty Bee"] = {'-Bee_Hasty'},
+	["Looker Bee"] = {'-Bee_Looker'},
+	["Rad Bee"] = {'-Bee_Rad'},
+	["Rascal Bee"] = {'-Bee_Rascal'},
+	["Stubborn Bee"] = {'-Bee_Stubborn'},
+	["Bubble Bee"] = {'-Bee_Bubble'},
+	["Bucko Bee"] = {'-Bee_Bucko'},
+	["Commander Bee"] = {'-Bee_Commander'},
+	["Demo Bee"] = {'-Bee_Demo'},
+	["Exhausted Bee"] = {'-Bee_Exhausted'},
+	["Fire Bee"] = {'-Bee_Fire'},
+	["Frosty Bee"] = {'-Bee_Frosty'},
+	["Honey Bee"] = {'-Bee_Honey'},
+	["Rage Bee"] = {'-Bee_Rage'},
+	["Riley Bee"] = {'-Bee_Riley'},
+	["Shocked Bee"] = {'-Bee_Shocked'},
+	["Baby Bee"] = {'-Bee_Baby'},
+	["Carpenter Bee"] = {'-Bee_Carpenter'},
+	["Demon Bee"] = {'-Bee_Demon'},
+	["Diamond Bee"] = {'-Bee_Diamond'},
+	["Lion Bee"] = {'-Bee_Lion'},
+	["Music Bee"] = {'-Bee_Music'},
+	["Ninja Bee"] = {'-Bee_Ninja'},
+	["Shy Bee"] = {'-Bee_Shy'},
+	["Buoyant Bee"] = {'-Bee_Buoyant'},
+	["Fuzzy Bee"] = {'-Bee_Fuzzy'},
+	["Precise Bee"] = {'-Bee_Precise'},
+	["Spicy Bee"] = {'-Bee_Spicy'},
+	["Tadpole Bee"] = {'-Bee_Tadpole'},
+	["Vector Bee"] = {'-Bee_Vector'},
+	["Bear Bee"] = {'-Bee_Bear'},
+	["Cobalt Bee"] = {'-Bee_Cobalt'},
+	["Crimson Bee"] = {'-Bee_Crimson'},
+	["Digital Bee"] = {'-Bee_Digital'},
+	["Festive Bee"] = {'-Bee_Festive'},
+	["Gummy Bee"] = {'-Bee_Gummy'},
+	["Photon Bee"] = {'-Bee_Photon'},
+	["Puppy Bee"] = {'-Bee_Puppy'},
+	["Tabby Bee"] = {'-Bee_Tabby'},
+	["Vicious Bee"] = {'-Bee_Vicious'},
+	["Windy Bee"] = {'-Bee_Windy'},
+}
+
+local toolList = {
+	["Scooper"] = {'-Tool_Scooper',{'Super%-Scooper'}},
+	["Rake"] = {'-Tool_Rake',{'Golden Rake'}},
+	["Clippers"] = {'-Tool_Clippers'},
+	["Magnet"] = {'-Tool_Magnet',{'Electro%-Magnet'}},
+	["Vacuum"] = {'-Tool_Vacuum'},
+	["Super%-Scooper"] = {'-Tool_Super-Scooper'},
+	["Pulsar"] = {'-Tool_Pulsar'},
+	["Electro%-Magnet"] = {'-Tool_Electro-Magnet'},
+	["Scissors"] = {'-Tool-Scissors'},
+	["Honey Dipper"] = {'-Tool_Honey_Dipper'},
+	["Bubble Wand"] = {'-Tool_Bubble_Wand'},
+	["Scythe"] = {'-Tool_Scythe',{'Dark Scythe'}},
+	["Golden Rake"] = {'-Tool_Golden_Rake'},
+	["Spark Staff"] = {'-Tool_Spark_Staff'},
+	["Porcelain Dipper"] = {'-Tool_Porcelain_Dipper'},
+	["Petal Wand"] = {'-Tool_Petal_Wand'},
+	["Tide Popper"] = {'-Tool_Tide_Popper'},
+	["Dark Scythe"] = {'-Tool_Dark_Scythe'},
+	["Gummyballer"] = {'-Tool_Gummyballer'},
+}
+
+local planterList = {
+	["Paper Planter"] = {'-Planter_Paper'},
+	["Ticket Planter"] = {'-Planter_Ticket'},
+	["Festive Planter"] = {'-Planter_Festive'},
+	["Plastic Planter"] = {'-Planter_Plastic'},
+	["Candy Planter"] = {'-Planter_Candy'},
+	["Red Clay Planter"] = {'-Planter_Red_Clay'},
+	["Blue Clay Planter"] = {'-Planter_Blue_Clay'},
+	["Tacky Planter"] = {'-Planter_Tacky'},
+	["Pesticide Planter"] = {'-Planter_Pesticide'},
+	["Heat-Treated Planter"] = {'-Planter_Heat-Treated'},
+	["Hydroponic Planter"] = {'-Planter_Hydroponic'},
+	["Petal Planter"] = {'-Planter_Petal'},
+	["The Planter of Plenty"] = {'-Planter_Plenty'},
+}
+
+local bearList = {
+	["Black Bear"] = {'-Bear_Black'},
+	["Brown Bear"] = {'-Bear_Brown'},
+	["Mother Bear"] = {'-Bear_Mother'},
+	["Panda Bear"] = {'-Bear_Panda'},
+	["Science Bear"] = {'-Bear_Science'},
+	["Dapper Bear"] = {'-Bear_Dapper'},
+	["Honey Bee"] = {'-Bear_Honey'}, 
+	["Polar Bear"] = {'-Bear_Polar'},
+	["Robo Bear"] = {'-Bear_Robo'},
+	["Gifted Riley Bee"] = {'-Bear_Gifted_Riley'},
+	["Gifted Bucko Bee"] = {'-Bear_Gifted_Bucko'},
+	["Stick Bug"] = {'-Bear_Stick'}, 
+	["Onett"] = {'-Bear_Onett'},
+	["Spirit Bear"] = {'-Bear_Spirit'},
+	["Sun Bear"] = {'-Bear_Sun'},
+	["Gummy Bear"] = {'-Bear_Gummy'},
+	["Bee Bear"] = {'-Bear_Bee'},
+	["Bubble Bee Man"] = {'-Bear_BBM'},
+}
+
+local mobList = {
+	["Ladybug"] = {'-Mob_Ladybug'},
+	["Rhino Beetle"] = {'-Mob_Rhino_Beetle'},
+	["Spider"] = {'-Mob_Spider'},
+	["Scorpion"] = {'-Mob_Scorpion'},
+	["Mantis"] = {'-Mob_Mantis'},
+	["Werewolf"] = {'-Mob_Werewolf'},
+	["Stump Snail"] = "-Mob_Stump_Snail",
+	["Wild Windy Bee"] = {'-Mob_Wild_Windy'},
+	["Rouge Vicious Bee"] = {'-Mob_Rouge_Vicious'},
+	["Snowbear"] = {'-Mob_Snowbear'},
+	["Commando Chick"] = {'-Mob_Commando_Chick'},
+	["King Beetle"] = {'-Mob_King Beetle'},
+	["Coconut Crab"] = {'-Mob_Coconut_Crab'},
+	["Tunnel Bear"] = {'-Mob_Tunnel_Bear'},
+	["Mondo Chick"] = {'-Mob_Mondo_Chick'},
+	["Stick Bug"] = {'-Mob_Stick_Bug'},
+	["Diamond Aphid"] = {'-Mob_Diamond_Aphid'},
+	["Armored Aphid"] = {'-Mob_Armored_Aphid'},
+	["Rage Aphid"] = {'-Mob_Rage_Aphid'},
+	["Aphid"] = {'-Mob_Aphid',{'Diamond Aphid','Armored Aphid','Rage Aphid'}},
+	["Cave Monster"] = {'-Mob_Cave_Monster'},
+	["Stick Nymph"] = {'-Mob_Stick_Nymph'},
+	["Ant"] = {'-Mob_Ant',{'Giant Ant','Fire Ant','Flying Ant','Army Ant'}}, 
+	["Giant Ant"] = {'-Mob_Giant_Ant'},
+	["Fire Ant"] = {'-Mob_Fire_Ant'},
+	["Flying Ant"] = {'-Mob_Flying_Ant'},
+	["Army Ant"] = {'-Mob_Army_Ant'},
+	["Festive Nymph"] = {'-Mob_Festive_Nymph'},
+	["Mechsquito"] = {'-Mob_Mechsquito',{'Mega Mechsquito','Party Mechsquito','Party Mega Mechsquito'}}, 
+	["Mega Mechsquito"] = {'-Mob_Mega_Mechsquito',{'Party Mega Mechsquito'}}, 
+	["Cogmower"] = {'-Mob_Cogmower',{'Golden Cogmower','Party Cogmower'}}, 
+	["Cogturret"] = {'-Mob_Cogturret',{'Party Cogturret'}},
+	["Golden Cogmower"] = {'-Mob_Golden_Cogmower'},
+	["Party Mechsquito"] = {'-Mob_Party_Mechsquito'},
+	["Party Cogmower"] = {'-Mob_Party_Cogmower'},
+	["Party Cogturret"] = {'-Mob_Party_Cogturret'},
+	["Party Mega Mechsquito"] = {'-Mob_Party_Mega_Mechsquito'},
+	["Zombie"] = {'-Mob_Zombie'},
+	["Slime"] = {'-Mob_Slime'},
+	
+}
+
+local challengeList = {
+	["Retro Swarm Challenge"] = {'-Challenge_Retro_Swarm'},
+	["Ant Challenge"] = {'-Challenge_Ant'},
+	["Stick Bug Challenge"] = {'-Challenge_Stick_Bug'},
+	["Robo Bear Challenge"] = {'-Challenge_Robo_Bear'},
+}
+
+local function addBar(str) 
+	if str then
+		return '-' .. str
+	end
+	return ''
+end
+
+local function getChance(str)
+	local chance = str:match("%((.-)%)") or ''
+	if chance ~= '' then
+		if chanceTitles[chance] then
+			return chanceTitles[chance][1]
+		elseif chance:find('chance') then
+			return '-Chance_Specific'
+		else
+			return ''
+		end
+	else
+		return '-Chance_Common'
+	end
+end
+
+local function checkNotMatches(str, list)
+	for _, search in pairs(list) do
+		if str:find(search) then
+			return false
+		end
+	end
+	return true
+end
+
+local function getMatches(str, list)
+	local output = {}
+	for search, type in pairs(list) do
+		-- wow fandom doesn't allow goto and conitnue doesn't exist in lua
+		-- welp
+		-- sorry older me, you're gonna have to witness the crime that is nested if statements
+		if str:find(search) then
+			if type[2] then
+				if checkNotMatches(str, type[2]) then
+					output[#output+1] = type[1]
+				end
+			else
+				output[#output+1] = type[1]
+			end
+		end
+	end
+
+	if #output == 0 then
+		output[#output+1] = '-Any'
+	end
+	
+	return output
+end
+
+function p.methodParser(methods) 
+	local output = {}
+	
+	-- PLEASE remind me to rewrite this to be less if spam
+	for method in methods:gmatch("[^\r\n]+") do
+		-- achievement, finished
+		if method:find("Achievement") then 
+			output[#output+1] = 'method-Achievement'
+		
+		-- leaderboard, finished
+		elseif method:find("Leaderboard") or method:find("Daily") then 
+			output[#output+1] = 'method-Leaderboard'
+
+		-- hidden sticker, finished
+		elseif method:find("Hidden Sticker") then 
+			output[#output+1] = 'method-Hidden_Sticker' .. getChance(method)
+
+		-- sticker printer, finished
+		elseif method:find("Sticker Printer") then 
+			for _, egg in pairs(getMatches(method, eggList)) do
+				output[#output+1] = 'method-Sticker_Printer' .. egg
+			end
+
+		-- sticker planter, finished
+		elseif method:find("Sticker Planter") then
+			for _, field in pairs(getMatches(method, fieldList)) do
+				output[#output+1] = 'method-Sticker_Planter' .. field .. getChance(method)
+			end
+
+		-- non-sticker planter, finished
+		elseif method:find("Planter") then
+			for _, planter in pairs(getMatches(method, planterList)) do
+				for _, field in pairs(getMatches(method, fieldList)) do
+					output[#output+1] = 'method-Planter' .. planter .. field .. getChance(method)
+				end
+			end
+
+		-- sticker sprouts, finished
+		elseif method:find("Sticker Sprout") then
+			output[#output+1] = 'method-Sticker_Sprout' .. getChance(method)
+		
+		-- non-sticker sprout, finished
+		elseif method:find("Sprout") then 
+			for _, field in pairs(getMatches(method, fieldList)) do
+				output[#output+1] = 'method-Sprout' .. field .. getChance(method)
+			end
+
+		-- sticker seeker quests, finished
+		elseif method:find("Sticker%-Seeker Quest") then
+			output[#output+1] = 'method-Sticker_Seeker_Quest' .. getChance(method)
+		
+		-- non-sticker seeker quest, finished
+		elseif method:find("Quest") or method:find("quest") then 
+			for _, bear in pairs(getMatches(method, bearList)) do
+				output[#output+1] = 'method-Quest' .. bear .. getChance(method)
+			end
+
+		-- sticker seeker, finished
+		elseif method:find("Sticker%-Seeker") then
+			for _, field in pairs(getMatches(method, fieldList)) do
+				output[#output+1] = 'method-Sticker_Seeker_Tool' .. field .. getChance(method)
+			end
+
+		-- leaves, finished
+		elseif method:find("Leaves") then
+			for _, field in pairs(getMatches(method, fieldList)) do
+				output[#output+1] = 'method-Leaves' .. field .. getChance(method)
+			end
+
+		-- gathering, not finished
+		elseif method:find("Found by") then 
+			for _, bee in pairs(getMatches(method, beeList)) do
+				for _, field in pairs(getMatches(method, fieldList)) do
+					output[#output+1] = 'method-Gather' .. bee .. field .. getChance(method)
+				end
+			end
+
+		-- feeding, finished (i think again)
+		elseif method:find("Feed") then 
+			for _, treat in pairs(getMatches(method, treatList)) do
+				for _, bee in pairs(getMatches(method, beeList)) do
+					output[#output+1] = 'method-Feed' .. treat .. bee .. getChance(method)
+				end
+			end
+
+		-- mobs, finished (I think)
+		elseif method:find("Dropped by") or method:find("Dropped from") then
+			for _, mob in pairs(getMatches(method, mobList)) do
+				output[#output+1] = 'method-Mob' .. mob .. getChance(method)
+			end
+
+		elseif method:find("Bean Bug") then
+			output[#output+1] = 'method-Mob-Bean_Bug' .. getChance(method)
+
+		-- machines, finished (but extremely hardcoded, better to add this id manually)
+		elseif method:find("Generator") or method:find("Stockings") then 
+			output[#output+1] = 'method-Machines' .. getChance(method)
+
+		-- shops, finished (not really) 
+		elseif method:find("Shop") or method:find("Catalog") then 
+			output[#output+1] = 'method-Shops'
+
+		-- fireflies, finished
+		elseif method:find("Fireflies") then 
+			output[#output+1] = 'method-Fireflies' .. getChance(method)
+
+		-- puffshrooms, finished (will bug probs)
+		elseif method:find("Puffshroom") then
+			for _, puff in pairs(getMatches(method, puffList)) do
+				output[#output+1] = 'method-Puffshrooms' .. puff .. getChance(method)
+			end
+
+		-- mythic meteor, finished
+		elseif method:find("Mythic Meteor") then 
+			output[#output+1] = 'method-Mythic_Meteor' .. getChance(method)
+
+		-- challenges, finished
+		elseif method:find("Challenge") then
+			for _, challenge in pairs(getMatches(method, challengeList)) do
+				output[#output+1] = 'method-Challenges' .. challenge .. getChance(method)
+			end
+
+		-- gift boxes, finished
+		elseif method:find("Gift Box") then 
+			output[#output+1] = 'method-Gift_Boxes'
+		
+		-- robux, finished
+		elseif method:find("Robux") or method:find("Pack") then
+			output[#output+1] = 'method-Robux'
+		
+		else
+			-- tools, finished, no good check so must put here
+			local tools = getMatches(method, toolList)
+			if tools[1] ~= '-Any' then
+				for _, tool in pairs(tools) do
+					output[#output+1] = 'method-Tool' .. tool .. getChance(method)
+				end
+			else
+				-- special, finished (note that this can and will break)
+				local chance = getChance(method)
+				if chance == '-Common' then
+					chance = '-Chance_Guaranteed'
+				end
+				output[#output+1] = 'method-Special' .. chance
+			end
+		end
+	end
+	
+	local hash = {}
+	local filtered = {}
+	for _,v in ipairs(output) do
+		if (not hash[v]) then
+			filtered[#filtered+1] = v
+			hash[v] = true
+		end
+	end
+	
+	return table.concat(filtered, ' ')
+end
+
+return p

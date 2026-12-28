@@ -1,0 +1,15 @@
+<templatestyles src="Template:IBuff/styles.css"/>
+<!--NEW TEMPLATE-->
+<!--bg/container-->
+<includeonly>
+<div class="ibuffTemplateBase-bg ibuffTemplate-{{#invoke:Sanitize|main|{{lc:{{{2|color}}}}}}}">
+<!--image-->
+<div class="ibuffTemplateBase-img">
+[[File:{{{1}}}|40px]]
+</div>
+</div>
+</includeonly>
+<noinclude>
+{{IBuff|Retro Swarm Challenge Buff.png|retro}}
+[[Category:Templates]]
+</noinclude>

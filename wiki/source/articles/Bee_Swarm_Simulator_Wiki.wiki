@@ -1,0 +1,62 @@
+{{MessageBox
+| header = Wiki Event: Artistic Beesmas Countdown 2026
+| text = Come join the BSS Wiki community in our annual tradition! The ABC is a festive themed art challenge where you push yourself to create something new every day, all the way up to Christmas! Whether it's a drawing, a story, or a meme, whether you're an artist or have never drawn in your life, everyone is welcome!
+| comment = See [https://bee-swarm-simulator.fandom.com/f/p/4400000000000804864 this post] for more details.
+}}
+<mainpage-leftcolumn-start />
+{{Home/EventArt}}
+<div style="text-align: center; font-size: x-large; padding: 1em;">'''Welcome to the Bee Swarm Simulator Wiki!'''</div>
+<div style="text-align: center">A collaborative community wiki about [https://www.roblox.com/games/1537690962/Bee-Swarm-Simulator '''''Bee Swarm Simulator'''''], the bee hive-themed ROBLOX game created by [[Onett (Developer)|Onett]].
+<br />
+This wiki can be edited by anyone! We currently have '''{{NUMBEROFEDITS}}''' edits to '''[[Special:Statistics|{{NUMBEROFARTICLES}} articles]]''' and '''[[Special:Newimages|{{NUMBEROFFILES}} images]]'''.</div><br />
+{{Template:Home|title=Home|text={{Mainpage/Header}}
+----
+{{Template:Mainpage/Navigation}}
+}}
+{{Template:Home|title=News|text=
+'''June 8, 2026'''
+Beesmas Removed
+
+⏱️ Beesmas has officially ended<br>
+🐱 Added {{Cost|BBM's Apology|||0}} as compensation for those who finished [[Bee Bear]]'s questline
+<hr />
+
+'''April 23, 2026'''
+Beesmas Extended (Minor Update)
+
+⏱️ Beesmas has been extended all the way to May 31st<br>
+🌼 [[Bee Bear]] has been given 5 final quests, rewarding the player with the exclusive {{Cost|Petal Cub|||0}}!
+
+<hr />
+'''December 27, 2025'''
+x2 Event (Minor Update)
+
+🎉 Honeyday Event: Join the game to gain x2 Pollen and x2 Convert Rate for 48 hours!<br>
+🎅 [[Bee Bear|Bee Bear's]] quests finally released!
+
+<hr />
+'''December 25, 2025'''
+❄️ Beesmas 2025 ❄️
+
+🌼<nowiki>[</nowiki>[[Bloom]]] A brand new mechanic! Find Blooms in fields or grow them yourself with the [[Bloom Shaker]], and catch their petals to reap a variety of buffs!<br>
+🎟️ [Vouchers]: Two new vouchers: The Offline Voucher and Ticket Voucher.<br>
+🎅 [Traveling Bear]: [[Bee Bear]]! Help this jolly bear prepare for Beesmas by delivering Presents and more! (Quests not out yet)<br>
+🕯️ <nowiki>[</nowiki>[[:Category:Beesmas Decorations|Decorations]]]: Help complete honeyday decorations to unlock special machines around the map!<br>
+🎄 <nowiki>[</nowiki>[[Beesmas Tree]]]: Exchange gifts with the Mountain's inhabitants to obtain special boost-granting [[Ornaments]]!<br>
+📰 <nowiki>[</nowiki>[[Bee Bear's Catalog]]]: Collect Gingerbread Bears and Snowflakes to purchase special items in this limited time shop!<br>
+🖨️ [Beesmas Stickers]: Limited time festive themed stickers are available during Beesmas!<br>
+
+<hr/>
+''For information about previous updates, click [[Updates|here]].''</small>}}
+{{w:RobloxWikis}}<mainpage-endcolumn /><mainpage-rightcolumn-start />
+{{Template:Home|title=Wiki Staff|text={{CurrentStaff}}}}
+{{Template:Home|title=Wiki Coding|text=<small>Want to make a beautiful page but not sure how to? This [[FAQ/Wiki Code|page]] will help you. The staff are also enforcing [[Editing Guidelines]] on the wiki.</small>}}
+{{Template:Home|title=Discord|text=Want to join the BSS Wiki Discord server? Don't hesitate and hop in! Invite link: https://discord.gg/CQBfcdM 
+{{DiscordIntegrator| id = 429413239269621771| theme = light| width  = 282px| height = 300px}}}}
+{{Template:Home|title=Wiki Guidelines|text=<small>{{Rules}}</small>}}
+
+<div id="bss-wiki-right-rail-event">
+</div>
+[[fr:]]
+[[zh-tw:]]
+[[Category:Bee Swarm Simulator Wiki]]

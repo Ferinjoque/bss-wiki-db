@@ -1,0 +1,73 @@
+== Usage ==
+<code>
+<nowiki>{{</nowiki> Color <br>
+<nowiki>|</nowiki> '''title =''' ''&lt;name of the mob&gt;'' <br>
+<nowiki>|</nowiki> '''image =''' ''&lt;name of an image showing the mob&gt;'' <br>
+<nowiki>|</nowiki> '''giftedimage =''' ''&lt;name of an image showing the gifted version of the mob&gt; '''(optional)''''' <br>
+<nowiki>|</nowiki> '''location =''' ''&lt;the location of the mob&gt; <br>
+<nowiki>|</nowiki> '''timer =''' ''&lt;the amount of time it takes for the mob to respawn&gt; <br>
+<nowiki>|</nowiki> '''hp =''' ''&lt;the amount of health the mob has&gt; <br>
+<nowiki>|</nowiki> '''damage =''' ''&lt;the amount of damage the mob deals with its default attack&gt; <br>
+<nowiki>|</nowiki> '''points =''' ''&lt;the amount of battle points you gain from defeating the mob&gt; <br>
+<nowiki>|</nowiki> '''bond =''' ''&lt;the amount of bond each of your bee gains from defeating the mob&gt; <br>
+<nowiki>|</nowiki> '''honey =''' ''&lt;the amount of honey you gain from defeating the mob&gt; <br>
+<nowiki>}}</nowiki>
+</code>
+
+== Examples ==
+{| class="wikitable"
+! Code
+! Result
+|-
+|<pre>
+{{Mob
+|title = Example
+|image = Vicious Bee.png
+|giftedimage = ViciousBee Gifted.png
+|location = Field
+|timer = 10 minutes
+|hp= 5
+|damage= 3
+|points = 1
+|bond = 1
+|honey = 250
+}}
+</pre>
+|{{Mob
+|title = Example
+|image = Vicious Bee.png
+|giftedimage = ViciousBee Gifted.png
+|location = Field
+|timer = 10 minutes
+|hp= 5
+|damage= 3
+|points = 1
+|bond = 1
+|honey = 250
+}}
+|-
+|<pre>
+{{Mob
+|title = Example
+|image = Ladybug.png
+|location = Field
+|timer = 10 minutes
+|hp= 5
+|damage= 3
+|points = 1
+|bond = 1
+|honey = 250
+}}
+</pre>
+|{{Mob
+|title = Example
+|image = Ladybug.png
+|location = Field
+|timer = 10 minutes
+|hp= 5
+|damage= 3
+|points = 1
+|bond = 1
+|honey = 250
+}}
+|}

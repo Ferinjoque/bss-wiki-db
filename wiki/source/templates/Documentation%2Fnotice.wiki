@@ -1,0 +1,7 @@
+{{MessageBox
+|class = update
+|image = Carpenter_Bee.png
+|header = This page is {{#switch: {{SUBJECTSPACE}} | Template = template | Module = module | user = user page | #default = page }} documentation [[mw:Help:Subpages|subpage]] for {{{1|[[:{{SUBJECTSPACE}}:{{BASEPAGENAME}}]]}}}
+|text= It contains usage information, [[w:Help:Category|categories]], [[w:Help:Interlanguage links|interlanguage links]] and other content that is not part of the original page.
+|id = {{{id|documentationnotice}}}
+}}

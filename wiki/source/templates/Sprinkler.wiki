@@ -1,0 +1,62 @@
+<infobox layout="stacked">
+  <title source="title1">
+    <default>{{PAGENAME}}</default>
+  </title>
+  <image source="image1">
+    <default>[[File:Basic_Bee.png]]</default>
+  </image>
+  <data source="requires">
+    <label>Requirement</label>
+    <default>?? Badges</default>
+  </data>
+  <data source="cost">
+    <label>Cost</label>
+    <default>??? Honey</default>
+  </data>
+  <data source="description">
+    <label>Description</label>
+    <default>Unwritten</default>
+  </data>
+  <group layout="horizontal">
+  <data source="count">
+    <label>Count</label>
+    <default>?</default>
+  </data>
+  <data source="radius">
+    <label>Radius</label>
+    <default>?</default>
+  </data>
+  <data source="power">
+    <label>Power</label>
+    <default>?</default>
+  </data>
+  </group>
+  <group layout="horizontal">
+  <data source="rate">
+    <label>Rate</label>
+    <default>? sec</default>
+  </data>
+  <data source="setup">
+    <label>Setup</label>
+    <default>? sec</default>
+  </data>
+  </group>
+</infobox>
+<includeonly>{{#ifeq:{{NAMESPACE}}|{{ns:0}}|[[Category:Items]][[Category:Sprinklers]]}}</includeonly><noinclude>
+Example usage:<pre>
+{{Sprinkler
+|title1 = Sprinkler
+|image1 = [[File:Basic Bee.png]]
+|requires = ?? Badges
+|cost = ??? Honey
+|description = Unwritten
+|count = ?
+|radius = ?
+|power = ?
+|rate = ? sec
+|setup = ? sec
+}}
+</pre>
+[[Category:Templates]]
+[[Category:Templates used on any main page]]
+</noinclude>

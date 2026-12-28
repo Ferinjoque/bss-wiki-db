@@ -1,0 +1,5 @@
+'''Boots''' are accessories that were added in the [[Updates#2018.09.10|9/10/2018 update]]. Boots were introduced along with a new series of [[Sun Bear]] quests. There are currently 5 pairs of boots in the game.
+[[Category:Items]]
+[[Category:Accessories]]
+Category:Boots
+[[zh-tw:分類:靴子]]

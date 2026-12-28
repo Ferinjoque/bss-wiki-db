@@ -1,0 +1,52 @@
+.templateEventInfoboxDefault {
+	font-size: 12px; 
+	max-width: 50%;
+	width: 300px;
+	padding: 0;
+	border: 1px solid #6fc963;
+	float: right;
+}
+
+.templateEventInfoboxBeesmasBorder {
+	border-color: #DC5C5C;
+}
+
+.templateEventInfoboxTitle {
+	 font-size:2vh; 
+	 text-align: center; 
+	 padding: 15px 0; 
+	 color: #FFF;
+	 background-color: #439139;
+}
+
+.templateEventInfoboxBeesmasTitle {
+	background-color: #841e2a;
+}
+
+.templateEventInfoboxHeader {
+	font-size: 1.6vh; 
+	text-align: center; 
+	color: #FFF;
+	background-color: #439139;
+}
+
+.templateEventInfoboxBeesmasHeader {
+	background-color: #841e2a;
+}
+
+.templateEventInfoboxImageBox {
+	text-align: center;
+	background-color: #6fc963;
+}
+
+.templateEventInfoboxBeesmasImageBox {
+	background-color: #DC5C5C;
+}
+
+.templateEventInfoboxDefaultRow {
+	padding-left: 5px;
+}
+
+.templateEventInfoboxImg .img {
+	/* placeholder */
+}

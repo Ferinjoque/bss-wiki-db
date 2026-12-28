@@ -1,0 +1,127 @@
+/* Please don't change this if you don't know what you're doing! Although, it's not difficult to figure out. Maintained by [[User:TsunamiTheWindyBee]]. */
+/* A "√" signifies that the following color scheme was confirmed to be its exact colors through datamining. */
+
+.notificationTemplateBase {
+	font-family: 'Highway Gothic', sans-serif;
+	width: 90%;
+	min-width: 100px;
+	max-width: 400px;
+	text-align: center;
+	line-height: 22px;
+	display: inline-block;
+	margin: 0 0 0 0 !important;
+
+	
+	/* base template */	
+	color: white;
+	background-color: #2854a4;
+}
+
+.notificationTemplate-goo {
+	color: black;
+	background-color: #28fcac;
+}
+
+/* √ */
+.notificationTemplate-honey {
+	color: rgb(10, 10, 10);
+	background-color: rgb(254, 200, 9);
+}
+
+/* √ */
+.notificationTemplate-meteor {
+	color: rgb(245, 245, 245);
+	background-color: rgb(125, 97, 232);
+}
+
+/* √ */
+.notificationTemplate-digital {
+	color: rgb(255, 0, 255);
+	background-color: black;
+}
+
+/* √ */
+.notificationTemplate-vicious {
+	color: red;
+	background-color: rgb(0, 1, 5);
+}
+
+/* √ */
+.notificationTemplate-coconut {
+	color: rgb(77, 53, 30);
+	background-color: rgb(227, 227, 227);
+}
+
+.notificationTemplate-gray, .notificationTemplate-grey {
+	color: white;
+	background-color: #908c8c;
+}
+
+.notificationTemplate-red {
+	color: white;
+	background-color: red;
+}
+
+.notificationTemplate-chick {
+	color: black;
+	background-color: #fcec8c;
+}
+
+/* √ */
+.notificationTemplate-bond {
+	color: rgb(10, 10, 10);
+	background-color: rgb(242, 129, 255);
+}
+.notificationTemplate-stickbug {
+	color: white;
+	background-color: #4F342E
+}
+.notificationTemplate-sticker {
+	color: black;
+	animation: CMYK 3.5s !important;
+	animation-play-state: running !important;
+	animation-iteration-count: infinite !important;
+	animation-timing-function: linear !important;
+}
+
+@keyframes CMYK{
+	0%{
+		background-color: #00ffff;
+	}
+	16%{
+		background-color: #8080ff;
+	}
+	33%{
+		background-color: #ff00ff;
+	}
+	50%{
+		background-color: #ff8080;
+	}
+	67%{
+		background-color: #ffff00;
+	}
+	83%{
+		background-color: #80ff80;
+	}
+	100%{
+		background-color: #00ffff;
+	}
+	/* Old cycle */
+	/*
+	0%{background-color: #ff0000;}
+	7%{background-color: #ff8080;}
+	14%{background-color: #ffc080;}
+	21%{background-color: #ffff80;}
+	29%{background-color: #bfff80;}
+	36%{background-color: #80ff80;}
+	43%{background-color: #80ffbf;}
+	50%{background-color: #80ffff;} 
+	57%{background-color: #80bfff;}
+	64%{background-color: #8080ff;}
+	71%{background-color: #bf80ff;}
+	79%{background-color: #ff80ff;}
+	86%{background-color: #ff80bf;}
+	93%{background-color: #ff8080;}
+	100%{background-color: #ff0000;}
+	*/
+}

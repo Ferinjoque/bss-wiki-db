@@ -1,0 +1,110 @@
+{{{StartMessage|Hangman time!}}} <br>
+{{#if:{{#sub:{{{Word|hangman}}}|0|1}}|<span class="mw-collapsible" id="mw-customcollapsible-HM-{{uc:{{#sub:{{{Word|hangman}}}|0|1}}}}">_</span><span class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HM-{{uc:{{#sub:{{{Word|hangman}}}|0|1}}}}">{{#sub:{{{Word|hangman}}}|0|1}}</span>|}}{{#if:{{#sub:{{{Word|hangman}}}|1|1}}|<span class="mw-collapsible" id="mw-customcollapsible-HM-{{uc:{{#sub:{{{Word|hangman}}}|1|1}}}}">_</span><span class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HM-{{uc:{{#sub:{{{Word|hangman}}}|1|1}}}}">{{#sub:{{{Word|hangman}}}|1|1}}</span>|}}{{#if:{{#sub:{{{Word|hangman}}}|2|1}}|<span class="mw-collapsible" id="mw-customcollapsible-HM-{{uc:{{#sub:{{{Word|hangman}}}|2|1}}}}">_</span><span class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HM-{{uc:{{#sub:{{{Word|hangman}}}|2|1}}}}">{{#sub:{{{Word|hangman}}}|2|1}}</span>|}}{{#if:{{#sub:{{{Word|hangman}}}|3|1}}|<span class="mw-collapsible" id="mw-customcollapsible-HM-{{uc:{{#sub:{{{Word|hangman}}}|3|1}}}}">_</span><span class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HM-{{uc:{{#sub:{{{Word|hangman}}}|3|1}}}}">{{#sub:{{{Word|hangman}}}|3|1}}</span>|}}{{#if:{{#sub:{{{Word|hangman}}}|4|1}}|<span class="mw-collapsible" id="mw-customcollapsible-HM-{{uc:{{#sub:{{{Word|hangman}}}|4|1}}}}">_</span><span class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HM-{{uc:{{#sub:{{{Word|hangman}}}|4|1}}}}">{{#sub:{{{Word|hangman}}}|4|1}}</span>|}}{{#if:{{#sub:{{{Word|hangman}}}|5|1}}|<span class="mw-collapsible" id="mw-customcollapsible-HM-{{uc:{{#sub:{{{Word|hangman}}}|5|1}}}}">_</span><span class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HM-{{uc:{{#sub:{{{Word|hangman}}}|5|1}}}}">{{#sub:{{{Word|hangman}}}|5|1}}</span>|}}{{#if:{{#sub:{{{Word|hangman}}}|6|1}}|<span class="mw-collapsible" id="mw-customcollapsible-HM-{{uc:{{#sub:{{{Word|hangman}}}|6|1}}}}">_</span><span class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HM-{{uc:{{#sub:{{{Word|hangman}}}|6|1}}}}">{{#sub:{{{Word|hangman}}}|6|1}}</span>|}}{{#if:{{#sub:{{{Word|hangman}}}|7|1}}|<span class="mw-collapsible" id="mw-customcollapsible-HM-{{uc:{{#sub:{{{Word|hangman}}}|7|1}}}}">_</span><span class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HM-{{uc:{{#sub:{{{Word|hangman}}}|7|1}}}}">{{#sub:{{{Word|hangman}}}|7|1}}</span>|}}{{#if:{{#sub:{{{Word|hangman}}}|8|1}}|<span class="mw-collapsible" id="mw-customcollapsible-HM-{{uc:{{#sub:{{{Word|hangman}}}|8|1}}}}">_</span><span class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HM-{{uc:{{#sub:{{{Word|hangman}}}|8|1}}}}">{{#sub:{{{Word|hangman}}}|8|1}}</span>|}}{{#if:{{#sub:{{{Word|hangman}}}|9|1}}|<span class="mw-collapsible" id="mw-customcollapsible-HM-{{uc:{{#sub:{{{Word|hangman}}}|9|1}}}}">_</span><span class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HM-{{uc:{{#sub:{{{Word|hangman}}}|9|1}}}}">{{#sub:{{{Word|hangman}}}|9|1}}</span>|}} <br>
+
+<div class="mw-collapsible" id="mw-customcollapsible-HM-F1">
+{{HangmanKeyboard|Fail=1|{{uc:{{#sub:{{{Word|hangman}}}|0|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|1|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|2|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|3|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|4|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|5|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|6|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|7|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|8|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|9|1}}}}=1}}
+</div>
+
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HM-F1">
+<div class="mw-collapsible" id="mw-customcollapsible-HM-F2">
+{{HangmanKeyboard|Fail=2|{{uc:{{#sub:{{{Word|hangman}}}|0|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|1|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|2|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|3|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|4|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|5|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|6|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|7|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|8|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|9|1}}}}=1}}
+</div>
+</div>
+
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HM-F2">
+<div class="mw-collapsible" id="mw-customcollapsible-HM-F3">
+{{HangmanKeyboard|Fail=3|{{uc:{{#sub:{{{Word|hangman}}}|0|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|1|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|2|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|3|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|4|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|5|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|6|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|7|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|8|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|9|1}}}}=1}}
+</div>
+</div>
+
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HM-F3">
+<div class="mw-collapsible" id="mw-customcollapsible-HM-F4">
+{{HangmanKeyboard|Fail=4|{{uc:{{#sub:{{{Word|hangman}}}|0|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|1|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|2|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|3|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|4|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|5|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|6|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|7|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|8|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|9|1}}}}=1}}
+</div>
+</div>
+
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HM-F4">
+<div class="mw-collapsible" id="mw-customcollapsible-HM-F5">
+{{HangmanKeyboard|Fail=5|{{uc:{{#sub:{{{Word|hangman}}}|0|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|1|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|2|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|3|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|4|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|5|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|6|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|7|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|8|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|9|1}}}}=1}}
+</div>
+</div>
+
+
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HM-F5">
+<div class="mw-collapsible" id="mw-customcollapsible-HM-F6">
+{{HangmanKeyboard|Fail=6|{{uc:{{#sub:{{{Word|hangman}}}|0|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|1|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|2|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|3|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|4|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|5|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|6|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|7|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|8|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|9|1}}}}=1}}
+</div>
+</div>
+
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HM-F6">
+<div class="mw-collapsible" id="mw-customcollapsible-HM-F7">
+{{HangmanKeyboard|Fail=7|{{uc:{{#sub:{{{Word|hangman}}}|0|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|1|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|2|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|3|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|4|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|5|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|6|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|7|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|8|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|9|1}}}}=1}}
+</div>
+</div>
+
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HM-F7">
+<div class="mw-collapsible" id="mw-customcollapsible-HM-F8">
+{{HangmanKeyboard|Fail=8|{{uc:{{#sub:{{{Word|hangman}}}|0|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|1|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|2|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|3|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|4|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|5|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|6|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|7|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|8|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|9|1}}}}=1}}
+</div>
+</div>
+
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HM-F8">
+<div class="mw-collapsible" id="mw-customcollapsible-HM-F9">
+{{HangmanKeyboard|Fail=9|{{uc:{{#sub:{{{Word|hangman}}}|0|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|1|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|2|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|3|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|4|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|5|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|6|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|7|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|8|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|9|1}}}}=1}}
+</div>
+</div>
+
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HM-F9">
+<div class="mw-collapsible" id="mw-customcollapsible-HM-F10">
+{{HangmanKeyboard|Fail=10|{{uc:{{#sub:{{{Word|hangman}}}|0|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|1|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|2|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|3|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|4|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|5|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|6|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|7|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|8|1}}}}=1|{{uc:{{#sub:{{{Word|hangman}}}|9|1}}}}=1}}
+</div>
+</div>
+
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HM-F10">
+{{{LoseMessage|You lost...}}}
+</div>
+
+<div style="float:right">
+<span class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HM-F3>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;____&nbsp;&nbsp;</span> <br>
+<span class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HM-F2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|</span><!-- 
+--><span class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HM-F4><!-- 
+-->&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;</span> <br>
+<span class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HM-F2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|</span><!-- 
+--><span class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HM-F5><!-- 
+-->&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;o&nbsp;&nbsp; </span> <br>
+<span class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HM-F2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|</span><!-- 
+--><span class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HM-F6><!-- 
+-->&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</span><span class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HM-F7>|</span><!--
+--><span class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HM-F8>\&nbsp;</span><br>
+<span class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HM-F2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|</span><!-- 
+--><span class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HM-F9><!-- 
+-->&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/</span><span class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HM-F10><!--
+-->&nbsp;\&nbsp; </span><br>
+<span class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HM-F2"><!--
+-->&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span> <br>
+<span class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HM-F2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|</span><!-- 
+-->&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <br>
+<span class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HM-F1> =========== </span> <br>
+</div>
+<br> <br> <br> <br> <br> <br> 
+{{#if:{{#sub:{{{Word|hangman}}}|0|1}}|<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HM-{{uc:{{#sub:{{{Word|hangman}}}|0|1}}}}">|}}
+{{#if:{{#sub:{{{Word|hangman}}}|1|1}}|<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HM-{{uc:{{#sub:{{{Word|hangman}}}|1|1}}}}">|}}
+{{#if:{{#sub:{{{Word|hangman}}}|2|1}}|<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HM-{{uc:{{#sub:{{{Word|hangman}}}|2|1}}}}">|}}
+{{#if:{{#sub:{{{Word|hangman}}}|3|1}}|<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HM-{{uc:{{#sub:{{{Word|hangman}}}|3|1}}}}">|}}
+{{#if:{{#sub:{{{Word|hangman}}}|4|1}}|<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HM-{{uc:{{#sub:{{{Word|hangman}}}|4|1}}}}">|}}
+{{#if:{{#sub:{{{Word|hangman}}}|5|1}}|<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HM-{{uc:{{#sub:{{{Word|hangman}}}|5|1}}}}">|}}
+{{#if:{{#sub:{{{Word|hangman}}}|6|1}}|<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HM-{{uc:{{#sub:{{{Word|hangman}}}|6|1}}}}">|}}
+{{#if:{{#sub:{{{Word|hangman}}}|7|1}}|<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HM-{{uc:{{#sub:{{{Word|hangman}}}|7|1}}}}">|}}
+{{#if:{{#sub:{{{Word|hangman}}}|8|1}}|<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HM-{{uc:{{#sub:{{{Word|hangman}}}|8|1}}}}">|}}
+{{#if:{{#sub:{{{Word|hangman}}}|9|1}}|<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HM-{{uc:{{#sub:{{{Word|hangman}}}|9|1}}}}">|}}
+{{{WinMessage|You won!}}}
+{{#if:{{#sub:{{{Word|hangman}}}|0|1}}|</div>|}}
+{{#if:{{#sub:{{{Word|hangman}}}|1|1}}|</div>|}}
+{{#if:{{#sub:{{{Word|hangman}}}|2|1}}|</div>|}}
+{{#if:{{#sub:{{{Word|hangman}}}|3|1}}|</div>|}}
+{{#if:{{#sub:{{{Word|hangman}}}|4|1}}|</div>|}}
+{{#if:{{#sub:{{{Word|hangman}}}|5|1}}|</div>|}}
+{{#if:{{#sub:{{{Word|hangman}}}|6|1}}|</div>|}}
+{{#if:{{#sub:{{{Word|hangman}}}|7|1}}|</div>|}}
+{{#if:{{#sub:{{{Word|hangman}}}|8|1}}|</div>|}}
+{{#if:{{#sub:{{{Word|hangman}}}|9|1}}|</div>|}}

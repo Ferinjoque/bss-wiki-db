@@ -1,0 +1,96 @@
+.notificationdivTemplateBase {
+	font-family: 'Highway Gothic', sans-serif;
+	margin: 5px;
+	width: 90%;
+	min-width: 100px;
+	max-width: 400px;
+	text-align: center;
+	line-height: 22px;
+	display: inline-block;
+	
+	/* base template */	
+	color: white;
+	background-color: #2854a4;
+}
+
+.notificationdivTemplate-goo {
+	color: black;
+	background-color: #28fcac;
+}
+
+.notificationdivTemplate-honey {
+	color: black;
+	background-color: #fccc14;
+}
+
+.notificationdivTemplate-meteor {
+	color: white;
+	background-color: #7054b4;
+}
+
+.notificationdivTemplate-digital {
+	color: #C636BA;
+	background-color: black;
+}
+
+.notificationdivTemplate-vicious {
+	color: red;
+	background-color: black;
+}
+
+.notificationdivTemplate-coconut {
+	color: black;
+	background-color: #e8e4e4;
+}
+
+.notificationdivTemplate-gray, .notificationTemplate-grey {
+	color: white;
+	background-color: #908c8c;
+}
+
+.notificationdivTemplate-red {
+	color: white;
+	background-color: red;
+}
+
+.notificationdivTemplate-chick {
+	color: black;
+	background-color: #fcec8c;
+}
+
+.notificationdivTemplate-bond {
+	color: black;
+	background-color: #f884fc;
+}
+
+.notificationdivTemplate-sticker {
+	color: black;
+	animation: CMYK2 1.5s !important;
+	animation-play-state: running !important;
+	animation-iteration-count: infinite !important;
+	animation-timing-function: linear !important;
+}
+
+@keyframes CMYK2{
+	0%{
+		background-color: #00ffff;
+	}
+	16%{
+		background-color: #8080ff;
+	}
+	33%{
+		background-color: #ff00ff;
+	}
+	50%{
+		background-color: #ff8080;
+	}
+	67%{
+		background-color: #ffff00;
+	}
+	83%{
+		background-color: #80ff80;
+	}
+	100%{
+		background-color: #00ffff;
+	}
+}

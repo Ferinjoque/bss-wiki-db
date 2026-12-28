@@ -1,0 +1,9 @@
+honestly since this page has so many subpages i'm listing all of them here so i don't need to find them
+* [[Module:Beequip Stats/data]]: data page
+* [[Module:Beequip Stats/BeequipParser]]: parser to turn beequip into something all other functions can use
+* [[Module:Beequip Stats/TemplateBeequip]]: functions for [[Template:Beequip]]
+* [[Module:Beequip Stats/GeneralTables]]: hub for the 2 general tables, used for [[Template:BeequipStatsTable]]
+** [[Module:Beequip Stats/GeneralTables/GeneralInfotable]]: general infotable
+** [[Module:Beequip Stats/GeneralTables/PotentialInfotable]]: potential info table
+* [[Module:Beequip Stats/ProbabilityTables]]: probability of base/upgrade stats
+* Module:Beequip Stats/WaxedProbabilityTables: probability of getting X stat from Y waxes, incomplete (see [[Module:QrupSandbox/WaxedProbabilityTables]])

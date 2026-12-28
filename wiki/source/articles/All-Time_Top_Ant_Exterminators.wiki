@@ -1,0 +1,40 @@
+{{DailyCheck}}
+''(Leaderboard as of 2026-07-22)''
+
+{{LB
+|name1=EpicRobloxian_1234|amount1=538
+|name2=Xairoth|amount2=538
+|name3=SJ278|amount3=538
+|name4=miqueca107|amount4=537
+|name5=alessandro_can|amount5=537
+|name6=superashgerninja2|amount6=537
+|name7=Iambla1|amount7=537
+|name8=pipek_21|amount8=537
+|name9=7Elevenss|amount9=537
+|name10=jiafeihunter|amount10=537}}
+
+The '''Global Top Ant Exterminators Leaderboard''' is one of the {{WikiVariables|LeaderboardCount}} [[leaderboards]] in the game. This leaderboard shows the top [[Ant Challenge]] scores of players. It shows 10 leaderboard positions at one time. However, the player can scroll down the leaderboard to see more scores of other players, all the way down to the 100th place.
+
+If the player steps on the white pad in front of it, the message <span style="background-color:#0090BF; color:white;">"Your Highscore: X"</span> will appear. (X = Your Highscore)
+
+The structure conceals a secret passage containing an [[Ant Pass|ant pass]], and the [[Gummy Bee Egg Claim]].
+
+== Location ==
+It is located in front of the Ant Challenge room near the [[Ant Pass Dispenser]] and the [[Free Ant Pass Dispenser]]s.
+
+== Achievements ==
+* On 2018-08-01, SDMittens was the first user to reach 200 Ant Exterminations.
+* On 2018-12-26, SDMittens was the first user to reach 300 Ant Exterminations.
+* On 2019-12-14, Lipsisas was the first user to reach 400 Ant Exterminations.
+* On 2020-01-10, Zlib was the first user to reach 500 Ant Exterminations.
+
+==Trivia==
+*When the [[Updates#2018-11-25|2018-11-25 update]] came out, all of the scores on this leaderboard had been reset.
+*The lowest score on the leaderboard is 533 points, which means that 1st and 100th places are only separated by 6 ant exterminations.
+*On 2024-01-12, many players on the leaderboard, including Natmab, lost their Top Ant Exterminator points highscore. The reason behind the data wipe is currently unknown.
+
+{{MapNav}}
+[[Category:Locations]]
+[[Category:Leaderboards]]
+[[Category:Ant Challenge]]
+[[Category:20 Bee Zone]]

@@ -1,0 +1,39 @@
+<noinclude>{{Documentation/notice}}</noinclude>
+
+
+; Usage
+: Type {{T|Bot|bot owner}} onto a page to add the notice.
+
+
+{{T|Bot|Qrupafjzvm}} results in 
+{{Bot|Qrupafjzvm}}
+
+The template can still render without a bot owner, {{T|Bot}} results in
+{{Bot|id=1}}
+
+<includeonly><templatedata>
+{
+	"params": {
+		"1": {
+			"label": "bot owner",
+			"description": "Wiki username, excluding User: prefix",
+			"type": "wiki-user-name",
+			"suggested": true
+		},
+        "ID": {
+            "label": "MessageBox collapse ID",
+			"description": "Usually this doesn't need to be changed unless the template is used twice in the same page",
+			"default": "bot",
+            "type": "string"
+		}
+	},
+	"paramOrder": [
+		"1",
+        "ID"
+	],
+	"format": "inline"
+}
+</templatedata></includeonly>
+
+<!-- Insert any TemplateData, categories, interlanguage links, or other data here -->
+<noinclude>[[Category:Template documentation]]</noinclude>

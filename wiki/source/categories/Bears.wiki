@@ -1,0 +1,81 @@
+[[File:Category-Bears.png|thumb|210px|An exclamation point that appears if an '''NPC''' has an available quest, or a quest has been completed for the respective NPC.]] In [[Bee Swarm Simulator]], there are '''bears''' located throughout the map. Bears are in-game characters that players can interact with and some have no function at all. '''18''' bears have made an appearance so far, currently you can find them all in game.
+
+Most bears can give [[quests]] for various rewards such as [[Royal Jelly|royal jelly]], [[ticket]]s, [[treats]], or an [[egg]] for players to use and more. Other bears give players a special multiplier like Science Bear's ''Science Enhancement'' or Polar Bear's ''Polar Power''. Quest bears are a major element in the game as they give tips, challenges, and sometimes even secret codes that can be redeemed for rewards to players.
+
+== Quest Bears ==
+Quest bears are bears found in places around the whole map. Unlike traveling bears, these bears are permanent and will stay in the game unless they are removed by Onett. They can all interact with the player and give [[quests]] for a reward and have dialogue for the player to read. There are currently nine quest bears in the game. [[Onett]], [[Gifted Bucko Bee]], [[Gifted Riley Bee]], [[Digital Bee (NPC)]], and [[Honey Bee (NPC)]] are also [[Quest Givers|quest givers]]. However, they are not bears. Onett is a robloxian NPC, and the others are bees. Digital Bee does not talk to the player, nor does it have quest meters, making it unique from other quest NPCs.
+{| class="hoverimg" align="center" style="text-align:center"
+|[[File:Blackcloseup.png|120px|link=Black Bear]]
+|[[File:Mothercloseup.png|120px|link=Mother Bear]]
+|[[File:Browncloseup.png|120px|link=Brown Bear]]
+|[[File:Pandacloseup.png|120px|link=Panda Bear]]
+|[[File:RoboBearFace.png|150px|link=Robo Bear]]
+|-
+|Black Bear
+|Mother Bear
+|Brown Bear
+|Panda Bear
+|Robo Bear
+|-
+|[[File:Sciencecloseup.png|120px|link=Science Bear]]
+|[[File:Dapperbearface.png|120px|link=Dapper Bear]]
+|[[File:Polarcloseup.png|120px|link=Polar Bear]]
+|[[File:Spiritcloseup.png|120px|link=Spirit Bear]]
+|-
+|Science Bear
+|Dapper Bear
+|Polar Bear
+|Spirit Bear
+|}
+
+== Traveling Bears ==
+These bears can interact and give quests just like the quest bears. However, they appear and give quests for a limited time. Their last quest reward is usually a unique item that was previously not available in the game.
+
+Currently, there are three traveling bears in the game: [[Sun Bear]] appeared numerous times from 2018 to 2023, most recently in front of the Sunflower Field as part of the Games event. [[Bee Bear]] can be seen in the current 2026 Beesmas Event in front of the [[Dandelion Field]], and also appeared in every previous Beesmas. [[Gummy Bear]] gave out quests from May 26 to June 24, 2018, which awarded a {{Cost|Gummy Bee Egg|4=0}} at the end of the questline. He later returned in his current location — [[Gummy Bear's Lair|his lair]] — but he currently does not give quests (except during Beesmas), placing him in this category. 
+{| class="hoverimg" align="center" style="text-align:center"
+|[[File:Suncloseup.png|120px|link=Sun Bear]]
+|[[File:Gummycloseup.png|120px|link=Gummy Bear]]
+|[[File:Beecloseup.png|120px|link=Bee Bear]]
+|-
+|Sun Bear
+|Gummy Bear
+|Bee Bear
+|}
+
+== Shop Bears ==
+These bears are located inside the eponymous shops. Unlike Quest Bears or Traveling Bears, they cannot interact with dialogues nor give quests to the player, rather they idle in the same place. All of these bears have the Noob Skin color and use the [https://www.roblox.com/catalog/144075659/Smile "Smile" Roblox face].
+{| class="hoverimg" align="center" style="text-align:center"
+|[[File:Smilecloseup.png|120px|link=Noob Bear]]
+|[[File:Smilecloseup.png|120px|link=Pro Bear]]
+|[[File:Smilecloseup.png|120px|link=Top Bear]]
+|-
+|Noob Bear
+|Pro Bear
+|Top Bear
+|}
+
+== Other Bears ==
+There are only three bears that are not currently beneficial to the player. Unlike other bears, they don't give quests or run shops, but instead attack the player, or in the case of Shadow Bear, has no current function. The Tunnel Bear and Shadow Bear are hidden in brushed-off locations, while the Snowbear requires [[Panda Bear]]'s Beesmas quest to be completed before being summoned. If they are found (or summoned), the player may be rewarded with loot. Likewise, if the player finds Shadow Bear under the platform past the [[Bear Gate]], they can attempt to collect the [[Eggs#Diamond Egg|Diamond Egg]] near him. During Beesmas you could also summon a Snowbear and try to defeat it to get snowflakes.
+{| class="hoverimg" align="center" style="text-align:center"
+|[[File:Nonfacecloseup.png|120px|link=Tunnel Bear]]
+|[[File:Nonfacecloseup.png|120px|link=Shadow Bear]]
+|[[File:Unnamedbruh.jpg|120px|link=Snowbear]]
+|-
+|Tunnel Bear
+|Shadow Bear
+|Snowbear
+|}
+
+== Trivia ==
+*[[Mother Bear]], [[Spirit Bear]], [[Dapper Bear]], and Robo Bear, are the only permanent quest bears added in an [[Updates|update]]. All the other permanent bears were already there when the game was first released.
+*Mother Bear and Spirit Bear are the only female bears in the game.
+*[[Top Bear]] and [[Dapper Bear]] are the only shop-keeping bears added in updates.
+*It was possible to kill Top Bear if a [[Rogue Vicious Bee]] spawned in the [[Mountain Top Field]]. However, this was patched by giving Top Bear infinite HP.
+*[[Black Bear]], [[Brown Bear]], [[Panda Bear]], [[Polar Bear]], [[Gummy Bear]], [[Sun Bear]], and [[Spirit Bear]] are the only bears who are based on specific real-world counterparts.
+*There are some other Quest-Givers, which perform the same actions as bears, but are not categorised as bears ingame, Such as Bubble Bee Man.
+
+{{BearNav}}
+[[fr:Catégorie:Ours]]
+[[Category:NPC]]
+Category:Bears
+[[Category:Bee Swarm Simulator]]

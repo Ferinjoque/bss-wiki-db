@@ -1,0 +1,60 @@
+{{Tool
+|image =Petal_Wand.png
+|price = 1 Spirit Petal, 10 Star Jellies, 25 Glitter, 75 Enzymes, 1,500,000,000
+|shop = Petal Shop
+|range = 37
+|pattern = Flower
+|time = 0.7
+|collectbase = 6
+|whitemultiplier = 2
+|redmultiplier = 2
+|bluemultiplier = 2
+|specialmultiplier = 100% Pollen Multiplier
+}}
+{{Quote|Collects 6 pollen from 37 patches in 0.7s and boosts it by 100%. Every 3rd swing fires a Petal Shuriken that causes bees to instantly convert pollen!}}
+The '''Petal Wand''' is a [[Tools|tool]] added in the [[Updates|2019-09-28 update]] that can be crafted in the [[Petal Shop]].
+{| class="article-table"
+!Crafting Ingredients
+|-
+|{{Cost|Honey|{{Hover|1.5B|1,500,000,000}}}}<br>
+{{Cost|Star Jelly|10}}<br>
+{{Cost|Glitter|25}}<br>
+{{Cost|Enzymes|75}}<br>
+{{Cost|Spirit Petal|1}}
+|}
+
+It collects 6 [[pollen]] from 37 patches in 0.7 seconds, and boosts pollen collected by 100%. It has an average base pollen collection rate of {{Hover|634.29|634.285714}} pollen per second. It emits a yellow particle effect at the top of the tool, similar to the [[Petal Belt]].
+
+Every 3rd swing, it fires a Petal Shuriken, which causes [[bees]] to instantly convert pollen if it touches their hitbox. The shuriken instantly converts 10,000 + 6% of the bee's [[System Page#Convert Amount|convert amount]] in pollen to honey + an additional 6% per [[Field Boost|field boost]] stack of the field you're standing in. Shurikens can also pop [[Passive Abilities#Gathering Bubbles|bubbles]] and [[Ability Tokens#Fuzz Bombs|fuzz bombs]].
+
+In the [[Updates#2026-01-16|2026-01-16 update]], shurikens were made to cause [[bloom]]s that were hit to spawn a petal, dealing damage (20% remaining hp + 5% max hp) to the bloom as well as spawning a random petal from it.
+
+==Sound effect==
+[[File:Shimmer1.ogg]]
+
+This sound plays every 3rd swing, when a petal shuriken is released.
+==Gallery==
+<gallery>
+Hivesticker_petal_wand.png|The Petal Wand's associated [[Sticker#Stickers|sticker]].
+Petal shuriken.gif|A petal shuriken in action.
+Petal Wand-1.png|A close-up view of a petal shuriken.
+File:Petal Wand!.png|The Petal Wand in the shop.
+</gallery>
+
+==Trivia==
+* The Petal Wand's raw ingredients cost:
+** {{Cost|Honey|{{Hover|1.5B|1,500,000,000}}}}
+** {{Cost|Pineapple|31250}}
+** {{Cost|Strawberry|20625}}
+** {{Cost|Blueberry|20625}}
+** {{Cost|Magic Bean|55}} or {{Cost|Ticket|1100}}
+** {{Cost|Royal Jelly|3125}} or {{Cost|Honey|{{Hover|3.125B|3,125,000,000}}}}
+** {{Cost|Spirit Petal|1}}
+*The Petal Wand is the only tool to be held by a [[:Category:Bears|bear]], specifically [[Spirit Bear]].  
+**The tool held by Spirit Bear is much bigger than a player's.
+*After the shuriken comes in contact with one of the player's bees, the sound effect changes. This also increases in pitch with every consecutive bee.
+{{Items}}
+[[Category:Items]]
+[[Category:Tools]]
+[[Category:Crafted]]
+[[zh-tw:花瓣法杖]]

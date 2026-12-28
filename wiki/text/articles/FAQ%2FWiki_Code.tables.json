@@ -1,0 +1,168 @@
+[
+[
+"Tables",
+[
+[
+"Header 1",
+"Header 2",
+"Header 3"
+],
+[
+"row 1, cell 1",
+"row 1, cell 2",
+"row 1, cell 3"
+],
+[
+"row 2, cell 1",
+"row 2, cell 2",
+"row 2, cell 3"
+]
+]
+],
+[
+"List of Terms",
+[
+[
+"Terms",
+"Definition"
+],
+[
+"Game Assets",
+"Things that are in the game. Such as fields, cannons, shops, etc."
+],
+[
+"Color Code",
+"A system that makes computer display color. The coding can be hex [#000000], red-green-blue [rgb(000,000,000)], or hue-saturation-luminosity [hsl(000,000,000)]"
+],
+[
+"Boolean",
+"identifies by yes or no. It can be their initials (y or n)"
+]
+]
+],
+[
+"Usage",
+[
+[
+"Parameter",
+"Accepted Inputs",
+"Description"
+],
+[
+"image",
+"image file",
+"shows image profile of a bear."
+],
+[
+"type",
+"Quest Bear, Traveling Bear, Shop Bear",
+"shows what type of bear is on the game."
+],
+[
+"location",
+"game asset",
+"shows the nearest place where the bear is located."
+],
+[
+"bees",
+"number, None",
+"Due to some gates, it shows how many bees are required to go to the bear."
+],
+[
+"basecoloramount",
+"1 or 2",
+"counts the colors of the fur color."
+],
+[
+"basecolor1",
+"color code",
+"first base fur color of the bear."
+],
+[
+"basecolor2",
+"color code",
+"second base fur color of the bear. Inputting code is not required if the bear has one base color."
+],
+[
+"shadecoloramount",
+"1 or 2",
+"counts the colors of the fur color."
+],
+[
+"shadecolor1",
+"color code",
+"first fur shade color of the bear."
+],
+[
+"shadecolor2",
+"color code",
+"second fur shade color of the bear. Inputting code is not required if the bear has one shade color."
+],
+[
+"snoutcoloramount",
+"1 or 2",
+"counts the colors of the stout color (the nose bridge part of the bear)."
+],
+[
+"snoutcolor1",
+"color code",
+"first snout color of the bear."
+],
+[
+"snoutcolor2",
+"color code",
+"second snout color of the bear. Inputting code is not required if the bear has one snout color."
+],
+[
+"torsocoloramount",
+"1 or 2",
+"counts the colors of the torso color."
+],
+[
+"torsocolor1",
+"color code",
+"first torso color of the bear."
+],
+[
+"torsocolor2",
+"color code",
+"second torso color of the bear. Inputting code is not required if the bear has one torso color."
+],
+[
+"armscolor",
+"color code",
+"arms color of the bear."
+],
+[
+"legscolor",
+"color code",
+"legs color of the bear."
+],
+[
+"enableother",
+"boolean",
+"enables or disables additional color box. This is for bears that are wearing any item. Like hats or glasses."
+],
+[
+"othername",
+"text",
+"displays the name for additional color box."
+],
+[
+"othercoloramount",
+"1 or 2",
+"counts the \"other\" colors of the bear."
+],
+[
+"othercolor1",
+"color code",
+"first torso color of the bear."
+],
+[
+"othercolor2",
+"color code",
+"second torso color of the bear. Inputting code is not required if the bear has one torso color."
+]
+]
+]
+]

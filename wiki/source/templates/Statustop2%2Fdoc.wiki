@@ -1,0 +1,35 @@
+*'''{{FULLPAGENAME}}''' can be used to display a status indicator along the top of your user page and/or user talk page.
+*It accepts five parameters that should be entered in [[Special:MyPage/Status]]: online, busy, around, offline, and sleep
+*It is compatible with the [[wikipedia:User:TheDJ/Qui|Qui]] status system developed by [[wikipedia:User:TheDJ|TheDJ]]
+<!-- *You can also import (or copy) [[User:KATANAGOD/statusChanger2.js|statusChanger2.js]] (or just manually update your status) -->
+*Will only work in the user/user talk namespaces.
+
+=== Usage ===
+
+;By default, the output will be as follows:
+*Status: <span style="color: green; font:bold;">'''Online'''</span> [[File:Led_green.png|20px]] - online
+*Status: <span style="color: orange; font:bold;">'''Busy'''</span> [[File:Led_amber.png|20px]] - busy
+*Status: <span style="color: gold; font:bold;">'''Away'''</span> [[File:Led_yellow.png|20px]] - away
+*Status: <span style="color: blue; font:bold;">'''Around'''</span> [[File:Led_blue.png|20px]] - around
+*Status: <span style="color: blue; font:bold;">'''Custom'''</span> [[File:Led_blue.png|20px]] - custom. (if sleep= is defined)
+*Status: <span style= "color:red;text-decoration:blink">'''Offline'''</span> [[File:Led_red.png|20px]] - offline
+*Status: <span style= "color:red;text-decoration:blink">'''Sleeping'''</span> [[File:Led_red.png|20px]] - sleep
+*Status: <span style="color: gray; font:bold;text-decoration:blink;">'''Unknown'''</span> [[File:Led_grey.png|20px]] – if your status is not being reported correctly or your status page is empty
+
+=== Parameters ===
+
+The first parameter is optional and may be used to point to a status page other than [[Special:MyPage/Status]]. Can also accept the following named parameters:
+
+;<code><nowiki>|link=</nowiki></code> : can be used to link the text to a page which explains the status terms (e.g., [[User:SpiritRyu/Status legend]])
+
+;<code><nowiki>|img_link=</nowiki></code> : can be used to link the status image (e.g., [[User:SpiritRyu/Status legend]])
+
+;<code><nowiki>|offset=</nowiki></code> : can be used to offset the status display further to the left
+
+;<code><nowiki>|offsettop=</nowiki></code> : can be used to offset further down
+
+;<code><nowiki>|sleep=</nowiki></code> : redefine the "sleep" parameter to anything you like
+
+;<code><nowiki>|blink=</nowiki></code> : will prevent flashing in "offline" and "sleep" status when set to any value (such as "no")
+
+;<code><nowiki>|nocat=</nowiki></code> : to remove a user from the category when they are online

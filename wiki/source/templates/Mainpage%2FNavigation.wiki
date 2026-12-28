@@ -1,0 +1,33 @@
+<center><center>'''Game Topics'''</center>
+<gallery position="center" hideaddbutton="true" widths="100" navigation="true" spacing="small" captionalign="center" orientation="none" bordersize="none">
+bees-hive.png|link=Bees|[[Bees]]
+tools-hive.png|link=Items|[[Items]]
+bears-hive.png|link=Category:Bears|[[:Category:Bears|Bear]]s
+shops-hive.png|link=Shops|[[Shops]]
+Beequip Case.png|link=Beequip|[[Beequip]]s
+HoneyGrandmaster2.png|link=Badges|[[Badges]]
+</gallery>
+
+<gallery position="center" hideaddbutton="true" widths="100" navigation="true" spacing="small" captionalign="center" orientation="none" bordersize="none">
+codes-hive.png|link=Codes|[[Codes]]
+pollens-hive.png|link=Fields|[[Fields]]
+mobs-hive.png|link=Mobs|[[Mobs]]
+SystemPageIcon.png|link=Mechanics|[[Mechanics]]
+Smile sticker icon.png|link=Sticker|[[Sticker]]s
+amulets-hive.png|link=Amulet|[[Amulet]]s
+</gallery>
+----
+<center>'''BSS Community Links'''</center>
+<gallery position="center" hideaddbutton="true" widths="100" navigation="true" spacing="small" captionalign="center" orientation="none" bordersize="none">
+Hivesticker round basic bee.png|link=https://www.roblox.com/games/1537690962 |Game
+Hivesticker sitting green shirt bear.png|link=https://shop.beeswarm.com |Merch Website
+Hivesticker gamer chat icon.png|link=https://discord.gg/bee |BSS Discord
+Wiki Discord.png|link=https://discord.gg/WSF8ZSQcbK |BSS Wiki Discord
+</gallery>
+
+<gallery position="center" hideaddbutton="true" widths="100" navigation="true" spacing="small" captionalign="center" orientation="none" bordersize="none">
+Hivesticker small blue chick.png|link=https://twitter.com/OnettDev |Onett's Twitter
+Hivesticker prism painting.png|link=https://www.instagram.com/beeswarmsimulator |Onett's Instagram
+Hivesticker play button.png|link=https://www.youtube.com/@PiercenHarbut |Onett's Youtube
+Hivesticker precise eye.png|link=https://www.twitch.tv/onettbss |Onett's Twitch
+</gallery></center>

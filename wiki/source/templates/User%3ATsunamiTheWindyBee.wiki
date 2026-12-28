@@ -1,0 +1,2 @@
+<div style="display: {{#invoke:ABC|main|{{PAGENAME}}}}; background-image: linear-gradient(70deg, #800, #500); padding: 10px">
+<div>[[File:Hivesticker flying festive bee.png]]</div><div style="padding: 20px"><span style="font-size: 1.5em; color: white">'''Artistic Beesmas Countdown Participant!'''</span><br><span style="font-size: 1.1em; color: white">{{PAGENAME}} participated in the Artistic Beesmas Count event during Winter 2025!</span></div></div>

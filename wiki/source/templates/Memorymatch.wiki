@@ -1,0 +1,38 @@
+<p id="play" style="color:blue;cursor:pointer;">play game</p>
+<table style="border-collapse: collapse;" id="matchcount">
+<tr>
+<td class="mmtable">?</td>
+<td class="mmtable">?</td>
+<td class="mmtable">?</td>
+<td class="mmtable">?</td>
+</tr>
+<tr>
+<td class="mmtable">?</td>
+<td class="mmtable">?</td>
+<td class="mmtable">?</td>
+<td class="mmtable">?</td>
+</tr>
+<tr>
+<td class="mmtable">?</td>
+<td class="mmtable">?</td>
+<td class="mmtable">?</td>
+<td class="mmtable">?</td>
+</tr>
+<tr>
+<td class="mmtable">?</td>
+<td class="mmtable">?</td>
+<td class="mmtable">?</td>
+<td class="mmtable">?</td>
+</tr>
+</table>
+<p id="winmessage"></p>
+<!--customization below (put "true" instead of "false"): image addresses seperated by commas
+example below: star treat, neonberry (8 images required)
+also don't use 2 of the same image
+-->
+<p style="display:none" id="custom1">{{{rewards}}}</p>
+<p style="display:none" id ="customrewards">{{{true/false}}}</p>
+<p style="display:none" id="customstartmessage">{{{start message}}}</p>
+<p style="display:none" id="custommessage">{{{win message}}}</p>
+<p style="display:none" id="name1"></p>
+<p style="display:none" id="name2"></p>

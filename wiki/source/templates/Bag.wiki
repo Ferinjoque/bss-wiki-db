@@ -1,0 +1,35 @@
+<infobox layout="stacked">
+  <title source="title1">
+    <default>{{PAGENAME}}</default>
+  </title>
+  <image source="image1">
+  </image>
+  <data source="description">
+    <label>Description</label>
+  </data>
+  <group layout="horizontal">
+  <data source="cost">
+    <label>Cost</label>
+  </data>
+  <data source="capacity">
+    <label>Capacity</label>
+  </data>
+  </group>
+  <data source="stats">
+    <label>Bonus Stats</label>
+  </data>
+</infobox>
+{{#ifeq:{{NAMESPACE}}|{{ns:0}}|[[Category:Bags]]}}<noinclude>
+Example usage:<pre>
+{{Bag
+|title1=Example
+|image1=Example
+|description=Example
+|cost=Example
+|capacity=Example
+|stats=Example
+}}
+</pre>
+[[Category:Templates]]
+[[Category:Templates_used_on_any_main_page]]
+</noinclude>

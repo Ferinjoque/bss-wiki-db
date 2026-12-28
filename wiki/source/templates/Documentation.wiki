@@ -1,0 +1,13 @@
+<includeonly>
+<div style="border:4px solid #337800;width:100%">
+<div style="background:#337800;display:flex;justify-content: space-between;align-items: center;flex-direction: row-reverse;width:100%"><div>&lsqb;[[{{{1|{{FULLPAGENAME}}/doc}}}|v]] - [[Special:EditPage/{{{1|{{FULLPAGENAME}}/doc}}}|e]] - [[Special:PageHistory/{{{1|{{FULLPAGENAME}}/doc}}}|h]]&rsqb; ([[Template:Documentation|?]])</div><!--
+--><div style="padding:3px 0px;font-size:120%;font-weight:bold">Template documentation</div><!--
+--></div><!--
+documentation content--><div style="padding:15px;background:rgba(var(--theme-page-background-color--secondary--rgb), 0.2)">
+{{#ifexist:{{{1|{{FULLPAGENAME}}/doc}}}|{{{{{1|{{FULLPAGENAME}}/doc}}}}}|<big><b>This template doesn't have a documentation page or the specified path is incorrect. Create it [{{fullurl:{{FULLPAGENAME}}/doc|action=edit&preload=Template:Documentation/preload&summary={{urlencode:Create /doc subpage for [[{{FULLPAGENAME}}]]}}}} here]</b></big>}}<!--
+--></div><!--
+--><div style="background:rgba(var(--theme-page-background-color--secondary--rgb), 0.8);padding: 15px">
+The above information was [[:mw:help:transclusion|transcluded]] from [[{{{1|{{FULLPAGENAME}}/doc}}}]].
+Editors can experiment in this template's [{{fullurl:{{FULLPAGENAMEE}}/Draft|action=edit}} sandbox] and [{{fullurl:{{FULLPAGENAMEE}}/testcases|action=edit}} test case] pages.<!--
+--></div><!--
+--></div></includeonly><noinclude>{{Documentation}}[[Category:Template documentation]]</noinclude>

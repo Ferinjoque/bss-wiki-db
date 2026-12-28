@@ -1,0 +1,52 @@
+{{Field
+|fieldcolor = Assorted
+|bees = 20
+|nectar = Invigorating
+|width = 32
+|height = 12
+|image = AntField1.png
+}}The '''Ant Field''' is a [[Fields|field]] located past the [[Ant Gate]] and near the [[Top Ant Exterminators]] leaderboard. It can only be accessed by starting the [[Ant Challenge]] which will summon waves of [[ants]].
+
+This field can produce [[honey]] and [[ticket]] tokens while collecting [[pollen]].
+
+The only [[Bees|bee]] that likes the Ant Field is [[Lion Bee]]. There are no bees that dislike the Ant Field.
+
+[[Planter]]s cannot be planted in this field, although [[Onett (Developer)|Onett]] has stated that the Ant Field contains [[Nectar|Invigorating Nectar]].
+
+This is a 12×32 field, containing 384 [[flowers]]. The flowers are white, red, and blue, and the only natural size in single.
+{{FieldTable| flowers = 384 | white = 0.5 | red = 1 | blue = 1 | single = 1 | double = 0 | triple = 0}}
+
+== Obtaining Boosts ==
+
+* Using an [[Ant Pass]] to start the Ant Challenge will give 100% Instant Ant Field Conversion.
+* There is no possible to way to boost the pollen for the Ant Field.
+* The flowers can still be [[Pollination|pollinated]]. 
+
+== Gallery ==
+<gallery>
+Ant Field Icon.png|An unused Ant Field boost icon.
+Antchallengenewsurroundings.png|The Ant Field next to the Ant Pass Dispensers, the Top Ant Exterminators leaderboard and the [[Hive Hub|Hive Hub Portal]] viewed from the Ant Gate.
+Ticket from ant challenge.jpg|A player getting a ticket from the Ant Field.
+Hivesticker ant field stamp.png|Ant Field's associated [[Sticker|field stamp]].
+Sussy ah ant field glitch.png|A player in the Ant Field without starting the challenge.
+</gallery>
+
+== Trivia ==
+
+* You can collect pollen from the Ant Field outside the challenge by using the [[Sticker-Seeker]] or spawning [[flame]]s with the [[Scythe]].
+* The Ant Field, along with the [[Retro Swarm Challenge|Brick Fields]], are the only [[fields|fields]] that does not have its own [[badges|badge]].
+** They are also the fields that are only accessible during [[:Category:Challenges|challenges]].
+* [[Lion Bee]] is the only bee to like the Ant Field; all other bees are neutral to this field.
+* The Ant Field is the only field to have exclusively single [[flowers]]. 
+** The flowers on this field contain 50 pollen per flower, and instead of going up by 15 pollen per tier, go up 10 per [[pollination]] tier up to 90, although pollen multiplier remains the same as regular flowers.
+* Many items cannot be used on the field, including: {{Cost|Glitter}}, {{Cost|Magic Bean}}, {{Cost|Cloud Vial}}, and any kind of [[planter]].
+* The Ant Field is the only field that had no Market Boost from the [[Boost Market]], and the only field along with the Brick Fields that can't get [[Field Wind|winds]] from the [[Wind Shrine]].
+* The Ant Field is the smallest field in the main game with 384 flowers, smaller than the [[Pumpkin Patch]] with 561 flowers and the [[Stump Field]] with 563 flowers.
+** The four Brick Fields are all smaller than the Ant Field; if they are counted, the Ant Field would be the 5th smallest in the game.
+* Players are able to glitch into the Ant Field without triggering the actual challenge. This can only be achieved by having a slow internet connection or a high enough movespeed that allows the player to clip through the glass wall.
+* Despite being impossible to boost, the Ant Field has an unused [[Field Boost]] icon.
+{{MapNav}}
+[[Category:Fields]]
+[[Category:Locations]]
+[[Category:Ant Challenge]]
+[[Category:20 Bee Zone]]

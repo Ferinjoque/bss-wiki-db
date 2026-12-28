@@ -1,0 +1,42 @@
+<includeonly><infobox>
+  <title source="name">
+    <default>Memory Match</default>
+  </title>
+  <image source="image"/>
+  <data source="location">
+    <label>Location</label>
+  </data>
+  <data source="cost">
+    <label>Cost</label>
+  </data>
+  <data source="cooldown">
+    <label>Cooldown</label>
+  </data>
+  <data source="size">
+    <label>Size</label>
+  </data>
+</infobox></includeonly>
+<noinclude>
+Template for Memory Matches. I can't be bothered to write an actual description. <br>
+
+Example:
+{{MemoryMatchInfobox
+|name=Mega Memory Match
+|image=MegaMemoryMatch.png
+|location=Inside the [[Badge Bearer's Guild]].
+|cost={{Cost|Honey|500000}}
+|cooldown=4 hours
+|size=4x4
+}}
+<pre>
+{{MemoryMatchInfobox
+|name=Mega Memory Match
+|image=MegaMemoryMatch.png
+|location=In front of the [[Pro Shop]]
+|cost={{Cost|Honey|500000}}
+|cooldown=4 hours
+|size=4x4
+}}
+</pre>
+
+</noinclude>

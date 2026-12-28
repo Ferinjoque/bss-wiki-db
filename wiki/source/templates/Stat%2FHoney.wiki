@@ -1,0 +1,11 @@
+{| style="font-size:1.5vh; color:#000; width:100%; background:linear-gradient(to left, #bc820b, #d3770b); padding: 15px 0; border:none; color:#fff; border-left:15px #fff solid"
+|-
+|<div style="border:5px #fff solid; margin:0 5px 0 10px; border-radius:65px;"><div style="border:15px #ceab10 solid; background:#ceab10; border-radius:75px;">[[File:HoneyDrop.png|60px]]</div></div>
+|style="width:100%; text-align:center"|
+The {{PAGENAME}} can make '''{{{honey|16}}} honey''' in '''{{{time|4}}} seconds'''! 
+
+That's equivalent to {{#expr:{{{honey|16}}}/{{{time|4}}}}} honey per second.
+
+This {{PAGENAME}} can singlehandedly produce up to '''{{#expr:{{{honey|16}}}*3}} honey''' in '''{{#expr:{{{time|4}}}*3}} seconds'''!
+|-
+|}

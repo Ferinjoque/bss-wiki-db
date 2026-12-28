@@ -1,0 +1,138 @@
+{{Datamined|
+* Some of the planter's stats are corrected from the in-game description.
+* The probability of the planter spawning a puffshroom, and the probability of that puffshroom being a certain rarity.
+* How the planter generates its loot.
+|December 19th, 2024}}
+{{Assumption|How the planter generates its loot is unclear with only the datamined information. Some information has been verified (the number of tokens it spawns and the guaranteed items), but the rest are assumptions.}}
+{{Planter
+|image1=Heat-Treated Planter.png
+|description=Alone, grows in about 12 hours. Stores around 10 [sic] billion Pollen. Grants Red Extracts and Enzymes.
+|reusable=Yes
+|cost={{Hover|750B|750,000,000,000}} Honey, 75 Magic Beans, 750 Red Extracts, 150 Hard Waxes, 25 Swirled Waxes, 1 Turpentine
+|grow=12 hours
+|growbonus=Up to +50% in fields with red flowers
+|pollen=25,000,000,000 Pollen
+|pollenbonus=+50% Red Pollen<br>
+-50% Blue Pollen
+|nectar=+40% Invigorating<br/>
++40% Motivating
+|item=Red Extracts<br><!--
+-->Enzymes
+}}
+
+The {{Color|Heat-Treated Planter}} is a reusable [[planter]] added in the [[Updates#2021-12-26|2021-12-26 update]]. Alone, it grows in about 12 hours and stores around 25 billion pollen. When harvested, it grants bonus {{Cost|Red Extract}} and {{Cost|Enzymes}}. It is purchasable in the [[Red HQ]]. The player also needs to complete 150 [[Gifted Riley Bee]] quests for it to be unlocked.
+
+{| class="article-table"
+!Crafting Ingredients
+|-
+|{{Cost|Honey|{{Hover|750B|750,000,000,000}}}}<br>
+{{Cost|Magic Bean|75}}<br>
+{{Cost|Red Extract|750}}<br>
+{{Cost|Hard Wax|150}}<br>
+{{Cost|Swirled Wax|25}}<br>
+{{Cost|Turpentine|1}}
+|}
+
+It grows up to 50% faster in fields with red flowers. Red bees are 33.3% more likely to sip [[nectar]] from it, but blue bees are 50% less likely to sip from it. When harvested, the planter grants 50% more red pollen, but also 50% less blue pollen. It also grants 40% more Invigorating and Motivating Nectar.
+
+Harvesting a fully-grown Heat-Treated Planter has a {{Hover|2/9|22.22%}} chance to spawn a [[Puffshroom]]. The spawned puffshroom is between levels 6-7, and has a: 
+* ~{{#expr: (100 * 1 / 1.3776) round 2}}% chance of being a Common Puffshroom, 
+* ~{{#expr: (100 * 0.3 / 1.3776) round 2}}% chance of being a Rare Puffshroom, 
+* ~{{#expr: (100 * 0.075 / 1.3776) round 2}}% chance of being a Epic Puffshroom, 
+* ~{{#expr: (100 * 0.0025 / 1.3776) round 2}}% chance of being a Legendary Puffshroom, 
+* ~{{#expr: (100 * 0.0001 / 1.3776) round 2}}% chance of being a Mythic Puffshroom. 
+
+== Drops ==
+When claimed, the planter gives up to 35 tokens worth of items. If the planter was fully grown when claimed, 3 of the tokens are guaranteed to be {{Cost|Red Extract|1}}, {{Cost|Enzymes|1}} and {{Cost|Ticket|3}}. The others are picked randomly from the following, non-exhaustive list (note that the list does not include rewards based on the [[Fields|field]] the planter is in):
+<!--Likely still missing drops-->
+{{Tabber
+|Bonus
+|
+{{{!}} class{{=}}"article-table"
+{{!}}-
+{{!}}{{Cost|Red Extract}} (Extra in the [[Mushroom Field]], [[Strawberry Field]], [[Rose Field]], and the [[Pepper Patch]])<br>
+{{Cost|Enzymes}}
+{{!}}}
+|Other
+|
+{{{!}} class{{=}}"article-table"
+{{!}}-
+{{!}}{{Cost|Strawberry}}<br>
+{{Cost|Sunflower Seed}}<br>
+{{Cost|Bitterberry}}<br>
+{{Cost|Neonberry}}<br>
+{{Cost|Coconut}}<br>
+{{Cost|Royal Jelly}}<br>
+{{Cost|Gumdrops}}<br>
+{{Cost|Honeysuckle}}<br>
+{{Cost|Whirligig}}<br>
+{{Cost|Ticket}}<br>
+{{Cost|Field Dice}}<br>
+{{Cost|Jelly Beans}}<br>
+{{Cost|Hard Wax}}<br>
+{{Cost|Loaded Dice}}<br>
+{{Cost|Blue Extract|||0}} (Rare)<br>
+{{Cost|Star Jelly|||0}} (Rare)<br>
+{{Cost|Purple Potion|||0}} (Rare)<br>
+{{Cost|Super Smoothie|||0}} (Very Rare)<br>
+{{Cost|Swirled Wax|||0}} (Very Rare)<br>
+{{Cost|Caustic Wax|||0}} (Very Rare)<br>
+{{Cost|Thumbtack|||0}} (Very Rare)<br>
+{{Cost|Camphor Lip Balm|||0}} (Very Rare)<br>
+{{Cost|Demon Talisman|||0}} (Very Rare)<br>
+{{Cost|Turpentine|||0}} (Extremely Rare)
+{{!}}}
+|Special
+|
+{{{!}} class{{=}}"article-table"
+{{!}}-
+{{!}}
+{{Cost|Red Extract|100}} (Requires to be harvested from [[Mushroom Field]], [[Strawberry Field]], [[Rose Field]] and [[Pepper Patch]] in stated order, 1 month cooldown)<br>
+{{Cost|Red Extract|100}} (Rare from any field)<br>
+{{Cost|Enzymes|100}} (Upon harvesting at the Pineapple Patch three times in a row, 1 month cooldown)<br>
+{{Cost|Enzymes|100}} (Rare from any field)<br>
+{{Cost|Loaded Dice|1}} (When harvested from [[Mushroom Field]], ~1 Day cooldown)<br>
+{{Cost|Swirled Wax|1}} (When harvested from [[Blue Flower Field]], 1 month cooldown)<br
+>{{Cost|Caustic Wax|1}} (When harvested from [[Coconut Field]], 1 month cooldown)<br>
+{{Cost|Dark Flame Sticker|1}} (Rarely when harvested from [[Pine Tree Forest]], exceptionally rarely from other fields)<br>
+{{Cost|Jack-O-Lantern Sticker|1}} (Rarely when harvested from [[Pumpkin Patch]])<br>
+{{Cost|Stinger|10}} (When harvested from the [[Cactus Field]])
+{{!}}}
+}}
+
+== Gallery ==
+<gallery>
+Heat-Treated Planter Model.png|The Heat-Treated Planter.
+Heatreatfull.png|A fully grown Heat-Treated Planter.
+Heat-Treated Planter.jpg|The Heat-Treated Planter in the Red HQ.
+Heat-Treated Planter in a player's inventory..jpg|A Heat-Treated Planter in a player's inventory.
+HeatTreatedPuff.jpg|A Heat-Treated Planter hosting a Puffshroom.
+Heat-Treated Planter development.webp|On the left, a beta version of the planter's model. It was changed to better reflect the icon.<ref>[https://discord.com/channels/427553293862961153/676148494276362260/1058020088416051210] Discord message from Not_Nert.</ref>
+</gallery>
+
+== Trivia == 
+* This and the {{Cost|Hydroponic Planter|||0}} had models introduced in Beesmas 2021, but they weren't added as an obtainable item until Beesmas 2022. 
+* This planter is the red counterpart of the Hydroponic Planter, and its white counterpart is the Petal Planter.
+* The Heat-Treated Planter's raw ingredients cost:
+** {{Cost|Honey|{{Hover|750B|750,000,000,000}}}}
+** {{Cost|Blueberry|254,250}}
+** {{Cost|Strawberry|291,750}}
+** {{Cost|Sunflower Seed|51,000}}
+** {{Cost|Pineapple|363,250}}
+** {{Cost|Bitterberry|7,425}}
+** {{Cost|Neonberry|820}}
+** {{Cost|Honeysuckle|5,500}}
+** {{Cost|Coconut|600}}
+** {{Cost|Royal Jelly|220,970}} or {{Cost|Honey|{{Hover|221B|220,970,000,000}}}}
+** {{Cost|Magic Bean|465}} or {{Cost|Ticket|9,300}}
+* This is one of the five reusable planters to reside outside of [[Dapper Bear's Shop]], the others being the {{Cost|Red Clay Planter|||0}}, {{Cost|Blue Clay Planter|||0}}, {{Cost|Petal Planter|||0}}, and Hydroponic Planter.
+** This and the Red Clay Planter are the only planters to be sold from the Red HQ.
+
+==References==
+<references/>
+{{Items}}
+[[Category:Planter]]
+[[Category:Items]]
+[[Category:Inventory]]
+[[Category:Crafted]]
+[[Category:Red]]

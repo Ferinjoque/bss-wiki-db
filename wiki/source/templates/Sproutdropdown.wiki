@@ -1,0 +1,20 @@
+<noinclude>
+<div style="height:400px">
+</noinclude>
+<div id="dropdown">
+<span id="dropdownMessage">"🌱 {Username} has planted <span id="dropdownHoverText">a [Rarity]</span><span id="dropdownArrow">◂</span> Sprout...🌱"</span>
+<span class="dropdown-content" id="dropdownid">
+<span class="dropdownItem">Normal</span>
+<span class="dropdownItem">Rare</span>
+<span class="dropdownItem">Epic</span>
+<span class="dropdownItem">Legendary</span>
+<span class="dropdownItem">Supreme</span>
+<span class="dropdownItem">Moon</span>
+<span class="dropdownItem">Gummy</span>
+<span class="dropdownItem">Festive</span>
+<span class="dropdownItem">Debug</span>
+</span>
+</div>
+<noinclude>
+</div>
+</noinclude>

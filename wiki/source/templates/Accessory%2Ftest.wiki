@@ -1,0 +1,57 @@
+<table class="infobox" style="font-size:12px; color:white; width:300px; padding:2; border:none; color:#000;">
+<tr>
+<td colspan="3" style="background:{{#switch:{{{color}}}|Red=\#EF9A9A|Blue=\#90CAF9||Colorless=\#FFF|#Default=\#FFF}}; font-size:2vh; text-align: center; padding: 15px 0; color:{{#switch:{{{color}}}|Red=\#fff|Blue=\#fff|#Default=\#000}}">'''{{PAGENAME}}'''</td>
+</tr><tr>
+<td colspan="3"><center>[[File:{{{image1}}}|200px]]</center></td>
+</tr><tr>
+    <td colspan="3" style="font-style:italic;"><center>"{{{description|Insert description here}}}"</center></td>
+</tr><tr>
+<td style="font-size:13px;">'''Cost'''</td>
+</tr><tr>
+    <td>{{{honey|Amount of honey}}} [[File:HoneyBssIcon.png|25px|link=Honey]]</td>
+</tr><tr>
+    <td>{{{cost1|}}} {{#switch:{{{item1}}}|Glue=[[File:Glue.png{{!}}25px|link={{{item1}}}]]|Blue Extract=[[File:Blue_Extract.png{{!}}25px|link={{{item1}}}]]|Red Extract=[[File:Red_Extract.png{{!}}25px|link={{{item1}}}]]|Glitter=[[File:Glitter.png{{!}}25px|link={{{item1}}}]]|Oil=[[File:Oil.png{{!}}25px|link={{{item1}}}]]|Enzymes=[[File:Enzymes.png{{!}}25px|link={{{item1}}}]]|Tropical Drink=[[File:TropicalDrinkInventory.png{{!}}25px|link={{{item1}}}]]|Coconut=[[File:Coconut-0.png{{!}}25px|link={{{item1}}}]]|Stinger=[[File:Stinger.png{{!}}25px|link={{{item1}}}]]|Spirit Petal=[[File:Spirit_Petal-1.png{{!}}25px|link={{{item1}}}]]|Treat=[[File:Treat.png{{!}}25px|link={{{item1}}}]]|Sunflower Seed=[[File:Sunflower_Seed.png{{!}}25px|link={{{item1}}}]]|Stawberry=[[File:Strawberry.png{{!}}25px|link={{{item1}}}]]|Pineapple=[[File:Pineapple.png{{!}}25px|link={{{item1}}}]]|Blueberry=[[File:Blueberry.png{{!}}25px|link={{{item1}}}]]|Star Jelly=[[File:StarJelly.png{{!}}25px|link={{{item1}}}]]|Gold Egg=[[File:Gold_Egg.png{{!}}25px|link={{{item1}}}]]|Diamond Egg=[[File:Diamond_Egg.png{{!}}25px|link={{{item1}}}]]|Moon Charm=[[File:Moon.png{{!}}25px|link={{{item1}}}]]}}</td>
+</tr><tr>
+    <td>{{{cost2|}}} {{#switch:{{{item2}}}|Glue=[[File:Glue.png{{!}}25px|link={{{item2}}}]]|Blue Extract=[[File:Blue_Extract.png{{!}}25px|link={{{item2}}}]]|Red Extract=[[File:Red_Extract.png{{!}}25px|link={{{item2}}}]]|Glitter=[[File:Glitter.png{{!}}25px|link={{{item2}}}]]|Oil=[[File:Oil.png{{!}}25px|link={{{item2}}}]]|Enzymes=[[File:Enzymes.png{{!}}25px|link={{{item2}}}]]|Tropical Drink=[[File:TropicalDrinkInventory.png{{!}}25px|link={{{item2}}}]]|Coconut=[[File:Coconut-0.png{{!}}25px|link={{{item2}}}]]|Stinger=[[File:Stinger.png{{!}}25px|link={{{item2}}}]]|Spirit Petal=[[File:Spirit_Petal-1.png{{!}}25px|link={{{item2}}}]]|Treat=[[File:Treat.png{{!}}25px|link={{{item2}}}]]|Sunflower Seed=[[File:Sunflower_Seed.png{{!}}25px|link={{{item2}}}]]|Stawberry=[[File:Strawberry.png{{!}}25px|link={{{item2}}}]]|Pineapple=[[File:Pineapple.png{{!}}25px|link={{{item2}}}]]|Blueberry=[[File:Blueberry.png{{!}}25px|link={{{item2}}}]]|Star Jelly=[[File:StarJelly.png{{!}}25px|link={{{item2}}}]]|Gold Egg=[[File:Gold_Egg.png{{!}}25px|link={{{item2}}}]]|Diamond Egg=[[File:Diamond_Egg.png{{!}}25px|link={{{item2}}}]]|Moon Charm=[[File:Moon.png{{!}}25px|link={{{item2}}}]]}}</td>
+</tr><tr>
+    <td>{{{cost3|}}} {{#switch:{{{item3}}}|Glue=[[File:Glue.png{{!}}25px|link={{{item3}}}]]|Blue Extract=[[File:Blue_Extract.png{{!}}25px|link={{{item3}}}]]|Red Extract=[[File:Red_Extract.png{{!}}25px|link={{{item3}}}]]|Glitter=[[File:Glitter.png{{!}}25px|link={{{item3}}}]]|Oil=[[File:Oil.png{{!}}25px|link={{{item3}}}]]|Enzymes=[[File:Enzymes.png{{!}}25px|link={{{item3}}}]]|Tropical Drink=[[File:TropicalDrinkInventory.png{{!}}25px|link={{{item3}}}]]|Coconut=[[File:Coconut-0.png{{!}}25px|link={{{item3}}}]]|Stinger=[[File:Stinger.png{{!}}25px|link={{{item3}}}]]|Spirit Petal=[[File:Spirit_Petal-1.png{{!}}25px|link={{{item3}}}]]|Treat=[[File:Treat.png{{!}}25px|link={{{item3}}}]]|Sunflower Seed=[[File:Sunflower_Seed.png{{!}}25px|link={{{item3}}}]]|Stawberry=[[File:Strawberry.png{{!}}25px|link={{{item3}}}]]|Pineapple=[[File:Pineapple.png{{!}}25px|link={{{item3}}}]]|Blueberry=[[File:Blueberry.png{{!}}25px|link={{{item3}}}]]|Star Jelly=[[File:StarJelly.png{{!}}25px|link={{{item3}}}]]|Gold Egg=[[File:Gold_Egg.png{{!}}25px|link={{{item3}}}]]|Diamond Egg=[[File:Diamond_Egg.png{{!}}25px|link={{{item3}}}]]|Moon Charm=[[File:Moon.png{{!}}25px|link={{{item3}}}]]}}</td>
+</tr><tr>
+    <td>{{{cost4|}}} {{#switch:{{{item4}}}|Glue=[[File:Glue.png{{!}}25px|link={{{item4}}}]]|Blue Extract=[[File:Blue_Extract.png{{!}}25px|link={{{item4}}}]]|Red Extract=[[File:Red_Extract.png{{!}}25px|link={{{item4}}}]]|Glitter=[[File:Glitter.png{{!}}25px|link={{{item4}}}]]|Oil=[[File:Oil.png{{!}}25px|link={{{item4}}}]]|Enzymes=[[File:Enzymes.png{{!}}25px|link={{{item4}}}]]|Tropical Drink=[[File:TropicalDrinkInventory.png{{!}}25px|link={{{item4}}}]]|Coconut=[[File:Coconut-0.png{{!}}25px|link={{{item4}}}]]|Stinger=[[File:Stinger.png{{!}}25px|link={{{item4}}}]]|Spirit Petal=[[File:Spirit_Petal-1.png{{!}}25px|link={{{item4}}}]]|Treat=[[File:Treat.png{{!}}25px|link={{{item4}}}]]|Sunflower Seed=[[File:Sunflower_Seed.png{{!}}25px|link={{{item4}}}]]|Stawberry=[[File:Strawberry.png{{!}}25px|link={{{item4}}}]]|Pineapple=[[File:Pineapple.png{{!}}25px|link={{{item4}}}]]|Blueberry=[[File:Blueberry.png{{!}}25px|link={{{item4}}}]]|Star Jelly=[[File:StarJelly.png{{!}}25px|link={{{item4}}}]]|Gold Egg=[[File:Gold_Egg.png{{!}}25px|link={{{item4}}}]]|Diamond Egg=[[File:Diamond_Egg.png{{!}}25px|link={{{item4}}}]]|Moon Charm=[[File:Moon.png{{!}}25px|link={{{item4}}}]]}}</td>
+</tr>
+<tr>
+<td style="font-size:13px;">'''Stats'''</td>
+</tr><tr><td>{{{stats|Put stats here}}}</td>
+</tr>
+<tr>
+    <td>{{#switch:{{{numberofpassives}}}|1|2='''Passive Ability:''' [[File:{{{passiveimage1}}}{{!}}25px{{!}}link=Passive_Abilities#{{{passive_ability1}}}]] {{texttip|{{{passive_ability1}}}|{{{tooltip1}}}}}}}</td>
+</tr>
+<tr>
+    <td>{{#switch:{{{numberofpassives}}}|2='''Passive Ability:''' [[File:{{{passiveimage2}}}{{!}}25px{{!}}link=Passive_Abilities#{{{passive_ability2}}}]] {{texttip|{{{passive_ability2}}}|{{{tooltip2}}}}}}}</td>
+</tr>
+
+</table>
+<noinclude>
+Example usage:<pre>
+{{Accessory
+|color=Example
+|image1=Example
+|description=Example
+|honey=Example
+|item1=Example
+|cost1=Example
+|item2=Example
+|cost2=Example
+|item3=Example
+|cost3=Example
+|item4=Example
+|cost4=Example
+|stats=Example
+|passive_ability1=Example
+|passive_ability2=Example
+|passiveimage1=Example
+|passiveimage2=Example
+|tooltip1=Example
+|tooltip2=Example
+}}
+</pre>
+</noinclude>

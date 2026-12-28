@@ -1,0 +1,24 @@
+-- hi older me
+-- here's a lesson for you
+-- tables returned from mw.loadData has all of its metadata stripped
+-- including its subtables
+-- so you can't call any special functions on it
+
+local p = {}
+
+local function parse(tbl)
+	return next(tbl)
+end
+
+function p.main()
+	local data = mw.loadData('Module:Beequip Stats/data')
+	local testTable = {
+		['yes'] = 1,
+		['no'] = 0
+	}
+	
+	mw.logObject(parse(data))
+	mw.logObject(parse(testTable))
+end
+
+return p

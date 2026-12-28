@@ -1,0 +1,225 @@
+local p = {}
+
+local getArgs = require('Dev:Arguments').getArgs -- easy way to get args
+
+-- saving functions that we use multiple times as a local variable makes the program a bit faster
+local str_gsub = string.gsub
+local str_lower = string.lower
+local mth_rand = math.random
+local mth_randseed = math.randomseed
+
+--- Load data about possible inputs, links, etc.
+-- See [[Module:Item data]] to read/modify this data
+local data = mw.loadData('Module:Item data')
+
+-- help function that is similar to `pairs()`, but sorts the output
+local function spairs(t, order)
+    -- collect the keys
+    local keys = {}
+    for k in pairs(t) do keys[#keys+1] = k end
+
+    -- if order function given, sort by it by passing the table and keys a, b,
+    -- otherwise just sort the keys 
+    if order then
+        table.sort(keys, function(a,b) return order(t, a, b) end)
+    else
+        table.sort(keys)
+    end
+
+    -- return the iterator function
+    local i = 0
+    return function()
+        i = i + 1
+        if keys[i] then
+            return keys[i], t[keys[i]]
+        end
+    end
+end
+
+-- function that checks if a page exists
+-- used to check if an image exists
+function p.ifExists(name)
+    return (name and name ~= "" and mw.title.new( name ).exists)
+end
+
+function p.checkItem(item)
+	return (data.possibleInputs[item] ~= nil)
+end
+
+-- function that returns string for image, given item name
+function p.image(item, type)
+	if not item then -- if item is nil
+		-- print error
+		-- use `error()` function since it adds page to the category `Category:Pages with script errors`,
+		-- which makes it easier to track pages with errors in template behavior
+		return error('Template error! No item provided for [[Template:I]]')
+	end
+	
+	if type then -- if type is provided
+		if (type == 'Hive') then
+			item = str_lower(str_gsub(item, ' Hive Skin', ''))
+			fileName = 'File:Hive model ' .. item .. '.png'
+		elseif (type == 'Sticker') then
+			item = str_lower(str_gsub(item, ' Sticker', ''))
+			fileName = 'File:Hivesticker ' .. item .. '.png'
+		elseif (type == 'Cub') then
+			item = str_gsub(item, ' Skin', '')
+			fileName = 'File:' .. item .. '.png'
+		else 
+			fileName = 'File:' .. item .. '.png'
+		end
+		
+		return '[[' .. fileName .. '|25px|link= ]]'
+	end
+	
+	if data.legacyIDs[item] ~= nil then -- if item is ID used in bee stats table
+		-- replace ID with item name
+		item = data.legacyIDs[item]
+	end
+	
+	local fileName = ''
+	if not data.possibleInputs[item] then -- if there's no such class in data table
+		-- return default since way too many pages are already doing this
+		fileName = 'File:' .. item .. '.png'
+		if not p.ifExists(fileName) then -- if file name does not exist
+			-- print error
+			-- use `error()` function since it adds page to the category `Category:Pages with script errors`,
+			-- which makes it easier to track pages with errors in template behavior
+			return error('Template error! There\'s no such file named ' .. fileName .. ' for [[Template:I]]')
+		end
+	else
+		if data.possibleInputs[item]["reusedID"] then -- if item's asset is borrowed from another
+			-- replace ID with reused item name
+			item = data.possibleInputs[item]["reusedID"]
+		end
+
+		if item == 'Robux' then --if item is specifically Robux
+			fileName = 'File:Robux.svg'
+		elseif (not data.possibleInputs[item]) then
+			-- ID does not exist, assume the name is used instead
+			fileName = 'File:' .. item .. '.png'
+		elseif data.possibleInputs[item]["itemType"] == 'Sticker' then -- if said item is a sticker
+			-- remove Sticker from the string, and apply lowercase to match file names
+			item = str_lower(str_gsub(item, ' Sticker', ''))
+			fileName = 'File:Hivesticker ' .. item .. '.png'
+		elseif data.possibleInputs[item]["itemType"] == 'Hive Skin' then -- if said item is a hive skin
+			-- remove Hive Skin from the string, and apply lowercase to match file names
+			item = str_lower(str_gsub(item, ' Hive Skin', ''))
+			fileName = 'File:Hive model ' .. item .. '.png'
+		else
+			-- regular item
+			fileName = 'File:' .. item .. '.png'
+		end
+	end
+	
+	return '[[' .. fileName .. '|25px|link= ]]'
+end
+
+-- for april fools
+local function getTableSize(t)
+    local count = 0
+    for _, _ in pairs(t) do
+        count = count + 1
+    end
+    return count
+end
+
+local MOD = 1000000007
+
+local function hash(str)
+    local h = 5381
+
+    for i = 1, #str do
+       h = math.fmod(h*32 + h + str:byte(i), MOD)
+    end
+    return h
+end
+
+function p.AFimage(item, typ, cost, extraText)
+	local seed = math.fmod(math.fmod(os.time(os.date('*t')), MOD) * hash((item or '') .. (typ or '') .. (cost or '') .. (extraText or '')), MOD)
+	mth_randseed(seed)
+	
+	local nameList = data.nameList
+	local cntNames = getTableSize(nameList)
+	--local ret = {}
+	--for i=1,mth_rand(3,5),1 do
+	--	local name = nameList[mth_rand(cntNames)]
+	--	ret[#ret + 1] = p.image(name)
+    --end
+	--return table.concat(ret, '\n')
+	local name = nameList[mth_rand(cntNames)]
+	while (type(data.possibleInputs[name]["itemType"]) ~= 'string') do
+		name = nameList[mth_rand(cntNames)]
+	end
+	return p.image(name, typ)
+end
+
+-- main function
+function p.main(frame)
+	-- get arguments table
+	local args = getArgs(frame, {
+		wrapper = 'Template:I', -- can be called only from {{I}} template
+		parentOnly = true, -- read only parent arguments, i.e. not {{#invoke:Item image|main|arg1|arg2}} but {{I|arg1|arg2}}
+		removeBlanks = true, -- remove empty arguments
+	})
+	
+	if (data.isAprilFools) then
+		return p.AFimage(args[1], args[2])
+	else
+		return p.image(args[1], args[2])
+	end
+end
+
+-- Display table with all possible inputs
+function p.docsTable(frame)
+	-- current values
+	local output = { '{| class="wikitable mw-collapsible"',
+		'|+ Possible inputs<br/><small>(sorted in alphabetic order)</small>',
+	}
+	local counter = 0
+	for item, itemData in spairs(data.possibleInputs) do
+		if itemData["itemType"] then
+			if counter == 0 then
+				output[#output + 1] = '|-'
+			end
+	
+			output[#output + 1] = '| ' .. item .. ' ' .. p.image(item) .. '<br/><small>\'\'\'Item type:\'\'\' ' .. itemData["itemType"] .. '</small>'
+			
+			if counter >= 4 then
+				counter = 0
+			else
+				counter = counter + 1
+			end
+		end
+	end
+	output[#output + 1] = '|}'
+	
+	-- legacy values
+	output[#output + 1] = ''
+	output[#output + 1] = '{| class="wikitable mw-collapsible"'
+	output[#output + 1] = '|+ Legacy inputs<br/><small>(sorted in alphabetic order)</small>'
+	
+	counter = 0
+	for item, replace in spairs(data.legacyIDs) do
+		if counter == 0 then
+			output[#output + 1] = '|-'
+		end
+		
+		if (data.isAprilFools) then
+			output[#output + 1] = '| ' .. item .. ' ' .. p.AFimage(item) .. '<br/><small>\'\'\'Replacement\'\'\': ' .. replace .. '</small>'
+		else
+			output[#output + 1] = '| ' .. item .. ' ' .. p.image(item) .. '<br/><small>\'\'\'Replacement\'\'\': ' .. replace .. '</small>'
+		end
+		
+		if counter >= 4 then
+			counter = 0
+		else
+			counter = counter + 1
+		end
+	end
+	output[#output + 1] = '|}'
+	
+	return table.concat(output, '\n')
+end
+
+return p

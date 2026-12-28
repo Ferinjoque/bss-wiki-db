@@ -1,0 +1,20 @@
+<span title="{{{2}}}" {{#if:{{{nodot|}}}||style="border-bottom:1px dotted;"}}>{{{1}}}</span><noinclude>
+<templatedata>
+{
+	"params": {
+		"1": {
+			"label": "Display text"
+		},
+		"2": {
+			"label": "Hover text"
+		},
+		"nodot": {
+			"label": "No dot",
+			"description": "Add any value to remove dots from beneath"
+		}
+	}
+}
+</templatedata>
+[[Category:Templates]]
+[[Category:Templates_used_on_any_main_page]]
+</noinclude>

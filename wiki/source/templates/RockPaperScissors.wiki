@@ -1,0 +1,21 @@
+<div class="mw-collapsible" id="mw-customcollapsible-RPS">
+{{{StartMessage}}}
+<span class="mw-customtoggle-Rock mw-customtoggle-RPS" style="background:linear-gradient(green,green,green,darkgreen,darkgreen,darkgreen);color:white;border:solid 2px darkgreen;border-radius:6px;">Rock</span>
+<span class="mw-customtoggle-Paper mw-customtoggle-RPS" style="background:linear-gradient(green,green,green,darkgreen,darkgreen,darkgreen);color:white;border:solid 2px darkgreen;border-radius:6px;">Paper</span>
+<span class="mw-customtoggle-Scissors mw-customtoggle-RPS" style="background:linear-gradient(green,green,green,darkgreen,darkgreen,darkgreen);color:white;border:solid 2px darkgreen;border-radius:6px;">Scissors</span>
+</div>
+
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-Rock">
+You chose Rock. <br>
+{{#switch:{{#invoke:Random|rand|3|5}}|1=I chose Rock. <br> {{{TieMessage}}} <br>|2=I chose Paper. <br> {{{LoseMessage}}} <br>|3=I chose Scissors. <br> {{{WinMessage}}} <br>|#Default=If you are seeing this, then that means the game is bugged. <br> Please report to Qrupafjzvm if you see this message. <br>}}
+</div>
+
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-Paper">
+You chose Paper. <br>
+{{#switch:{{#invoke:Random|rand|3|5}}|1=I chose Rock. <br> {{{WinMessage}}} <br>|2=I chose Paper. <br> {{{TieMessage}}} <br>|3=I chose Scissors. <br> {{{LoseMessage}}} <br>|#Default=If you are seeing this, then that means the game is bugged. <br> Please report to Qrupafjzvm if you see this message. <br>}}
+</div>
+
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-Scissors">
+You chose Scissors. <br>
+{{#switch:{{#invoke:Random|rand|3|5}}|1=I chose Rock. <br> {{{LoseMessage}}} <br>|2=I chose Paper. <br> {{{WinMessage}}} <br>|3=I chose Scissors. <br> {{{TieMessage}}} <br>|#Default=If you are seeing this, then that means the game is bugged. <br> Please report to Qrupafjzvm if you see this message. <br>}}
+</div>

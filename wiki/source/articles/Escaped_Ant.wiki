@@ -1,0 +1,41 @@
+{{Mob
+ |title=Escaped Ant
+ |location=In front of the [[Gift Boxes/2026|Puffy Gift Box]]
+ |hp=TBA
+ |damage=TBA
+ |points=None
+ |bond=None
+ |honey=TBA
+ |level=5 - 7 (Possible Additional Levels)
+ |image=ant-0.png
+|timer=2 hours (102 minutes with Gifted Vicious Bee)}}
+{{Redirect|Not to be confused with [[Ants]], the family of mobs that includes Ants along with the other ant types.}}
+
+An '''Escaped Ant''' is a mob introduced as part of the [[Updates#2026-12-25|2026-12-25 update]]. It spawns when a player approaches the [[Gift Boxes/2026|Puffy Gift Box]].
+
+Escaped Ants move in a path targeting the player with a slow speed, similar to [[Giant Ant]]s.
+
+== Drops ==
+{| class="article-table"
+!Guaranteed Drops list
+|-
+|{{Cost|Honey|2400}} (?) (increased by [[System Page#Honey From Tokens|Honey From Tokens]])
+|}
+{| class="article-table"
+!Possible Drops list
+|-
+|{{Cost|Whirligig|4=0}}
+{{Cost|Neonberry|4=0}}
+
+|}
+
+
+== Strategies ==
+*Standing on top of the Puffy Gift Box allows the player's bees to attack the ant without having to take any damage.
+
+==Trivia==
+*This is the first and only ant type that is not part of the [[Ant Challenge]].
+*This is the only ant type that has drops upon defeat.
+{{MobNav}}
+[[Category:Mobs]]
+[[Category:20 Bee Zone]]

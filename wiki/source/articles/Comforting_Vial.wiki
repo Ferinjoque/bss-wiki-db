@@ -1,0 +1,64 @@
+{{Consumables|image=comforting vial.png|description=Grants 4 hours of Comforting Nectar. (Boosts: Blue Pollen, Convert Rate, Convert Rate at hive.)|cooldown=1 Second|cap=10}}
+
+The {{Color|Comforting Vial}} is a consumable [[Nectar Vial|nectar vial]] [[Items|item]] that was added in the [[Updates#2022-12-26|2022-12-26 update]]. Once used, it grants the player 4 hours of the [[Nectar|Comforting Nectar]] [[Buffs & Debuffs|buff]] instantly. It can also be used to craft other [[:Category:Accessories|accessories]] and [[tools]].
+
+== Ways to Obtain ==
+* Completing [[Dapper Bear|Dapper Bear's]] 6th, 10th, and 13th quests each reward {{Cost|Comforting Vial|1}} and other items.
+* Completing [[Dapper Bear#Blue Drive Quest|Dapper Bear's Blue Drive quest]] rewards {{Cost|Comforting Vial|1}} and other items.
+* Using the [[Nectar Condenser]] to condense 12 hours of Comforting Nectar.
+* Adding the Comforting Nectar Icon to the [[Sticker Stack]] rewards {{Cost|Comforting Vial|1}}.
+* Buying the Frozen Forest Pack from [[Bee Bear's Catalog]] for {{Cost|Snowflake|1200}} and {{Cost|Gingerbread Bear|60}} grants {{Cost|Comforting Vial|1}} and other items.
+* Giving a {{Cost|Present|||0}} to [[Gifted Bucko Bee]] rewards {{Cost|Comforting Vial|1}} and other items.
+
+=== Outdated Ways ===
+{| class="mw-collapsible mw-collapsed article-table"
+|+
+|-
+|
+* Giving a {{Cost|Present|||0}} to Gifted Bucko Bee during Beesmas 2022 rewarded {{Cost|Comforting Vial|1}} and other items.
+* Buying the Hefty Honeyday Bundle from Bee Bear's Catalog granted {{Cost|Comforting Vial|5}} and other items.
+* Purchasing the Nighttime Nectar Pack in the [[Robux Shop]] rewarded {{Cost|Comforting Vial|1}} and other items.
+* Opening Certain Gift Boxes:
+** Opening the [[Gift Boxes#2022|Soothing Gift Box]] rewarded {{Cost|Comforting Vial|2}} and other items.
+* Completing certain quests:
+** Completing [[Gifted Bucko Bee#Beesmas 2022 Quest - Bucko Bee's Snow Machine|Bucko Bee's Snow Machine]] during Beesmas 2022 rewarded {{Cost|Comforting Vial|1}} and other items.
+**Completing Peppermint Preparation 2 ([[Bee Bear]]) rewarded {{Cost|Comforting Vial|1}} and other items.
+**Completing [[Bubble Bee Man#2022 Beesmas Quest - Naughty List|Bubble Bee Man's Naughty List]] in Beesmas 2022 rewarded {{Cost|Comforting Vial|8}} and other items.
+|}
+
+== Crafting Uses ==
+Total required for all single-purchase items: {{Cost|Comforting Vial|4}}
+{| class="mw-collapsible mw-collapsed article-table"
+|+
+! style="text-align: center" |{{Cost|Comforting Vial}}
+!Other ingredients
+! style="text-align: center" |Result
+|-
+|<div style="text-align: center;">1
+|{{Cost|Honey|{{Hover|5B|5,000,000,000}}}}<br>
+{{Cost|Blue Extract|250}}<br>
+{{Cost|Oil|150}}<br>
+{{Cost|Glitter|100}}<br>
+{{Cost|Diamond Egg|5}}
+|[[File:Diamond_Mask.png|center|80px]]<div style="text-align: center;">[[Diamond Mask]]
+|-
+|<div style="text-align: center;">3
+|{{Cost|Honey|{{Hover|2.5T|2,500,000,000,000}}}}<br>
+{{Cost|Blue Extract|1,500}}<br>
+{{Cost|Stinger|150}}<br>
+{{Cost|Tropical Drink|150}}<br>
+{{Cost|Swirled Wax|75}}<br>
+{{Cost|Super Smoothie|50}}
+|[[File:Tide_Popper.png|center|80px]]<div style="text-align: center;">[[Tide Popper]]
+|}
+
+== Gallery ==
+<gallery>
+ComfortingVial1.png|A Comforting Vial in the Inventory Menu.
+ComfortingVial2.png|A Comforting Vial being given as a reward along other items for completing Gifted Bucko Bee's Beesmas 2022 quest.
+</gallery>
+{{Items}}
+[[Category:Items]]
+[[Category:Consumables]]
+[[Category:Nectar Vials]]
+[[Category:Inventory]]

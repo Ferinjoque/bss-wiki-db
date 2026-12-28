@@ -1,0 +1,114 @@
+This category houses all pages about '''hats''' (or in most cases, '''masks'''), which is a sub-category of [[:Category:Accessories|accessories]]. This type of accessory is worn on the player's head. Each hat/mask can be [[Crafting|crafted]] with [[honey]] and other various materials. Hats give out a variety of boosts that are unique to them.
+
+Some hats have [[Passive Abilities|passive abilities]]. For example, the [[Honey Mask]] has [[Passive Abilities#Coin Scatter|Coin Scatter]]. Some hats can have 2 passive abilities if one is unlocked from another hat. For example, the player can have the Ignite passive on the [[Demon Mask]] if they own the [[Fire Mask]].
+<!--
+{| class="fandom-table"
+!'''Stat'''
+!'''{{I|Demon Mask}}[[Demon Mask]]'''
+!'''{{I|Diamond Mask}}[[Diamond Mask]]'''
+!'''{{I|Gummy Mask}}[[Gummy Mask]]'''
+!'''{{I|Fire Mask}}[[Fire Mask]]'''
+!'''{{I|Honey Mask}}[[Honey Mask]]'''
+!'''{{I|Bubble Mask}}[[Bubble Mask]]'''
+|-
+!Cost
+|{{Cost|Honey|5B}}<br>{{Cost|Stinger|500}}<br>{{Cost|Red Extract|250}}<br>{{Cost|Enzymes|150}}<br>{{Cost|Glue|100}}<br>{{Cost|Invigorating Vial|1}}
+|{{Cost|Honey|5B}}<br>{{Cost|Blue Extract|250}}<br>{{Cost|Oil|150}}<br>{{Cost|Glitter|100}}<br>{{Cost|Diamond Egg|5}}<br>{{Cost|Comforting Vial|1}}
+|{{Cost|Honey|5B}}<br>{{Cost|Glue|250}}<br>{{Cost|Enzymes|100}}<br>{{Cost|Oil|100}}<br>{{Cost|Glitter|100}}<br>{{Cost|Satisfying Vial|1}}
+|{{Cost|Honey|100M}}<br>{{Cost|Strawberry|500}}<br>{{Cost|Red Extract|50}}<br>{{Cost|Enzymes|25}}<br>{{Cost|Glue|15}}
+|{{Cost|Honey|100M}}<br>{{Cost|Treat|9999}}<br>{{Cost|Oil|50}}<br>{{Cost|Enzymes|25}}<br>{{Cost|Gold Egg|5}}
+|{{Cost|Honey|100M}}<br>{{Cost|Blueberry|500}}<br>{{Cost|Blue Extract|50}}<br>{{Cost|Oil|25}}<br>{{Cost|Glitter|15}}
+|-
+!Defense
+| +35%
+| +35%
+| +30%
+| +35%
+| +30%
+| +30%
+|-
+!Capacity
+|x1.5 
+|x3 
+|x1.5 
+|x1.5
+|x1.25
+|x1.5
+|-
+![[Instant Conversion]]
+| +20% Red
+| +15% Blue
+| +10% Goo
+| +15% Red
+|
+|
+|-
+!Pollen (Color)
+|x1.5 Red 
+|x1.5 Blue 
+|x1.25 White 
+|x1.5 Red
+|
+|x1.5 Blue
+|-
+!Pollen
+| +25%
+| +25%
+| +25%
+|
+| +25%<br>+25% Bee Gather Pollen
+|
+|-
+!Field Capacity
+|x1.5 Red
+|
+|x1.5 White
+|
+|
+|x1.25 Blue
+|-
+![[Bee Attack]]
+| +25% 
+|
+|
+| +15%
+|
+|
+|-
+!Bee Ability Rate
+| +20% 
+| +20%
+| +20% 
+| +15%
+| +15%
+| +15%
+|-
+!Ability bonus
+|x1.25 Flame Pollen<br>
++50% Instant Flame Conversion
+|x1.5 Bubble Pollen
+|
+| +50% Instant Flame Conversion
+|
+|x1.25 Bubble Pollen
+|-
+![[Passive Abilities|Passives]]
+|Ignite (Needs Fire Mask)<br>X-Flame
+|Bubble Bombs (Needs Bubble Mask)<br>Diamond Drain
+|Coin Scatter (Needs Honey Mask)<br>Gummy Morph
+|Ignite
+|Coin Scatter
+|Bubble Bombs
+|-
+!Special
+|
+|
+| +75% Goo
+|
+| +80 Convert Amount<br>
++50% Honey from Tokens
+|
+|}
+-->
+[[Category:Items]]
+[[Category:Accessories]]

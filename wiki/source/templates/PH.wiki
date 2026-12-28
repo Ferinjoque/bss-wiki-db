@@ -1,0 +1,50 @@
+<infobox>
+  <title source="title1">
+    <default>{{PAGENAME}}</default>
+  </title>
+  <image source="image1">
+    <caption source="caption1"/>
+  </image>
+  <data source="release_date">
+    <label>Release Date</label>
+  </data>
+  <data source="developer">
+    <label>Developer </label>
+  </data>
+  <data source="publisher">
+    <label>Publisher</label>
+  </data>
+  <data source="genre">
+    <label>Genre</label>
+  </data>
+  <data source="type">
+    <label>Type</label>
+  </data>
+</infobox>
+<noinclude>
+Example usage:
+<pre>
+{{PH
+
+  | title1=Example
+
+  | image1=Example
+
+  | caption1=Example
+
+  | release_date=Example
+
+  | developer=Example
+
+  | publisher=Example
+
+  | genre=Example
+
+  | type=Example
+
+}}
+</pre>
+<templatedata>
+{"params":{"title1":{"suggested":true},"image1":{"suggested":true},"caption1":{"suggested":true},"release_date":{"suggested":true},"developer":{"suggested":true},"publisher":{"suggested":true},"genre":{"suggested":true},"type":{"suggested":true}},"sets":[],"maps":{}}
+</templatedata>
+</noinclude>

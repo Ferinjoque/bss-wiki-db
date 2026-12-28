@@ -1,0 +1,71 @@
+{| style = "background-color:{{{Color|Black}}}; font-size:12px; color:white; margin:auto; border:2px solid white; border-collapse:collapse; border-radius:5px; width:100%;"
+| colspan = "2" style="font-size:2vh; text-align:center; padding:15px 0; background:{{{MainColor|Orange}}}; border:2px solid white; border-collapse:collapse;" |'''{{{Username|Qrupafjzvm}}}'''
+|-
+| style="table-layout:fixed; font-size:16px; text-align:center; border:2px solid white; border-collapse:collapse; width:20%; height:25px" |
+<div class="mw-collapsible" id="mw-customcollapsible-BSSPR-HIVE-START">
+<span class="mw-customtoggle-BSSPR-HIVE-START mw-customtoggle-BSSPR-GEARS-START mw-customtoggle-BSSPR-AMU-START mw-customtoggle-BSSPR-ACH-START mw-customtoggle-BSSPR-HIVE" style="background:linear-gradient(green, green, green, darkgreen, darkgreen, darkgreen); color:white; border:solid 2px darkgreen;border-radius:6px;">Character</span>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-BSSPR-GEARS">
+<span class="mw-customtoggle-BSSPR-GEARS mw-customtoggle-BSSPR-HIVE" style="background:linear-gradient(green, green, green, darkgreen, darkgreen, darkgreen); color:white; border:solid 2px darkgreen;border-radius:6px;">Character</span>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-BSSPR-AMU">
+<span class="mw-customtoggle-BSSPR-AMU mw-customtoggle-BSSPR-HIVE" style="background:linear-gradient(green, green, green, darkgreen, darkgreen, darkgreen); color:white; border:solid 2px darkgreen;border-radius:6px;">Character</span>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-BSSPR-ACH">
+<span class="mw-customtoggle-BSSPR-ACH mw-customtoggle-BSSPR-HIVE" style="background:linear-gradient(green, green, green, darkgreen, darkgreen, darkgreen); color:white; border:solid 2px darkgreen;border-radius:6px;">Character</span>
+</div>
+| rowspan = "4" style="font-size:16px; text-align:center; border:2px solid white; border-collapse:collapse; width:80%; height:100px" |
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-BSSPR-HIVE"> 
+Character
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-BSSPR-GEARS"> 
+Scores
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-BSSPR-AMU"> 
+Items
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-BSSPR-ACH"> 
+Gallery
+</div>
+|-
+| style="table-layout:fixed; font-size:16px; text-align:center; border:2px solid white; border-collapse:collapse; width:20%; height:25px" |
+<div class="mw-collapsible" id="mw-customcollapsible-BSSPR-GEARS-START">
+<span class="mw-customtoggle-BSSPR-HIVE-START mw-customtoggle-BSSPR-GEARS-START mw-customtoggle-BSSPR-AMU-START mw-customtoggle-BSSPR-ACH-START mw-customtoggle-BSSPR-GEARS" style="background:linear-gradient(green, green, green, darkgreen, darkgreen, darkgreen); color:white; border:solid 2px darkgreen;border-radius:6px;">Scores</span>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-BSSPR-HIVE">
+<span class="mw-customtoggle-BSSPR-HIVE mw-customtoggle-BSSPR-GEARS" style="background:linear-gradient(green, green, green, darkgreen, darkgreen, darkgreen); color:white; border:solid 2px darkgreen;border-radius:6px;">Scores</span>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-BSSPR-AMU">
+<span class="mw-customtoggle-BSSPR-AMU mw-customtoggle-BSSPR-GEARS" style="background:linear-gradient(green, green, green, darkgreen, darkgreen, darkgreen); color:white; border:solid 2px darkgreen;border-radius:6px;">Scores</span>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-BSSPR-ACH">
+<span class="mw-customtoggle-BSSPR-ACH mw-customtoggle-BSSPR-GEARS" style="background:linear-gradient(green, green, green, darkgreen, darkgreen, darkgreen); color:white; border:solid 2px darkgreen;border-radius:6px;">Scores</span>
+</div>
+|-
+| style="table-layout:fixed; font-size:16px; text-align:center; border:2px solid white; border-collapse:collapse; width:20%; height:25px" |
+<div class="mw-collapsible" id="mw-customcollapsible-BSSPR-AMU-START">
+<span class="mw-customtoggle-BSSPR-HIVE-START mw-customtoggle-BSSPR-GEARS-START mw-customtoggle-BSSPR-AMU-START mw-customtoggle-BSSPR-ACH-START mw-customtoggle-BSSPR-AMU" style="background:linear-gradient(green, green, green, darkgreen, darkgreen, darkgreen); color:white; border:solid 2px darkgreen;border-radius:6px;">Items</span>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-BSSPR-HIVE">
+<span class="mw-customtoggle-BSSPR-HIVE mw-customtoggle-BSSPR-AMU" style="background:linear-gradient(green, green, green, darkgreen, darkgreen, darkgreen); color:white; border:solid 2px darkgreen;border-radius:6px;">Items</span>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-BSSPR-GEARS">
+<span class="mw-customtoggle-BSSPR-GEARS mw-customtoggle-BSSPR-AMU" style="background:linear-gradient(green, green, green, darkgreen, darkgreen, darkgreen); color:white; border:solid 2px darkgreen;border-radius:6px;">Items</span>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-BSSPR-ACH">
+<span class="mw-customtoggle-BSSPR-ACH mw-customtoggle-BSSPR-AMU" style="background:linear-gradient(green, green, green, darkgreen, darkgreen, darkgreen); color:white; border:solid 2px darkgreen;border-radius:6px;">Items</span>
+</div>
+|-
+| style="table-layout:fixed; font-size:16px; text-align:center; border:2px solid white; border-collapse:collapse; width:20%; height:25px" |
+<div class="mw-collapsible" id="mw-customcollapsible-BSSPR-ACH-START">
+<span class="mw-customtoggle-BSSPR-HIVE-START mw-customtoggle-BSSPR-GEARS-START mw-customtoggle-BSSPR-AMU-START mw-customtoggle-BSSPR-ACH-START mw-customtoggle-BSSPR-ACH" style="background:linear-gradient(green, green, green, darkgreen, darkgreen, darkgreen); color:white; border:solid 2px darkgreen;border-radius:6px;">Gallery</span>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-BSSPR-HIVE"> 
+<span class="mw-customtoggle-BSSPR-HIVE mw-customtoggle-BSSPR-ACH" style="background:linear-gradient(green, green, green, darkgreen, darkgreen, darkgreen); color:white; border:solid 2px darkgreen;border-radius:6px;">Gallery</span>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-BSSPR-GEARS"> 
+<span class="mw-customtoggle-BSSPR-GEARS mw-customtoggle-BSSPR-ACH" style="background:linear-gradient(green, green, green, darkgreen, darkgreen, darkgreen); color:white; border:solid 2px darkgreen;border-radius:6px;">Gallery</span></div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-BSSPR-AMU"> 
+<span class="mw-customtoggle-BSSPR-AMU mw-customtoggle-BSSPR-ACH" style="background:linear-gradient(green, green, green, darkgreen, darkgreen, darkgreen); color:white; border:solid 2px darkgreen;border-radius:6px;">Gallery</span>
+</div>
+|}

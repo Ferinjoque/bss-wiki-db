@@ -1,0 +1,45 @@
+<noinclude>{{Documentation/notice}}</noinclude>
+; Usage
+: This template, unlike {{T|Stub}} is used for article whose content is somewhat satisfactory but is severely out of date. {{T|Update}} is used for recent updates.
+
+Inputs: {{T|Missing|<missing content (optional)>}}
+
+The code <code><nowiki>{{Missing|Bubble Bee Man's "Before Quest Addition" dialogue for Beesmas 2022 is missing.}}</nowiki></code> outputs:
+
+{{Missing|Bubble Bee Man's "Before Quest Addition" dialogue for Beesmas 2022 is missing.|nocat=1}}
+
+<includeonly><templatedata>
+{
+	"params": {
+		"1": {
+			"label": "Missing content",
+			"description": "specifically what is missing from the article",
+			"type": "string",
+			"suggested": true,
+			"aliases": [
+				"Missing_content"
+			]
+		},
+		"ID": {
+			"label": "MessageBox collapse ID",
+			"description": "Usually this doesn't need to be changed unless the template is used twice in the same page",
+			"default": "missing",
+			"type": "string"
+		},
+		"nocat": {
+			"label": "strip category",
+			"description": "set to 1 to omit adding Category:Candidates for deletion",
+			"type": "boolean"
+		}
+	},
+	"paramOrder": [
+		"1",
+		"ID",
+		"nocat"
+	],
+	"format": "inline"
+}
+</templatedata></includeonly>
+
+<!-- Insert any TemplateData, categories, interlanguage links, or other data here -->
+<noinclude>[[Category:Template documentation]]</noinclude>

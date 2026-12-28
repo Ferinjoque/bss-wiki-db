@@ -1,0 +1,117 @@
+{{Datamined|
+* Some of the planter's stats are corrected from the in-game description.
+* The probability of the planter spawning a puffshroom, and the probability of that puffshroom being a certain rarity.
+* How the planter generates its loot.
+|December 19th, 2024}}
+{{Assumption|How the planter generates its loot is unclear with only the datamined information. Some information has been verified (the number of tokens it spawns and the guaranteed items), but the rest are assumptions.}}
+{{Planter
+|image1=Tacky Planter.png
+|description=Grows in about 8hrs, but faster near the hives. Grants bonus Field Dice, Sunflower Seeds, and x1.25 Satisfying and Comforting Nectar.
+|reusable=Yes
+|cost=50,000,000 [[Honey]], 10 [[Magic Bean]]s, 1 [[Purple Potion]], 5 [[Hard Wax]]es, and 20 [[Soft Wax]]es.
+|grow=~8 hours
+|growbonus=-25% grow time in the [[Starter Zone|Starting Zone]].
+|pollen=15,000,000 Pollen
+|pollenbonus=+100% Pollen in the [[Starter Zone|Starting Zone]].
+|nectar=+25% Satisfying<br>
++25% Comforting
+|item=
+*[[Field Dice]]
+*[[Sunflower Seed]]
+}}
+
+The {{Color|Tacky Planter}} is a reusable planter added in 2021-12-26 update. Alone, it grows in about 8 hours and stores around 15 million pollen. When harvested, it grants bonus {{Cost|Field Dice}} and {{Cost|Sunflower Seed}}. It can be purchased in [[Dapper Bear's Shop]].
+
+{| class="article-table"
+!Crafting Ingredients
+|-
+|{{Cost|Honey|50,000,000}}<br>
+{{Cost|Magic Bean|10}}<br>
+{{Cost|Purple Potion|1}}<br>
+{{Cost|Hard Wax|5}}<br>
+{{Cost|Soft Wax|20}}
+|}
+
+It grows 25% faster and grants 100% more pollen on harvest in the [[Starter Zone]] ([[Sunflower Field]], [[Dandelion Field]], [[Mushroom Field]], [[Blue Flower Field]], [[Clover Field]]), and grants 25% more Satisfying and Comforting Nectar. 
+
+Harvesting a fully grown Tacky Planter has a {{Hover|1/5|20%}} chance to spawn a [[Puffshroom]]. The spawned puffshroom is level 5, and has a: 
+* ~{{#expr: (100 * 1 / 1.367) round 2}}% chance of being a Common Puffshroom, 
+* ~{{#expr: (100 * 0.3 / 1.367) round 2}}% chance of being a Rare Puffshroom, 
+* ~{{#expr: (100 * 0.065 / 1.367) round 2}}% chance of being an Epic Puffshroom, 
+* ~{{#expr: (100 * 0.002 / 1.367) round 2}}% chance of being a Legendary Puffshroom. 
+
+== Drops ==
+When claimed, the planter gives up to 22 tokens worth of items. If the planter was fully grown when claimed, 2 of the tokens are guaranteed to be {{Cost|Field Dice|1}} and {{Cost|Ticket|1}}. The others are picked randomly from the following, non-exhaustive list (note that the list does not include rewards based on the [[Fields|field]] the planter is in):
+<!--Likely still missing drops-->
+{{Tabber
+|Bonus|{{{!}} class{{=}}"article-table"
+{{!}}-
+{{!}}{{Cost|Sunflower Seed}}<br>
+{{Cost|Field Dice}}<br>
+{{Cost|Smooth Dice}}<br>
+{{Cost|Loaded Dice|||0}} (Rare)
+{{!}}}
+|Other|{{{!}} class{{=}}"article-table"
+{{!}}-
+{{!}}{{Cost|Royal Jelly}}<br>
+{{Cost|Ticket}}<br>
+{{Cost|Treat}}<br>
+{{Cost|Strawberry}}<br>
+{{Cost|Blueberry}}<br>
+{{Cost|Pineapple}}<br>
+{{Cost|Bitterberry}}<br>
+{{Cost|Blue Extract}}<br>
+{{Cost|Red Extract}}<br>
+{{Cost|Coconut}}<br>
+{{Cost|Moon Charm}}<br>
+{{Cost|Soft Wax}}<br>
+{{Cost|Hard Wax}}<br>
+{{Cost|Enzymes}}<br>
+{{Cost|Micro-Converter}}<br>
+{{Cost|Gumdrops}}<br>
+{{Cost|Stinger}}<br>
+{{Cost|Honeysuckle}}<br>
+{{Cost|Whirligig}}<br>
+{{Cost|Glitter}}<br>
+{{Cost|Oil}}<br>
+{{Cost|Jelly Beans}}<br>
+{{Cost|Purple Potion|||0}} (Rare, drops in increments of 1 or 2)<br>
+{{Cost|Gold Egg|||0}} (Very Rare)<br>
+{{Cost|Star Jelly|||0}} (Rare)<br>
+{{Cost|Turpentine|||0}} (Exceptionally Rare)<br>
+{{Cost|Super Smoothie|||0}} (Very Rare)<br>
+{{Cost|Sweatband|||0}} (Very Rare, probability increased in [[Clover Field]])<br>
+{{Cost|Smiley Sticker|||0}} (Very Rare)<br>
+{{Cost|Bead Lizard|||0}} (Very Rare)<br>
+{{Cost|Autumn Sunhat|||0}} (Very Rare)<br>
+{{Cost|Pink Shades|||0}} (Unfathomably Rare, 1/100,000)<br>
+{{Cost|Colorful Buttons Sticker|||0}} (Rare)
+{{!}}}
+|Special|{{{!}} class{{=}}"article-table"
+{{!}}-
+{{!}}{{Cost|Swirled Wax|1}} (When harvested from [[Pumpkin Patch]], 1 month cooldown)<br>
+{{Cost|Caustic Wax|1}} (When harvested from [[Bamboo Field]], 1 month cooldown)<br>
+{{Cost|Loaded Dice|1}} (When harvested from [[Mountain Top Field]], 1 month cooldown)<br>
+{{Cost|Purple Potion|1}} (Requires harvesting the planter from [[Mushroom Field]] and [[Blue Flower Field]] in stated order, unknown cooldown)<br>
+{{Cost|Dapper From Above Sticker|1}} (Once per player, requires planting the Tacky Planter in a chain of five fields, must be 100% harvest ([[Clover Field|Clover]] → [[Coconut Field|Coconut]] → [[Stump Field|Stump]] → [[Pepper Patch|Pepper]] → [[Mountain Top Field|Mountain Top]])
+{{!}}}
+}}
+
+==Gallery==
+<gallery hideaddbutton="true" navigation="true">
+File:Tacky Planter Model.png|The Tacky Planter.
+File:Full grown Tacky Planter in Dandelion field2.png|A fully grown Tacky Planter.
+File:TackyPlanterPuff.png|A Tacky Planter hosting a [[Puffshroom]].
+File:PlantersShop.jpg|The Tacky Planter along with the 4 other planters for sale in Dapper Bear's Shop.
+File:TackyPlanterInventory.jpg|Tacky Planter in a player's inventory.
+File:Recently placed Tacky Planter.png|A newly placed Tacky Planter.
+File:DFB.png|Reward sticker after completing the {{Cost|Dapper From Above Sticker|4=0}}'s chain.
+File:Pink Shades tacky.png|Pink Shades and Caustic Wax from Tacky Planter.
+File:TurpFromTacky.png|Turpentine from Tacky Planter.
+</gallery>
+
+{{Items}}
+[[Category:Inventory]]
+[[Category:Items]]
+[[Category:Crafted]]
+[[zh-tw:民俗盆栽]]

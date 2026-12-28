@@ -1,0 +1,90 @@
+.NavTable {
+	margin: auto; 
+	background: #eee; 
+	font-size: 10pt; 
+	width: 100%;
+	border: 5px solid #56CB5A;
+	border-radius: 20px;
+}
+
+.NavTable a {
+	color: #0645ad;
+	font-weight: 700;
+}
+
+.NavTable a:hover {
+	color: #4675cd;
+}
+
+.NavTable .mw-collapsible-text {
+	color: #0645ad;
+}
+
+.NavTable .mw-collapsible-toggle .mw-collapsible-text:hover {
+	color: #4675cd;
+}
+
+.NavTable .NavTitle {
+	padding-bottom: 1px; 
+	background: #d1c062; 
+	color: #000;
+	border-radius: 15px;
+	padding: 2px 15px;
+}
+
+.NavTable .NavCategory {
+	background: #56CB5A; 
+	color: #000; 
+}
+
+.NavTable .NavLinks {
+	padding: 5px; 
+	color: #000;
+	text-align: center;
+}
+
+.NavTable .NavLinksBasicOdd {
+	background: #FFEB7C;
+}
+
+.NavTable .NavLinksBasicEven {
+	background: #F2DB76;
+}
+
+.NavTable tr:nth-child(2) th:first-child {
+	border-top-left-radius:15px;
+}
+
+.NavTable tr:nth-child(2) td:last-child {
+	border-top-right-radius:15px;
+}
+
+.NavTable tr:last-child th:first-child {
+	border-bottom-left-radius:15px;
+}
+
+.NavTable tr:last-child td:last-child {
+	border-bottom-right-radius:15px;
+}
+
+/* Template:BeeNav specific */
+
+.NavTable .NavLinksRare {
+	background: rgba(0,0,0,.05);
+}
+
+.NavTable .NavLinksEpic {
+	background: #F6E396;
+}
+
+.NavTable .NavLinksLegend {
+	background: #96F7FD;
+}
+
+.NavTable .NavLinksMythic {
+	background: #c6c6f4;
+}
+
+.NavTable .NavLinksEvent {
+	background: #A2FC97;
+}

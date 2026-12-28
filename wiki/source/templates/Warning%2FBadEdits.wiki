@@ -1,0 +1,7 @@
+{| style="font-size:1.5vh; color:#000; width:100%; background:#ebe00c; padding: 15px 0; border:none; color:#FFF; border-left:15px solid #d6cd1a; margin-bottom:15px"
+|-
+|style="padding-left:10px; width:100px"|[[File:Honey_Bee.png|100px|link= ]] 
+|style="padding: 0.25em 0.5em;"|'''''<span style="color:#36352c">Your edits aren't satisfactory.</span>'''''
+
+<p style="padding-left:15px; color:#36352c">{{{1|Please do not create edits that aren't in compliance with the [https://bee-swarm-simulator.fandom.com/wiki/Editing_Guidelines <span style="color:#36352c">'''Editing Guidelines'''</span>]. Please read them if you would like to avoid further reminders/warnings. '''Further disregard for the rules may result in further action taken against your account.'''}}}</p>
+|}

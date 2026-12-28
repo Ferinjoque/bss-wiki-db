@@ -1,0 +1,50 @@
+<includeonly><infobox layout="stacked">
+  <title source="title">
+    <default>{{PAGENAME}}</default>
+  </title>
+  <panel>
+    <section>
+	  <label>Normal</label>
+	  <image source="image"/>
+	</section>
+	<section>
+	  <label>Gifted</label>
+	  <image source="giftedimage"/>
+	</section>
+  </panel>
+  <data source="location">
+    <label>Location</label>
+  </data>
+  <data source="timer">
+    <label>Respawns Every</label>
+  </data>
+  <group layout="horizontal">
+    <data source="hp">
+      <label>Health</label>
+    </data>
+    <data source="damage">
+      <label>Damage</label>
+    </data>
+  </group>
+  <group layout="horizontal">
+    <data source="points">
+      <label>Battle Points</label>
+    </data>
+    <data source="bond">
+        <label>Bond</label>
+    </data>
+  </group>
+   <group layout="horizontal">
+  <data source="honey">
+      <label>Honey</label>
+     </data> 
+      <data source="level">
+      <label>Level</label>
+  </data>
+  </group>
+</infobox>{{#ifeq:{{NAMESPACE}}|{{ns:0}}|[[Category:Mobs]]}}</includeonly>
+<noinclude>
+{{Mob/doc}}
+[[Category:Templates]]
+[[Category:Templates_used_on_any_main_page]]
+</noinclude>

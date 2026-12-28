@@ -1,0 +1,78 @@
+{{Datamined|The probabilty of getting a certain mutation, and the probability of getting a certain strength of a mutation based on the bee's level.|December 19th, 2024}}
+[[File:191B4FCF-52DD-47BF-8AF7-8C0E07E6EEBB.jpeg|frame|An example of a mutated bee's hive slot. Note that the number depicting the bee's level is colored.]]
+'''Mutations''' are a [[Mechanics|mechanic]] that buffs the [[stats]] of certain [[bees]] in the player's [[hive]]. Mutated bees have a different colored [[Bond|level]] number in their [[Hive Slot|hive slot]] and on their wings than the standard white, respective to what stat it's mutated with. A mutated bee can become temporarily [[Radiation|radioactive]], and the radiation can spread to neighboring bees in the hive.
+
+Every time the player feeds a bee a [[bitterberry]], it has a {{Hover|0.1%|1 in 1,000}} chance to get a random mutation. [[Royal Jelly|Royal Jellies]] and [[Star Jelly|Star Jellies]] has a {{Hover|0.02%|1 in 5,000}} chance of turning a bee into a mutated bee. [[Atomic Treat|Atomic treats]] guarantee a mutation when fed to a bee, regardless of whether it is radioactive or not.
+
+If the bee is radioactive:
+* The chance of a mutation when using a bitterberry is increased to {{Hover|1%|1 in 100}},
+* The chance of a mutation when using a royal jelly or star jelly is increased to {{Hover|1%|1 in 100}},
+* Using many special treats ([[Sunflower Seed|sunflower seeds]], [[Strawberry|strawberries]], [[Blueberry|blueberries]], [[pineapple]]s, [[Moon Charm|moon charms]]) have a {{Hover|0.004%|1 in 25,000}} chance to mutate the bee. This is regardless of whether the bee likes the treat or not.
+
+Note that using a royal jelly or an egg on a mutated bee will almost certainly make the bee lose its mutation, just like gifted bees losing their gifted status. 
+
+A mutated bee's GUI on discovery shows a pop-up to the left of the bee, which shows the player the mutation the bee has gained, with a text box reading, {{Notification|Honey|☢️ {Bee type} gained a mutation! (+x% [Mutation Buff]) ☢️|17}}
+
+==Possible Bee Bonuses ==
+Mutations are separate from every other modifiers in the game, meaning that:
+* If a mutation is given as a percentage, it is multiplied directly to the bee's base stats after every other modifiers are applied.
+* If a mutation is given as a whole number, it is added to the bee's base stats before multiplicative modifiers are applied.
+
+{{#invoke:Mutation Stats|main|GenerateGeneralInfotable}}
+The highest mutation value a bee can get depends on its level. For more information, see [[#Mutation strength]].
+
+== Mutation strength ==
+{{Redirect|Some of the information in this section has been modified for better reading. For the raw data, visit [[Module:Mutation Stats]] and [[Module:Mutation Stats/data|the data it uses]].}}
+
+The upper bound of a mutation increases with the level of the mutated bee, allowing it to receive better mutations. More specifically, let ''lvl'' be the level of the mutated bee:
+* <math>lvlPercentage = (lvl - 1) / (25 - 1)</math>
+* The upper bound of a mutation is scaled between the minimum and maximum upper bound of the mutation, based on ''lvlPercentage'': <math> upperBound = minUpperBound + (maxUpperBound - minUpperBound) * lvlPercentage </math>.
+* The lower bound of a mutation also go through this process. However, the minimum and maximum lower bound of any mutation is the same, so there are no changes.
+After that, the ''randomBias'' function is invoked with the below parameters, and the result is rounded to the nearest interval to give the final result:<br>
+<code>
+randomBias(lowerBound, upperBound, lowerBound, 0.5)
+</code><br>
+This gives a random value between ''lowerBound'' and ''upperBound'', with a bias to values near ''lowerBound''. This value is then rounded to the nearest interval to get the bee's mutation strength.<br/> 
+For more information on how this function works, [[Module:RandomBias|see the designated module page]].
+
+The lower bound, minimum upper bound and maximum upper bound, and the interval of a mutation can be found below.
+
+{{#invoke:Mutation Stats|main|GenerateBoundsTable}}
+
+The tables below give the percentage of a mutation landing within a given stat range at a certain level. For the percentage of a mutation landing within an exact value, see [[/Probability|the designated subpage]].
+
+{{#invoke:Mutation Stats|main|GenerateAllProbabilityTables}}
+
+==Gallery==
+<gallery hideaddbutton="true">
+File:0F9CB735-3DAA-4276-BF59-A2D19DA0B462.jpeg|A Bee Ability Rate mutation.
+File:5144FBB3-82C1-498E-A915-B13753EB3FDB.jpeg|An Attack mutation.
+File:BA3321E5-BF64-4C6E-9889-13901642009E.jpeg|A Gather Amount mutation.
+File:222F5FD9-DFC9-425A-B18A-013669335A6D.jpeg|A Convert Amount mutation.
+File:Do i cry.png|An Energy mutation.
+File:IC mutation.png|An Instant Conversion mutation.
+File:Crit Mutation.png|A Critical Chance mutation.
+File:Photon movespeed.png|A Movespeed mutation.
+File:Radiation.png|A mutated bee spreading radioactivity to neighboring bees.
+File:F4F86DE8-FC17-45FE-A10D-85B594D3F201.jpeg|A bee mutation message.
+File:MutatedRadiation GiftedViciousBee.png|A radioactive bee with an attack mutation.
+File:Mutate1.png|A radioactive bee with a Convert Amount mutation.
+File:EnergyMutation.png|A radioactive bee with an old color of energy mutation.
+File:SpicyBeeTreatMutation.png|A [[Spicy Bee]] getting a mutation from treats.
+File:PreciseGather.png|A [[Precise Bee]] with a Gather Amount Mutation. Notice the green level numbers on its wings.
+File:Wrong radioactivity emoji.png|Bees with the [[Glitches#Translation Glitch|wrong radiation emoji.]]
+</gallery>
+
+==Trivia==
+*It is possible to obtain mutations that are almost entirely useless to certain bees. These include:
+**An Attack Mutation on [[Baby Bee]], since it is unable to attack.
+***While Attack mutations do not allow Baby Bee to attack, it will still add to the player's total attack, which can buff [[Passive Abilities#Star Saw|Star Saw]].
+**A Bee Ability Rate mutation on an ungifted [[Basic Bee]] or [[Brave Bee]] without a [[Beequip]] adding an ability, both of which lack abilities.
+** An Energy mutation on a [[Photon Bee]] or [[Exhausted Bee]], as both bees have infinite energy.
+***However, this still increases the amount of nectar the two bees can sip from a Planter.
+*The {{Cost|Beesmas Tree Hat|4=0}} Beequip requires a bee to have a mutation to be equipped, making any mutation potentially useful for any bee.
+*The {{Cost|Bubble Light|4=0}} Beequip requires a bee to have an Energy mutation to be equipped.
+*When mutating a bee, any equipped Beequip is automatically unequipped and must be re-equipped by the player if they wish to continue using it.
+*Depending on the game's language, the [[Glitches#Translation Glitch|radiation emoji might be changed]].
+
+[[Category:Mechanics]]

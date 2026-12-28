@@ -1,0 +1,19 @@
+<div class="mw-collapsible" id="mw-customcollapsible-MMM-SQUARE1">
+<div class="mw-collapsible" id="mw-customcollapsible-MMM-SQUARE-{{{X|1}}}-{{{Y|1}}}">
+<div class="mw-customtoggle-MMM-SQUARE-{{{X|1}}}-{{{Y|1}}} mw-customtoggle-MMM-SQUARE1 mw-customtoggle-MMM-SQUARE2 mw-customtoggle-MMM-{{{Name}}}{{{Square}}}" style="width:50px;height:50px;border:solid 2px gray;"></div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-MMM-SQUARE-{{{X|1}}}-{{{Y|1}}}">
+<div style="width:50px;height:50px;border:solid 2px gray;">[[File:{{{Name|Treat}}}.png|45px]]</div>
+</div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-MMM-SQUARE2">
+<div class="mw-collapsible" id="mw-customcollapsible-MMM-SQUARE-{{{X|1}}}-{{{Y|1}}}">
+<div class="mw-customtoggle-MMM-SQUARE-{{{X|1}}}-{{{Y|1}}} mw-customtoggle-MMM-{{{Name}}}{{{Square}}}" style="width:50px;height:50px;border:solid 2px gray;"></div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-MMM-SQUARE-{{{X|1}}}-{{{Y|1}}}">
+<div style="width:50px;height:50px;border:solid 2px gray;">[[File:{{{Name|Treat}}}.png|45px]]</div>
+</div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-MMM-{{{Name|Treat}}}PAIR">
+<div style="width:50px;height:50px;border:solid 2px gray;">[[File:{{{Name|Treat}}}.png|45px]]</div>
+</div>

@@ -1,0 +1,4 @@
+<span style="{{#ifeq:{{{noline|-}}}|||border-bottom:1px dotted gray; }}cursor:help;{{#if:{{{style|}}}| {{{style}}}}}" title="{{{tiptext|{{{2|{{{1|Missing tip.}}}}}}}}}">{{{text|{{{1|''Missing text.''}}}}}}</span><noinclude>
+[[Category:Templates]]
+[[Category:Templates used on any main page]]
+</noinclude>

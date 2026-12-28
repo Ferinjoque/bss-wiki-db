@@ -1,0 +1,21 @@
+<noinclude>I'm stopping the project (for now only I think). Feel free to improvise or use it if you want idk [[Message_Wall:ItsMarithical|~ Mario]]
+
+whar is this
+<span style="text-shadow: teal 0 0 4px, lavender 0 4px 7px, #4da6ff 0 -4px 7px"><b>[[User:TsunamiTheWindyBee|— Tsunami]] ([[Message Wall:TsunamiTheWindyBee|✉️]])</b></span> 23:32, 1 August 2025 (UTC)</noinclude>
+
+<onlyinclude>
+{{BeeMenu/Color
+ |color={{{color|}}}
+ |image={{{image}}}
+ |gifted-image={{{gifted-image}}}
+ |name={{{name}}}
+ |description={{{description}}}
+ |rarity={{{rarity}}}
+ |rarity-color={{{rarity-color}}}
+ |energy={{{energy}}}
+ |speed={{{speed}}}
+ |attack={{{attack}}}
+ |color-scheme={{{color-scheme}}}
+ |gifted-color-scheme={{{gifted-color-scheme}}}
+}}
+</onlyinclude>

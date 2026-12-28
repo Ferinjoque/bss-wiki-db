@@ -1,0 +1,8 @@
+<includeonly><span id="TimezoneUserbox">{{Userbox
+|bordercolor=#2475cd
+|textbg=#e2f2ff
+|fontcolor=#000
+|image=[[File:Clock.png|40px]]
+|text=It is '''{{#time:g:i A|{{#invoke:Timezones|find_offset|{{{timezone|UTC}}}}} hours}}''' in this user's timezone. <small>({{#invoke:Timezones|find_name|{{{timezone|UTC}}}}})</small> [[File:CDL-Refresher.png|10px|link={{fullurl:{{FULLPAGENAME}}#TimezoneUserbox|action=purge}}|Refresh the time]]
+}}</span></includeonly>
+<noinclude>{{documentation}} [[Category:Userboxes]]</noinclude>

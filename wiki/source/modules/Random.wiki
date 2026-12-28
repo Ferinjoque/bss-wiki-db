@@ -1,0 +1,25 @@
+local random = {}
+
+local getArgs = require('Dev:Arguments').getArgs
+
+function random.rand(frame)
+	local args = getArgs(frame, {
+		frameOnly = true, 
+		removeBlanks = true, 
+	})
+	
+	if args[1] == nil then
+		return error("Template error! Upper bound not provided.")
+	end
+	
+	math.randomseed(os.time(os.date('*t')))
+	
+	if type(args[2]) == 'number' then
+		for i=1,frame.args[2] do
+			math.random(args[1]);
+		end
+	end
+
+	return math.random(args[1])
+end
+return random

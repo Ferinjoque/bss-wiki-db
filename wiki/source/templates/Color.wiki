@@ -1,0 +1,55 @@
+<includeonly>{{#invoke:Color template|main}}</includeonly><noinclude>
+This template creates colorful item link. It works on [[Module:Color template|Lua module]].
+
+== Usage ==
+<code><nowiki>{{</nowiki> Color | ''&lt;item name&gt;'' | ''&lt;text&gt; '''(optional)''''' | ''&lt;additional text&gt; '''(optional)''''' <nowiki>}}</nowiki></code>
+
+; First parameter
+Item name. See [[#List of possible items]] for the list of items.
+
+; Second parameter
+Text of the link. By default it uses the value of the first parameter.
+
+; Third value
+Additional text.
+
+== Disabling the color schemes ==
+The color schemes are disabled by default.
+
+To enable/disable it, go to any wiki article and check the right rail for a settings panel. Find the option '''Enable extra colors for items''', and check/uncheck the checkbox to toggle the color schemes. <br>
+Alternatively, visit [[Special:Preferences#mw-prefsection-gadgets]] and toggle the '''Color Toggle''' gadget.
+
+If, for whatever reason, the above methods do not work, add this to [[Special:MyPage/common.css]] (PC) and/or [[Special:MyPage/FandomMobile.css]] (Mobile):
+<syntaxhighlight lang="css">
+.mw-parser-output .revertAllClass {
+	all: !important;
+}
+</syntaxhighlight>
+
+== Examples ==
+{| class="wikitable"
+! Code !! Result
+|-
+| <code><nowiki>{{Color}}</nowiki></code> || {{Color}}
+|-
+| <code><nowiki>{{Color|This Item Does Not Exist}}</nowiki></code> || {{Color|This Item Does Not Exist}}
+|-
+| <code><nowiki>{{Color|Robux}}</nowiki></code> || {{Color|Robux}}
+|-
+| <code><nowiki>{{Color|Red Drive}}</nowiki></code> || {{Color|Red Drive}}
+|-
+| <code><nowiki>{{Color|Red Drive|Test}}</nowiki></code> || {{Color|Red Drive|Test}}
+|-
+| <code><nowiki>{{Color|Red Drive|3=&amp;#32;More text}}</nowiki></code> || {{Color|Red Drive|3=&#32;More text}}
+|-
+| <code><nowiki>{{Color|Red Drive|Test|&amp;#32;More text}}</nowiki></code> || {{Color|Red Drive|Test|&#32;More text}}
+|}
+
+== Editing ==
+Refer to [[Module:Item data]] and [[Template:Color/styles.css]] for more details.
+
+== List of possible items ==
+{{#invoke:Color template|docsTable}}
+[[Category:Templates]]
+[[Category:Templates_used_on_any_main_page]]
+</noinclude>

@@ -1,0 +1,19 @@
+<includeonly><onlyinclude>{| cellspacing="0" cellpadding="0" style="text-align:left; float:{{{float|left}}}; margin:0.2em; margin-top:0.1em; margin-bottom:0.1em; padding:0; border-style:solid; height:{{{height|45}}}px; width:{{{width|238}}}px; border-width:{{{bwidth|1}}}px; border-color:{{{bcolor|{{{border-c|{{{1|#aaa}}}}}}}}}; border-collapse:collapse; background:{{{2|{{{mainbg|{{{info-c|#f8f8f8}}}}}}}}}; font-size: 12px"
+|-
+	{{<!-- 
+-->		{{#if:{{{3|}}}{{{lcontent|}}}{{{id|}}}|Userbox/Section|Blk}}<!-- 
+-->		|style=text-align:center; vertical-align:middle; padding:0; style=height: {{{height|45}}}px; width: {{{lwidth|45}}}px; background: {{{1|{{{lbg|{{{id-c|#d8d8d8}}}}}}}}}; font-size: {{{5|{{{lsize|1.6em}}}}}}; color: {{{lcolor|black}}};<!-- 
+-->		|content={{{3|{{{lcontent|{{{id|}}}}}}}}}<!-- 
+-->	}}<!-- 
+-->	{{<!-- 
+-->		{{#if:{{{4|}}}{{{content|}}}{{{info|}}}|Userbox/Section|Blk}}<!-- 
+-->		|style=padding:0 4px; vertical-align:middle; line-height:125%; height: {{{height|45}}}px; font-size: {{#if:{{{info-s|}}}|{{{info-s}}}pt|{{{size|0.9em}}}}}; color: {{{color|black}}};<!--
+-->		|content={{{4|{{{content|{{{info|}}}}}}}}}<!-- 
+-->	}}<!-- 
+-->	{{<!-- 
+-->		{{#if:{{{rcontent|}}}|Userbox/Section|Blk}}<!-- 
+-->		|style=text-align:center; vertical-align:middle; padding:0; height: {{{height|45}}}px; width: {{{rwidth|45}}}px; background: {{{rbg|#d8d8d8}}}; font-size: {{{rsize|1.6em}}}; color: {{{rcolor|black}}};<!-- 
+-->		|content={{{rcontent|}}}<!-- 
+-->	}}
+|}</onlyinclude></includeonly><noinclude><br style="clear:both;" />
+{{documentation}}</noinclude>

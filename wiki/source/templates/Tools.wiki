@@ -1,0 +1,25 @@
+{{clear}}
+<templatestyles src="Template:Items/styles.css" />
+{| class="mw-collapsible mw-collapsed NavTable" 
+! colspan="2" class="NavTitle" | Tools
+|-
+
+<!--POLLEN COLLECTORS-->
+
+! class="NavCategory" | Pollen<br>Collectors
+| class="NavLinks NavLinksBasicOdd" | '''[[File:Hivesticker scooper.png|25px|link=Scooper]] [[Scooper]] • [[File:Hivesticker rake.png|25px|link=Rake]] [[Rake]] • [[File:Hivesticker clippers.png|25px|link=Clippers]] [[Clippers]] • [[File:Hivesticker magnet.png|25px|link=Magnet]] [[Magnet]] • [[File:Hivesticker vacuum.png|25px|link=Vacuum]] [[Vacuum]] • [[File:Hivesticker super-scooper.png|25px|link=Super-Scooper]] [[Super-Scooper]] • [[File:Hivesticker pulsar.png|25px|link=Pulsar]] [[Pulsar]] • [[File:Hivesticker electro-magnet.png|25px|link=Electro-Magnet]] [[Electro-Magnet]] • [[File:Hivesticker scissors.png|25px|link=Scissors]] [[Scissors]] • [[File:Hivesticker honey dipper.png|25px|link=Honey Dipper]] [[Honey Dipper]] • [[File:Hivesticker bubble wand.png|25px|link=Bubble Wand]] [[Bubble Wand]] • [[File:Hivesticker scythe.png|25px|link=Scythe]] [[Scythe]] • {{ILink|Sticker-Seeker}} • [[File:Hivesticker golden rake.png|25px|link=Golden Rake]] [[Golden Rake]] • [[File:Hivesticker spark staff.png|25px|link=Spark Staff]] [[Spark Staff]] • [[File:Hivesticker porcelain dipper.png|25px|link=Porcelain Dipper]] [[Porcelain Dipper]] • [[File:Hivesticker petal wand.png|25px|link=Petal Wand]] [[Petal Wand]] • [[File:Hivesticker dark scythe.png|25px|link=Dark Scythe]] [[Dark Scythe]] • [[File:Hivesticker tide popper.png|25px|link=Tide Popper]] [[Tide Popper]] • [[File:Hivesticker gummyballer.png|25px|link=Gummyballer]] [[Gummyballer]]'''
+|-
+
+<!--SPRINKLERS-->
+
+! class="NavCategory" | Sprinklers
+| class="NavLinks NavLinksBasicEven" | '''{{ILink|Basic Sprinkler}} • {{ILink|Silver Soakers}} • {{ILink|Golden Gushers}} • {{ILink|Diamond Drenchers}} • {{ILink|The Supreme Saturator}}'''
+|-
+
+<!--GLIDING TOOLS-->
+
+! class="NavCategory" | Gliding<br>Tools
+| class="NavLinks NavLinksBasicOdd" | '''{{ILink|Parachute}} • {{ILink|Glider}}'''
+|}<noinclude>[[Category:Templates]]
+[[Category:Templates used on any main page]]
+</noinclude>

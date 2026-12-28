@@ -1,0 +1,101 @@
+<infobox>
+  <title source="title1">
+    <default>{{PAGENAME}}</default>
+  </title>
+  <image source="image1">
+    <caption source="caption1"/>
+  </image>
+  <data source="hive_slots/bees">
+    <label>Hive Slots/Bees</label>
+  </data>
+  <group>
+    <header>Main Equipments (as of now)</header>
+    <data source="head_gear">
+      <label>Head Gear</label>
+    </data>
+    <data source="pollen_bag">
+      <label>Pollen Bag</label>
+    </data>
+    <data source="belt">
+      <label>Belt</label>
+    </data>
+    <data source="boots">
+      <label>Boots</label>
+    </data>
+    <data source="right_shoulder">
+      <label>Right Shoulder</label>
+    </data>
+    <data source="left_shoulder">
+      <label>Left Shoulder</label>
+    </data>
+    <data source="tool">
+      <label>Tool</label>
+    </data>
+  </group>
+  <group>
+    <header>Amulets</header>
+    <data source="moon">
+      <label>Moon </label>
+    </data>
+    <data source="stump">
+      <label>Stump</label>
+    </data>
+    <data source="stick_bug">
+      <label>Stick Bug</label>
+    </data>
+    <data source="king_beetle">
+      <label>King Beetle</label>
+    </data>
+    <data source="star">
+      <label>Star</label>
+    </data>
+    <data source="ant">
+      <label>Ant</label>
+    </data>
+  </group>
+</infobox>
+<noinclude>
+Example usage:
+<pre>
+{{Statistic
+
+  | title1=Example
+
+  | image1=Example
+
+  | caption1=Example
+
+  | hive_slots/bees=Example
+
+  | head_gear=Example
+
+  | pollen_bag=Example
+
+  | belt=Example
+
+  | boots=Example
+
+  | right_shoulder=Example
+
+  | left_shoulder=Example
+
+  | tool=Example
+
+  | moon=Example
+
+  | stump=Example
+
+  | stick_bug=Example
+
+  | king_beetle=Example
+
+  | star=Example
+
+  | ant=Example
+
+}}
+</pre>
+<templatedata>
+{"params":{"title1":{"suggested":true},"image1":{"suggested":true},"caption1":{"suggested":true},"hive_slots\/bees":{"suggested":true},"head_gear":{"suggested":true},"pollen_bag":{"suggested":true},"belt":{"suggested":true},"boots":{"suggested":true},"right_shoulder":{"suggested":true},"left_shoulder":{"suggested":true},"tool":{"suggested":true},"moon":{"suggested":true},"stump":{"suggested":true},"stick_bug":{"suggested":true},"king_beetle":{"suggested":true},"star":{"suggested":true},"ant":{"suggested":true}},"sets":[],"maps":{}}
+</templatedata>
+</noinclude>

@@ -1,0 +1,54 @@
+{{DailyCheck}}
+''(Leaderboard as of 2026-07-22)''
+
+{{LB
+|name1=Penangwen|amount1=9,422,034
+|name2=spidersgirl1|amount2=8,392,779
+|name3=SpazEternal|amount3=7,626,498
+|name4=Shaungirl66|amount4=6,397,422
+|name5=riaz1987|amount5=6,186,782
+|name6=KAR573N|amount6=6,174,501
+|name7=7Elevenss|amount7=5,727,968
+|name8=Morengatrees|amount8=5,602,894
+|name9=etarakro|amount9=5,390,315
+|name10=WhiteHiveKing|amount10=5,353,774}}
+
+The '''All-Time Top Battlers''' (also called '''Top Battlers (Most [[Battle Points]])''') is one of the {{WikiVariables|LeaderboardCount}} [[leaderboards]] in the game. This leaderboard shows how many battle points players have collected over time. It shows 10 leaderboard positions at one time. The player can scroll down the leaderboard to see more players, all the way to the 100th place. Only legitimate players appear on the leaderboards for lengths of time (hackers/exploiters will be removed). Battle points are collected from certain mobs in the game.
+
+If the player steps on the white pad in front of it, the message, <span style="background-color:#0090BF; color:white;">"You have x Battle Points"</span>, x being the number of battle points, will appear.
+
+== Location ==
+It is located beside [[Panda Bear]] on an elevated yellow platform, in front of the [[Bamboo Field]] and behind the [[Blue Flower Field]].
+
+==Achievements==
+{| class="fandom-table"
+!Date
+!Event/Milestone
+|-
+|August 10, 2019
+|MunkNull was the first player, excluding hackers/exploiters, who obtained a total of '''1 million battle points'''. 
+|-
+| September–November, 2020 
+|Sugarsmacks12 was the first player who obtained a total of '''2 million battle points'''. 
+|-
+|September–October, 2021
+|Penangwen was the first player who obtained a total of '''3 million battle points'''. 
+|-
+|September–October, 2022 
+|Penangwen was the first player who obtained a total of '''4 million battle points'''. 
+|-
+|July 26, 2023
+|Penangwen was the first player who obtained a total of '''5 million battle points'''. 
+|-
+|April–May, 2024
+|Penangwen was the first player who obtained a total of '''6 million battle points'''. 
+|}
+==Trivia==
+*It is one of the two leaderboards to be in the game in its release, the other being the [[Global Top Honeymakers Leaderboard]].
+*Penangwen has been number one on this leaderboard since 2021, having the longest stay at the number one spot throughout all of the leaderboards in the game.
+*[[Bubble Bee Man]] used to be located behind this leaderboard before being moved to the [[Bear Gate|30 Bee Zone]] in the [[Updates#2019-12-23|Beesmas 2019 update]].
+
+{{MapNav}}
+[[Category:Locations]]
+[[Category:Leaderboards]]
+[[Category:5 Bee Zone]]

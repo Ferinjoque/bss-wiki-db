@@ -1,0 +1,8 @@
+'''Quest bees''' are similar to [[bears]] such as [[Black Bear]] and [[Mother Bear]], but they are [[bees]]. These bees consist of [[Gifted Riley Bee]], [[Gifted Bucko Bee]],  [[Honey Bee (NPC)|Honey Bee]], and [[Digital Bee (NPC)|Digital Bee]]. Currently, all quest bees are [[Bees/Epic|Epic bees]] except for Digital Bee.
+
+Unlike quest bears, quest bees can't talk to players without the help of a [[translator]]. The only exception to this is the Honey Bee NPC.
+
+Quest bees give an infinite number of [[quests]] that continuously ramp up in difficulty. (Except Digital Bee, who  only gives three quests.)
+[[Category:Bees]]
+[[Category:NPC]]
+[[Category:Quest Giver]]

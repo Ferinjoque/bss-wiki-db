@@ -1,0 +1,51 @@
+This template creates colorful item text. It works on [[Module:Cost template|Lua module]].
+
+== Usage ==
+{{T|Cost|item name|amount|additional text|force plurality}}
+{| class=wikitable
+! Parameter
+! Value
+! Required
+|-
+| Item name || See [[#List of possible items]] for the list of items. || Yes
+|-
+| amount || The number of those items.  If left blank, no number is displayed, and the item is shown in plural form || No
+|-
+| Additional text || Any additional text to show next to the item || No
+|-
+| Force pluraity || If set to a truth value (anything not 0 or empty), forces the item to be shown in singular form. This is useful if you don't want to add the second parameter, but wants the item to be displayed in singular form. || No
+|}
+== Disabling the color schemes ==
+The color schemes are disabled by default.
+
+To enable/disable it, go to any wiki article and check the right rail for a settings panel. Find the option '''Enable extra colors for items''', and check/uncheck the checkbox to toggle the color schemes. <br>
+Alternatively, visit [[Special:Preferences#mw-prefsection-gadgets]] and toggle the '''Color Toggle''' gadget.
+
+If, for whatever reason, the above methods do not work, add this to [[Special:MyPage/common.css]] (PC) and/or [[Special:MyPage/FandomMobile.css]] (Mobile):
+<syntaxhighlight lang="css">
+.mw-parser-output .revertAllClass {
+	all: !important;
+}
+</syntaxhighlight>
+== Examples ==
+{| class="wikitable"
+! Code !! Result
+|-
+| <code><nowiki>{{Cost|Ticket}}</nowiki></code> || {{Cost|Ticket}}
+|-
+| <code><nowiki>{{Cost|This Item Does Not Exist}}</nowiki></code> || {{Cost|This Item Does Not Exist}}
+|-
+| <code><nowiki>{{Cost|Ticket|1}}</nowiki></code> || {{Cost|Ticket|1}}
+|-
+| <code><nowiki>{{Cost|Ticket|5}}</nowiki></code> || {{Cost|Ticket|5}}
+|-
+| <code><nowiki>{{Cost|Ticket|10|(Whoen receiving quest)}}</nowiki></code> || {{Cost|Ticket|10|(When receiving quest)}}
+|-
+| <code><nowiki>{{Cost|Cog||This will be singular|1}}</nowiki></code> || {{Cost|Cog||This will be singular|0}}
+|-
+| <code><nowiki>{{Cost|Cog||This will be plural}}</nowiki></code> || {{Cost|Cog||This will be plural}}
+|}
+== Editing ==
+Refer to [[Module:Item data]] for more details.
+== List of possible items ==
+{{#invoke:Cost template|docsTable}}[[Category:Templates]][[Category:Templates used on any main page]]

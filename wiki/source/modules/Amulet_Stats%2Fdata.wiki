@@ -1,0 +1,2921 @@
+-- This code is taken directly from the game, with minor modifications (most major of which being adding the Quality block to calculate quality of amulet).
+-- If any information is incorrect, please be sure to have solid proof.
+local data = {};
+local baseStarAmulet = { 
+	{
+		Type = "BaseProductionRate", 
+		Value = { 1.05, 1.15 }, 
+		Op = "Mul"
+	}, 
+	{
+		Type = "PollenBonus", 
+		Value = { 0.05, 0.15 }, 
+		Op = "Add"
+	}, 
+	{
+		Type = "PollenBonus", 
+		Value = { 0.15, 0.5 }, 
+		Op = "Add", 
+		Params = {
+			Color = "White"
+		}
+	},
+	{
+		Type = "PollenBonus", 
+		Value = { 0.15, 0.5 }, 
+		Op = "Add", 
+		Params = {
+			Color = "Red"
+		}
+	},
+	{
+		Type = "PollenBonus", 
+		Value = { 0.15, 0.5 }, 
+		Op = "Add", 
+		Params = {
+			Color = "Blue"
+		}
+	},
+	{
+		Type = "BeeAbilityRate", 
+		Value = { 0.01, 0.05 }, 
+		Op = "Add"
+	},
+	{
+		Type = "CriticalChance", 
+		Value = { 0.01, 0.05 }, 
+		Op = "Add"
+	},
+	{
+		Type = "PollenBonus", 
+		Value = { 0.15, 0.5 }, 
+		Op = "Add",
+		Params = {
+			Tag = "Bee Gather"
+		}
+	},
+	{
+		Type = "PollenConversion", 
+		Value = { 0.03, 0.1 }, 
+		Op = "Add"
+	} 
+};
+local translatedBaseStarAmulet = (function ()
+	local v5 = {};
+	
+	for v6, v7 in ipairs(baseStarAmulet) do
+		local v9 = {};
+		for v10, v11 in pairs(v7) do
+			v9[v10] = v11;
+		end;
+		table.insert(v5, v9);
+	end
+
+	return v5;
+end)();
+
+local abilitiesStarAmulet = {
+	{
+		Type = "PlayerAbility", 
+		Value = { 1 }, 
+		Op = "Add", 
+		Params = {
+			Ability = "Guiding Star"
+		}
+	},
+	{
+		Type = "PlayerAbility", 
+		Value = { 1 }, 
+		Op = "Add", 
+		Params = {
+			Ability = "Pop Star"
+		}
+	},
+	{
+		Type = "PlayerAbility", 
+		Value = { 1 }, 
+		Op = "Add", 
+		Params = {
+			Ability = "Star Shower"
+		}
+	},
+	{
+		Type = "PlayerAbility", 
+		Value = { 1 }, 
+		Op = "Add", 
+		Params = {
+			Ability = "Gummy Star"
+		}
+	},
+	{
+		Type = "PlayerAbility", 
+		Value = { 1 }, 
+		Op = "Add", 
+		Params = {
+			Ability = "Scorching Star"
+		}
+	},
+	{
+		Type = "PlayerAbility", 
+		Value = { 1 }, 
+		Op = "Add", 
+		Params = {
+			Ability = "Star Saw"
+		}
+	} 
+};
+local translatedAbilitiesStarAmulet = (function()
+	local v12 = {};
+	for v13, v14 in ipairs(abilitiesStarAmulet) do
+		local v16 = {};
+		for v17, v18 in pairs(v14) do
+			v16[v17] = v18;
+		end;
+		table.insert(v12, v16);				
+	end;
+	return v12;
+end)()
+
+data["Bronze Star Amulet"] = {
+	Group = "Star", 
+	Model = "Bronze Star", 
+	Quality = {
+		Max = 45,
+		Range = {5, 45},
+		TableInterval = 5, 
+		Type = "gifted bee types"
+	},
+	Mods = {
+		{
+			Type = "ContainerSpaceMultiplier", 
+			Value = { 1.25 }, 
+			Op = "Mul"
+		},
+		{
+			Select = 2, 
+			Pool = translatedBaseStarAmulet
+		}
+	}
+};
+data["Silver Star Amulet"] = {
+	Group = "Star", 
+	Model = "Silver Star", 
+	Quality = {
+		Max = 45,
+		Range = {10, 45},
+		TableInterval = 5,
+		Type = "gifted bee types"
+	},
+	Mods = {
+		{
+			Type = "ContainerSpaceMultiplier", 
+			Value = { 1.5 }, 
+			Op = "Mul"
+		},
+		{
+			Select = 3, 
+			Pool = translatedBaseStarAmulet
+		}
+	}
+};
+data["Gold Star Amulet"] = {
+	Group = "Star", 
+	Model = "Gold Star", 
+	Quality = {
+		Max = 45,
+		Range = {20, 45},
+		TableInterval = 5,
+		Type = "gifted bee types"
+	},
+	Mods = {
+		{
+			Type = "ContainerSpaceMultiplier", 
+			Value = { 1.75 }, 
+			Op = "Mul"
+		},
+		{
+			Select = 4, 
+			Pool = translatedBaseStarAmulet
+		}
+	}
+};
+data["Diamond Star Amulet"] = {
+	Group = "Star", 
+	Model = "Diamond Star", 
+	Quality = {
+		Max = 45,
+		Range = {30, 45},
+		TableInterval = 3,
+		Type = "gifted bee types"
+	},
+	Mods = {
+		{
+			Type = "ContainerSpaceMultiplier", 
+			Value = { 2 }, 
+			Op = "Mul"
+		},
+		{
+			Select = 5, 
+			Pool = translatedBaseStarAmulet
+		},
+		{
+			Chance = 0.01, 
+			Select = 1, 
+			Pool = {
+				{
+					Type = "PlayerAbility", 
+					Value = { 1 }, 
+					Op = "Add", 
+					Params = {
+						Ability = "Guiding Star"
+					}
+				},
+				{
+					Type = "PlayerAbility", 
+					Value = { 1 }, 
+					Op = "Add", 
+					Params = {
+						Ability = "Star Shower"
+					}
+				}
+			}
+		}
+	}
+};
+data["Supreme Star Amulet"] = {
+	Group = "Star", 
+	Model = "Supreme Star", 
+	Quality = {
+		Max = 50,
+		Range = {40, 50},
+		TableInterval = 1,
+		Type = "gifted bee types"
+	},
+	Mods = {
+		{
+			Type = "ContainerSpaceMultiplier", 
+			Value = { 2.5 }, 
+			Op = "Mul"
+		},
+		{
+			Select = 5, 
+			Pool = {
+				{
+					Type = "BaseProductionRate", 
+					Value = { 1.05, 1.25 }, 
+					Op = "Mul"
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.05, 0.2 }, 
+					Op = "Add"
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.15, 0.7 }, 
+					Op = "Add", 
+					Params = {
+						Color = "White"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.15, 0.7 }, 
+					Op = "Add", 
+					Params = {
+						Color = "Red"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.15, 0.7 }, 
+					Op = "Add", 
+					Params = {
+						Color = "Blue"
+					}
+				},
+				{
+					Type = "BeeAbilityRate", 
+					Value = { 0.01, 0.07 }, 
+					Op = "Add"
+				},
+				{
+					Type = "CriticalChance", 
+					Value = { 0.01, 0.07 }, 
+					Op = "Add"
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.15, 0.7 }, 
+					Op = "Add",
+					Params = {
+						Tag = "Bee Gather"
+					}
+				},
+				{
+					Type = "PollenConversion", 
+					Value = { 0.03, 0.12 }, 
+					Op = "Add"
+				}
+			}
+		},
+		{
+			Select = 1,
+			overrideSelect = 2,
+			Pool = translatedAbilitiesStarAmulet
+		}
+	}
+};
+data["King Beetle Amulet"] = {
+	Group = "King Beetle", 
+	Model = "King Beetle", 
+	Quality = {
+		Max = 100,
+		TableInterval = 10,
+		Type = "kills"
+	},
+	Mods = {
+		{
+			Type = "BaseProductionRate", 
+			Value = { 0.25, 1 }, 
+			Op = "Add"
+		},
+		{
+			Select = 1, 
+			Pool = {
+				{
+					Type = "BeeAttack", 
+					Params = {
+						Color = "Red"
+					}, 
+					Value = { 0, 1 }, 
+					Op = "Add", 
+					Bias = { 1.5, 1 }, 
+					Resolution = 1
+				},
+				{
+					Type = "BeeAttack", 
+					Params = {
+						Color = "Blue"
+					}, 
+					Value = { 0, 1 }, 
+					Op = "Add", 
+					Bias = { 1.5, 1 }, 
+					Resolution = 1
+				},
+				{
+					Type = "BeeAttack", 
+					Value = { 0, 1 }, 
+					Op = "Add", 
+					Bias = { 3, 1 }, 
+					Resolution = 1
+				}
+			}
+		},
+		{
+			Select = 2, 
+			Pool = {
+				{
+					Type = "PollenBonus", 
+					Value = { 0.2, 1 }, 
+					Op = "Add", 
+					Params = {
+						Zone = "Mushroom Field"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.2, 1 }, 
+					Op = "Add", 
+					Params = {
+						Zone = "Blue Flower Field"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.2, 1 }, 
+					Op = "Add", 
+					Params = {
+						Zone = "Clover Field"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.2, 1 }, 
+					Op = "Add", 
+					Params = {
+						Zone = "Strawberry Field"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.2, 1 }, 
+					Op = "Add", 
+					Params = {
+						Zone = "Bamboo Field"
+					}
+				}
+			}
+		}
+	}
+};
+data["Moon Amulet"] = {
+	Group = "Moon", 
+	Model = "Moon", 
+	Quality = {
+		Max = 40,
+		TableInterval = 4,
+		Type = "amulets"
+	},
+	Mods = {
+		{
+			Type = "ContainerSpace", 
+			Value = { 25000, 250000 }, 
+			Op = "Add", 
+			LinearWithQuality = 0.24874999999999997, 
+			Resolution = 25000
+		},
+		{
+			Type = "TicketChance", 
+			Value = { 0.01, 0.05 }, 
+			Op = "Add", 
+			Chance = 0.01, 
+			Bias = { 20, 1 }
+		},
+		{
+			Type = "MovementCollection", 
+			Value = { 1, 3 }, 
+			Op = "Add", 
+			Chance = 0.02, 
+			Bias = { 20, 1 }, 
+			Resolution = 1
+		},
+		{
+			Select = 1, 
+			Pool = {
+				{
+					Type = "TreatBondMultiplier", 
+					Value = { 0.03, 0.1 }, 
+					Op = "Add", 
+					Bias = { 5, 1 }
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.2, 0.5 }, 
+					Op = "Add", 
+					Params = {
+						Color = "White"
+					}
+				}
+			}
+		},
+		{
+			Select = 1, 
+			Pool = {
+				{
+					Type = "PollenBonus", 
+					Value = { 0.01, 0.05 }, 
+					Op = "Add", 
+					Bias = { 10, 1 }
+				},
+				{
+					Type = "PollenValue", 
+					Value = { 0.02, 0.08 }, 
+					Op = "Add", 
+					Bias = { 10, 1 }
+				},
+				{
+					Type = "PollenConversion", 
+					Value = { 0.01, 0.05 }, 
+					Op = "Add", 
+					Bias = { 10000, 1 }
+				},
+				{
+					Type = "BattleBondMultiplier", 
+					Value = { 0.05, 0.12 }, 
+					Op = "Add", 
+					Bias = { 5, 1 }
+				},
+				{
+					Type = "CollectorPollenMultiplier", 
+					Value = { 0.1, 0.2 }, 
+					Op = "Add", 
+					Bias = { 10, 1 }
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.1, 0.25 }, 
+					Op = "Add", 
+					Bias = { 10, 1 },
+					Params = {
+						Tag = "Bee Gather"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.5, 1.5 }, 
+					Op = "Add", 
+					Params = {
+						Zone = "Pineapple Patch"
+					}
+				}
+			}
+		}
+	}
+};
+data["Bronze Ant Amulet"] = {
+	Group = "Ant", 
+	Model = "Bronze Ant", 
+	Quality = {
+		Max = 400,
+		Range = {0, 24},
+		TableInterval = 3,
+		Type = "kills"
+	},
+	Mods = {
+		{
+			Type = "BaseProductionRate", 
+			Value = { 0.15, 0.35 }, 
+			Op = "Add"
+		},
+		{
+			Select = 2, 
+			Pool = {
+				{
+					Type = "PollenBonus", 
+					Value = { 0.01, 0.05 }, 
+					Op = "Add", 
+					Params = {
+						Color = "White"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.01, 0.05 }, 
+					Op = "Add", 
+					Params = {
+						Color = "Red"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.01, 0.05 }, 
+					Op = "Add", 
+					Params = {
+						Color = "Blue"
+					}
+				}
+			}
+		}
+	}
+};
+data["Silver Ant Amulet"] = {
+	Group = "Ant", 
+	Model = "Silver Ant", 
+	Quality = {
+		Max = 400,
+		Range = {25, 49},
+		TableInterval = 3,
+		Type = "kills"
+	},
+	Mods = {
+		{
+			Type = "BaseProductionRate", 
+			Value = { 0.4, 0.6 }, 
+			Op = "Add"
+		},
+		{
+			Select = 1, 
+			Pool = {
+				{
+					Type = "PlayerMovespeed", 
+					Value = { 1 }, 
+					Op = "Add", 
+					Resolution = 1
+				},
+				{
+					Type = "CriticalChance", 
+					Value = { 0.01 }, 
+					Op = "Add"
+				},
+				{
+					Type = "CriticalPower", 
+					Value = { 0.05, 0.1 }, 
+					Op = "Add", 
+					Bias = { 3, 1 }
+				}
+			}
+		},
+		{
+			Select = 2, 
+			Pool = {
+				{
+					Type = "PollenBonus", 
+					Value = { 0.05, 0.1 }, 
+					Op = "Add", 
+					Params = {
+						Color = "White"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.05, 0.1 }, 
+					Op = "Add", 
+					Params = {
+						Color = "Red"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.05, 0.1 }, 
+					Op = "Add", 
+					Params = {
+						Color = "Blue"
+					}
+				}
+			}
+		}
+	}
+};
+data["Gold Ant Amulet"] = {
+	Group = "Ant", 
+	Model = "Gold Ant", 
+	Quality = {
+		Max = 400,
+		Range = {50, 99},
+		TableInterval = 7,
+		Type = "kills"
+	},
+	Mods = {
+		{
+			Type = "BaseProductionRate", 
+			Value = { 0.6, 0.8 }, 
+			Op = "Add"
+		},
+		{
+			Type = "BeeAttack", 
+			Value = { 0, 1 }, 
+			Op = "Add", 
+			Resolution = 1, 
+			Bias = { 20, 1 }, 
+			Chance = 0.05
+		},
+		{
+			Select = 1, 
+			Pool = {
+				{
+					Type = "PlayerMovespeed", 
+					Value = { 1, 2 }, 
+					Op = "Add", 
+					Resolution = 1
+				},
+				{
+					Type = "CriticalChance", 
+					Value = { 0.01, 0.02 }, 
+					Op = "Add", 
+					Bias = { 3, 1 }
+				},
+				{
+					Type = "CriticalPower", 
+					Value = { 0.1, 0.25 }, 
+					Op = "Add", 
+					Bias = { 3, 1 }
+				}
+			}
+		},
+		{
+			Select = 2, 
+			Pool = {
+				{
+					Type = "PollenBonus", 
+					Value = { 0.1, 0.15 }, 
+					Op = "Add", 
+					Params = {
+						Color = "White"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.1, 0.15 }, 
+					Op = "Add", 
+					Params = {
+						Color = "Red"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.1, 0.15 }, 
+					Op = "Add", 
+					Params = {
+						Color = "Blue"
+					}
+				}
+			}
+		}
+	}
+};
+data["Diamond Ant Amulet"] = {
+	Group = "Ant", 
+	Model = "Diamond Ant",
+	Quality = {
+		Max = 400,
+		Range = {100, 149},
+		TableInterval = 7,
+		Type = "kills"
+	},
+	Mods = {
+		{
+			Type = "BaseProductionRate", 
+			Value = { 0.8, 0.9 }, 
+			Op = "Add"
+		},
+		{
+			Select = 2, 
+			Pool = {
+				{
+					Type = "PlayerMovespeed", 
+					Value = { 2 }, 
+					Op = "Add", 
+					Resolution = 1
+				},
+				{
+					Type = "CriticalChance", 
+					Value = { 0.01, 0.02 }, 
+					Op = "Add", 
+					Bias = { 3, 1 }
+				},
+				{
+					Type = "CriticalPower", 
+					Value = { 0.25, 0.4 }, 
+					Op = "Add", 
+					Bias = { 3, 1 }
+				}
+			}
+		},
+		{
+			Select = 2, 
+			Pool = {
+				{
+					Type = "PollenBonus", 
+					Value = { 0.15, 0.2 }, 
+					Op = "Add", 
+					Params = {
+						Color = "White"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.15, 0.2 }, 
+					Op = "Add", 
+					Params = {
+						Color = "Red"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.15, 0.2 }, 
+					Op = "Add", 
+					Params = {
+						Color = "Blue"
+					}
+				}
+			}
+		}
+	}
+};
+data["Supreme Ant Amulet"] = {
+	Group = "Ant", 
+	Model = "Supreme Ant", 
+	Quality = {
+		Max = 400,
+		Range = {150, math.huge},
+		TableInterval = 25,
+		Type = "kills"
+	},
+	Mods = {
+		{
+			Type = "BaseProductionRate", 
+			Value = { 0.9, 1.1 }, 
+			Op = "Add"
+		},
+		{
+			Select = 3, 
+			Pool = {
+				{
+					Type = "PlayerMovespeed", 
+					Value = { 2, 3 }, 
+					Op = "Add", 
+					Resolution = 1, 
+					Bias = { 20, 1 }
+				},
+				{
+					Type = "CriticalChance", 
+					Value = { 0.02, 0.03 }, 
+					Op = "Add", 
+					Bias = { 10, 1 }
+				},
+				{
+					Type = "CriticalPower", 
+					Value = { 0.35, 0.5 }, 
+					Op = "Add", 
+					Bias = { 3, 1 }
+				},
+				{
+					Type = "BeeAttack", 
+					Value = { 1 }, 
+					Op = "Add", 
+					Resolution = 1, 
+					Bias = { 20, 1 }
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.01, 0.05 }, 
+					Op = "Add", 
+					Bias = { 10, 1 }
+				}
+			}
+		},
+		{
+			Select = 2, 
+			Pool = {
+				{
+					Type = "PollenBonus", 
+					Value = { 0.2, 0.3 }, 
+					Op = "Add", 
+					Params = {
+						Color = "White"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.2, 0.3 }, 
+					Op = "Add", 
+					Params = {
+						Color = "Red"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.2, 0.3 }, 
+					Op = "Add", 
+					Params = {
+						Color = "Blue"
+					}
+				}
+			}
+		}
+	}
+};
+data["Bronze Shell Amulet"] = {
+	Group = "Shell", 
+	Model = "Bronze Shell", 
+	Quality = {
+		Max = "?",
+		Type = "kills"
+	},
+	Mods = {
+		{
+			Type = "GooAmount", 
+			Value = { 0.01, 0.02 }, 
+			Op = "Add"
+		},
+		{
+			Select = 1, 
+			Pool = {
+				{
+					Type = "HoneyFromTokens", 
+					Value = { 0.1, 0.15 }, 
+					Op = "Add"
+				},
+				{
+					Type = "BattleBondMultiplier", 
+					Value = { 0.01, 0.05 }, 
+					Op = "Add"
+				},
+				{
+					Type = "BaseConversionRate", 
+					Value = { 2, 6 }, 
+					Op = "Add", 
+					Resolution = 1
+				},
+				{
+					Type = "DamageReduction", 
+					Value = { 0.02, 0.03 }, 
+					Op = "Add"
+				},
+				{
+					Type = "CollectorPollenMultiplier", 
+					Value = { 0.01, 0.03 }, 
+					Op = "Add"
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.01, 0.01 }, 
+					Op = "Add"
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.08, 0.14 }, 
+					Op = "Add", 
+					Params = {
+						Color = "White"
+					}
+				},
+				{
+					Type = "GooConversion", 
+					Value = { 0.02, 0.03 }, 
+					Op = "Add"
+				}
+			}
+		},
+		{
+			Type = "PollenBonus", 
+			Value = { 0.1, 0.25 }, 
+			Op = "Add", 
+			Params = {
+				Zone = "Stump Field"
+			}
+		},
+		{
+			Select = 1, 
+			Pool = {
+				{
+					Type = "PollenBonus", 
+					Value = { 0.05, 0.1 }, 
+					Op = "Add", 
+					Params = {
+						Zone = "Cactus Field"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.05, 0.1 }, 
+					Op = "Add", 
+					Params = {
+						Zone = "Pineapple Patch"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.05, 0.1 }, 
+					Op = "Add", 
+					Params = {
+						Zone = "Pumpkin Patch"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.05, 0.1 }, 
+					Op = "Add", 
+					Params = {
+						Zone = "Dandelion Field"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.05, 0.1 }, 
+					Op = "Add", 
+					Params = {
+						Zone = "Clover Field"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.05, 0.1 }, 
+					Op = "Add", 
+					Params = {
+						Zone = "Spider Field"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.05, 0.1 }, 
+					Op = "Add", 
+					Params = {
+						Zone = "Sunflower Field"
+					}
+				}
+			}
+		}
+	}
+};
+data["Silver Shell Amulet"] = {
+	Group = "Shell", 
+	Model = "Silver Shell", 
+	Quality = {
+		Max = "?",
+		Type = "kills"
+	},
+	Mods = {
+		{
+			Type = "GooAmount", 
+			Value = { 0.02, 0.04 }, 
+			Op = "Add"
+		},
+		{
+			Select = 2, 
+			Pool = {
+				{
+					Type = "HoneyFromTokens", 
+					Value = { 0.15, 0.25 }, 
+					Op = "Add"
+				},
+				{
+					Type = "BattleBondMultiplier", 
+					Value = { 0.03, 0.08 }, 
+					Op = "Add"
+				},
+				{
+					Type = "BaseConversionRate", 
+					Value = { 6, 10 }, 
+					Op = "Add", 
+					Resolution = 1
+				},
+				{
+					Type = "DamageReduction", 
+					Value = { 0.03, 0.04 }, 
+					Op = "Add"
+				},
+				{
+					Type = "CollectorPollenMultiplier", 
+					Value = { 0.03, 0.06 }, 
+					Op = "Add"
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.01, 0.02 }, 
+					Op = "Add"
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.15, 0.2 }, 
+					Op = "Add", 
+					Params = {
+						Color = "White"
+					}
+				},
+				{
+					Type = "GooConversion", 
+					Value = { 0.03, 0.04 }, 
+					Op = "Add"
+				}
+			}
+		},
+		{
+			Type = "PollenBonus", 
+			Value = { 0.26, 0.35 }, 
+			Op = "Add", 
+			Params = {
+				Zone = "Stump Field"
+			}
+		},
+		{
+			Select = 1, 
+			Pool = {
+				{
+					Type = "PollenBonus", 
+					Value = { 0.08, 0.15 }, 
+					Op = "Add", 
+					Params = {
+						Zone = "Cactus Field"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.08, 0.15 }, 
+					Op = "Add", 
+					Params = {
+						Zone = "Pineapple Patch"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.08, 0.15 }, 
+					Op = "Add", 
+					Params = {
+						Zone = "Pumpkin Patch"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.08, 0.15 }, 
+					Op = "Add", 
+					Params = {
+						Zone = "Dandelion Field"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.08, 0.15 }, 
+					Op = "Add", 
+					Params = {
+						Zone = "Clover Field"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.08, 0.15 }, 
+					Op = "Add", 
+					Params = {
+						Zone = "Spider Field"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.08, 0.15 }, 
+					Op = "Add", 
+					Params = {
+						Zone = "Sunflower Field"
+					}
+				}
+			}
+		}
+	}
+};
+data["Gold Shell Amulet"] = {
+	Group = "Shell", 
+	Model = "Gold Shell", 
+	Quality = {
+		Max = "?",
+		Type = "kills"
+	},
+	Mods = {
+		{
+			Type = "GooAmount", 
+			Value = { 0.05, 0.08 }, 
+			Op = "Add"
+		},
+		{
+			Select = 2, 
+			Pool = {
+				{
+					Type = "HoneyFromTokens", 
+					Value = { 0.25, 0.35 }, 
+					Op = "Add"
+				},
+				{
+					Type = "BattleBondMultiplier", 
+					Value = { 0.08, 0.12 }, 
+					Op = "Add"
+				},
+				{
+					Type = "BaseConversionRate", 
+					Value = { 12, 15 }, 
+					Op = "Add", 
+					Resolution = 1
+				},
+				{
+					Type = "DamageReduction", 
+					Value = { 0.04, 0.05 }, 
+					Op = "Add"
+				},
+				{
+					Type = "CollectorPollenMultiplier", 
+					Value = { 0.06, 0.1 }, 
+					Op = "Add"
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.02, 0.03 }, 
+					Op = "Add"
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.21, 0.25 }, 
+					Op = "Add", 
+					Params = {
+						Color = "White"
+					}
+				},
+				{
+					Type = "GooConversion", 
+					Value = { 0.04, 0.06 }, 
+					Op = "Add"
+				}
+			}
+		},
+		{
+			Type = "PollenBonus", 
+			Value = { 0.36, 0.45 }, 
+			Op = "Add", 
+			Params = {
+				Zone = "Stump Field"
+			}
+		},
+		{
+			Select = 2, 
+			Pool = {
+				{
+					Type = "PollenBonus", 
+					Value = { 0.15, 0.2 }, 
+					Op = "Add", 
+					Params = {
+						Zone = "Cactus Field"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.15, 0.2 }, 
+					Op = "Add", 
+					Params = {
+						Zone = "Pineapple Patch"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.15, 0.2 }, 
+					Op = "Add", 
+					Params = {
+						Zone = "Pumpkin Patch"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.15, 0.2 }, 
+					Op = "Add", 
+					Params = {
+						Zone = "Dandelion Field"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.15, 0.2 }, 
+					Op = "Add", 
+					Params = {
+						Zone = "Clover Field"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.15, 0.2 }, 
+					Op = "Add", 
+					Params = {
+						Zone = "Spider Field"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.15, 0.2 }, 
+					Op = "Add", 
+					Params = {
+						Zone = "Sunflower Field"
+					}
+				}
+			}
+		}
+	}
+};
+data["Diamond Shell Amulet"] = {
+	Group = "Shell", 
+	Model = "Diamond Shell", 
+	Quality = {
+		Max = "?",
+		Type = "kills"
+	},
+	Mods = {
+		{
+			Type = "GooAmount", 
+			Value = { 0.08, 0.1 }, 
+			Op = "Add"
+		},
+		{
+			Select = 2, 
+			Pool = {
+				{
+					Type = "HoneyFromTokens", 
+					Value = { 0.35, 0.4 }, 
+					Op = "Add"
+				},
+				{
+					Type = "BattleBondMultiplier", 
+					Value = { 0.12, 0.15 }, 
+					Op = "Add"
+				},
+				{
+					Type = "BaseConversionRate", 
+					Value = { 15, 20 }, 
+					Op = "Add", 
+					Resolution = 1
+				},
+				{
+					Type = "DamageReduction", 
+					Value = { 0.05, 0.05 }, 
+					Op = "Add"
+				},
+				{
+					Type = "CollectorPollenMultiplier", 
+					Value = { 0.1, 0.15 }, 
+					Op = "Add"
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.03, 0.04 }, 
+					Op = "Add"
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.26, 0.3 }, 
+					Op = "Add", 
+					Params = {
+						Color = "White"
+					}
+				},
+				{
+					Type = "GooConversion", 
+					Value = { 0.06, 0.08 }, 
+					Op = "Add"
+				}
+			}
+		},
+		{
+			Type = "PollenBonus", 
+			Value = { 0.46, 0.55 }, 
+			Bias = { 5, 1 }, 
+			Op = "Add", 
+			Params = {
+				Zone = "Stump Field"
+			}
+		},
+		{
+			Select = 2, 
+			Pool = {
+				{
+					Type = "PollenBonus", 
+					Value = { 0.2, 0.25 }, 
+					Op = "Add", 
+					Params = {
+						Zone = "Cactus Field"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.2, 0.25 }, 
+					Op = "Add", 
+					Params = {
+						Zone = "Pineapple Patch"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.2, 0.25 }, 
+					Op = "Add", 
+					Params = {
+						Zone = "Pumpkin Patch"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.2, 0.25 }, 
+					Op = "Add", 
+					Params = {
+						Zone = "Dandelion Field"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.2, 0.25 }, 
+					Op = "Add", 
+					Params = {
+						Zone = "Clover Field"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.2, 0.25 }, 
+					Op = "Add", 
+					Params = {
+						Zone = "Spider Field"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.2, 0.25 }, 
+					Op = "Add", 
+					Params = {
+						Zone = "Sunflower Field"
+					}
+				}
+			}
+		}
+	}
+};
+data["Supreme Shell Amulet"] = {
+	Group = "Shell", 
+	Model = "Supreme Shell", 
+	Quality = {
+		Max = "?",
+		Type = "kills"
+	},
+	Mods = {
+		{
+			Type = "GooAmount", 
+			Value = { 0.11, 0.15 }, 
+			Op = "Add"
+		},
+		{
+			Select = 2, 
+			Pool = {
+				{
+					Type = "HoneyFromTokens", 
+					Value = { 0.41, 0.5 }, 
+					Op = "Add"
+				},
+				{
+					Type = "BattleBondMultiplier", 
+					Value = { 0.16, 0.2 }, 
+					Op = "Add"
+				},
+				{
+					Type = "BaseConversionRate", 
+					Value = { 21, 25 }, 
+					Op = "Add", 
+					Resolution = 1
+				},
+				{
+					Type = "DamageReduction", 
+					Value = { 0.05, 0.05 }, 
+					Op = "Add"
+				},
+				{
+					Type = "CollectorPollenMultiplier", 
+					Value = { 0.16, 0.2 }, 
+					Op = "Add"
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.04, 0.05 }, 
+					Op = "Add"
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.32, 0.4 }, 
+					Op = "Add", 
+					Params = {
+						Color = "White"
+					}
+				},
+				{
+					Type = "GooConversion", 
+					Value = { 0.08, 0.1 }, 
+					Op = "Add"
+				}
+			}
+		},
+		{
+			Type = "PollenBonus", 
+			Value = { 0.56, 0.65 }, 
+			Bias = { 5, 1 }, 
+			Op = "Add", 
+			Params = {
+				Zone = "Stump Field"
+			}
+		},
+		{
+			Select = 3, 
+			Pool = {
+				{
+					Type = "PollenBonus", 
+					Value = { 0.26, 0.3 }, 
+					Op = "Add", 
+					Params = {
+						Zone = "Cactus Field"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.26, 0.3 }, 
+					Op = "Add", 
+					Params = {
+						Zone = "Pineapple Patch"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.26, 0.3 }, 
+					Op = "Add", 
+					Params = {
+						Zone = "Pumpkin Patch"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.26, 0.3 }, 
+					Op = "Add", 
+					Params = {
+						Zone = "Dandelion Field"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.26, 0.3 }, 
+					Op = "Add", 
+					Params = {
+						Zone = "Clover Field"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.26, 0.3 }, 
+					Op = "Add", 
+					Params = {
+						Zone = "Spider Field"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.26, 0.3 }, 
+					Op = "Add", 
+					Params = {
+						Zone = "Sunflower Field"
+					}
+				}
+			}
+		}
+	}
+};
+data["Bronze Stick Bug Amulet"] = {
+	Group = "Stick Bug", 
+	Model = "Bronze Stick Bug", 
+	Quality = {
+		Max = 200,
+		Range = {1, 8},
+		TableInterval = 1,
+		Type = "million score"
+	},
+	Mods = {
+		{
+			Type = "ContainerSpace", 
+			Value = { 25000, 100000 }, 
+			Op = "Add", 
+			Resolution = 25000
+		},
+		{
+			Type = "BaseProductionRate", 
+			Value = { 1.05, 1.1 }, 
+			Op = "Mul"
+		},
+		{
+			Type = "CollectorPollenMultiplier", 
+			Value = { 0.01, 0.04 }, 
+			Op = "Add", 
+			Chance = 0.01
+		},
+		{
+			Select = 1, 
+			Pool = {
+				{
+					Type = "BeeAttack", 
+					Value = { 1, 1 }, 
+					Resolution = 1, 
+					Op = "Add", 
+					Params = {
+						Color = "Red"
+					}, 
+					Chance = 0.02
+				},
+				{
+					Type = "BeeAttack", 
+					Value = { 1, 1 }, 
+					Resolution = 1, 
+					Op = "Add", 
+					Params = {
+						Color = "Blue"
+					}, 
+					Chance = 0.02
+				}
+			}
+		},
+		{
+			Select = 1, 
+			Pool = {
+				{
+					Type = "PollenBonus", 
+					Value = { 0.1, 0.15 }, 
+					Op = "Add", 
+					Params = {
+						Color = "White"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.1, 0.15 }, 
+					Op = "Add", 
+					Params = {
+						Color = "Red"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.1, 0.15 }, 
+					Op = "Add", 
+					Params = {
+						Color = "Blue"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.01, 0.03 }, 
+					Op = "Add"
+				}
+			}
+		},
+		{
+			Select = 1, 
+			Pool = {
+				{
+					Type = "HoneyFromTokens", 
+					Value = { 0.2, 0.4 }, 
+					Op = "Add"
+				},
+				{
+					Type = "BeeAttackMultiplier", 
+					Value = { 0.03, 0.05 }, 
+					Op = "Add"
+				},
+				{
+					Type = "PollenBonus", 
+					Params = {
+						Tag = "Blue Bomb"
+					}, 
+					Value = { 0.1, 0.15 }, 
+					Op = "Add"
+				},
+				{
+					Type = "PollenBonus", 
+					Params = {
+						Tag = "Red Bomb"
+					}, 
+					Value = { 0.1, 0.15 }, 
+					Op = "Add"
+				},
+				{
+					Type = "PollenBonus", 
+					Params = {
+						Tag = "Buzz Bomb"
+					}, 
+					Value = { 0.1, 0.15 }, 
+					Op = "Add"
+				},
+				{
+					Type = "PollenBonus", 
+					Params = {
+						Tag = "Bomb"
+					}, 
+					Value = { 0.05, 0.08 }, 
+					Op = "Add"
+				}
+			}
+		}
+	}
+};
+data["Silver Stick Bug Amulet"] = {
+	Group = "Stick Bug", 
+	Model = "Silver Stick Bug", 
+	Quality = {
+		Max = 200,
+		Range = {8, 20},
+		TableInterval = 2,
+		Type = "million score"
+	},
+	Mods = {
+		{
+			Type = "ContainerSpace", 
+			Value = { 100000, 150000 }, 
+			Op = "Add", 
+			Resolution = 25000
+		},
+		{
+			Type = "BaseProductionRate", 
+			Value = { 1.1, 1.15 }, 
+			Op = "Mul"
+		},
+		{
+			Type = "CollectorPollenMultiplier", 
+			Value = { 0.05, 0.1 }, 
+			Op = "Add", 
+			Chance = 0.01
+		},
+		{
+			Select = 1, 
+			Pool = {
+				{
+					Type = "MonsterCooldownReduction", 
+					Value = { 0.01, 0.03 }, 
+					Op = "Add", 
+					Chance = 0.3333333333333333
+				},
+				{
+					Type = "BattleBondMultiplier", 
+					Value = { 0.02, 0.03 }, 
+					Op = "Add", 
+					Chance = 0.3333333333333333
+				}
+			}
+		},
+		{
+			Select = 1, 
+			Pool = {
+				{
+					Type = "BeeAttack", 
+					Value = { 1, 1 }, 
+					Resolution = 1, 
+					Op = "Add", 
+					Params = {
+						Color = "Red"
+					}, 
+					Chance = 0.1
+				},
+				{
+					Type = "BeeAttack", 
+					Value = { 1, 1 }, 
+					Resolution = 1, 
+					Op = "Add", 
+					Params = {
+						Color = "Blue"
+					}, 
+					Chance = 0.1
+				}
+			}
+		},
+		{
+			Select = 1, 
+			Pool = {
+				{
+					Type = "PollenBonus", 
+					Value = { 0.15, 0.2 }, 
+					Op = "Add", 
+					Params = {
+						Color = "White"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.15, 0.2 }, 
+					Op = "Add", 
+					Params = {
+						Color = "Red"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.15, 0.2 }, 
+					Op = "Add", 
+					Params = {
+						Color = "Blue"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.03, 0.05 }, 
+					Op = "Add"
+				}
+			}
+		},
+		{
+			Select = 1, 
+			Pool = {
+				{
+					Type = "HoneyFromTokens", 
+					Value = { 0.41, 0.6 }, 
+					Op = "Add"
+				},
+				{
+					Type = "BeeAttackMultiplier", 
+					Value = { 0.05, 0.07 }, 
+					Op = "Add"
+				},
+				{
+					Type = "PollenBonus", 
+					Params = {
+						Tag = "Blue Bomb"
+					}, 
+					Value = { 0.15, 0.2 }, 
+					Op = "Add"
+				},
+				{
+					Type = "PollenBonus", 
+					Params = {
+						Tag = "Red Bomb"
+					}, 
+					Value = { 0.15, 0.2 }, 
+					Op = "Add"
+				},
+				{
+					Type = "PollenBonus", 
+					Params = {
+						Tag = "Buzz Bomb"
+					}, 
+					Value = { 0.15, 0.2 }, 
+					Op = "Add"
+				},
+				{
+					Type = "PollenBonus", 
+					Params = {
+						Tag = "Bomb"
+					}, 
+					Value = { 0.08, 0.12 }, 
+					Op = "Add"
+				}
+			}
+		}
+	}
+};
+data["Gold Stick Bug Amulet"] = {
+	Group = "Stick Bug", 
+	Model = "Gold Stick Bug", 
+	Quality = {
+		Max = 200,
+		Range = {20, 50},
+		TableInterval = 3,
+		Type = "million score"
+	},
+	Mods = {
+		{
+			Type = "ContainerSpace", 
+			Value = { 150000, 200000 }, 
+			Op = "Add", 
+			Resolution = 25000
+		},
+		{
+			Type = "BaseProductionRate", 
+			Value = { 1.15, 1.2 }, 
+			Op = "Mul"
+		},
+		{
+			Type = "CollectorPollenMultiplier", 
+			Value = { 0.1, 0.15 }, 
+			Op = "Add", 
+			Chance = 0.01
+		},
+		{
+			Select = 1, 
+			Pool = {
+				{
+					Type = "MonsterCooldownReduction", 
+					Value = { 0.03, 0.04 }, 
+					Op = "Add"
+				},
+				{
+					Type = "BattleBondMultiplier", 
+					Value = { 0.04, 0.06 }, 
+					Op = "Add"
+				},
+				{
+					Type = "BeeAttack", 
+					Value = { 1, 1 }, 
+					Op = "Add", 
+					Chance = 0.25,
+					Resolution = 1 -- THIS LINE IS NOT IN ORIGINAL CODE, ADDED CUS I WILL DIE WITHOUT IT
+				}
+			}
+		},
+		{
+			Select = 1, 
+			Pool = {
+				{
+					Type = "BeeAttack", 
+					Value = { 1, 1 }, 
+					Resolution = 1, 
+					Op = "Add", 
+					Params = {
+						Color = "Red"
+					}, 
+					Chance = 0.3333333333333333
+				},
+				{
+					Type = "BeeAttack", 
+					Value = { 1, 1 }, 
+					Resolution = 1, 
+					Op = "Add", 
+					Params = {
+						Color = "Blue"
+					}, 
+					Chance = 0.3333333333333333
+				},
+				{
+					Type = "BeeAttack", 
+					Value = { 1, 2 }, 
+					Resolution = 1, 
+					Op = "Add", 
+					Params = {
+						Color = "Red"
+					}, 
+					Chance = 0.1
+				},
+				{
+					Type = "BeeAttack", 
+					Value = { 1, 2 }, 
+					Resolution = 1, 
+					Op = "Add", 
+					Params = {
+						Color = "Blue"
+					}, 
+					Chance = 0.1
+				}
+			}
+		},
+		{
+			Select = 1, 
+			Pool = {
+				{
+					Type = "PollenBonus", 
+					Value = { 0.2, 0.25 }, 
+					Op = "Add", 
+					Params = {
+						Color = "White"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.2, 0.25 }, 
+					Op = "Add", 
+					Params = {
+						Color = "Red"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.2, 0.25 }, 
+					Op = "Add", 
+					Params = {
+						Color = "Blue"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.05, 0.08 }, 
+					Op = "Add"
+				}
+			}
+		},
+		{
+			Select = 1, 
+			Pool = {
+				{
+					Type = "HoneyFromTokens", 
+					Value = { 0.61, 0.8 }, 
+					Op = "Add"
+				},
+				{
+					Type = "BeeAttackMultiplier", 
+					Value = { 0.07, 0.09 }, 
+					Op = "Add"
+				},
+				{
+					Type = "PollenBonus", 
+					Params = {
+						Tag = "Blue Bomb"
+					}, 
+					Value = { 0.2, 0.25 }, 
+					Op = "Add"
+				},
+				{
+					Type = "PollenBonus", 
+					Params = {
+						Tag = "Red Bomb"
+					}, 
+					Value = { 0.2, 0.25 }, 
+					Op = "Add"
+				},
+				{
+					Type = "PollenBonus", 
+					Params = {
+						Tag = "Buzz Bomb"
+					}, 
+					Value = { 0.2, 0.25 }, 
+					Op = "Add"
+				},
+				{
+					Type = "PollenBonus", 
+					Params = {
+						Tag = "Bomb"
+					}, 
+					Value = { 0.12, 0.15 }, 
+					Op = "Add"
+				}
+			}
+		}
+	}
+};
+data["Diamond Stick Bug Amulet"] = {
+	Group = "Stick Bug", 
+	Model = "Diamond Stick Bug", 
+	Quality = {
+		Max = 200,
+		Range = {50, math.huge},
+		TableInterval = 15,
+		Type = "million score"
+	},
+	Mods = {
+		{
+			Type = "ContainerSpace", 
+			Value = { 200000, 300000 }, 
+			Bias = { 3, 1 }, 
+			Op = "Add", 
+			Resolution = 25000
+		},
+		{
+			Type = "BaseProductionRate", 
+			Value = { 1.2, 1.25 }, 
+			Op = "Mul"
+		},
+		{
+			Type = "CollectorPollenMultiplier", 
+			Value = { 0.15, 0.2 }, 
+			Op = "Add", 
+			Chance = 0.01
+		},
+		{
+			Select = 1, 
+			Pool = {
+				{
+					Type = "MonsterCooldownReduction", 
+					Value = { 0.05, 0.1 }, 
+					Bias = { 5, 1 }, 
+					Op = "Add"
+				},
+				{
+					Type = "BattleBondMultiplier", 
+					Value = { 0.08, 0.15 }, 
+					Op = "Add"
+				},
+				{
+					Type = "BeeAttack", 
+					Value = { 1, 1 }, 
+					Op = "Add",
+					Resolution = 1 -- THIS LINE IS NOT IN ORIGINAL CODE, ADDED CUS I WILL DIE WITHOUT IT
+				}
+			}
+		},
+		{
+			Select = 1, 
+			Pool = {
+				{
+					Type = "BeeAttack", 
+					Value = { 1, 1 }, 
+					Resolution = 1, 
+					Op = "Add", 
+					Params = {
+						Color = "Red"
+					}, 
+					Chance = 1
+				},
+				{
+					Type = "BeeAttack", 
+					Value = { 1, 1 }, 
+					Resolution = 1, 
+					Op = "Add", 
+					Params = {
+						Color = "Blue"
+					}, 
+					Chance = 1
+				},
+				{
+					Type = "BeeAttack", 
+					Value = { 2, 2 }, 
+					Resolution = 1, 
+					Op = "Add", 
+					Params = {
+						Color = "Red"
+					}, 
+					Chance = 1
+				},
+				{
+					Type = "BeeAttack", 
+					Value = { 2, 2 }, 
+					Resolution = 1, 
+					Op = "Add", 
+					Params = {
+						Color = "Blue"
+					}, 
+					Chance = 1
+				}
+			}
+		},
+		{
+			Select = 1, 
+			Pool = {
+				{
+					Type = "PollenBonus", 
+					Value = { 0.25, 0.3 }, 
+					Op = "Add", 
+					Params = {
+						Color = "White"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.25, 0.3 }, 
+					Op = "Add", 
+					Params = {
+						Color = "Red"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.25, 0.3 }, 
+					Op = "Add", 
+					Params = {
+						Color = "Blue"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.08, 0.1 }, 
+					Op = "Add"
+				}
+			}
+		},
+		{
+			Select = 1, 
+			Pool = {
+				{
+					Type = "HoneyFromTokens", 
+					Value = { 0.81, 1 }, 
+					Op = "Add"
+				},
+				{
+					Type = "BeeAttackMultiplier", 
+					Value = { 0.09, 0.1 }, 
+					Op = "Add"
+				},
+				{
+					Type = "PollenBonus", 
+					Params = {
+						Tag = "Blue Bomb"
+					}, 
+					Value = { 0.25, 0.3 }, 
+					Op = "Add"
+				},
+				{
+					Type = "PollenBonus", 
+					Params = {
+						Tag = "Red Bomb"
+					}, 
+					Value = { 0.25, 0.3 }, 
+					Op = "Add"
+				},
+				{
+					Type = "PollenBonus", 
+					Params = {
+						Tag = "Buzz Bomb"
+					}, 
+					Value = { 0.25, 0.3 }, 
+					Op = "Add"
+				},
+				{
+					Type = "PollenBonus", 
+					Params = {
+						Tag = "Bomb"
+					}, 
+					Value = { 0.15, 0.15 }, 
+					Op = "Add"
+				}
+			}
+		}
+	}
+};
+data["Bronze Cog Amulet"] = {
+	Group = "Cog", 
+	Model = "Bronze Cog", 
+	Quality = {
+		Max = 1000,
+		Range = {0, 200},
+		TableInterval = 20,
+		Type = "cogs"
+	},
+	Mods = {
+		{
+			Type = "ContainerSpace", 
+			Value = { 22500, 27500 }, 
+			Op = "Add", 
+			Resolution = 500
+		},
+		{
+			Select = 1, 
+			Pool = {
+				{
+					Type = "BeeAttackMultiplier", 
+					Value = { 0.03, 0.06 }, 
+					Op = "Add", 
+					Bias = { 3, 1 }
+				}
+			}
+		},
+		{
+			Select = 1, 
+			Pool = {
+				{
+					Type = "PollenBonus", 
+					Value = { 0.05, 0.1 }, 
+					Op = "Add", 
+					Params = {
+						Color = "White"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.05, 0.1 }, 
+					Op = "Add", 
+					Params = {
+						Color = "Red"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.05, 0.1 }, 
+					Op = "Add", 
+					Params = {
+						Color = "Blue"
+					}
+				}
+			}
+		},
+		{
+			Select = 1,
+			Pool = {
+				{
+   					["Type"] = "PollenBonus",
+    				["Value"] = { 0.04, 0.08 },
+    				["Op"] = "Add",
+    				["Params"] = {
+        				["Tag"] = "Bubble"
+    				}
+				},
+				{
+    				["Type"] = "PollenBonus",
+    				["Value"] = { 0.04, 0.08 },
+    				["Op"] = "Add",
+    				["Params"] = {
+       	 				["Tag"] = "Flame"
+    				}
+				},
+				{
+    				["Type"] = "PollenBonus",
+    				["Value"] = { 0.04, 0.08 },
+    				["Op"] = "Add",
+    				["Params"] = {
+        				["Tag"] = "Bee Gather"
+    				}
+				},
+				{
+    				["Type"] = "PollenBonus",
+    				["Value"] = { 0.03, 0.05 },
+    				["Op"] = "Add",
+    				["Params"] = {
+        				["Tag"] = "Event Bee"
+    				}
+				}
+			}
+		},
+		{
+			Select = 1, 
+			Pool = {
+				{
+					Type = "PollenConversion", 
+					Value = { 0.01, 0.02 }, 
+					Op = "Add", 
+					Params = {
+						Color = "White"
+					}
+				},
+				{
+					Type = "PollenConversion", 
+					Value = { 0.01, 0.02 }, 
+					Op = "Add", 
+					Params = {
+						Color = "Red"
+					}
+				},
+				{
+					Type = "PollenConversion", 
+					Value = { 0.01, 0.02 }, 
+					Op = "Add", 
+					Params = {
+						Color = "Blue"
+					}
+				}
+			}
+		}
+	}
+};
+data["Silver Cog Amulet"] = {
+	Group = "Cog", 
+	Model = "Silver Cog", 
+	Quality = {
+		Max = 1000,
+		Range = {200, 400},
+		TableInterval = 20,
+		Type = "cogs"
+	},
+	Mods = {
+		{
+			Type = "ContainerSpace", 
+			Value = { 45000, 55000 }, 
+			Op = "Add", 
+			Resolution = 500
+		},
+		{
+			Select = 1, 
+			Pool = {
+				{
+					Type = "BeeAttackMultiplier", 
+					Value = { 0.05, 0.08 }, 
+					Op = "Add", 
+					Bias = { 3, 1 }
+				}
+			}
+		},
+		{
+			Select = 1, 
+			Pool = {
+				{
+					Type = "PollenBonus", 
+					Value = { 0.1, 0.15 }, 
+					Op = "Add", 
+					Params = {
+						Color = "White"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.1, 0.15 }, 
+					Op = "Add", 
+					Params = {
+						Color = "Red"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.1, 0.15 }, 
+					Op = "Add", 
+					Params = {
+						Color = "Blue"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.01, 0.02 }, 
+					Op = "Add"
+				}
+			}
+		},
+		{
+			Select = 1, 
+			Pool = {
+				{
+					Type = "PollenBonus", 
+					Value = { 0.1, 0.15 }, 
+					Op = "Add", 
+					Params = {
+						Tag = "Bubble"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.1, 0.15 }, 
+					Op = "Add", 
+					Params = {
+						Tag = "Flame"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.1, 0.15 }, 
+					Op = "Add",
+					Params = {
+						Tag = "Bee Gather"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.06, 0.1 }, 
+					Op = "Add", 
+					Params = {
+						Tag = "Event Bee Ability"
+					}
+				}
+			}
+		},
+		{
+			Select = 1, 
+			Pool = {
+				{
+					Type = "PollenConversion", 
+					Value = { 0.02, 0.03 }, 
+					Op = "Add", 
+					Params = {
+						Color = "White"
+					}
+				},
+				{
+					Type = "PollenConversion", 
+					Value = { 0.02, 0.03 }, 
+					Op = "Add", 
+					Params = {
+						Color = "Red"
+					}
+				},
+				{
+					Type = "PollenConversion", 
+					Value = { 0.02, 0.03 }, 
+					Op = "Add", 
+					Params = {
+						Color = "Blue"
+					}
+				}
+			}
+		}
+	}
+};
+data["Gold Cog Amulet"] = {
+	Group = "Cog", 
+	Model = "Gold Cog", 
+	Quality = {
+		Max = 1000,
+		Range = {400, 600},
+		TableInterval = 20,
+		Type = "cogs"
+	},
+	Mods = {
+		{
+			Type = "ContainerSpace", 
+			Value = { 90000, 110000 }, 
+			Op = "Add", 
+			Resolution = 1000
+		},
+		{
+			Select = 1, 
+			Pool = {
+				{
+					Type = "BeeAttackMultiplier", 
+					Value = { 0.08, 0.1 }, 
+					Op = "Add", 
+					Bias = { 3, 1 }
+				},
+				{
+					Type = "BeeAttack", 
+					Params = {
+						Color = { "Red", "Colorless", "Blue" }
+					}, 
+					Value = { 1, 1 }, 
+					Op = "Add", 
+					RandomizedParams = true
+				}
+			}
+		},
+		{
+			Select = 1, 
+			Pool = {
+				{
+					Type = "PollenBonus", 
+					Value = { 0.15, 0.2 }, 
+					Op = "Add", 
+					Params = {
+						Color = "White"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.15, 0.2 }, 
+					Op = "Add", 
+					Params = {
+						Color = "Red"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.15, 0.2 }, 
+					Op = "Add", 
+					Params = {
+						Color = "Blue"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.02, 0.03 }, 
+					Op = "Add"
+				}
+			}
+		},
+		{
+			Select = 1, 
+			Pool = {
+				{
+					Type = "PollenBonus", 
+					Value = { 0.15, 0.2 }, 
+					Op = "Add", 
+					Params = {
+						Tag = "Bubble"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.15, 0.2 }, 
+					Op = "Add", 
+					Params = {
+						Tag = "Flame"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.15, 0.2 }, 
+					Op = "Add",
+					Params = {
+						Tag = "Bee Gather"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.08, 0.1 }, 
+					Op = "Add", 
+					Params = {
+						Tag = "Mark Ability"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.08, 0.1 }, 
+					Op = "Add", 
+					Params = {
+						Tag = "Event Bee Ability"
+					}
+				}
+			}
+		},
+		{
+			Select = 1, 
+			Pool = {
+				{
+					Type = "PollenConversion", 
+					Value = { 0.03, 0.04 }, 
+					Op = "Add", 
+					Params = {
+						Color = "White"
+					}
+				},
+				{
+					Type = "PollenConversion", 
+					Value = { 0.03, 0.04 }, 
+					Op = "Add", 
+					Params = {
+						Color = "Red"
+					}
+				},
+				{
+					Type = "PollenConversion", 
+					Value = { 0.03, 0.04 }, 
+					Op = "Add", 
+					Params = {
+						Color = "Blue"
+					}
+				}
+			}
+		}
+	}
+};
+data["Diamond Cog Amulet"] = {
+	Group = "Cog", 
+	Model = "Diamond Cog", 
+	Quality = {
+		Max = 1000,
+		Range = {600, 800},
+		TableInterval = 20,
+		Type = "cogs"
+	},
+	Mods = {
+		{
+			Type = "ContainerSpace", 
+			Value = { 125000, 175000 }, 
+			Op = "Add", 
+			Resolution = 2500
+		},
+		{
+			Select = 1, 
+			Pool = {
+				{
+					Type = "BeeAttackMultiplier", 
+					Value = { 0.09, 0.12 }, 
+					Op = "Add", 
+					Bias = { 3, 1 }
+				},
+				{
+					Type = "BeeAttack", 
+					Params = {
+						Color = { "Red", "Colorless", "Blue" }
+					}, 
+					Value = { 1, 1 }, 
+					Op = "Add", 
+					RandomizedParams = true
+				}
+			}
+		},
+		{
+			Select = 1, 
+			Pool = {
+				{
+					Type = "PollenBonus", 
+					Value = { 0.2, 0.25 }, 
+					Op = "Add", 
+					Params = {
+						Color = "White"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.2, 0.25 }, 
+					Op = "Add", 
+					Params = {
+						Color = "Red"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.2, 0.25 }, 
+					Op = "Add", 
+					Params = {
+						Color = "Blue"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.03, 0.05 }, 
+					Op = "Add"
+				}
+			}
+		},
+		{
+			Select = 1, 
+			Pool = {
+				{
+					Type = "PollenBonus", 
+					Value = { 0.2, 0.25 }, 
+					Op = "Add", 
+					Params = {
+						Tag = "Bubble"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.2, 0.25 }, 
+					Op = "Add", 
+					Params = {
+						Tag = "Flame"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.2, 0.25 }, 
+					Op = "Add",
+					Params = {
+						Tag = "Bee Gather"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.1, 0.15 }, 
+					Op = "Add", 
+					Params = {
+						Tag = "Mark Ability"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.1, 0.15 }, 
+					Op = "Add", 
+					Params = {
+						Tag = "Event Bee Ability"
+					}
+				}
+			}
+		},
+		{
+			Select = 1, 
+			Pool = {
+				{
+					Type = "SuperCritPower", 
+					Value = { 0.1, 0.15 }, 
+					Op = "Add"
+				},
+				{
+					Type = "HoneyFromTokens", 
+					Value = { 0.25, 0.5 }, 
+					Op = "Add"
+				},
+				{
+					Type = "NectarMultiplier", 
+					Value = { 0.05, 0.05 }, 
+					Op = "Add"
+				},
+				{
+					Type = "AbilityTokenLifespan", 
+					Value = { 0.05, 0.05 }, 
+					Op = "Add"
+				}
+			}
+		},
+		{
+			Select = 1, 
+			Pool = {
+				{
+					Type = "PollenConversion", 
+					Value = { 0.04, 0.05 }, 
+					Op = "Add", 
+					Params = {
+						Color = "White"
+					}
+				},
+				{
+					Type = "PollenConversion", 
+					Value = { 0.04, 0.05 }, 
+					Op = "Add", 
+					Params = {
+						Color = "Red"
+					}
+				},
+				{
+					Type = "PollenConversion", 
+					Value = { 0.04, 0.05 }, 
+					Op = "Add", 
+					Params = {
+						Color = "Blue"
+					}
+				}
+			}
+		}
+	}
+};
+data["Supreme Cog Amulet"] = {
+	Group = "Cog", 
+	Model = "Supreme Cog", 
+	Quality = {
+		Max = 1000,
+		Range = {800, 1000},
+		TableInterval = 20,
+		Type = "cogs"
+	},
+	Mods = {
+		{
+			Type = "ContainerSpace", 
+			Value = { 200000, 250000 }, 
+			Op = "Add", 
+			Resolution = 5000
+		},
+		{
+			Select = 1, 
+			Pool = {
+				{
+					Type = "BeeAttackMultiplier", 
+					Value = { 0.1, 0.15 }, 
+					Op = "Add", 
+					Bias = { 3, 1 }
+				},
+				{
+					Type = "BeeAttack", 
+					Params = {
+						Color = { "Red", "Colorless", "Blue" }
+					}, 
+					Value = { 1, 2 }, 
+					Resolution = 1, 
+					Op = "Add", 
+					RandomizedParams = true
+				}
+			}
+		},
+		{
+			Select = 1, 
+			Pool = {
+				{
+					Type = "PollenBonus", 
+					Value = { 0.25, 0.3 }, 
+					Op = "Add", 
+					Params = {
+						Color = "White"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.25, 0.3 }, 
+					Op = "Add", 
+					Params = {
+						Color = "Red"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.25, 0.3 }, 
+					Op = "Add", 
+					Params = {
+						Color = "Blue"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.06, 0.1 }, 
+					Op = "Add"
+				}
+			}
+		},
+		{
+			Select = 1, 
+			Pool = {
+				{
+					Type = "PollenBonus", 
+					Value = { 0.25, 0.3 }, 
+					Op = "Add", 
+					Params = {
+						Tag = "Bubble"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.25, 0.3 }, 
+					Op = "Add", 
+					Params = {
+						Tag = "Flame"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.25, 0.3 }, 
+					Op = "Add",
+					Params = {
+						Tag = "Bee Gather"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.15, 0.2 }, 
+					Op = "Add", 
+					Params = {
+						Tag = "Mark Ability"
+					}
+				},
+				{
+					Type = "PollenBonus", 
+					Value = { 0.15, 0.2 }, 
+					Op = "Add", 
+					Params = {
+						Tag = "Event Bee Ability"
+					}
+				}
+			}
+		},
+		{
+			Select = 1, 
+			Pool = {
+				{
+					Type = "SuperCritPower", 
+					Value = { 0.15, 0.25 }, 
+					Op = "Add"
+				},
+				{
+					Type = "HoneyFromTokens", 
+					Value = { 0.5, 0.75 }, 
+					Op = "Add"
+				},
+				{
+					Type = "NectarMultiplier", 
+					Value = { 0.05, 0.05 }, 
+					Op = "Add"
+				},
+				{
+					Type = "AbilityTokenLifespan", 
+					Value = { 0.05, 0.1 }, 
+					Op = "Add"
+				}
+			}
+		},
+		{
+			Select = 1, 
+			Pool = {
+				{
+					Type = "PollenConversion", 
+					Value = { 0.04, 0.05 }, 
+					Op = "Add", 
+					Params = {
+						Color = "White"
+					}
+				},
+				{
+					Type = "PollenConversion", 
+					Value = { 0.04, 0.05 }, 
+					Op = "Add", 
+					Params = {
+						Color = "Red"
+					}
+				},
+				{
+					Type = "PollenConversion", 
+					Value = { 0.04, 0.05 }, 
+					Op = "Add", 
+					Params = {
+						Color = "Blue"
+					}
+				}
+			}
+		}
+	}
+};
+
+return data

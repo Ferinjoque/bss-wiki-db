@@ -1,0 +1,55 @@
+<templatestyles src="Template:Emoji/styles.css"/>
+<includeonly>[[File:Emoji {{{1}}}.svg|{{{2|20}}}px|link=|
+{{#switch:{{{1}}}
+|Chick = 🐣
+|Cry = 😢
+|Bear = 🐻
+|Rain = 🌧
+|Cloud = ☁️
+|Coconut = 🥥
+|Relaxed = 😌
+|Meteor = ☄️
+|Sleeping = 😴
+|Moon = 🌙
+|Warning = ⚠️
+|Check = ✅
+}}|class=emojiTemplate-base]]</includeonly><noinclude>
+The purpose of this template is to recreate Roblox's emojis, primarily for [[Template:Notification]].
+
+<code><span style="opacity: 0.4"><nowiki>{{ Notification | Bond | </nowiki></span><nowiki>{{ Emoji | Chick | 20 (default) }}</nowiki><span style="opacity: 0.4"> }} Precise Bee gained bond }}</span></code>
+<br>
+{{Notification|Bond|{{Emoji|Chick}} Precise Bee gained bond}}
+
+[[/styles.css|Style page (for mobile compatibility)]]
+
+<templatedata>
+{
+	"params": {
+		"1": {
+			"label": "Emoji",
+			"type": "string",
+			"suggestedvalues": [
+				"Chick",
+				"Cry",
+				"Bear",
+				"Rain",
+				"Cloud",
+        		"Coconut",
+				"Relaxed",
+				"Meteor",
+				"Sleeping",
+				"Warning",
+				"Moon",
+                "Check"
+			],
+			"required": true
+		},
+		"2": {
+			"label": "Size",
+			"description": "Not recommended for use within articles. Note that emojis (.svg) are infinitely scaleable.",
+			"type": "number"
+		}
+	},
+	"description": "Creates an emoji to match in-game version."
+}
+</templatedata></noinclude>

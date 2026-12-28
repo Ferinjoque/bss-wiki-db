@@ -1,0 +1,450 @@
+{{RemovedContent}}
+Presents returned once again in Beesmas 2025. They still have their main function of adding [[Ornaments]] to the [[Beesmas Tree]] when given to NPCs, though players can't give a present to [[Sun Bear]] as the bear is not present.
+
+== Ways to obtain ==
+*Multiple quests from [[Bee Bear]] award a total of {{Cost|Present|10}}, along with other rewards.
+*[[Bee Bear’s Catalog]] sold {{Cost|Present|1}} for {{Cost|Snowflake|250}} and {{Cost|Gingerbread Bear|10}}.
+*[[Onett]] gives {{Cost|Present|1}} (along with other items) upon claiming a hive for the first time during the event's period.
+*Donating {{Cost|Strawberry}} to the [[Wind Shrine#Galentine Shrine|Galentine Shrine]] has a chance to give {{Cost|Present|1}}, along with other rewards.
+*Completing [[Robo Party]]'s rank 25 for the first time gives {{Cost|Present|1}}, along with other rewards.
+
+== Recipients ==
+{| class="mw-collapsible article-table"
+!NPC
+!Requirements
+!Reward
+|-
+|[[Black Bear]]
+| -
+|[[File:Honey Jar Ornament.png|25px]] Honey Jar Ornament:
+
+* +25% Convert Rate
+* +25% [[Sunflower Field]] Capacity
+* +5% Honey Per Pollen
+{{Cost|Snowflake|25}}<br>
+{{Cost|Royal Jelly|3}}<br>
+{{Cost|Black Balloon|1}}<br>
+[[File:Sunflower Field Icon.png|alt=Sunflower Field|25x25px]]x3 [[Sunflower Field]] Boost
+|-
+|[[Mother Bear]]
+| -
+|[[File:Stuffed Heart Ornament.png|25px]] Stuffed Heart Ornament:
+
+* +25% Convert Rate
+* +25% [[Strawberry Field]] Capacity
+* +10% Bee Gather Pollen
+{{Cost|Gingerbread Bear|3}}<br>
+{{Cost|Jelly Beans|15}}<br>
+[[File:Dandelion Field Icon.png|alt=Dandelion Field|25x25px]]x3 [[Dandelion Field]] Boost
+
+|-
+|[[Brown Bear]]
+| -
+|[[File:Royal Jelly Ornament.png|25px]] Royal Jelly Ornament:
+
+* +25% Convert Rate
+* +25% [[Clover Field]] Capacity
+* +20% Bomb Pollen
+{{Cost|Gingerbread Bear|1}}<br>
+{{Cost|Star Jelly|1}}<br>
+[[File:Clover Field Icon.png|alt=Clover Field|25x25px]]x3 [[Clover Field]] Boost
+
+|-
+|[[Panda Bear]]
+| -
+|[[File:Boxing Glove Ornament.png|25px]] Boxing Glove Ornament:
+
+* +25% Convert Rate
+* +25% [[Bamboo Field]] Capacity
+* +5% Bee Attack
+
+{{Cost|Snowflake|25}}<br>
+{{Cost|Ant Pass|10}}<br>
+[[File:Bamboo Field Icon.png|alt=Bamboo Field|25x25px]]x3 [[Bamboo Field]] Boost
+
+|-
+|[[Science Bear]]
+| -
+|[[File:Conical Flask Ornament.png|25px]] Conical Flask Ornament:
+
+* +25% Convert Rate
+* +25% [[Pineapple Patch]] Capacity
+* +25% Convert Rate At Hive
+
+{{Cost|Snowflake|25}}<br>
+{{Cost|Atomic Treat|1}}<br>
+{{Cost|Loaded Dice|1}}<br>
+[[File:Pineapple Patch Icon.png|alt=Pineapple Patch|25x25px]]x3 [[Pineapple Patch]] Boost
+
+|-
+|[[Polar Bear]]
+| -
+|[[File:Cast Iron Skillet Ornament.png|25px]] Cast Iron Skillet Ornament: 
+
+* +25% Convert Rate
+* +25% [[Pumpkin Patch]] Capacity
+* +3% Colorless Bee Pollen
+
+{{Cost|Snowflake|25}}<br>
+{{Cost|Oil|3}}<br>
+{{Cost|Bloom Shaker|1}}<br>
+[[File:Pumpkin Patch Icon.png|alt=Pumpkin Patch|25x25px]]x3 [[Pumpkin Patch]] Boost
+
+|-
+|[[Dapper Bear]]
+| -
+|[[File:Potpourri Ornament.png|25px]] Potpourri Ornament: 
+
+* +25% Convert Rate
+* +25% [[Dandelion Field]] Capacity
+* +5% [[Nectar]]
+
+{{Cost|Ticket Planter|2}}<br>
+[[File:Beequip Case.png|25x25px]]1 random [[Beequip]]<br>
+[[File:Spider Field Icon.png|25x25px]]x3 [[Spider Field]] Boost
+
+|-
+|[[Onett]]
+| -
+|[[File:Candy Cane Reindeer Ornament.png|25px]] Candy Cane Reindeer Ornament: 
+
+* +25% Convert Rate
+* +25% [[Mountain Top Field]] Capacity
+* +20% Tool Pollen
+
+{{Cost|Gingerbread Bear|1}}<br>
+{{Cost|Bloom Shaker|3}}<br>
+{{Cost|Loaded Dice|1}}<br>
+{{Cost|Super Smoothie|4=0}} Buff<br>
+[[File:Mountain Top Field Icon.png|alt=Mountain Top Field|25x25px]]x3 [[Mountain Top Field]] Boost
+
+|-
+|[[Spirit Bear]]
+| -
+|[[File:Memory Match Champion Ornament.png|25px]] Memory Match Champion Ornament:
+
+* +25% Convert Rate
+* +25% [[Stump Field]] Capacity
+* +5% Bee Ability Pollen
+
+{{Cost|Snowflake|25}}<br>
+{{Cost|Glitter|3}}<br>
+{{Cost|White Balloon|1}}<br>
+[[File:Snowflake.png|25px]] Summons a [[Snow Storm]]<br>
+Summons a Level 8 [[Wild Windy Bee]] in the Dandelion Field
+
+|-
+|[[Robo Bear]]
+|Completing [[Robo Bear#Main Quest - Repairing Robo Bear|Robo Bear's Repairing Robo Bear]].
+|[[File:Digital Pet Ornament.png|25px]] Digital Pet Ornament:
+
+* +10% Capacity
+* +25% [[Spider Field]] Capacity
+* +10% Event Bee Pollen
+* +5% Duped Ability Pollen
+
+{{Cost|Snowflake|25}}<br>
+{{Cost|Robo Pass|5}}<br>
+{{Cost|Oil|3}}<br>
+[[File:Cactus Field Icon.png|alt=Cactus Field|25x25px]]x3 [[Cactus Field]] Boost
+
+|-
+|[[Gifted Riley Bee]]
+|NPC must have been given a {{Cost|Translator|4=0}}.
+|[[File:Electric Candle Ornament.png|25px]] Electric Candle Ornament:
+* +25% Convert Rate
+* +25% [[Mushroom Field]] Capacity
+* +25% [[Rose Field]] Capacity
+* +15% Flame Pollen
+
+{{Cost|Gingerbread Bear|1}}<br>
+{{Cost|Red Extract|10}}<br>
+{{Cost|Invigorating Vial|1}}<br>
+{{Cost|Red Extract|4=0}} buff<br>
+[[File:Rose Field Icon.png|alt=Rose Field|25x25px]]x3 [[Rose Field]] Boost
+
+|-
+|[[Gifted Bucko Bee]]
+|NPC must have been given a {{Cost|Translator|4=0}}.
+|[[File:Snowman Ornament.png|25px]] Snowman Ornament: 
+
+* +25% Convert Rate
+* +25% [[Blue Flower Field]] Capacity
+* +25% [[Pine Tree Forest]] Capacity
+* +15% Bubble Pollen
+
+{{Cost|Snowflake|50}}<br>
+{{Cost|Blue Extract|10}}<br>
+{{Cost|Comforting Vial|1}}<br>
+{{Cost|Blue Extract|4=0}} buff<br>
+[[File:Blue Flower Field Icon.png|25px]] x3 [[Blue Flower Field]] Boost
+
+|-
+|[[Stick Bug]]
+|NPC must have been given a {{Cost|Translator|4=0}}.
+|[[File:Partridge In A Stick Bug Ornament.png|25px]] Partridge In A Stick Bug Ornament:
+
+* +25% Convert Rate
+* +25% [[Cactus Field]] Capacity
+* +25% [[Pepper Patch]] Capacity
+* +5% Gifted Bee Pollen
+
+{{Cost|Gingerbread Bear|3}}<br>
+{{Cost|Black Balloon|1}}<br>
+{{Cost|Tropical Drink|5}}<br>
+⚠️ Summons [[Stick Bug Challenge]]
+
+|-
+|[[Honey Bee (NPC)|Honey Bee]]
+|Player must be wearing [[Honey Mask]].
+|[[File:Bag Of Honey Ornament.png|25px]] Bag Of Honey Ornament:
+* +25% Convert Rate
+* +10% Epic Bee Pollen
+* +10% Honey From Tokens
+* +1% Honey Per Goo
+
+{{Cost|Gingerbread Bear|1}}<br>
+{{Cost|Swirled Wax|3}}<br>
+{{Cost|Honeysuckle|33}}<br>
+[[File:Pine Tree Forest Icon.png|25px]]x3 [[Pine Tree Forest]] Boost<br>
+[[File:Honey.png|25px]] [[Buffs & Debuffs#From NPCs|Conversion Boost]] (1 hour)<br>
+<sub>Honey Bee also takes {{Cost|Honey|4,500}} from the player upon giving it a present</sub>
+|-
+|[[Gummy Bear]]
+|Player must have completed [[Gummy Bear#Beesmas Quest - Goo Years Beacon|Gummy Bear's Goo Years Beacon]].
+|[[File:Gummy Globe Ornament.png|25px]] Gummy Globe Ornament:
+
+* +10% [[System Page#Capacity|Capacity]]
+* +25% [[Coconut Field]] Capacity
+* +10% [[System Page#Goo|Goo]]
+* +1% [[System Page#Super-Crit Chance|Super-Crit Chance]]
+
+{{Cost|Bloom Shaker|5}}<br>
+{{Cost|Robo Pass|5}}<br>
+[[File:Coconut Field Icon.png|25x25px]] x3 [[Coconut Field]] Boost
+
+|-
+|[[Bubble Bee Man]]
+|Player must have gifted every other NPC a Present.
+|
+TBD
+|}
+
+==Dialogue==
+{| class="article-table mw-collapsible mw-collapsed"
+!NPC
+!Dialogue
+|-
+|Black Bear
+|Oh, hello there!
+''-Present Given-''
+
+What've you gotten me this year? <!--
+-->I'll bet it's something special. <!--
+-->...(krumple krumple)... <!--
+-->Wow! A honey-straw! A straw made specifically for drinking honey. <!--
+-->I've heard so much about these. <!--
+-->Somehow they get a lot mroe honey up in a lot less time. <!--
+-->Thank you so much! Now here's your present: the [Honey Jar Ornament]! <!--
+-->With this on the Beesmas Tree, you'll receive the following boosts: <!--
+-->+25% Convert Rate<!--
+-->+25% Capacity in the Sunflower Field<!--
+-->and +5% Honey Per Pollen!<!--
+-->Enjoy! And Happy Honeydays!
+
+|-
+|Mother Bear
+|The Honeydays bring the bees so much joy!
+''--Present Given-''
+
+Oh! Is this for me? How very sweet of you! Ill open it right now! ....(krumple krumple)... Aww! It's an evil little Snow Cub plushie! That Snow Cub is always getting up to no good, isn't it. If he were MY cub. Well, he'd probably be just as bad. I'm such a push over. Now go ahead and open up what i got for you! It's the [Stuffed Heart Ornament]! With this on the tree, you'll receive the following boosts: +25% Convert Rate +25% Capacity in the Strawberry Field And +10% Pollen from Bee Gathering! Merry Beesmas! I hope your hive enjoys that! 
+
+|-
+|Brown Bear
+|Brrrr, it's cold!
+''-Present Given-''
+
+But not too cold for us to exchange gifts! So what's it, huh? What'd you get ol' Brown Bear? ...(krumple krumple)... Whoa! It's a Bwhoop health-tracking wrist band! It lets you know when your Royal Jelly levels are too low. And when your quest-stressing levels are too high! Thanks bud, this should be good for my health. Now look what i got you! The [Royal Jelly Ornament]! With that on the Beesmas Tree, you'll receive the following boosts: +25% Convert Rate. +25% Capacity in the Clover Field, and +20% Pollen from "Bomb" abilities! I'm gonna go calibrate this thing, Happy Beesmas!
+
+|-
+|Panda Bear 
+|Hmm...
+''-Present Given-''
+
+Even though I'm on guard, I'm still open to gifts. ...(krumple krumple)... WHOA! It's a Monster-Slay Offline Voucher! Onett told me he would NEVER add one of these things. Said we'd probably never see any of you again! Guess it slipped through the cracks. Thanks. Now you take this: the [Boxing Glove Ornament]. With that on the tree, you'll receive the following boosts: +25% Convert Rate. +25% Capacity in the Bamboo Field, and +5% Bee Attack Power! Stay safe out there, and Merry Beesmas. 
+
+|-
+|Science Bear
+|Keeping busy on Beesmas, just like me, I presume.
+
+''-Present Given-''
+
+Ah, busy getting me a gift I see! <!--
+-->Let's get to the inspection. <!--
+-->...(krumple krumple)... <!--
+-->Fascinating! This is a Beebini Honeycincincinappannini! <!--
+-->A creature designed by an artificial intelligence no bear can comprehend. <!--
+-->It appears to be half bee, and half panini. A miracle of science, to be sure. <!--
+-->I'm not counting this as a bee discovery, though. <!--
+-->Now it's your turn! I got you the [Conical Flask] ornament! <!--
+-->With that on the Beesmas Tree, you'll receive the following boosts: <!--
+-->+25% Convert Rate <!--
+-->+25% Capacity in the Pineapple Patch <!--
+-->And +25% Convert Rate at the Hive! <!--
+-->That ought to help make this Beesmas productive. <!--
+-->Thanks again for all your help. Happy Honeydays! <!--
+-->Now you'll excuse me, I'm going to take a DNA sample of this thing.
+
+|-
+|Polar Bear
+|It's good time of year [sic] to be a polar bear!
+
+''-Present Given-''
+
+Especially for my cousin, Bee Bear. <!--
+-->His entire identity is centered around Beesmas. <!--
+-->At first our family thought it was weird, but we've become supportive over the years. <!--
+-->Beesmas brings Bee Bear joy and gives him a sense of purpose. <!--
+-->Who are we to judge? We all have our quirks. <!--
+-->Me, I'm obsessed with cooking. So I hope you brought a cooking related gift! <!--
+-->Come on, let's see what you brought. <!--
+-->...(krumple krumple)... <!--
+-->Oh wow! A $50 gift card to Bearawhon! <!--
+-->Don't know how far that'll go at such an expensive grocery store... <!--
+-->Might get me a half pint of [Blueberries], or a single [Super Smoothie]. <!--
+-->But I appreciate it! Now, go ahead and open yours. <!--
+-->It's [Cast Iron Skillet] Ornament! <!--
+-->With this on the tree, you'll receive these boosts: <!--
+-->+25% Convert Rate <!--
+-->+25% Capacity in the Pumpkin Patch <!--
+-->And +10% White Field Capacity! <!--
+-->Hope that helps you complete my cousins [sic] crazy quests! <!--
+-->Happy Honeydays!
+
+|-
+|Dapper Bear
+|You're free to warm yourself up in my shop.
+
+''-Present Given-''
+
+A [Present] for me? What, do you like me or something? Well I hope so, cause I think quite highly of you. Let's see what you think I'd like. ...(krumple krumple)... Ah! A Sticker Book with all 400 slots unlocked! That must have cost a ton of [Tickets]. And for what? A little convenience? Heh, well, a little convenience goes a long way with me. Thank you. Now for you: It's the [Potpourri Ornament]. It's filled with flowers and leaves I grew in my Planters. The fragrance is pretty strong... but hey, smells like Beesmas. With this on the tree, you'll receive the following boosts: +25% Convert Rate +25% Capacity in the Dandelion Field And +5% Nectar. I hope you'll get some use out of that. Because I've already got enough stickers to get use out of mine!
+
+|-
+|Onett
+|Is it snowing? I can't tell from in this... cave..
+
+''-Present Given-''
+
+A [Present] for me? Wow, thanks! Ok, let's see what it is. ...(krumple krumple)... Wow!! Some cough drops! Just what I needed. If this is because you've heard my voice crack... Well, I can explain. It does that when I'm tired and I've been talking a lot. A little embarrassing. But these will help! Ok, now look at what I made just for you... and everyone else who gives me a [Present]. It's the [Candy Cane Reindeer Ornament]! With this on the Beesmas tree, you'll receive the following boosts: +25% Convert Rate +25% Capacity on the Mountain Top Field and +20% Pollen from Tools! Oh, and some other things. Like the boosts you probably actually wanted. Merry Beesmas and Happy Happy Honeymaking!
+
+|-
+|Spirit Bear
+|Mmmm...mhmm...(she's murmuring to herself with her eyes close [sic])...
+
+''-Present Given-''
+
+nil [sic]
+
+|-
+|Robo Bear
+|(click click click click click)
+
+''-Present Given-''
+
+CHARITABLE GIFT DETECTED I am shocked and I am thankful and I will open this package now. >> Commencing Unwrapping Sequence ...(krumple krumple)... I've been gifted 32GB OF DDR5 RAM! With this, I'll be able to generate challenge rounds approximately 0.389% faster! I will gladly accept this and offer you this in return: the [Digital Pet Ornament]! With that on the Beesmas Tree, you'll receive the following boosts: +10% Capacity +25% Capacity in the Spider Field +10% Pollen from Event Bees And +5% Pollen from Duped Abilities! >> GIFT EXCHANGE SEQUENCE COMPLETE: OUTCOME SUCCESS
+|-
+|Gifted Riley Bee
+|I should have built a roof like Bucko Bee...
+
+''-Present Given-''
+
+WHAT! A GIFT? No way! Youuuuuuuu <!--
+-->Well hand it over! Come on! <!--
+-->...(krumple krumple)... <!--
+-->WHAT IS THIS????? <!--
+-->I DIDN'T EVEN KNOW THEY EXISTED!! <!--
+-->A 20% Red Pollen Hive Bonus Poinsettia!!! <!--
+-->This is going to skyrocket the Red HQ into astronomical levels of wealth! <!--
+-->Thank you thank you thank you! <!--
+-->Now, mine's not quite that fancy, but here it is: <!--
+-->It's the [Electric Candle Ornament]! <!--
+-->With that on the Beesmas Tree, you'll receive these boosts: <!--
+-->+25% Convert Rate <!--
+-->+25% Capacity in the Rose and Mushroom Field <!--
+-->and +10% Pollen from Flames! <!--
+-->Now to go look up what I could get for this thing <!--
+-->I mean... to equip it and use it to it's [sic] fullest potential.
+
+|-
+| Gifted Bucko Bee
+|Looks chilly out there!
+
+''-Present Given-''
+
+Well, if it isn't the coolest beekeeper around! You bringing me a [Present] makes you even cooler. Let's see what it is... ...(krumple krumple)... Well I'll be! A whole jar of marbles! Man... that's a lot of marbles. Some pretty cool ones in there. I see one that kind of looks like a [Swirled Wax]. That's neat. Can't wait to crack this open and roll those bad boys around. Thanks. You're truly cool. Take this, why don't you: The [Snowman Ornament]! With that on the Beesmas tree, you'll receive the following boosts: +25% Convert Rate +25% Capacity in the Blue Flower Field and Pine Tree Forest and +10% Blue Field Capacity! Hope that helps your Blue Beesmas dreams come true!
+
+|-
+|Stick Bug
+|You beekeepers are funny with your seasonal traditions.
+
+''-Present Given-''
+
+They keep me entertained for sure. <!--
+-->Now, let's see what you've lugged up onto this mushroom. <!--
+-->...(krumple krumple)... <!--
+-->Oh wow, a xylophone! <!--
+-->Those signature playful percussive notes hit you right in the funny bone. <!--
+-->I'll make some really funky music with this. Thank you flesh-bug! <!--
+-->Now take this: it's a [Partridge In A Stick Bug Ornament]. <!--
+-->With that on the tree, you'll receive the following buffs: <!--
+-->+25% Convert Rate... <!--
+-->+25% Capacity on the Cactus Field and Pepper Patch... <!--
+-->And +5% Gifted Bee Pollen. <!--
+-->Hope you find it useful. But first, let's dance.
+
+|-
+|Honey Bee
+|Bzzz zzz zzuh...
+
+''-Present Given-''
+
+Bzzz buz ZZ! ZZZZZ BZZ BZZZZ!!! ...(krumple krumple)... (You open up the [Present] for Honey Bee) (The box is filled to the brim with honey) BUZZZZZZZUH BZZZZZZZ! Bzz zz zz! (Honey Bee's eye ''[sic]'' open wide with joy) (You can tell it's very grateful) Bzzzz zzz buzz bz BUZ zz. (Honey Bee pulls out a platic ''[sic]'' bag full of honey) (Inside floats a crude plastic figurine of Honey Bee) Zzzz! (You can sense that with this on the Beesmas Tree, you'll receive these boosts:) (+25% Convert Rate) (+10% Epic Bee Pollen) (+10% Honey From Tokens) (And +1% Honey Per Goo!) Bzz zuh Buzz buzz BuzzZuhz (Honey Bee eyes your honey meter madly) (You can sense it wants to cash in the IOU immediately)
+
+|-
+|Gummy Bear
+|A beekeeper approaches, Gummy Bee!
+
+''-If the player does not meet the requirements-''
+
+A box wrapped in colorful paper... a gift? <!--
+-->You believe you're worthy of exchanging gifts with US? HAH <!--
+-->We do not accept trifles from meager meat-based civilians. <!--
+-->Prove yourself by completing our quest and we may reconsider.
+
+''-If the player meets the requirements-''
+
+What is that in your two hands, Gummy Soldier? <!--
+-->A customary delivery... A gesture of GOO-d will. <!--
+-->Gummy Bee and I permit you to open it for us. <!--
+-->...(krumple krumple)... <!--
+-->OH! You've brought live ammunition. A case of hand GOO-nades! <!--
+-->How EXPLOSIVELY sweet. I will put these to good use gumming up a village or two. KABOOM! <!--
+-->In exchange, my gooey grunt, I give you this: <!--
+-->The [Gummy Globe Ornament]! Let it serve as a constant reminder that better days WILL COME. <!--
+-->And the unbearably bitter and salty states of all worlds will give way to a SWEET future. <!--
+-->ALL worlds will be GOOnited when Gummy Bee and I are through. <!--
+-->And with that ornament on your wooden plant, you'll receive the following boosts to aid in our GOO CRUCADE [sic]. <!--
+-->+10% Capacity <!--
+-->+25% Coconut Field Capacity <!--
+-->+1% Super-Crit Chance <!--
+-->And +10% GOO! <!--
+-->Now go GOO UP the pathetic Beesmas festivities once and for all!
+
+|-
+|Bubble Bee Man
+|''Not added yet''
+|}
+
+[[Category:Beesmas]]
+[[Category:Inventory]]
+[[Category:Events]]

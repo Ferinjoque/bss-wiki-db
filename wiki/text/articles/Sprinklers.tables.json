@@ -1,0 +1,71 @@
+[
+[
+"",
+[
+[
+"",
+"Basic Sprinkler",
+"Silver Soakers",
+"Golden Gushers",
+"Diamond Drenchers / [DiamondDrenchers]",
+"The Supreme Saturator"
+],
+[
+"Count / (How many can be placed at once)",
+"1",
+"2",
+"3",
+"4",
+"1"
+],
+[
+"Radius / (How far the sprinkler reaches)",
+"7",
+"7",
+"8",
+"8",
+"16"
+],
+[
+"Power / (How much pollen the flower increases by)",
+"7",
+"7",
+"8",
+"9",
+"10"
+],
+[
+"Rate / (How often the sprinkler activates)",
+"5 sec",
+"4.5 sec",
+"4.5 sec",
+"4 sec",
+"1 sec"
+],
+[
+"Setup / (How long it takes for the sprinkler to build)",
+"6 sec",
+"5 sec",
+"5 sec",
+"4 sec",
+"3 sec"
+],
+[
+"Badges / (the number and tier of badges need to unlock)",
+"10 Cadet / (Tier 1)",
+"10 Hotshot / (Tier 2)",
+"10 Ace / (Tier 3)",
+"10 Master / (Tier 4)",
+"10 Grandmaster / (Tier 5)"
+],
+[
+"Cost in Honey",
+"1,111,111",
+"22,222,222",
+"333,333,333",
+"4,444,444,444",
+"55,555,555,555"
+]
+]
+]
+]

@@ -1,0 +1,74 @@
+{{clear}}
+<templatestyles src="Template:Items/styles.css" />
+{| class="mw-collapsible NavTable"
+! colspan="3" class="NavTitle" | Mobs
+|-
+
+<!--NON-BOSS-->
+
+! rowspan="2" class="NavCategory" | Normal
+
+<!-- NORMAL -->
+| colspan="2" class="NavLinks NavLinksBasicOdd" | '''[[Ladybug]] • [[Rhino Beetle]] • [[Aphid]] • [[Spider]] • [[Mantis]] • [[Scorpion]] • [[Werewolf]] • [[Cave Monster]]'''
+
+<!--  >APHIDS -->
+|-
+! class="NavCategory" | [[Aphid]]s
+| class="NavLinks NavLinksBasicEven" | '''[[Aphid#Normal Aphid|Aphid]] • [[Aphid#Rage Aphid|Rage Aphid]] • [[Aphid#Armored Aphid|Armored Aphid]] • [[Aphid#Diamond Aphid|Diamond Aphid]]'''
+|-
+
+<!--MINI-BOSS-->
+
+! class="NavCategory" | [[:Category:Mini Bosses|Mini-Bosses]]
+| colspan="2" class="NavLinks NavLinksBasicOdd" | '''[[Rogue Vicious Bee]] • [[Wild Windy Bee]] • [[Stump Snail]] • [[Chicks#Commando Chick|Commando Chick]] • [[Snowbear]]'''
+|-
+
+<!--BOSS-->
+
+! class="NavCategory" | [[:Category:Bosses|Bosses]]
+| colspan="2" class="NavLinks NavLinksBasicEven" | '''[[King Beetle]] • [[Tunnel Bear]] • [[Coconut Crab]] • [[Chicks#Mondo Chick|Mondo Chick]]'''
+|-
+
+<!--CHALLENGES-->
+
+! rowspan="5" class="NavCategory" | Challenges
+
+<!--  >ANTS-->
+! class="NavCategory" | [[Ants]]
+| class="NavLinks NavLinksBasicOdd" | '''[[Ant]] • [[Army Ant]] • [[Flying Ant]] • [[Giant Ant]] • [[Fire Ant]] • [[Escaped Ant]]'''
+|-
+
+<!--  >STICK BUG-->
+! class="NavCategory" | [[Stick Bug Challenge|Stick Bug]]
+| class="NavLinks NavLinksBasicEven" | '''[[Stick Bug]] • [[Stick Nymph]] • [[Festive Nymph]]'''
+|-
+
+
+<!--  >RETRO SWARM-->
+! class="NavCategory" | [[Retro Swarm Challenge]]
+| class="NavLinks NavLinksBasicOdd" | '''[[Slime]] • [[Zombie]] • [[Brick Bloom]]'''
+|-
+
+<!--  >ROBO-->
+! class="NavCategory" | [[Robo Bear Challenge]]
+| class="NavLinks NavLinksBasicEven" | '''[[Mechsquito]] • [[Cogmower]] • [[Cogturret]] • [[Mega Mechsquito]] • [[Golden Cogmower]]'''
+|-
+
+<!--  >ROBO PARTY-->
+! class="NavCategory" | [[Robo Party Cake#Robo Party|Robo Party]]
+| class="NavLinks NavLinksBasicOdd" | '''[[Party Mechsquito]] • [[Party Cogmower]] • [[Party Cogturret]] • [[Party Mega Mechsquito]]'''
+|-
+
+<!--PASSIVE-->
+
+! class="NavCategory" | Passive
+| colspan="2" class="NavLinks NavLinksBasicEven" | '''[[Fireflies|Firefly]] • [[Bean Bug]] • [[Frog]]  • [[Puffshroom]] • [[Bloom]]'''
+|-
+
+<!--REMOVED-->
+
+! class="NavCategory" | Removed
+| colspan="2" class="NavLinks NavLinksBasicOdd" | '''[[Chicks#Chick|Chick]] • [[Chicks#Hostage Chick|Hostage Chick]] • [[Chicks#Spotted Chick|Spotted Chick]]'''
+|}<noinclude>[[Category:Templates]]
+[[Category:Templates_used_on_any_main_page]]
+</noinclude>

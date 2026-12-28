@@ -1,0 +1,16 @@
+<templatestyles src="Lmw/styles.css" />
+{{#invoke:LetMeWrite|heeho}}
+<noinclude>
+For further documentation, see [[w:dev:Global_Lua_Modules/LetMeWrite]]
+<templatedata>
+{
+	"params": {
+		"1": {
+			"label": "Wikitext",
+			"type": "string"
+		}
+	},
+	"description": "Prevents FandomMobile from stripping inline CSS"
+}
+</templatedata>
+</noinclude>

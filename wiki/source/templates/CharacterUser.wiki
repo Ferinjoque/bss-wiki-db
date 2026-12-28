@@ -1,0 +1,55 @@
+<infobox>
+  <title source="title1">
+    <default>{{PAGENAME}}</default>
+  </title>
+  <image source="image1">
+    <caption source="caption1"/>
+  </image>
+  <data source="gender">
+    <label>Gender</label>
+  </data>
+  <data source="favorites">
+    <label>Favorites</label>
+  </data>
+  <data source="likes">
+    <label>Likes</label>
+  </data>
+  <data source="dislikes">
+    <label>Dislikes</label>
+  </data>
+  <data source="accessories">
+    <label>Accessories</label>
+  </data>
+  <data source="description">
+    <label>Description</label>
+  </data>
+</infobox>
+<noinclude>
+Example usage:
+<pre>
+{{CharacterUser
+
+  | title1=Example
+
+  | image1=Example
+
+  | caption1=Example
+
+  | gender=Example
+
+  | favorites=Example
+
+  | likes=Example
+
+  | dislikes=Example
+
+  | accessories=Example
+
+  | description=Example
+
+}}
+</pre>
+<templatedata>
+{"params":{"title1":{"suggested":true},"image1":{"suggested":true},"caption1":{"suggested":true},"gender":{"suggested":true},"favorites":{"suggested":true},"likes":{"suggested":true},"dislikes":{"suggested":true},"accessories":{"suggested":true},"description":{"suggested":true}},"sets":[],"maps":{}}
+</templatedata>
+</noinclude>

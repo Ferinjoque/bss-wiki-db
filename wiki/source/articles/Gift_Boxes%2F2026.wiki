@@ -1,0 +1,165 @@
+{{Stub}}
+{| class="fandom-table article-table"
+|+
+!Gift Box
+!Location
+!NPCs Helped
+!Rewards
+|-
+|[[File:Flamingo Gift Box.png|center|200x200px]]<br>
+<div style="text-align: center;">Flamingo Gift Box
+|Between [[Black Bear]] and the [[Sunflower Field]]
+|3
+|
+{{Cost|Neonberry|5}}<br>
+{{Cost|Pink Balloon|3}}<br>
+{{Cost|Slot-Swapper|1}}<br>
+{{Cost|Gumdrops|25}}<br>
+{{Cost|Snowflake|30}}
+|-
+|[[File:Pistachio Gift Box.png|center|200px]]<br>
+<div style="text-align: center;">Pistachio Gift Box
+|On top of the [[Blue HQ]]
+|4
+|
+{{Cost|Jelly Beans|10}}<br>
+{{Cost|Micro-Converter|5}}<br>
+{{Cost|Slot-Swapper|1}}<br>
+{{Cost|Magic Bean|3}}<br>
+{{Cost|Gingerbread Bear|2}}
+|-
+|<br>
+[[File:Liliac Gift Box.png|center|200px]]<br>
+<div style="text-align: center;">Lilac Gift Box
+|Next to the [[Brave Bee Gate]], in front of the [[Pro Shop]]
+|5
+|
+{{Cost|Neonberry|10}}<br>
+{{Cost|Snowflake|40}}<br>
+{{Cost|Purple Potion|1}}<br>
+{{Cost|Bloom Shaker|5}}<br>
+{{Cost|Rune Shards|1}}
+|-
+|[[File:Saffron Gift Box.png|center|200px]]
+<br>
+<div style="text-align: center;">Saffron Gift Box
+|On top of the entrance to [[Dapper Bear's Shop]]
+|6
+|
+{{Cost|Ticket Voucher|1}}<br>
+{{Cost|Honeysuckle|40}}<br>
+{{Cost|Slot-Swapper|1}}<br>
+{{Cost|Gingerbread Bear|4}}<br>
+{{Cost|Enzymes|20}}<br>
+|-
+|[[File:Azure Gift Box.png|center|200px]]<br>
+<div style="text-align: center;">Azure Gift Box
+|In between two blocks of the [[Obstacle Courses#Cloud Obby|Cloud Obby]], behind [[Polar Bear]]
+|7
+|
+{{Cost|Snowflake|50}}<br>
+{{Cost|Blueberry|100}}<br>
+{{Cost|Gifted Silver Egg|1}}<br>
+{{Cost|Comforting Vial|1}}<br>{{Cost|Swirled Wax|1}}<br>
+{{Cost|Blue Extract|20}}<br>
+|-
+|[[File:Puffy Gift Box.png|center|200px]]<br>
+<div style="text-align: center;">Puffy Gift Box
+|To the right of the [[Ant Challenge]], accessed by a ladder in the back
+|8
+|
+{{Cost|Gingerbread Bear|6}}<br>
+{{Cost|Loaded Dice|3}}<br>
+{{Cost|Festive Pufferfish Sticker|1}}<br>
+{{Cost|Rune Shards|3}}<br>
+{{Cost|Coconut|25}}<br>
+{{Cost|Black Balloon|1}}<br>
+|-
+|[[File:Pectin Gift Box.png|center|200px]]
+<br>
+<div style="text-align: center;">Pectin Gift Box
+|Inside a cave near [[Gummy Bee Egg Claim]].
+|9
+|
+{{Cost|Neonberry|25}}<br>
+{{Cost|Gumdrops|500}}<br>
+{{Cost|Slot-Swapper|3}}<br>
+{{Cost|Glue|10}}<br>
+{{Cost|Caustic Wax|5}}<br>
+{{Cost|Snowflake|50}}<br>
+|-
+|
+{{Tabber|Static|[[File:Rainbow Gift Box.png|center|200px]]|Animated|[[File:Rainbow Gift Box 10x speed.gif|center|200px|10x original speed]]}}
+<br>
+<div style="text-align: center;">Rainbow Gift Box
+|Next to [[Spirit Bear]], by the [[Coconut Field]]
+|10
+|
+{{Cost|Swirled Wax|5}}<br>
+{{Cost|Rune Shards|3}}<br>
+{{Cost|Sticker Planter|3}}<br>
+{{Cost|Nectar Shower Vial|3}}<br>
+{{Cost|Jelly Beans|25}}<br>
+{{Cost|Snowflake|50}}
+|-
+|[[File:Forest Gift Box.png|center|200px]]
+<br>
+<div style="text-align: center;">Forest Gift Box
+|Between the [[Badge Bearer's Guild]] and the [[Sticker Stack]], near the [[Pine Tree Forest]]
+|11
+|{{Cost|Gingerbread Bear|5}}<br>
+{{Cost|Slot-Swapper|3}}<br>
+{{Cost|Pinecone|1}}<br>
+{{Cost|Magic Bean|20}}<br>
+{{Cost|Bloom Shaker|20}}<br>
+{{Cost|Whirligig|50}}
+|-
+|[[File:Mythic Gift Box 2026.png|center|200px]]<br>
+<div style="text-align: center;">Mythic Gift Box
+|In the [[Red HQ]], next to [[Gifted Riley Bee]]
+|12
+|
+{{Cost|Gingerbread Bear|5}}<br>
+{{Cost|Blue Extract|10}}<br>
+{{Cost|Peppermint Antennas|1}}<br>
+{{Cost|Mythic Egg|1}}<br>
+{{Cost|Purple Potion|10}}<br>
+{{Cost|Red Extract|10}}<br>
+{{Cost|Rune Shards|3}}
+|-
+|[[File:FestiveGiftBox2026.png|center|200px]]<br>
+<div style="text-align: center;">Festive Gift Box
+|Behind [[Onett's Lid Art]].
+|13
+|
+{{Cost|Enzymes|10}}<br>
+{{Cost|Festive Planter|1}}<br>
+{{Cost|Festive Wreath|1}}<br>
+{{Cost|Festive Bean|1}}<br>
+{{Cost|Oil|10}}<br>
+{{Cost|Snowflake|10}}
+|-
+|[[File:Corrugated Gift Box.png|center|200px]]
+<br>
+<div style="text-align: center;">Corrugated Gift Box
+|After completing the [[Obby#Hive Hub Obby|obby]] in the [[Hive Hub]]
+|14
+|
+{{Cost|Hard Wax|10}}<br>
+{{Cost|Offline Voucher|1}}<br>
+{{Cost|Rune Shards|3}}<br>
+{{Cost|Gifted Gold Egg|1}}<br>
+{{Cost|Ticket Planter|3}}<br>
+{{Cost|Slot-Swapper|3}}<br>
+{{Cost|Gingerbread Bear|5}}
+|-
+|[[File:Mondo Gift Box 2026.png|center|200px]]
+<br>
+<div style="text-align: center;">Mondo Gift Box
+|On top of the [[Mountain Top Shop]]
+|16
+|TBA
+|}
+[[Category:Beesmas]]
+[[Category:Beesmas Decorations]]
+[[Category:Locations]]

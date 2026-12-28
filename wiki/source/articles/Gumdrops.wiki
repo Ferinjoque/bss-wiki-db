@@ -1,0 +1,165 @@
+{{Consumables
+|image = Gumdrops icon.png
+|description = Use while standing in a field to cover flowers in goo. Goo grants bonus honey.
+|cooldown = 2 seconds
+}}
+{{Color|Gumdrops}} are an [[:Category:Inventory|inventory item]] that was introduced in the [[Updates#2018-05-26|Gummy Invasion Event]]. When used, gumdrop blobs fall from the air and splatter [[goo]] if they hit a [[Flowers|flower]]. Goo grants an additional 40% bonus [[honey]], with bigger goo puddles granting even more bonus honey. {{Color|Gumdrops}} can also be used to craft other gear, such as the [[Gummyballer]].
+[[File:GumdropsLandField.png|thumb|Gumdrops falling in a field.]]Placing '''gumdrops''' in a hotbar slot triggers an ON/OFF switch to appear beneath it. Toggling the switch allows the player to use gumdrops automatically every two seconds. The switch can be turned off by manually using gumdrops in any way.
+
+==Ways to Obtain==
+* Crafting via [[Blender]] for:
+** {{Cost|Blueberry|3}}
+** {{Cost|Strawberry|3}}
+** {{Cost|Pineapple|3}}
+*Spending {{Cost|Ticket}} at the [[Gumdrop Shop]] grants {{Cost|Gumdrops|3}} for each ticket.
+*As a reward for completing certain [[Black Bear]] and [[Brown Bear]] [[quests]].
+*Receiving [[Science Bear]]'s "Chemical Analysis" quest gives the player {{Cost|Gumdrops|10}}.
+*As a {{Cost|Cub Buddy|||1}} gift in increments of 1 or 5.
+*As a possible reward for participating in the [[Stick Bug Challenge]]. The number of {{Cost|Gumdrops}} rewarded increases with score.
+*Collecting tokens from the [[Star Amulet|Supreme Star Amulet]] passive, "Gummy Star".
+*There is a token worth {{Cost|Gumdrops|5}} in a block near the Ant Gate, it is most likely the gumdrop token left behind from the Gummy Invasion event in 2018.
+*Redeeming certain valid [[codes]]:
+**BeesBuzz123 (Gives {{Cost|Gumdrops|10}} + other stuff).
+**15MMembers (Gives {{Cost|Gumdrops|15}} + other stuff).
+**GumdropsForScience (Gives {{Cost|Gumdrops|15}}).
+*As a Stack Reward for adding certain [[sticker]]s to the [[Sticker Stack]]:
+**The Silly Tongue rewards {{Cost|Gumdrops|25}}.
+**The Yellow Walking Wiggly Person rewards {{Cost|Gumdrops|25}}.
+**The Gummyballer rewards {{Cost|Gumdrops|25}}.
+
+===Drops===
+* As a drop from any [[planter]].
+* As a drop from [[Ability Tokens#Festive Gift|Festive Gifts]].
+* As a drop from [[Puffshroom]]s.
+* As a drop from catching [[Mythic Meteor Shower|mythic meteors]].
+* As a drop from certain [[mobs]]. (Anywhere from 0 to 2,500 gumdrops per mob, depending on [[System Page#Loot Luck|Loot Luck]] and the type of mob.)
+* As a drop from [[leaves]] in the [[Stump Field]].
+* As a drop from a [[Sprout|Gummy Sprout]] or a [[Festive Bean|Festive Sprout]].
+===Outdated Ways===
+{| class="mw-collapsible mw-collapsed article-table"
+|+
+|-
+|
+*Using the [[Honey Dispenser]] during the Gummy Invasion (gave {{Cost|Gumdrops|1}} per use).
+*Before [[Gummy Bear]] left, completing his quests each gave {{Cost|Gumdrops|1}}, except for the last quest, for which the reward was a {{Cost|Gummy Bee Egg|4=0}}.
+**The gumdrop token behind where Gummy Bear used to be during the Gummy Invasion granted {{Cost|Gumdrops|5}}.
+*When the [[Egg Hunt 2019|Egg Hunt 2019 Event]] was active, the player could find a token behind the [[Egg Hunt Info]]. The token is currently covered by a green platform; however, it is close enough to be reached along its wall.
+*Under the [[Beesmas Tree]], there was a gumdrop token worth {{Cost|Gumdrops|5}}.
+*There was a gumdrop token worth {{Cost|Gumdrops|15}} behind the [[Ornament Presents|Golden Present]].
+*Opening the [[Ornament Presents|Gooey Present]] rewarded {{Cost|Gumdrops|100}} and other items.
+*As a drop from certain [[Gift Boxes]].
+**Opening the [[Gift Boxes#2021|Kitsch Gift Box]] from Beesmas 2021 rewarded {{Cost|Gumdrops|10}} and other items.
+**Opening the Gummy Gift Box from Beesmas 2021 rewarded {{Cost|Gumdrops|50}} and other items.
+**Opening the [[Gift Boxes#2022|Gummy Gift Box]] from Beesmas 2022 rewarded {{Cost|Gumdrops|25}} and other items.
+**Opening the Gooey Gift Box from Beesmas 2022 rewarded {{Cost|Gumdrops|100}} and other items.
+**Opening the [[Gift Boxes#2024 (Summer)|Sweet-n-sour Gift Box]] from Beemas Summer 2024 rewarded {{Cost|Gumdrops|400}} and other items.
+**Opening the [[Gift Boxes#2024 (Winter)|Honeydew Gift Box]] from Beesmas Winter 2024 rewarded {{Cost|Gumdrops|500}} and other items.
+***Opening the [[Gift Boxes#2025|Confectionery Gift Box]] from Beesmas 2025 rewarded {{Cost|Gumdrops|500}} and other items.
+* During a [[Gummy Siege]], the fields targeted by Gummy Bear will spawn Gumdrops.
+*There used to be a {{Cost|Gumdrops|||1}} token behind the [[Gummy Cannon]].
+*Redeeming certain expired codes:
+**Arizona (Gave {{Cost|Gumdrops|10}} + other stuff).
+**Tabby (Gave {{Cost|Gumdrops|5}} + other stuff).
+**JellyHill (Gave {{Cost|Gumdrops|5}} + other stuff).
+**MischiefMaker (Gave {{Cost|Gumdrops|10}} + other stuff).
+**CornSyrup (Gave {{Cost|Gumdrops|10}}).
+**Unity (Gave {{Cost|Gumdrops|5}} + other stuff).
+**Starch (Gave {{Cost|Gumdrops|30}}).
+**100mVisits (Gave {{Cost|Gumdrops|5}} + other stuff).
+**Xanthan (Gave {{Cost|Gumdrops|30}} + other stuff).
+**Gel (Gave {{Cost|Gumdrops|15}} + other stuff).
+**LateNightGumdrops (Gave {{Cost|Gumdrops|20}} + other stuff).
+**Afternoon (Gave {{Cost|Gumdrops|20}} + other stuff).
+**SugarRush (Gave {{Cost|Gumdrops|10}} + other stuff).
+**GummyBoost (Gave {{Cost|Gumdrops|30}} + other stuff).
+**Pectin (Gave {{Cost|Gumdrops|10}}).
+**Tapioca (Gave {{Cost|Gumdrops|10}}).
+**MillionMembers (Gave {{Cost|Gumdrops|10}} + other stuff).
+**1mFavorites (Gave {{Cost|Gumdrops|5}} + other stuff).
+**Gumdrops (Gave {{Cost|Gumdrops|20}} + other stuff).
+**MayRuTreats (Gave {{Cost|Gumdrops|5}} + other stuff).
+**GummySausage (Gave {{Cost|Gumdrops|15}} + other stuff).
+**WillGoold (Gave {{Cost|Gumdrops|10}} + other stuff).
+**Crafty (Gave {{Cost|Gumdrops|25}} + other stuff).
+**BeeDay2019 (Gave {{Cost|Gumdrops|1}} + other stuff).
+**Leftovers (Gave {{Cost|Gumdrops|10}} + other stuff).
+**ClubBasket (Gave {{Cost|Gumdrops|10}} + other stuff).
+**WikiHonor (Gave {{Cost|Gumdrops|10}} + other stuff).
+**BeesmasBegins (Gave {{Cost|Gumdrops|5}} + other stuff).
+**Discord100k (Gave {{Cost|Gumdrops|3}} + other stuff).
+**Mocito100T (Gave {{Cost|Gumdrops|5}} + other stuff).
+**1MLikes (Gave {{Cost|Gumdrops|1}} + other stuff).
+**10mMembers (Gave {{Cost|Gumdrops|10}} + other stuff).
+**500mil (Gave {{Cost|Gumdrops|5}} + other stuff).
+**BoxWhoops (Gave {{Cost|Gumdrops|10}} + other stuff).
+**Boo Swarm (Gave {{Cost|Gumdrops|10}} + other stuff).
+* As a drop from the [[Stockings]].
+* Using [[Dapper Bear]]'s [[Samovar]] dropped {{Cost|Gumdrops|25}} after every 5th use except the 25th.
+|}
+
+==Crafting Uses==
+Total required for all single-purchase items: {{Cost|Gumdrops|4525}}
+{| class="mw-collapsible mw-collapsed article-table"
+|+
+! style="text-align: center" |{{Cost|Gumdrops}}
+!Other ingredients
+! style="text-align: center" |Result
+|-
+|<div style="text-align: center;">5
+|{{Cost|Royal Jelly|1}}<br>
+{{Cost|Pineapple|5}}
+|[[File:Moon.png|center|80px]]<div style="text-align: center;">{{Color|Moon Charm}}
+|-
+|<div style="text-align: center;">25 
+|{{Cost|Honey|2,500,000}}<br>
+{{Cost|Pineapple|100}}<br>
+{{Cost|Moon Charm|5}}
+|[[File:Propeller.png|center|80px]]<div style="text-align: center;">[[Propeller Hat]]
+|-
+|<div style="text-align: center;">50
+|{{Cost|Royal Jelly|10}}
+|[[File:Glue.png|center|80px]]<div style="text-align: center;">{{Color|Glue}}
+|-
+|<div style="text-align: center;">2000
+|{{Cost|Glue|1500}}<br>
+{{Cost|Caustic Wax|50}}<br>
+{{Cost|Super Smoothie|50}}<br>
+{{Cost|Turpentine|5}}<br>
+{{Cost|Satisfying Vial|5}}
+|[[File:Gummyballer.png|center|80px]]<div style="text-align: center;">[[Gummyballer]]
+|-
+|<div style="text-align: center;">2500
+| -
+|[[File:Gummy Bee.png|center|80px]]<div style="text-align: center;">[[Gummy Bee]]
+|}
+
+==Gallery==
+<gallery hideaddbutton="true">
+GumdropToken.png|The gumdrops token behind the Gummy Cannon.
+Unlimited Gumdrops.png|The unlimited gumdrops buff icon.
+UseGumdrops2.gif|A player using gumdrops.
+GumdropsLandField.png|Gumdrops falling from the sky.
+GooPatches.jpg|Goo on a field.
+GumdropShop1.png|The Gumdrop Shop.
+GumdropsCooldown Former.png|The old cooldown notification in the chat box.
+Gumdropflavors.png|Onett mentioning the flavors of the gumdrops.
+File:Gumdropss.png|The "Gumdropss" typo appearing in chat.
+</gallery>
+
+==Trivia==
+*Gumdrops are the only item that changes the overlay on the [[leaves]].
+*Gumdrops are the cheapest items in the game that cost tickets, costing only 1/3 tickets, and they are also the cheapest to speed up in the Blender, along with [[Moon Charm|moon charms]], requiring only 1 ticket for every 10 gumdrops.
+*If the player crafts glue in the Blender, it will say " - [Amount of glues crafting * 50] ''Gumdropss''" instead of "''Gumdrops''". This also happens when donating gumdrops to the [[Wind Shrine]] and getting Gummy Bee from the Gummy Bee Egg Claim.
+*Unlimited Gumdrops is a buff allows the player to use gumdrops without taking them away from the player's inventory for 3 minutes (only obtainable from [[codes]] and the [[Glue Dispenser]]). This does not increase the number of gumdrops the player has.
+*To enter [[Gummy Bear's Lair]], the player will need to use a gumdrop on top of the Gummy Bee at the Gummy Bee Egg Claim near the [[Ant Gate]] after earning the Goo Hotshot badge.
+*Gumdrops are currently the only way to get Gummy Bee after the [[Updates#2019-04-05|2019-04-05 update]].
+*After the [[Updates#2019-09-28|2019-09-28 update]], the hotkey for gumdrops (G), along with the hotkey of {{Cost|Stinger}} and {{Cost|Micro-Converter}}, were removed.
+*Before the 2019-04-05 update, if the player attempted to use gumdrops before the cooldown was over, a message in the bottom right corner would say: [Must wait X seconds to use gumdrops again]. If the player doesn't have any gumdrops, a message will appear saying: [You don't have any Gumdrops].
+
+{{Items}}
+[[Category:Items]]
+[[Category:Gummy Invasion]]
+[[Category:Crafted]]
+[[Category:Consumables]]
+[[Category:Goo]]
+[[Category:Inventory]]

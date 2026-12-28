@@ -1,0 +1,25 @@
+-- MAINTAINED BY [[User:TsunamiTheWindyBee]]
+
+p = {}
+
+function p.main(frame)
+	
+	articleNames = {"Baby Bee", "Basic Bee", "Brave Bee", "Bear Bee", "Bee Swarm Simulator Wiki"}
+	
+	final = 0
+	for i, v in ipairs(articleNames) do
+		--TBA
+		final =  final + i
+	end
+	return final + 26
+end
+
+function p.restylize(frame) -- What? I never added this function… strange.
+	
+	roLOC = frame.args[1]
+	lMtHreNNi = frame.args[2]
+	
+	return '<span style="color: ' .. roloc .. '">' .. lMtHreNNi .. '</span>'
+end
+
+return p

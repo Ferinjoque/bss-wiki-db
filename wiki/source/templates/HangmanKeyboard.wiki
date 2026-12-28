@@ -1,0 +1,88 @@
+<div style="float:left">
+<span class="mw-collapsible" id="mw-customcollapsible-HM-A">
+<span class="mw-customtoggle-HM-A {{#switch:{{{A}}}|1=|0=mw-customtoggle-HM-F{{{Fail}}}|#Default=mw-customtoggle-HM-F{{{Fail}}}}}" style="background:linear-gradient(green,green,green,darkgreen,darkgreen,darkgreen);color:white;border:solid 2px darkgreen;border-radius:6px;cursor:pointer;">A</span>
+</span> <br>
+<span class="mw-collapsible" id="mw-customcollapsible-HM-F">
+<span class="mw-customtoggle-HM-F {{#switch:{{{F}}}|1=|0=mw-customtoggle-HM-F{{{Fail}}}|#Default=mw-customtoggle-HM-F{{{Fail}}}}}" style="background:linear-gradient(green,green,green,darkgreen,darkgreen,darkgreen);color:white;border:solid 2px darkgreen;border-radius:6px;cursor:pointer;">F</span>
+</span> <br>
+<span class="mw-collapsible" id="mw-customcollapsible-HM-K">
+<span class="mw-customtoggle-HM-K {{#switch:{{{K}}}|1=|0=mw-customtoggle-HM-F{{{Fail}}}|#Default=mw-customtoggle-HM-F{{{Fail}}}}}" style="background:linear-gradient(green,green,green,darkgreen,darkgreen,darkgreen);color:white;border:solid 2px darkgreen;border-radius:6px;cursor:pointer;">K</span>
+</span> <br>
+<span class="mw-collapsible" id="mw-customcollapsible-HM-P">
+<span class="mw-customtoggle-HM-P {{#switch:{{{P}}}|1=|0=mw-customtoggle-HM-F{{{Fail}}}|#Default=mw-customtoggle-HM-F{{{Fail}}}}}" style="background:linear-gradient(green,green,green,darkgreen,darkgreen,darkgreen);color:white;border:solid 2px darkgreen;border-radius:6px;cursor:pointer;">P</span>
+</span> <br>
+<span class="mw-collapsible" id="mw-customcollapsible-HM-U">
+<span class="mw-customtoggle-HM-U {{#switch:{{{U}}}|1=|0=mw-customtoggle-HM-F{{{Fail}}}|#Default=mw-customtoggle-HM-F{{{Fail}}}}}" style="background:linear-gradient(green,green,green,darkgreen,darkgreen,darkgreen);color:white;border:solid 2px darkgreen;border-radius:6px;cursor:pointer;">U</span>
+</span> <br>
+</div>
+<div style="float:left">
+<span class="mw-collapsible" id="mw-customcollapsible-HM-B">
+<span class="mw-customtoggle-HM-B {{#switch:{{{B}}}|1=|0=mw-customtoggle-HM-F{{{Fail}}}|#Default=mw-customtoggle-HM-F{{{Fail}}}}}" style="background:linear-gradient(green,green,green,darkgreen,darkgreen,darkgreen);color:white;border:solid 2px darkgreen;border-radius:6px;cursor:pointer;">B</span>
+</span> <br>
+<span class="mw-collapsible" id="mw-customcollapsible-HM-G">
+<span class="mw-customtoggle-HM-G {{#switch:{{{G}}}|1=|0=mw-customtoggle-HM-F{{{Fail}}}|#Default=mw-customtoggle-HM-F{{{Fail}}}}}" style="background:linear-gradient(green,green,green,darkgreen,darkgreen,darkgreen);color:white;border:solid 2px darkgreen;border-radius:6px;cursor:pointer;">G</span>
+</span> <br>
+<span class="mw-collapsible" id="mw-customcollapsible-HM-L">
+<span class="mw-customtoggle-HM-L {{#switch:{{{L}}}|1=|0=mw-customtoggle-HM-F{{{Fail}}}|#Default=mw-customtoggle-HM-F{{{Fail}}}}}" style="background:linear-gradient(green,green,green,darkgreen,darkgreen,darkgreen);color:white;border:solid 2px darkgreen;border-radius:6px;cursor:pointer;">L</span>
+</span> <br>
+<span class="mw-collapsible" id="mw-customcollapsible-HM-Q">
+<span class="mw-customtoggle-HM-Q {{#switch:{{{Q}}}|1=|0=mw-customtoggle-HM-F{{{Fail}}}|#Default=mw-customtoggle-HM-F{{{Fail}}}}}" style="background:linear-gradient(green,green,green,darkgreen,darkgreen,darkgreen);color:white;border:solid 2px darkgreen;border-radius:6px;cursor:pointer;">Q</span>
+</span> <br>
+<span class="mw-collapsible" id="mw-customcollapsible-HM-V">
+<span class="mw-customtoggle-HM-V {{#switch:{{{V}}}|1=|0=mw-customtoggle-HM-F{{{Fail}}}|#Default=mw-customtoggle-HM-F{{{Fail}}}}}" style="background:linear-gradient(green,green,green,darkgreen,darkgreen,darkgreen);color:white;border:solid 2px darkgreen;border-radius:6px;cursor:pointer;">V</span>
+</span> <br>
+</div> 
+<div style="float:left">
+<span class="mw-collapsible" id="mw-customcollapsible-HM-C">
+<span class="mw-customtoggle-HM-C {{#switch:{{{C}}}|1=|0=mw-customtoggle-HM-F{{{Fail}}}|#Default=mw-customtoggle-HM-F{{{Fail}}}}}" style="background:linear-gradient(green,green,green,darkgreen,darkgreen,darkgreen);color:white;border:solid 2px darkgreen;border-radius:6px;cursor:pointer;">C</span>
+</span> <br>
+<span class="mw-collapsible" id="mw-customcollapsible-HM-H">
+<span class="mw-customtoggle-HM-H {{#switch:{{{H}}}|1=|0=mw-customtoggle-HM-F{{{Fail}}}|#Default=mw-customtoggle-HM-F{{{Fail}}}}}" style="background:linear-gradient(green,green,green,darkgreen,darkgreen,darkgreen);color:white;border:solid 2px darkgreen;border-radius:6px;cursor:pointer;">H</span>
+</span> <br>
+<span class="mw-collapsible" id="mw-customcollapsible-HM-M">
+<span class="mw-customtoggle-HM-M {{#switch:{{{M}}}|1=|0=mw-customtoggle-HM-F{{{Fail}}}|#Default=mw-customtoggle-HM-F{{{Fail}}}}}" style="background:linear-gradient(green,green,green,darkgreen,darkgreen,darkgreen);color:white;border:solid 2px darkgreen;border-radius:6px;cursor:pointer;">M</span>
+</span> <br>
+<span class="mw-collapsible" id="mw-customcollapsible-HM-R">
+<span class="mw-customtoggle-HM-R {{#switch:{{{R}}}|1=|0=mw-customtoggle-HM-F{{{Fail}}}|#Default=mw-customtoggle-HM-F{{{Fail}}}}}" style="background:linear-gradient(green,green,green,darkgreen,darkgreen,darkgreen);color:white;border:solid 2px darkgreen;border-radius:6px;cursor:pointer;">R</span>
+</span> <br>
+<span class="mw-collapsible" id="mw-customcollapsible-HM-W">
+<span class="mw-customtoggle-HM-W {{#switch:{{{W}}}|1=|0=mw-customtoggle-HM-F{{{Fail}}}|#Default=mw-customtoggle-HM-F{{{Fail}}}}}" style="background:linear-gradient(green,green,green,darkgreen,darkgreen,darkgreen);color:white;border:solid 2px darkgreen;border-radius:6px;cursor:pointer;">W</span>
+</span> <br>
+<span class="mw-collapsible" id="mw-customcollapsible-HM-Z">
+<span class="mw-customtoggle-HM-Z {{#switch:{{{Z}}}|1=|0=mw-customtoggle-HM-F{{{Fail}}}|#Default=mw-customtoggle-HM-F{{{Fail}}}}}" style="background:linear-gradient(green,green,green,darkgreen,darkgreen,darkgreen);color:white;border:solid 2px darkgreen;border-radius:6px;cursor:pointer;">Z</span>
+</span> <br>
+</div>
+<div style="float:left">
+<span class="mw-collapsible" id="mw-customcollapsible-HM-D">
+<span class="mw-customtoggle-HM-D {{#switch:{{{D}}}|1=|0=mw-customtoggle-HM-F{{{Fail}}}|#Default=mw-customtoggle-HM-F{{{Fail}}}}}" style="background:linear-gradient(green,green,green,darkgreen,darkgreen,darkgreen);color:white;border:solid 2px darkgreen;border-radius:6px;cursor:pointer;">D</span>
+</span> <br>
+<span class="mw-collapsible" id="mw-customcollapsible-HM-I">
+<span class="mw-customtoggle-HM-I {{#switch:{{{I}}}|1=|0=mw-customtoggle-HM-F{{{Fail}}}|#Default=mw-customtoggle-HM-F{{{Fail}}}}}" style="background:linear-gradient(green,green,green,darkgreen,darkgreen,darkgreen);color:white;border:solid 2px darkgreen;border-radius:6px;cursor:pointer;">I</span>
+</span> <br>
+<span class="mw-collapsible" id="mw-customcollapsible-HM-N">
+<span class="mw-customtoggle-HM-N {{#switch:{{{N}}}|1=|0=mw-customtoggle-HM-F{{{Fail}}}|#Default=mw-customtoggle-HM-F{{{Fail}}}}}" style="background:linear-gradient(green,green,green,darkgreen,darkgreen,darkgreen);color:white;border:solid 2px darkgreen;border-radius:6px;cursor:pointer;">N</span>
+</span> <br>
+<span class="mw-collapsible" id="mw-customcollapsible-HM-S">
+<span class="mw-customtoggle-HM-S {{#switch:{{{S}}}|1=|0=mw-customtoggle-HM-F{{{Fail}}}|#Default=mw-customtoggle-HM-F{{{Fail}}}}}" style="background:linear-gradient(green,green,green,darkgreen,darkgreen,darkgreen);color:white;border:solid 2px darkgreen;border-radius:6px;cursor:pointer;">S</span>
+</span> <br>
+<span class="mw-collapsible" id="mw-customcollapsible-HM-X">
+<span class="mw-customtoggle-HM-X {{#switch:{{{X}}}|1=|0=mw-customtoggle-HM-F{{{Fail}}}|#Default=mw-customtoggle-HM-F{{{Fail}}}}}" style="background:linear-gradient(green,green,green,darkgreen,darkgreen,darkgreen);color:white;border:solid 2px darkgreen;border-radius:6px;cursor:pointer;">X</span>
+</span> <br>
+</div>
+<div style="float:left">
+<span class="mw-collapsible" id="mw-customcollapsible-HM-E">
+<span class="mw-customtoggle-HM-E {{#switch:{{{E}}}|1=|0=mw-customtoggle-HM-F{{{Fail}}}|#Default=mw-customtoggle-HM-F{{{Fail}}}}}" style="background:linear-gradient(green,green,green,darkgreen,darkgreen,darkgreen);color:white;border:solid 2px darkgreen;border-radius:6px;cursor:pointer;">E</span>
+</span> <br>
+<span class="mw-collapsible" id="mw-customcollapsible-HM-J">
+<span class="mw-customtoggle-HM-J {{#switch:{{{J}}}|1=|0=mw-customtoggle-HM-F{{{Fail}}}|#Default=mw-customtoggle-HM-F{{{Fail}}}}}" style="background:linear-gradient(green,green,green,darkgreen,darkgreen,darkgreen);color:white;border:solid 2px darkgreen;border-radius:6px;cursor:pointer;">J</span>
+</span> <br>
+<span class="mw-collapsible" id="mw-customcollapsible-HM-O">
+<span class="mw-customtoggle-HM-O {{#switch:{{{O}}}|1=|0=mw-customtoggle-HM-F{{{Fail}}}|#Default=mw-customtoggle-HM-F{{{Fail}}}}}" style="background:linear-gradient(green,green,green,darkgreen,darkgreen,darkgreen);color:white;border:solid 2px darkgreen;border-radius:6px;cursor:pointer;">O</span>
+</span> <br>
+<span class="mw-collapsible" id="mw-customcollapsible-HM-T">
+<span class="mw-customtoggle-HM-T {{#switch:{{{T}}}|1=|0=mw-customtoggle-HM-F{{{Fail}}}|#Default=mw-customtoggle-HM-F{{{Fail}}}}}" style="background:linear-gradient(green,green,green,darkgreen,darkgreen,darkgreen);color:white;border:solid 2px darkgreen;border-radius:6px;cursor:pointer;">T</span>
+</span> <br>
+<span class="mw-collapsible" id="mw-customcollapsible-HM-Y">
+<span class="mw-customtoggle-HM-Y {{#switch:{{{Y}}}|1=|0=mw-customtoggle-HM-F{{{Fail}}}|#Default=mw-customtoggle-HM-F{{{Fail}}}}}" style="background:linear-gradient(green,green,green,darkgreen,darkgreen,darkgreen);color:white;border:solid 2px darkgreen;border-radius:6px;cursor:pointer;">Y</span>
+</span> <br>
+</div>

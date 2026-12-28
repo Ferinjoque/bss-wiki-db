@@ -1,0 +1,35 @@
+<div style="border: 3px solid {{{rarity-color}}}; border-radius: 12px; padding: 10px; background: {{{bg}}}; width: 350px; font-family: Arial, sans-serif; color: #fff; text-align: center; box-shadow: 0 0 10px #888;">
+
+<span style="font-size: 20px; font-weight: bold;">{{{name}}}</span><br />
+
+<tabber>
+Original=
+[[File:{{{image}}}|150px|center]]
+
+<div style="font-size: 14px; padding-top: 5px;">{{{description}}}</div><br />
+
+<div style="font-size: 13px; line-height: 1.6;">
+<b>Rarity:</b> <span style="background: {{{rarity-color}}}; padding: 2px 6px; border-radius: 4px;">{{{rarity}}}</span><br />
+<b>Color:</b> {{{color}}}<br />
+<b>Energy:</b> <span style="color: {{BeeMenu/StatColor|value={{{energy}}}|target=20}};">{{{energy}}}</span><br />
+<b>Speed:</b> <span style="color: {{BeeMenu/StatColor|value={{{speed}}}|target=14}};">{{{speed}}}</span><br />
+<b>Attack:</b> <span style="color: {{BeeMenu/StatColor|value={{{attack}}}|target=1}};">{{{attack}}}</span><br />
+<b>Color Scheme:</b> {{{color-scheme}}}
+</div>
+
+|-|
+Gifted=
+[[File:{{{gifted-image}}}|150px|center]]
+
+<div style="font-size: 14px; padding-top: 5px;">{{{description}}}</div><br />
+
+<div style="font-size: 13px; line-height: 1.6;">
+<b>Rarity:</b> <span style="background: {{{rarity-color}}}; padding: 2px 6px; border-radius: 4px;">{{{rarity}}}</span><br />
+<b>Color:</b> {{{color}}}<br />
+<b>Energy:</b> <span style="color: {{BeeMenu/StatColor|value={{{energy}}}|target=20}};">{{{energy}}}</span><br />
+<b>Speed:</b> <span style="color: {{BeeMenu/StatColor|value={{{speed}}}|target=14}};">{{{speed}}}</span><br />
+<b>Attack:</b> <span style="color: {{BeeMenu/StatColor|value={{{attack}}}|target=1}};">{{{attack}}}</span><br />
+<b>Color Scheme:</b> {{{gifted-color-scheme}}}
+</div>
+</tabber>
+</div>

@@ -1,0 +1,89 @@
+p = {}
+
+local preferences = mw.loadData('Module:Field Preferences/data')
+
+function convertPreference(frame)
+	local likedAlts = {"like", "likes", "love", "loves", "loved", "liked"}
+	local dislikedAlts = {"dislike", "dislikes", "hate", "hates", "hated", "disliked"}
+	
+	for _, v in ipairs(likedAlts) do
+		if frame.args[2] == v then
+			return "liked" -- Liked
+		end
+	end
+	for _, v in ipairs(dislikedAlts) do
+		if frame.args[2] == v then
+			return "disliked" -- Disliked
+		end
+	end
+	
+	return nil -- No match
+end
+
+function p.beeicons(frame)
+	local result = ""
+	local fieldInput = frame.args[1]
+	local preferenceInput = convertPreference(frame)
+	
+	if not preferences[fieldInput] then
+		error("Invalid field name: ".. fieldInput)
+	end
+	if not preferenceInput then
+		error("Invalid preference type: "..frame.args[2])
+	end
+	
+	for _, v in ipairs(preferences[fieldInput][preferenceInput]) do
+		if v then
+			result = result.."[[File:"..v:gsub(" Bee$", "").."Icon.png|link="..v.."|25px]]"
+		else
+			return "None"
+		end
+	end
+	if result == "" then
+		return "None"
+	else
+		return result
+	end
+end
+
+
+function p.fieldicons(frame)
+	local result = ""
+	local beeInput = frame.args[1]
+	local preferenceInput = convertPreference(frame)
+	
+	if not preferenceInput then
+		return "Invalid preference type: "..frame.args[2]
+	end
+	
+	preferencesBee = {} -- Invert preferance table
+
+	for fieldName, prefTable in pairs(preferences) do
+		for prefType, beeTable in pairs(prefTable) do -- preferences[fieldName] = prefTable
+			for _, beeName in ipairs(beeTable) do -- preferences[fieldName][prefType] = beeTable
+				if not preferencesBee[beeName] then
+					preferencesBee[beeName] = { liked = {}, disliked = {} }
+				end
+				table.insert(preferencesBee[beeName][prefType], fieldName)
+			end
+		end
+	end
+	if not preferencesBee[beeInput] then
+		return "Invalid bee name: "..beeInput
+	end
+		-- Output field icons
+	for _, v in ipairs(preferencesBee[beeInput][preferenceInput]) do
+		if v then
+			result = result.."[[File:"..v.." Icon.png|link="..v.."|25px]]"
+		else
+			return "None"
+		end
+	end
+	if result == "" then
+		return "None"
+	else
+		return result
+	end
+end
+
+return p

@@ -1,0 +1,396 @@
+{{#switch: テンプレート:{{{1|{{PAGENAME}}}}} <!-- ja.templates.wikia.com/wiki/Template:= omitted for breaking this template -->
+| テンプレート:!
+| テンプレート:!!
+| テンプレート:!!/doc
+| テンプレート:!-
+| テンプレート:!-/doc
+| テンプレート:!/doc
+| テンプレート:(
+| テンプレート:(/doc
+| テンプレート:)
+| テンプレート:)/doc
+| テンプレート:*
+| テンプレート:-
+| テンプレート:Aimai
+| テンプレート:Ambox
+| テンプレート:Ambox/code.css
+| テンプレート:Ambox/doc
+| テンプレート:Anchor
+| テンプレート:Anchor/doc
+| テンプレート:Attribution
+| テンプレート:AttributionT
+| テンプレート:AttributionT/doc
+| テンプレート:Autotranslate
+| テンプレート:Bigcat
+| テンプレート:Bigcat/doc
+| テンプレート:Blank
+| テンプレート:Border-radius
+| テンプレート:Border-radius/doc
+| テンプレート:Bot
+| テンプレート:Bot/doc
+| テンプレート:Box1 start
+| テンプレート:Box1 start/doc
+| テンプレート:Box2 start
+| テンプレート:Box2 start/doc
+| テンプレート:Boxes end
+| テンプレート:Boxes end/doc
+| テンプレート:CC-BY-SA
+| テンプレート:CC-BY-SA/doc
+| テンプレート:CC-by-sa
+| テンプレート:Category
+| テンプレート:Category/doc
+| テンプレート:CategoryTOC
+| テンプレート:CategoryTOC/doc
+| テンプレート:Category redirect
+| テンプレート:Catmore
+| テンプレート:Catmore/doc
+| テンプレート:Cc-by
+| テンプレート:Cc-by-1.0
+| テンプレート:Cc-by-1.0/doc
+| テンプレート:Cc-by-2.0
+| テンプレート:Cc-by-2.0/doc
+| テンプレート:Cc-by-2.5
+| テンプレート:Cc-by-2.5/doc
+| テンプレート:Cc-by-3.0
+| テンプレート:Cc-by-3.0/doc
+| テンプレート:Cc-by-sa
+| テンプレート:Cc-by-sa-2.0
+| テンプレート:Cc-by-sa-2.0/doc
+| テンプレート:Cc-by-sa-3.0
+| テンプレート:Cc-by-sa-3.0/doc
+| テンプレート:Cc-by-sa/doc
+| テンプレート:Cc-by/doc
+| テンプレート:Cc-sa
+| テンプレート:Cc-sa/doc
+| テンプレート:Cite
+| テンプレート:Cite/doc
+| テンプレート:Cite web
+| テンプレート:Cite web/doc
+| テンプレート:Clear
+| テンプレート:Clr
+| テンプレート:Clr/doc
+| テンプレート:Clrl
+| テンプレート:Clrl/doc
+| テンプレート:Clrr
+| テンプレート:Clrr/doc
+| テンプレート:Col-2
+| テンプレート:Col-2/doc
+| テンプレート:Col-begin
+| テンプレート:Col-begin/doc
+| テンプレート:Col-end
+| テンプレート:Col-end/doc
+| テンプレート:Colon
+| テンプレート:Color
+| テンプレート:Color/doc
+| テンプレート:Component
+| テンプレート:Component/doc
+| テンプレート:Confuse
+| テンプレート:CopyrightByWikia
+| テンプレート:CopyrightByWikimedia
+| テンプレート:CopyrightedFreeUse
+| テンプレート:CopyrightedFreeUseProvidedThat
+| テンプレート:Copyvio
+| テンプレート:Dab
+| テンプレート:Delete
+| テンプレート:Delete/doc
+| テンプレート:Dir
+| テンプレート:Directionbox
+| テンプレート:Directionbox/doc
+| テンプレート:Disambig
+| テンプレート:Disambig/doc
+| テンプレート:Docparam
+| テンプレート:Docparam/doc
+| テンプレート:Documentation
+| テンプレート:Documentation/common
+| テンプレート:Documentation/common/doc
+| テンプレート:Documentation/doc
+| テンプレート:Documentation/preload
+| テンプレート:Documentation/sandbox
+| テンプレート:Documentation/sandbox/doc
+| テンプレート:Done
+| テンプレート:Done/doc
+| テンプレート:Edit
+| テンプレート:Edit/doc
+| テンプレート:En
+| テンプレート:En/doc
+| テンプレート:Ep-nav
+| テンプレート:Ep-nav/doc
+| テンプレート:Extension DPL
+| テンプレート:FAL
+| テンプレート:FULLPAGENAME/en
+| テンプレート:FULLPAGENAME/en/doc
+| テンプレート:Fair Use
+| テンプレート:Fairuse
+| テンプレート:Fairuse/doc
+| テンプレート:Flickr4
+| テンプレート:Flickr5
+| テンプレート:For
+| テンプレート:For/doc
+| テンプレート:Forumheader
+| テンプレート:Forumheader/Help desk
+| テンプレート:Forumheader/Watercooler
+| テンプレート:Forumheader/doc
+| テンプレート:Forumheader/ヘルプ
+| テンプレート:Forumheader/会議室
+| テンプレート:From Wikimedia
+| テンプレート:From Wikimedia/doc
+| テンプレート:GFDL
+| テンプレート:GFDL/doc
+| テンプレート:GFDL1.3
+| テンプレート:GPL
+| テンプレート:GPL/doc
+| テンプレート:Hatnote
+| テンプレート:Hatnote/doc
+| テンプレート:Heading
+| テンプレート:Heading/doc
+| テンプレート:Hublink
+| テンプレート:Hublink/doc
+| テンプレート:If
+| テンプレート:Ifexist
+| テンプレート:Ifexist/doc
+| テンプレート:Ifstring
+| テンプレート:Imagecat
+| テンプレート:Imagecat/doc
+| テンプレート:Inactive
+| テンプレート:Inactive/doc
+| テンプレート:Incomplete
+| テンプレート:Incomplete/doc
+| テンプレート:Infobox
+| テンプレート:Infobox/classic
+| テンプレート:Infobox/classic/doc
+| テンプレート:Infobox/doc
+| テンプレート:Infobox album
+| テンプレート:Infobox album/classic
+| テンプレート:Infobox album/classic/doc
+| テンプレート:Infobox album/doc
+| テンプレート:Infobox anime
+| テンプレート:Infobox anime/doc
+| テンプレート:Infobox book
+| テンプレート:Infobox book/classic
+| テンプレート:Infobox book/classic/doc
+| テンプレート:Infobox book/doc
+| テンプレート:Infobox character
+| テンプレート:Infobox character/classic
+| テンプレート:Infobox character/classic/doc
+| テンプレート:Infobox character/doc
+| テンプレート:Infobox character2
+| テンプレート:Infobox character2/doc
+| テンプレート:Infobox comic
+| テンプレート:Infobox comic/doc
+| テンプレート:Infobox episode
+| テンプレート:Infobox episode/classic
+| テンプレート:Infobox episode/classic/doc
+| テンプレート:Infobox episode/doc
+| テンプレート:Infobox event
+| テンプレート:Infobox event/classic
+| テンプレート:Infobox event/classic/doc
+| テンプレート:Infobox event/doc
+| テンプレート:Infobox game
+| テンプレート:Infobox game/doc
+| テンプレート:Infobox incomplete
+| テンプレート:Infobox incomplete/doc
+| テンプレート:Infobox item
+| テンプレート:Infobox item/classic
+| テンプレート:Infobox item/classic/doc
+| テンプレート:Infobox item/doc
+| テンプレート:Infobox location
+| テンプレート:Infobox location/classic
+| テンプレート:Infobox location/classic/doc
+| テンプレート:Infobox location/doc
+| テンプレート:Infobox quest
+| テンプレート:Infobox quest/classic
+| テンプレート:Infobox quest/classic/doc
+| テンプレート:Infobox quest/doc
+| テンプレート:Information
+| テンプレート:Information/doc
+| テンプレート:Interlang
+| テンプレート:Interlang/doc
+| テンプレート:Is EN 1
+| テンプレート:Is EN 1/doc
+| テンプレート:Is EN 2
+| テンプレート:Is EN 3
+| テンプレート:Is SPW
+| テンプレート:Is SPW/doc
+| テンプレート:Is ZH
+| テンプレート:Is ZH/doc
+| テンプレート:J
+| テンプレート:J/doc
+| テンプレート:Ja‎‎
+| テンプレート:Ja‎‎/doc
+| テンプレート:Kenten
+| テンプレート:Kenten/doc
+| テンプレート:LGPL
+| テンプレート:LGPL/doc
+| テンプレート:Langdecide‎‎
+| テンプレート:Langdecide‎‎/doc
+| テンプレート:LangSelect
+| テンプレート:LangSwitch
+| テンプレート:LangSwitch/doc
+| テンプレート:LanguageName/ja
+| テンプレート:Logo
+| テンプレート:Ls
+| テンプレート:Main
+| テンプレート:Main/doc
+| テンプレート:Maintop
+| テンプレート:Maintop/doc
+| テンプレート:Maintop/新着画像
+| テンプレート:Maintop/新着記事
+| テンプレート:Maintop/更新された記事
+| テンプレート:Mbox
+| テンプレート:Meta
+| テンプレート:Mlw
+| テンプレート:MovedPage
+| テンプレート:NAMESPACE/en
+| テンプレート:NAMESPACE/en/doc
+| テンプレート:NAMESPACENUMBER
+| テンプレート:NAMESPACENUMBER/doc
+| テンプレート:Navbox
+| テンプレート:Navbox/doc
+| テンプレート:New article box
+| テンプレート:Newpages
+| テンプレート:Not done
+| テンプレート:Not done/doc
+| テンプレート:Notice
+| テンプレート:Notice/doc
+| テンプレート:Other free
+| テンプレート:Other free/doc
+| テンプレート:Out of date
+| テンプレート:PD
+| テンプレート:PD-self
+| テンプレート:PD-self/doc
+| テンプレート:PD-user
+| テンプレート:PD-user/doc
+| テンプレート:PD/doc
+| テンプレート:Page
+| テンプレート:Performer
+| テンプレート:Performer/doc
+| テンプレート:Permission
+| テンプレート:Permission/doc
+| テンプレート:Popup
+| テンプレート:Popup/doc
+| テンプレート:PopupContent
+| テンプレート:PopupContent/doc
+| テンプレート:Portal/Helping Out
+| テンプレート:Portal/Helping Out/Contents
+| テンプレート:Portal/Helping Out/Contents/doc
+| テンプレート:Portal/Helping Out/doc
+| テンプレート:Portal/Helping Out/mini
+| テンプレート:Portal/Helping Out/mini/doc
+| テンプレート:Proposed deletion
+| テンプレート:Proposed deletion because
+| テンプレート:Purge
+| テンプレート:Purge/doc
+| テンプレート:Quote
+| テンプレート:Quote/Archive
+| テンプレート:Quote/Archive/doc
+| テンプレート:Quote/doc
+| テンプレート:Rb
+| テンプレート:Reflist
+| テンプレート:Reflist/doc
+| テンプレート:Romaji
+| テンプレート:Romaji/doc
+| テンプレート:Rt
+| テンプレート:Ruby
+| テンプレート:Ruby/detect
+| テンプレート:Ruby/detect/doc
+| テンプレート:Ruby/doc
+| テンプレート:Ruby/split
+| テンプレート:Ruby/split/doc
+| テンプレート:SPW
+| テンプレート:SPW/doc
+| テンプレート:Sandbox
+| テンプレート:Sandbox/doc
+| テンプレート:Scroll box
+| テンプレート:Scroll box/doc
+| テンプレート:Self
+| テンプレート:Self/doc
+| テンプレート:Sign
+| テンプレート:Sign/doc
+| テンプレート:Softredirect
+| テンプレート:Softredirect/doc
+| テンプレート:Spaces
+| テンプレート:Spaces/doc
+| テンプレート:Spoiler
+| テンプレート:Spoiler/doc
+| テンプレート:StaffImage
+| テンプレート:Stdsummaries
+| テンプレート:Stdsummaries/doc
+| テンプレート:Stub
+| テンプレート:Stub/doc
+| テンプレート:Stubhere
+| テンプレート:Stubhere/doc
+| テンプレート:T
+| テンプレート:T/Archive
+| テンプレート:T/Archive/doc
+| テンプレート:T/doc
+| テンプレート:T/piece
+| テンプレート:T/piece/doc
+| テンプレート:TOC
+| テンプレート:TOC1
+| テンプレート:Talk
+| テンプレート:Talk/doc
+| テンプレート:Talkcreate
+| テンプレート:Talkcreate/doc
+| テンプレート:Talkheader
+| テンプレート:Talkheader/doc
+| テンプレート:Templatecategory
+| テンプレート:Templatecategory/doc
+| テンプレート:Time userbox
+| テンプレート:Time userbox/doc
+| テンプレート:Tl
+| テンプレート:Tl/doc
+| テンプレート:Tlp
+| テンプレート:Tocleft
+| テンプレート:Tocleft/doc
+| テンプレート:Tocright
+| テンプレート:Tocright/doc
+| テンプレート:USERNAME
+| テンプレート:USERNAME/doc
+| テンプレート:Underconstruction
+| テンプレート:Underconstruction/doc
+| テンプレート:Unsigned
+| テンプレート:Unsigned/doc
+| テンプレート:Untranslated
+| テンプレート:Untranslated/doc
+| テンプレート:User Bureau
+| テンプレート:User Sysop
+| テンプレート:User timezone
+| テンプレート:User timezone/doc
+| テンプレート:Userbox
+| テンプレート:Userbox/Section
+| テンプレート:Userbox/Section/doc
+| テンプレート:Userbox/doc
+| テンプレート:Userboxes
+| テンプレート:Userboxes/doc
+| テンプレート:Userpage
+| テンプレート:Userpage/doc
+| テンプレート:W
+| テンプレート:WIP
+| テンプレート:WIP/doc
+| テンプレート:WP
+| テンプレート:WP/doc
+| テンプレート:WelcIP
+| テンプレート:Welcome
+| テンプレート:Welcome/doc
+| テンプレート:WelcomeIP
+| テンプレート:WelcomeIP/doc
+| テンプレート:Wikia-Screenshot
+| テンプレート:Wikia-copyright
+| テンプレート:Wikia-screenshot
+| テンプレート:Wikia-screenshot/doc
+| テンプレート:Wikibreak
+| テンプレート:Wikibreak/doc
+| テンプレート:Wikimail-ok
+| テンプレート:Wikipedia
+| テンプレート:Wikipedia/doc
+| テンプレート:サンドボックス
+| テンプレート:今日の日付
+| テンプレート:削除
+| テンプレート:曖昧さ回避
+| テンプレート:曖昧回避
+| テンプレート:書きかけ
+| テンプレート:活動休止中 = true
+| #default           = 
+}}<noinclude>
+
+{{Documentation|SPW=is not relevant}}</noinclude>

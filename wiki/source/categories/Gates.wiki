@@ -1,0 +1,5 @@
+This category houses all pages focused on '''gates '''found in BSS. Gates are barriers that prevent the player from progressing to certain areas before fulfilling the requirement to pass it (number of bees). All gates currently require the player to have a certain number of [[bees]] to pass through. The gate that requires the least amount of the bees is the [[Basic Bee Gate]] (5), while the [[Windy Bee Gate]] requires the most (35).
+
+If the player somehow bypasses a gate into an area they're not eligible to be in (using the [[Parachute]]/[[Glider]], etc.), they will be teleported back to spawn immediately.
+[[Category:Locations]]
+[[Category:Mechanics]]

@@ -1,0 +1,18 @@
+{{MemoryMatchSquare|Name=Treat|Square=1|X=1|Y=1}}
+{{MemoryMatchSquare|Name=Treat|Square=2|X=1|Y=2}}
+
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-MMM-SQUARE2">
+<div class="mw-collapsible" id="mw-customcollapsible-MMM-{{{11|Treat}}}1"> 
+<div class="mw-collapsible" id="mw-customcollapsible-MMM-{{{11|Treat}}}2"> 
+Aw, you got nothing...
+<span class="mw-customtoggle-MMM-SQUARE2 mw-customtoggle-MMM-SQUARE1" style="background:linear-gradient(green,green,green,darkgreen,darkgreen,darkgreen);color:white;border:solid 2px darkgreen;border-radius:6px;">Continue</span>
+</div>
+</div>
+</div>
+
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-MMM-{{{11|Treat}}}1"> 
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-MMM-{{{11|Treat}}}2"> 
+You got a {{{11|Treat}}} pair!
+<span class="mw-customtoggle-MMM-SQUARE2 mw-customtoggle-MMM-SQUARE1 mw-customtoggle-MMM-{{{11|Treat}}}PAIR" style="background:linear-gradient(green,green,green,darkgreen,darkgreen,darkgreen);color:white;border:solid 2px darkgreen;border-radius:6px;">Continue</span>
+</div>
+</div>

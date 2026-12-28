@@ -1,0 +1,164 @@
+-- this was copied directly from the datamined file, 
+-- with minor changes to fill in external variables and for the module
+
+local data = {
+    ConvRateMul = {
+    	DisplayOrder = 1;
+        DisplayName = "Convert Amount";
+        Group = "Convert Rate";
+        BaseChance = 1;
+        Color = "#feca41";
+        ColorDesc = "Orange";
+        StatName = "ConversionRateMultiplier";
+        Op = "Mul";
+        Interval = 0.01;
+        MinValue = {1.1, 1.1};
+        MaxValue = {1.15, 1.3};
+        TableInterval = 0.04;
+    };
+    ConvRateAdd = {
+    	DisplayOrder = 2;
+        DisplayName = "Convert Amount";
+        Group = "Convert Rate";
+        BaseChance = 0.5;
+        Color = "#feca41";
+        ColorDesc = "Orange";
+        StatName = "BaseConversionRate";
+        Op = "Add";
+        Interval = 1;
+        MinValue = {20, 20};
+        MaxValue = {40, 80};
+        TableInterval = 12;
+    };
+    AttackMul = {
+    	DisplayOrder = 3;
+        DisplayName = "Attack";
+        Group = "Attack";
+        ColorName = "Bee Attack";
+        BaseChance = 1;
+        Color = "#e83a36";
+        ColorDesc = "Red";
+        StatName = "AttackPowerMul";
+        Op = "Mul";
+        Interval = 0.01;
+        MinValue = {1.05, 1.05};
+        MaxValue = {1.1, 1.2};
+        TableInterval = 0.03;
+    };
+    AttackAdd = {
+    	DisplayOrder = 4;
+        DisplayName = "Attack";
+        Group = "Attack";
+        ColorName = "Bee Attack";
+        BaseChance = 0.25;
+        Color = "#e83a36";
+        ColorDesc = "Red";
+        StatName = "AttackPowerAdd";
+        Op = "Add";
+        Interval = 1;
+        MinValue = {1, 1};
+        MaxValue = {1, 2};
+        TableInterval = 1;
+    };
+    GatherMul = {
+    	DisplayOrder = 5;
+        DisplayName = "Gather Amount";
+        Group = "Gather Amount";
+        BaseChance = 1;
+        Color = "#ceff80";
+        ColorDesc = "Light Green";
+        StatName = "GatherAmountMul";
+        Op = "Mul";
+        Interval = 0.01;
+        MinValue = {1.1, 1.1};
+        MaxValue = {1.2, 1.3};
+        TableInterval = 0.04;
+    };
+    GatherAdd = {
+    	DisplayOrder = 6;
+        DisplayName = "Gather Amount";
+        Group = "Gather Amount";
+        BaseChance = 0.5;
+        Color = "#ceff80";
+        ColorDesc = "Light Green";
+        StatName = "GatherAmountAdd";
+        Op = "Add";
+        Interval = 1;
+        MinValue = {2, 2};
+        MaxValue = {6, 10};
+        TableInterval = 2;
+    };
+    Energy = {
+    	DisplayOrder = 7;
+        DisplayName = "Energy";
+        Group = "Energy";
+        BaseChance = 1;
+        Color = "#ac8c58";
+        ColorDesc = "Brown";
+        StatName = "MaxEnergy";
+        Op = "Mul";
+        Interval = 0.01;
+        MinValue = {1.1, 1.1};
+        MaxValue = {1.3, 1.4};
+        TableInterval = 0.06;
+    };
+    InstantConversion = {
+    	DisplayOrder = 8;
+        DisplayName = "Instant Conversion";
+        Group = "Instant Conversion";
+        BaseChance = 0.25;
+        Color = "#f3fe1e";
+        ColorDesc = "Yellow";
+        StatName = "InstantConversion";
+        Op = "Add";
+        Interval = 0.01;
+        MinValue = {0.08, 0.08};
+        MaxValue = {0.14, 0.2};
+        TableInterval = 0.03;
+    };
+    Movespeed = {
+    	DisplayOrder = 9;
+        DisplayName = "Movespeed";
+        Group = "Movespeed";
+        BaseChance = 0.1;
+        Color = "#4fb8f0";
+        ColorDesc = "Dark Cyan";
+        StatName = "Movespeed";
+        Op = "Add";
+        Interval = 1;
+        MinValue = {2, 2};
+        MaxValue = {4, 6};
+        TableInterval = 1;
+    };
+    CriticalChance = {
+    	DisplayOrder = 10;
+        DisplayName = "Critical Chance";
+        Group = "Critical Chance";
+        BaseChance = 0.1;
+        Color = "#47cf72";
+        ColorDesc = "Green";
+        StatName = "CriticalChance";
+        Op = "Add";
+        Interval = 0.01;
+        MinValue = {0.01, 0.01};
+        MaxValue = {0.01, 0.03};
+        TableInterval = 0.01;
+    };
+    AbilityRate = {
+    	DisplayOrder = 11;
+        DisplayName = "Ability Rate";
+        Group = "Ability Rate";
+        ColorName = "Bee Ability Rate";
+        BaseChance = 0.1;
+        Color = "#b8a5ed";
+        ColorDesc = "Purple";
+        StatName = "AbilityRate";
+        Op = "Mul";
+        Interval = 0.01;
+        MinValue = {1.01, 1.01};
+        MaxValue = {1.02, 1.05};
+        TableInterval = 0.01;
+    };
+}
+
+return data

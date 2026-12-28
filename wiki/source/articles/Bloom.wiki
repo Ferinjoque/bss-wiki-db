@@ -1,0 +1,361 @@
+{{Redirect|For a similar mob that only appears in Retro Swarm Challenge, see [[Brick Bloom]].}}
+
+[[File:Bloom.png|thumb|A Bloom.]]
+'''Blooms''' are passive field-based entities that can spawn naturally on fields or be summoned using a {{Cost|Bloom Shaker|||0}}. It first appeared in the [[Updates#2025-12-25|2025-12-25 update]]. They manifest as large flowers adorned with colored petals. The maximum amount of petals a bloom can contain scales with its level. 
+
+Collecting petals from blooms gives the respective petal's buff, and honey equal to half of its original HP. Petals will give at least guaranteed 50 honey when collected, even if the bloom's health is under 100 pollen.
+
+When a bloom is first created, it has a 20-second timer and a set "base" petal colour, which will generally make up the majority of the bloom. Once the pollen requirements are met, the bloom will pop, scattering each petal on the bloom in a circular pattern. Once popped, another "child" bloom of higher level and identical base colour will spawn. After a minute after the original "parent" bloom had spawned, child blooms of that parent will no longer be spawned. When a bloom is created, it has a small chance to be "mutated", where one or more petals are a different colour to the base colour of the bloom. As level increases, the chance of a bloom being mutated increases. A parent bloom being mutated does not affect the chance of a child bloom also having a mutation.
+
+Hitting blooms with a Petal Shuriken (either from [[Petal Wand]] or [[Petal Belt]]'s ability) makes them spawn bonus petals. It also deals 20% of the remaining HP and 5% of the Bloom's max HP.
+
+== Levels ==
+Blooms have multiple levels. Each time a bloom is defeated, it respawns at a higher level, similarly to how [[puffshroom]]s work. 
+
+=== Petals per Level ===
+A bloom has different amounts of petals depending on its level. The number of petals a bloom can have is capped at 11, at level 20 or above.
+
+The formula below can be used to find the number of petals a bloom of any level below 20 will have.
+
+<math>\lfloor (level \times 2) \div 5 \rfloor + 3</math>
+
+{| class="mw-collapsible mw-collapsed wikitable"
+|-
+! Level Range
+! Petals
+|-
+| 1–2
+| 3
+|-
+| 3–4
+| 4
+|-
+| 5–7
+| 5
+|-
+| 8–9
+| 6
+|-
+| 10–12
+| 7
+|-
+| 13–14
+| 8
+|-
+| 15–17
+| 9
+|- 
+| 18–19
+| 10
+|- 
+| 20+
+| 11
+|}
+
+=== Health ===
+{{Update|The health of most blooms is missing, especially at higher levels.}}
+A bloom's health depends strongly with its level as well as the field it spawns in.
+<!-- every "|| pollen ||" is a value for a level, and "|| ||" is a placeholder for a missing level -->
+<div style="overflow-x: auto; width: 100%;">
+{| class="mw-collapsible mw-collapsed wikitable" style="font-size: 82%; line-height: 1.2em; white-space: nowrap;"
+! rowspan="2" style="position: sticky; left: -1px; z-index: 10;" | Field
+! colspan="20" | Pollen Required Per Level
+|-
+!1 !!2 !!3 !!4 !!5 !!6 !!7 !!8 !!9 !!10 !!11 !!12 !!13 !!14 !!15 !!16 !!17 !!18 !!19 !!20
+|-
+| style="position: sticky; left: -1px; z-index: 5; background: #2a5e4b;" | [[Sunflower Field]]
+| 30 || 40 || 70 || 130 || 220 || 380 || 650 || 1.11K || 1.91K || 3.29K || 5.65K || 9.72K || 16.7K || 28.8K|| 49.5K|| 85.1K|| 146K || 251K|| 432K|| 743K
+|-
+| style="position: sticky; left: -1px; z-index: 5; background: #2a5e4b;" | [[Dandelion Field]]
+| 50 || 90 || 170 || 320 || 590 || 1.1K || 2.03K || 3.77K || 7K || 13K || 24.1K || 44.6K || 82.8K || 154K || 285K || 528K || 980K|| 1.82M|| 3.37M || 6.25M
+|-
+| style="position: sticky; left: -1px; z-index: 5; background: #2a5e4b;" | [[Mushroom Field]]
+| 50 || 90 || 170 || 320 || 590 || 1.1K || 2.03K || 3.77K || 7K || 13K || 24.1K || 44.6K || 82.8K || 154K || 285K || 528K || 980K|| 1.82M|| 3.37M || 6.25M
+|-
+| style="position: sticky; left: -1px; z-index: 5; background: #2a5e4b;" | [[Clover Field]]
+| 80 || 150 || 290 || 580 || 1.15K || 2.27K || 4.48K || 8.86K || 17.5K || 34.6K || 68.5K || 135K || 268K || 530K || 1.05M || 2.07M || 4.09M || 8.09M|| 16M || 31.7M
+|-
+| style="position: sticky; left: -1px; z-index: 5; background: #2a5e4b;" | [[Blue Flower Field]]
+| 150 || 250 || 430 || 730 || 1.24K || 2.1K || 3.55K || 6.02K || 10.2K || 17.3K || 29.3K || 49.8K|| 84.1K|| 143K|| 243K|| 413K|| 702K|| 1.19M|| 2.03M|| 3.45M
+|-
+| style="position: sticky; left: -1px; z-index: 5; background: #2a5e4b;" | [[Bamboo Field]]
+| 250 || 600 || 1.43K || 3.42K || 8.17K || 19.5K || 46.7K || 112K || 267K || 639K || 1.53M || 3.65M || 8.72M || 20.9M|| 50M|| 119M|| 284M|| 679M || 1.63B||3.87B
+|-
+| style="position: sticky; left: -1px; z-index: 5; background: #2a5e4b;" | [[Strawberry Field]]
+| 250 || 600 || 1.43K || 3.42K || 8.17K || 19.5K || 46.7K || 112K || 267K || 639K || 1.53M || 3.65M || 8.72M || 20.9M|| 50M|| 119M|| 284M|| 679M || 1.63B|| 3.87B
+|-
+| style="position: sticky; left: -1px; z-index: 5; background: #2a5e4b;" | [[Spider Field]]
+| 1K || 2.07K || 4.28K || 8.86K || 18.3K || 37.9K || 78.5K || 162K || 336K || 695K || 1.44M || 2.98M || 6.16M || 12.8M|| 26.4M || 54.6M|| 113M || 234M|| 484M|| 1B
+|-
+| style="position: sticky; left: -1px; z-index: 5; background: #2a5e4b;" | [[Pineapple Patch]]
+| 500 || 1.13K || 2.57K || 5.81K || 13.2K || 29.8K || 67.6K || 153K || 347K || 785K|| 1.78M || 4.03M || 9.13M || 20.7M || 46.9M || 106M || 240M || 545M || 1.23B || 2.8B
+|-
+| style="position: sticky; left: -1px; z-index: 5; background: #2a5e4b;" | [[Stump Field]]
+| 5K || 12.3K || 30K || 73.6K || 180K || 442K || 1.08M || 2.66M || 6.51M || 16M || 39.1M || 95.9M || 235M || 576M || 1.41B || 3.46B || 8.47B|| 20.8B || 51B || 125B
+|-
+| style="position: sticky; left: -1px; z-index: 5; background: #2a5e4b;" | [[Rose Field]]
+| 50 || 210 || 890 || 3.77K || 15.9K || 67.4K || 285K || 1.2M || 5.09M || 21.5M || 90.9M || 384M || 1.62B || 6.86B || 29B || 122B|| 518B || 2.19T || 9.26T|| 39.1T
+|-
+| style="position: sticky; left: -1px; z-index: 5; background: #2a5e4b;" | [[Cactus Field]]
+| 500 || 1.13K || 2.57K || 5.81K || 13.2K || 29.8K || 67.6K || 153K || 347K || 785K || 1.78M || 4.03M || 9.13M || 20.7M || 46.9M|| 106M || 240M || 545M|| 1.23B || 2.8B
+|-
+| style="position: sticky; left: -1px; z-index: 5; background: #2a5e4b;" | [[Pumpkin Patch]]
+| 2.5K || 3.77K || 5.7K || 8.6K || 13K || 19.6K || 29.6K || 44.6K || 67.4K || 102K || 154K || 232K || 350K || 528K || 797K || 1.2M || 1.82M || 2.74M || 4.14M || 6.25M
+|-
+| style="position: sticky; left: -1px; z-index: 5; background: #2a5e4b;" | [[Pine Tree Forest]]
+| 10K || 16.2K || 26.4K || 42.8K || 69.5K || 113K || 183K || 298K || 483K || 785K || 1.27M || 2.07M || 3.36M || 5.45M|| 8.84M|| 14.4M || 23.3M|| 37.8M|| 61.3M|| 99.4M
+|-
+| style="position: sticky; left: -1px; z-index: 5; background: #2a5e4b;" | [[Mountain Top Field]]
+| 10K || 20.7K || 42.8K || 88.6K || 183K || 379K || 785K || 1.62M || 3.36M || 6.95M || 14.4M || 29.8M|| 61.6M|| 128M|| 264M|| 546M|| 1.13B || 2.34B|| 4.84B|| 10B
+|-
+| style="position: sticky; left: -1px; z-index: 5; background: #2a5e4b;" | [[Coconut Field]]
+| 25K || 61.9K || 153K || 379K || 937K || 2.32M || 5.74M || 14.2M || 35.2M || 87M || 215M || 533M || 1.32B || 3.26B || 8.07B || 20B || 49.4B || 122B || 303B || 749B
+|-
+| style="position: sticky; left: -1px; z-index: 5; background: #2a5e4b;" | [[Pepper Patch]]
+| 25K || 61.9K || 153K || 379K || 937K || 2.32M || 5.74M || 14.2M || 35.2M || 87M || 215M || 533M || 1.32B || 3.26B || 8.07B || 20B || 49.4B || 122B || 303B || 749B
+|-
+| style="position: sticky; left: -1px; z-index: 5; background: #2a5e4b;" | [[Hub Field]]
+| 250 || 450 || 800 || 1.43K || 2.56K || 4.57K || 8.17K || 14.6K || 26.1K || 46.7K || 83.6K || 149K || 267K || 478K || 855K|| 1.53M || 2.73M || 4.88M|| 8.73M|| 15.6M
+|}
+</div>
+
+== Petals ==
+Once the required amount of pollen is collected within the bloom's radius, it explodes, releasing multiple petals that scatter around in arranged in a ring around its position. Collecting these petals grants a stack of petal buff and honey, with the amount scaling based on the bloom's level and field it's on. Its petals are randomized but have altered chances depending on the field. However, the [[Hub Field]]'s petals have nearly equal chances as each other.
+
+Additionally, each petal provides a temporary boost corresponding to its color, working similarly to [[Jelly Beans|Jelly Bean]] boosts. These boosts can stack up to 100 times, with each individual stack lasting 10 seconds. Every stack grants at least +40% [[Instant Conversion#Unique Instant Conversion|Unique Instant Conversion]]. 
+
+{| class="mw-collapsible mw-collapsed fandom-table"
+!Petal Type
+!Fields
+!Min Boost
+!Max Boost
+|-
+|Red Petal
+|[[Mushroom Field]]<br>
+[[Strawberry Field]]<br>
+[[Rose Field]]<br>
+[[Mountain Top Field]]<br>
+[[Pepper Patch]]<br>
+[[Pumpkin Patch]] (Partial, Very Rare)<br>
+[[Spider Field]] (Partial, Rare)<br>
+[[Cactus Field]] (Partial, Rare)<br>
+[[Clover Field]]<br>
+[[Hub Field]]
+|1.25x [[System Page#Red Pollen|Red Pollen]]
++40% [[Instant Conversion#Unique Instant Conversion|Unique Instant Conversion]]
+|2x [[System Page#Red Pollen|Red Pollen]]
++60% [[Instant Conversion#Unique Instant Conversion|Unique Instant Conversion]]
+|-
+|Blue Petal
+|[[Blue Flower Field]]<br>
+[[Clover Field]]<br>
+[[Bamboo Field]]<br>
+[[Stump Field]]<br>
+[[Pine Tree Forest]]<br>
+[[Mountain Top Field]]<br>
+[[Cactus Field]] (Partial, Rare) <br>
+[[Pineapple Patch]] (Partial, Very Rare)<br>
+[[Coconut Field]] (Partial, Very Rare)<br>
+[[Hub Field]]
+|1.25x [[System Page#Blue Pollen|Blue Pollen]]
++40% [[Instant Conversion#Unique Instant Conversion|Unique Instant Conversion]]
+|2x [[System Page#Blue Pollen|Blue Pollen]]
++60% [[Instant Conversion#Unique Instant Conversion|Unique Instant Conversion]]
+|-
+|White Petal
+|[[Dandelion Field]]<br>
+[[Mushroom Field]]<br>
+[[Blue Flower Field]]<br>
+[[Clover Field]]<br>
+[[Strawberry Field]]<br>
+[[Spider Field]]<br>
+[[Bamboo Field]]<br>
+[[Sunflower Field]] (Partial)<br>
+[[Pineapple Patch]] (Partial)<br>
+[[Mountain Top Field]] (Partial)<br>
+[[Coconut Field]]<br>
+[[Hub Field]]
+|1.25x [[System Page#White Pollen|White Pollen]]
++40% [[Instant Conversion#Unique Instant Conversion|Unique Instant Conversion]]
+|2x [[System Page#White Pollen|White Pollen]]
++60% [[Instant Conversion#Unique Instant Conversion|Unique Instant Conversion]]
+|-
+|Scarlet Petal
+|[[Rose Field]] (Partial, Uncommon)<br>
+[[Mountain Top Field]] (Partial, Uncommon)<br>
+[[Pepper Patch]]<br>
+[[Hub Field]]
+|2x [[System Page#Flame Pollen|Flames Pollen]]
++40% [[Instant Conversion#Unique Instant Conversion|Unique Instant Conversion]]
+|3x [[System Page#Flame Pollen|Flames Pollen]]
++60% [[Instant Conversion#Unique Instant Conversion|Unique Instant Conversion]]
+|-
+|Cyan Petal
+|[[Blue Flower Field]] (Rare) <br>
+[[Bamboo Field]]<br>
+[[Stump Field]]<br>
+[[Pumpkin Patch]]<br>
+[[Cactus Field]] (Partial)<br>
+[[Mountain Top Field]] (Partial, Uncommon)<br>
+[[Coconut Field]] (Partial)<br>
+[[Pineapple Patch]]<!-- pineapple might be uncommon --><br>
+[[Hub Field]]
+|2x [[System Page#Bubble Pollen|Bubble Pollen]]
++40% [[Instant Conversion#Unique Instant Conversion|Unique Instant Conversion]]
+|3x [[System Page#Bubble Pollen|Bubble Pollen]]
++60% [[Instant Conversion#Unique Instant Conversion|Unique Instant Conversion]]
+|-
+|Grey Petal
+|[[Coconut Field]]<br>
+[[Pumpkin Patch]] (Partial) <br>
+[[Dandelion Field]] (Uncommon)<br>
+[[Spider Field]] (Uncommon)<br>
+[[Rose Field]] (Uncommon)<br>
+[[Stump Field]] (Partial, Rare)<br>
+[[Strawberry Field]] (Partial, Rare)<br>
+[[Bamboo Field]] (Partial, Very Rare)<br>
+[[Hub Field]]
+|2x Mark Ability Pollen
++40% [[Instant Conversion#Unique Instant Conversion|Unique Instant Conversion]]
+|3x Mark Ability Pollen
++60% [[Instant Conversion#Unique Instant Conversion|Unique Instant Conversion]]
+|-
+|Black Petal
+|[[Dandelion Field]] (Uncommon)<br>
+[[Spider Field]]<br>
+[[Cactus Field]]<br>
+[[Pine Tree Forest]] (Rare)<br>
+[[Mushroom Field]] (Partial, Rare)<br>
+[[Bamboo Field]] (Partial, Rare)<br>
+[[Rose Field]] (Partial, Rare)<br>
+[[Mountain Top Field]] (Partial, Rare)<br>
+[[Hub Field]]
+|2x [[System Page#Bomb Pollen|Bomb Pollen]]
++40% [[Instant Conversion#Unique Instant Conversion|Unique Instant Conversion]]
+|3x [[System Page#Bomb Pollen|Bomb Pollen]]
++60% [[Instant Conversion#Unique Instant Conversion|Unique Instant Conversion]]
+|-
+|Yellow Petal
+|[[Sunflower Field]]<br>
+[[Blue Flower Field]]<br>
+[[Pineapple Patch]]<br>
+[[Pumpkin Patch]]<br>
+[[Mountain Top Field]] (Partial, Uncommon)<br>
+[[Bamboo Field]] (Partial, Uncommon)<br>
+|2x [[System Page#Tool Pollen|Tool Pollen]]
++40% [[Instant Conversion#Unique Instant Conversion|Unique Instant Conversion]]
+|3x [[System Page#Tool Pollen|Tool Pollen]]
++60% [[Instant Conversion#Unique Instant Conversion|Unique Instant Conversion]]
+|-
+|Green Petal
+|[[Clover Field]]<br>
+[[Strawberry Field]] (Partial, Rare)<br>
+[[Bamboo Field]] (Partial, Uncommon)<br>
+[[Cactus Field]]<br>
+[[Pineapple Patch]]<br>
+[[Pine Tree Forest]] (Partial, Rare)<br>
+[[Pumpkin Patch]]<br>
+[[Pepper Patch]] (Partial, Uncommon)<br>
+[[Spider Field]] (Partial, Rare)<br>
+[[Hub Field]]
+| +1% [[System Page#Critical Chance|Critical Chance]]
++ 40% [[Instant Conversion#Unique Instant Conversion|Unique Instant Conversion]]
+| +10% [[System Page#Critical Chance|Critical Chance]]
++60% [[Instant Conversion#Unique Instant Conversion|Unique Instant Conversion]]
+|-
+|Pink Petal
+|[[Strawberry Field]]<br>
+[[Mountain Top Field]] (Partial, Uncommon)<br>
+[[Sunflower Field]] (Partial, Rare)<br>
+[[Pepper Patch]] (Partial)<br>
+[[Coconut Field]] (Partial)<br>
+[[Hub Field]]
+| 2x [[System Page#Bee Gather Pollen|Bee Gather Pollen]]
++40% [[Instant Conversion#Unique Instant Conversion|Unique Instant Conversion]]
+| 3x [[System Page#Bee Gather Pollen|Bee Gather Pollen]]
++60% [[Instant Conversion#Unique Instant Conversion|Unique Instant Conversion]]
+|-
+|Violet Petal
+|
+[[Pineapple Patch]] (Partial)<br>
+[[Cactus Field]] (Partial)<br>
+[[Rose Field]] (Uncommon)<br>
+[[Blue Flower Field]] (Partial, Very Rare)<br>
+[[Strawberry Field]] (Partial, Rare)<br>
+[[Stump Field]] (Partial, Rare)<br>
+[[Mushroom Field]] (Partial, Rare)<br>
+[[Bamboo Field]] (Partial, Rare)<br>
+[[Coconut Field]] (Rare)<br>
+[[Clover Field]] (Partial)<br>
+[[Hub Field]]
+| +5% [[System Page#Super-Crit Chance|Super-Crit Chance]]
++40% [[Instant Conversion#Unique Instant Conversion|Unique Instant Conversion]]
+| +10% [[System Page#Super-Crit Chance|Super-Crit Chance]]
++60% [[Instant Conversion#Unique Instant Conversion|Unique Instant Conversion]]
+|-
+|<!--
+A request for what word to use between "Merigold' and "Marigold" has been raised at https://bee-swarm-simulator.fandom.com/wiki/Talk:Bloom#Merigold_vs._Marigold.
+
+Please add your opinion on what to do here instead of modifying the name of this petal further. Any edit to the name of this petal will be undone until the request is resolved or rejected.
+-->Merigold Petal
+|[[Sunflower Field]] (Rare)<br>
+[[Clover Field]] (Partial, Rare)<br>
+[[Pineapple Patch]] (Partial, Very Rare)<br><!-- I've seen some merigold petals in the pineapple patch, check the yellow blooms there and keep on blooming them until one spawns --> 
+[[Mountain Top Field]] (Partial, Rare)<br>
+[[Pepper Patch]] (Partial, Very Rare)
+| +70% [[Instant Conversion#Unique Instant Conversion|Unique Instant Conversion]]
+| +90% [[Instant Conversion#Unique Instant Conversion|Unique Instant Conversion]]
+|-
+|Periwinkle Petal
+|[[Pepper Patch]] (Partial, Rare)<br>
+[[Hub Field]]<br>
+[[Coconut Field]] (Partial, Very Rare)<br>
+[[Stump Field]] (Very Rare)
+|1.25x Mythic Bee Pollen
++40% [[Instant Conversion#Unique Instant Conversion|Unique Instant Conversion]]
+|1.5x Mythic Bee Pollen
++60% [[Instant Conversion#Unique Instant Conversion|Unique Instant Conversion]]
+|}
+
+==Sounds==
+[[File:PetalCollect.wav|Petal collection sound]]
+[[File:BloomSpawn.wav|Bloom Spawn]]
+
+== Gallery ==
+<gallery>
+File:Petal field chart.png|Petals' rarities based on fields.
+File:Bloompetal.png|Base decal used for all bloom petal icons.
+File:Cyan Bloom.png|A bloom with cyan petals.
+File:Red Bloom.png|A bloom with red petals.
+File:Yellow Bloom.png|A bloom with yellow petals.
+File:Blue bloom.png|A bloom with blue petals.
+File:Green bloom.png|A bloom with green petals.
+File:White Bloom.png|A bloom with white petals.
+File:Black Bloom.png|A bloom with black petals.
+File:Pink Bloom.png|A bloom with pink petals.
+File:Grey Bloom.webp|A bloom with grey petals.
+File:Violet bloom.png|A bloom with violet petals.
+File:Periwinkle Bloom.png|A bloom with periwinkle petals.
+File:Merigold Bloom.png|A bloom with merigold petals.
+File:Scarlet1.png|A bloom with scarlet petals.
+File:Colored Bloom.png|A bloom with variously colored petals.
+File:Captura de pantalla 2025-12-25 192357.png|A x100 Petal buff.
+File:PetalsInAir.png|Petals floating in the air.
+File:Red petal buff.png|A Red Petal Buff.
+File:ScarletBloomPetalHoney.png|A scarlet bloom petal granting 2,306,000,000 Honey.
+File:Level 17 Petals.png|Level 17 blooms spawned by [[Onett (Developer)|Onett]].
+File:Lv18bloom.png|A level 18 bloom spawned by Onett.
+File:20lvl BLOOM.jpg|A level 20 bloom spawned by Onett.
+</gallery>
+
+
+== Trivia ==
+
+* The Merigold Petal is misspelled throughout the game. The correct spelling should be 'Marigold'.
+** The [[Jelly Beans#Types and Effects|Merigold Jelly Bean]] also has this issue.
+** The "Festive Fetching Frolic" quest given by [[Bee Bear#2025|Bee Bear]] for Beesmas 2025 used the correct spelling prior to the [[Updates#2026-01-16|2026-01-16 update]].
+*Unique to others, Merigold, Scarlet, Violet and Periwinkle Petals have glitter-like particles when falling down.
+
+{{MobNav}}
+[[Category:Mobs]]
+[[Category:Passive Mobs]]

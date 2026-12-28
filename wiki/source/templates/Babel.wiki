@@ -1,0 +1,1270 @@
+<onlyinclude>{{Userbox
+|color    = black
+|lcolor   = black
+|lsize    = 1.6em
+|float    = {{{float|none}}}
+|bcolor   = #{{#switch:{{{2|}}}|0=FFB3B3|1=C0C8FF|2=77E0E8|3=99B3FF|4=FFFF00|5=DF6060|6EF7A7}}
+|lbg      = #{{#switch:{{{2|}}}|0=FFB3B3|1=C0C8FF|2=77E0E8|3=99B3FF|4=FFFF00|5=DF6060|6EF7A7}}
+|size     = 8pt
+|mainbg   = #{{#switch:{{{2|}}}|0=FFE0E8|1=F0F8FF|2=d0F8FF|3=E0E8FF|4=FFFF99|5=FF8080|C5FCDC}}
+|lcontent = {{#switch:{{lc:{{{1|}}}}}
+|aa=aa|af=af|an=an|ar=ar|ast=ast|az=az|bar=bar|be=be|bg=bg|bn=bn|bo=bo|br=br|bs=bs|ca=ca|ceb=ceb|chr=chr|cmn=cmn|cs=cs|csb=csb|cy=cy|da=da|de=de|dv=dv|el=el|eml=eml|en=en|en-gb=en-<br />gb|en-ph=en-<br />ph|en-us=en-<br />us|eo=eo|es=es|et=et|eu=eu|ext=ext|fa=fa|fi=fi|fil=fil|fo=fo|fr=fr|fr-ca=fr-<br />ca|fro=fro|frr=frr|fy=fy|ga=ga|gd=gd|gl=gl|gn=gn|grc=grc|gsw=gsw|gu=gu|gv=gv|ha=ha|he=he|hes=hes|hi=hi|hr=hr|hu=hu|hy=hy|id=id|io=io|is=is|it=it|ja=ja|jbo=jbo|ka=ka|kk=kk|kn=kn|ko=ko|kw=kw|la=la|li=li|lt=lt|lv=lv|lzh=lzh|mi=mi|mk=mk|ml=ml|mn=mn|mo=mo|ms=ms|mz=mz|m2=m2|nap=nap|nds=nds|ni=ni|nl=nl|nn=nn|no=no|non=non|non-gut=non-<br/>gut|nrn-ork=nrn-<br/>ork|nrn-zet=nrn-<br/>zet|oc=oc|pl=pl|ps=ps|pt=pt|pt-br=pt-<br />br|pt-pt=pt-<br />pt|qya=qya|rm=rm|ro=ro|ru=ru|sc=sc|sco=sco|sk=sk|sl=sl|sli=sli|so=so|sq=sq|sr=sr|stq=stq|sv=sv|szl=szl|ta=ta|tcy=tcy|th=th|tl=tl|tlh=tlh|tr=tr|tt=tt|uk=uk|ur=ur|val=val|vi=vi|vls=vls|vmf=vmf|yi=yi|yue=yue|zh=zh|zu=zu|#default=en}}{{#switch:{{{2|}}}|0=-0|1=-1|2=-2|3=-3|4=-4|5=-5|-N}}
+|content  = <div lang="{{lc:{{{1|unknown}}}}}" dir="{{#switch:{{lc:{{{1|ltr}}}}}|ar=rtl|dv=rtl|fa=rtl|he=rtl|ps=rtl|ur=rtl|yi=rtl|ltr}}" style="text-align: {{#switch:{{lc:{{{1|ltr}}}}}|ar=right|dv=right|fa=right|he=right|ps=right|ur=right|yi=right|left}}">{{#switch:{{lc:{{{1|}}}}}
+|aa=<!-- Starts {{subst:Iso639|aa}} -->
+{{#switch:{{{2|}}}
+|0= This user '''[[:Category:User aa-0|does not understand]]''' '''[[:Category:User aa|Afar]]''' (or understands it with considerable difficulties).
+|1= This user is able to contribute with an '''[[:Category:User aa-1|basic]]''' level of '''[[:Category:User aa|Afar]]'''.
+|2= This user is able to contribute with an '''[[:Category:User aa-2|intermediate]]''' level of '''[[:Category:User aa|Afar]]'''.
+|3= This user is able to contribute with an '''[[:Category:User aa-3|advanced]]''' level of '''[[:Category:User aa|Afar]]'''.
+|4= This user is able to contribute with a '''[[:Category:User aa-4|near-native]]''' level of '''[[:Category:User aa|Afar]]'''.
+|5= This user can contribute with a '''[[:Category:User aa-5|professional]]''' level of '''[[:Category:User aa|Afar]]'''.
+| This user is able to contribute with a '''[[:Category:User aa-2|native]]''' level of '''[[:Category:User aa|Afar]]'''.
+}}<!-- Ends {{subst:Iso639|aa}} -->
+|af=<!-- Starts {{subst:Iso639|af}} -->
+{{#switch:{{{2|}}}
+|0=Hierdie gebruiker '''[[:Category:User af-0|verstaan nie]]''' '''[[:Category:User af| Afrikaans]]''' nie (of verstaan dit met groot moeite).
+|1=Hierdie gebruiker het 'n '''[[:Category:User af-1|basiese]]''' begrip van '''[[:Category:User af| Afrikaans]]'''.
+|2=Hierdie gebruiker het 'n '''[[:Category:User af-2|gemiddelde]]''' begrip van '''[[:Category:User af| Afrikaans]]'''.
+|3=Hierdie gebruiker het 'n '''[[:Category:User af-3| uitstekende]]'''  begrip van '''[[:Category:User af| Afrikaans]]'''.
+|4=Hierdie gebruiker praat '''[[:Category:User af| Afrikaans]]''' op '''[[:Category:User af-4| moedertaalvlak]]'''.
+|5=
+|Hierdie gebruiker se '''[[:Category:User af-N| moedertaal]]''' is '''[[:Category:User af| Afrikaans]]'''.
+}}<!-- Ends {{subst:Iso639|af}} -->
+|an=<!-- Starts {{subst:Iso639|an}} -->Iste usuario {{#switch:{{{2|}}}
+|0='''[[:Category:User an-0|no conoixe brenca]] l'[[:Category:User an|aragonés]]''' (u lo entiende malament).
+|1=conoixe l''''[[:Category:User an|aragonés]]''' con un libel '''[[:Category:User an-1|basico]]'''.
+|2=conoixe l''''[[:Category:User an|aragonés]]''' con un libel '''[[:Category:User an-2|meyo]]'''.
+|3=conoixe l''''[[:Category:User an|aragonés]]''' con un libel '''[[:Category:User an-3|abanzato]]'''.
+|4=conoixe l''''[[:Category:User an|aragonés]]''' con un libel '''[[:Category:User an-4|quasi nativo]]'''.
+|5=conoixe l''''[[:Category:User an|aragonés]]''' con un libel '''[[:Category:User an-5|profesional]]'''.
+|conoixe l''''[[:Category:User an|aragonés]]''' con o libel d'un '''[[:Category:User an|fablador patrimonial]]'''.
+}}<!-- Ends {{subst:Iso639|an}} -->
+|ar=<!-- Starts {{subst:Iso639|ar}} -->
+{{#switch:{{{2|}}}
+|0=هذا المستخدم '''[[:Category:User ar-0|لا يتحدث]] '[[:Category:User ar|العربية]]'''.
+|1=هذا المستخدم يستطيع المساهمة '''[[:Category:User ar-1|بمستوى مبتدئ]]''' في '''[[:Category:User ar|اللغة العربية]]'''.
+|2=هذا المستخدم بإمكانه التحدث '''[[:Category:User ar|بالعربية]]''' بمستوى '''[[:Category:User  ar-2|متوسط]]'''.
+|3=هذا المستخدم بإمكانه التحدث '''[[:Category:User ar|بالعربية]]''' بمستوى '''[[:Category:User  ar-3|متقدم]]'''.
+|4=هذا المستخدم بإمكانه التحدث '''[[:Category:User ar|بالعربية]]''' بمستوى '''[[:Category:User  ar-4|ممتاز]]'''.
+|5=هذا المستخدم بإمكانه التحدث '''[[:Category:User ar|بالعربية]]''' بمستوى '''[[:Category:User  ar-5|محترف]]'''.
+|اللغة '''[[:Category:User ar-N|الأم]]''' لهذا المستخدم هي '''[[:Category:User ar|العربية]]'''.
+}}<!-- Ends {{subst:Iso639|ar}} -->
+|ast=<!-- Starts {{subst:Iso639|ast}} -->Esti usuariu {{#switch:{{{2|}}}
+|0='''[[:Category:User ast-0|nun tien conocimientos]] d'[[:Category:User ast|asturianu]]''' (o entiendelo con gran dificultá).
+|1=tien un conocimientu '''[[:Category:User ast-1|básicu]]''' d''''[[:Category:User ast|asturianu]]'''.
+|2=tien un conocimientu '''[[:Category:User ast-2|intermediu]]''' d''''[[:Category:User ast|asturianu]]'''.
+|3=tien un conocimientu '''[[:Category:User ast-3|avanzáu]]''' d''''[[:Category:User ast|asturianu]]'''.
+|4=tien un conocimientu '''[[:Category:User ast-4|cuasi nativu]]''' d''''[[:Category:User ast|asturianu]]'''.
+|5=tien un conocimientu '''[[:Category:User ast-5|profesional]]''' d''''[[:Category:User ast|asturianu]]'''.
+|ye un '''[[:Category:User ast-N|falante nativu]]''' d''''[[:Category:User ast|asturianu]]'''.
+}}<!-- Ends {{subst:Iso639|ast}} -->
+|az=<!-- Starts {{subst:Iso639|az}} -->
+{{#switch:{{{2|}}}
+|0=Bu istifadəçi '''[[:Category:User az|Azərbaycan dilini]]''' '''[[:Category:User az-0|bilmir]]'''.
+|1=Bu istifadəçi '''[[:Category:User az|Azərbaycan dilini]]''' '''[[:Category:User az-1|aşağı səviyyədə]]''' başa düşür. 
+|2= Bu istifadəçi '''[[:Category:User az|Azərbaycan dilini]]''' '''[[:Category:User az-2| dilini orta səviyyədə]]''' başa düşür. 
+|3= Bu istifadəçi '''[[:Category:User az|Azərbaycan dilini]]''' '''[[:Category:User az-3| yüksək səviyyədə]]''' başa düşür.
+|4= Bu istifadəçi '''[[:Category:User az|Azərbaycan dilini]]''', demək olar ki, '''[[:Category:User az-4| ana dili kimi]]''' başa düşür.
+|5=
+|'''[[:Category:User az|Azərbaycan dilini]]''' bu istifadəçinin '''[[:Category:User az-N|ana dilidir]]'''.
+}}<!-- Ends {{subst:Iso639|az}} -->
+|bar=<!-- Starts {{subst:Iso639|bar}} -->
+{{#switch:{{{2|}}}
+|0=Dea Benutzer redt '''[[:Category:User bar-0|koa]]''' '''[[:Category:User bar|Boarisch]]'''.
+|1=Dea Benutzer redt '''[[:Category:User bar-1|a weng]]''' '''[[:Category:User bar|Boarisch]]'''.
+|2=Dea Benutzer ko '''[[:Category:User bar-2|ganz sche guad]]''' '''[[:Category:User bar|Boarisch]]'''.
+|3=Dea Benutzer redt '''[[:Category:User bar-3|narrisch guad]]''' '''[[:Category:User bar|Boarisch]]'''.
+|4=Da Nutza redt so guad '''[[:Category:User bar|Boarisch]]''', dass des scho fost sei '''[[:Category:User bar-4|Muaddasproch sei kennt]]'''.
+|5=Dea Benutzer redt genauso guad '''[[:Category:User bar|Boarisch]]''' '''[[:Category:User bar-5|wiar Muaddaspråchler]]'''.
+|Dea Benutzer redt scho '''[[:Category:User bar-N|vo kloa auf]]''' '''[[:Category:User bar|Boarisch]]'''.
+}}<!-- Ends {{subst:Iso639|bar}} -->
+|be=<!-- Starts {{subst:Iso639|be}} -->
+{{#switch:{{{2|}}}
+|0=Гэты ўдзельнік не валодае '''[[:Category:User be|беларускай мовай]].'''
+|1=Гэты ўдзельнік валодае '''[[:Category:User be|беларускай мовай]]''' на '''[[:Category:User be-1|пачатковым]] узроўні'''.
+|2=Гэты ўдзельнік валодае '''[[:Category:User be|беларускай мовай]]''' на '''[[:Category:User be-2|сярэднім]] узроўні'''.
+|3=Гэты ўдзельнік валодае '''[[:Category:User be|беларускай мовай]]''' на '''[[:Category:User be-3|высокiм]] узроўні'''.
+|4=Гэты ўдзельнік валодае '''[[:Category:User be|беларускай мовай]]''' '''[[:Category:User be-4|амаль]]''' як роднай.
+|'''[[:Category:User be|Беларуская мова]]''' для гэтага ўдзельніка з'яўляецца '''[[:Category:User be-N|роднай]]'''.
+}}<!-- Ends {{subst:Iso639|be}} -->
+|bg=<!-- Starts {{subst:Iso639|bg}} -->
+{{#switch:{{{2|}}}
+|0=Този потребител '''[[:Category:User bg-0|не разбира]]''' '''[[:Category:User bg|българския език]]''', или съвсем малко и с големи трудности.
+|1=Този потребител има '''[[:Category:User bg-1|начални познания]]''' по '''[[:Category:User bg|българския език]]'''.
+|2=Този потребител има '''[[:Category:User bg-2|познания на средно ниво]]''' по '''[[:Category:User bg|българския език]]'''.
+|3=Този потребител има '''[[:Category:User bg-3| задълбочени познания]]''' по '''[[:Category:User bg|българския език]]'''.
+|4=Този потребител говори '''[[:Category:User bg|българския език]]''' на ниво '''[[:Category:User bg-4|почти като роден]]''' език.
+|5=
+|За този потребител '''[[:Category:User bg|българския език]]''' е '''[[:Category:User bg-N|роден]]'''.
+}}<!-- Ends {{subst:Iso639|bg}} -->
+|bn=<!-- Starts {{subst:Iso639|bn}} -->
+{{#switch:{{{2|}}}
+|0=এই ব্যবহারকারীর '''[[:Category:User bn|বাংলা]]''' ভাষা '''[[:Category:User bn-0|বোঝেন না]]'''।
+|1=এই ব্যবহারকারী '''[[:Category:User bn|বাংলা]]''' '''[[:Category:User bn-1|প্রাথমিক]]''' প্রয়োগ করতে পারেন।
+|2=এই ব্যবহারকারী '''[[:Category:User bn|বাংলা]]''' '''[[:Category:User bn-2|মধ্যবর্তী]]''' প্রয়োগ করতে পারেন।
+|3=এই ব্যবহারকারী '''[[:Category:User bn|বাংলা]]''' '''[[:Category:User bn-3|দক্ষ]]''' প্রয়োগ করতে পারেন।
+|4=এই ব্যবহারকারী '''[[:Category:User bn|বাংলা]]''' '''[[:Category:User bn-4|প্রায় মাতৃভাষা স্তরে]]''' প্রয়োগ করতে পারেন।
+|5=এই ব্যবহারকারী '''[[:Category:User bn|বাংলা]]''' ভাষায় '''[[:Category:User bn-5|অভিজ্ঞ]]'''।
+|'''[[:Category:User bn|বাংলা]]''' এই ব্যবহারকারীর '''[[:Category:User bn-N| মাতৃভাষা]]'''।
+}}<!-- Ends {{subst:Iso639|bn}} -->
+|bo=<!-- Starts {{subst:Iso639|bo}} -->{{#switch:{{{2|}}}
+|0=བཀོལ་མི་འདིས་'''[[:Category:User bo|བོད་སྐད་]][[:Category:User bo-0|ཧ་གོ་མི་འདུག]]''' (ཡང་ན་གོ་བ་ལེན་པར་ལྟོས་བཅོས་ཀྱི་དཀའ་ངལ་འདུག)
+|1=བཀོལ་མི་འདིས་'''[[:Category:User bo|བོད་ཡིག]]'''་གི་'''[[:Category:User bo-1|ལས་དང་པོ་བ]]''' འི་ཚུལ་གྱིས་བྱས་རྗེས་འཇོག་ནུས།
+|2=བཀོལ་མི་འདིས་'''[[:Category:User bo|བོད་ཡིག]]'''་གི་ཆུ་ཚད་'''[[:Category:User bo-2|་འབྲིང་བ]]''' འི་ཚུལ་གྱིས་བྱས་རྗེས་འཇོག་ནུས།
+|3=བཀོལ་མི་འདིས་ '''[[:Category:User bo|བོད་ཡིག]]'''་གི་ཆུ་ཚད་'''[[:Category:User bo-3|ཅུང་བཟང]]''' ་བའི་ཚུལ་གྱིས་བྱས་རྗེས་འཇོག་ནུས།
+|4=བཀོལ་མི་འདིས་'''[[:Category:User bo|བོད་ཡིག]]'''་གི་ཆུ་ཚད་'''[[:Category:User bo-4|ཕལ་ཆེར་ཆུང་སྐྱེས་ཀྱི་བོད་སྐད་སྨྲ་མཁན]]'''་ཞིག་གི་ཚད་དུ་ཐོན་འདུག
+|5=བཀོལ་མི་འདིས་'''[[:Category:User bo|བོད་ཡིག]]'''་གི་ཆུ་ཚད་'''[[:Category:User bo-5|ཧ་ཅང་བཟང་བ]]'''འི་སྒོ་ནས་བྱས་རྗེས་འཇོག་ནུས།
+|བཀོལ་མི་འདི་ནི་'''[[:Category:User bo-N|བོད་རིགས་]]དང་[[:Category:User bo|བོད་སྐད་]]'''སྨྲ་མཁན་ཞིག་རེད།
+}}<!-- Ends {{subst:Iso639|bo}} -->
+|br=<!-- Starts {{subst:Iso639|br}} -->{{#switch:{{{2|}}}
+|0=An den-mañ '''[[:Category:User br-0|ne gompren ket brezhoneg]]''' anezhañ, pe neuze gant kalz a boan.
+|1='''[[:Category:User br-1|Un tammig]]''' '''[[:Category:User br|brezhoneg]]''' a oar an implijer-mañ.
+|2='''[[:Category:User br-2|Mat a-walc'h]]''' e teu ar '''[[:Category:User br|brezhoneg]]''' gant an implijer-mañ.
+|3='''[[:Category:User br-3|Brav]]''' e teu ar '''[[:Category:User br|brezhoneg]]''' gant an implijer-mañ.
+|4='''[[:Category:User br-4|Barrek]]''' eo an implijer-mañ war ar '''[[:Category:User br|brezhoneg]]'''.
+|5='''[[:Category:User br-5|Micherel]]''' e teu ar '''[[:Category:User br|brezhoneg]]''' gant an implijer-mañ.
+|An implijer-mañ en deus ur '''[[:Category:User br-N|vestroni leun]]''' eus ar '''[[:Category:User br|brezhoneg]]''' pe a zo ar '''[[:Category:User br|brezhoneg]]''' e '''[[:Category:User br-N|yezh vamm]]'''.
+}}<!-- Ends {{subst:Iso639|br}} -->
+|bs=<!-- Starts {{subst:Iso639|bs}} -->Ovaj korisnik {{#switch:{{{2|}}}
+|0='''[[:Category:User bs-0|ne govori]]''' '''[[:Category:User bs|bosanski jezik]]''' (ili ga razumije sa velikim poteškoćama).
+|1=ima '''[[:Category:User bs-1|osnovno]]''' znanje '''[[:Category:User bs|bosanskog jezika]]'''.
+|2=ima '''[[:Category:User bs-2|osrednje]]''' znanje '''[[:Category:User bs|bosanskog jezika]]'''.
+|3=ima '''[[:Category:User bs-3|napredno]]''' znanje '''[[:Category:User bs|bosanskog jezika]]'''.
+|4=ima '''[[:Category:User bs-4|odlično]]''' znanje '''[[:Category:User bs|bosanskog jezika]]'''.
+|5=ima '''[[:Category:User bs-5|profesionalno]]''' znanje '''[[:Category:User bs|bosanskog jezika]]'''.
+|ima znanje '''[[:Category:User bs|bosanskog jezika]]''' a nivou '''[[:Category:User bs-N|maternjeg jezika]]'''.
+}}<!-- Ends {{subst:Iso639|bs}} -->
+|ca=<!-- Starts {{subst:Iso639|ca}} -->Aquest usuari {{#switch:{{{2|}}}
+|0='''[[:Category:User ca-0|no entén]]''' el '''[[:Category:User ca|català]]''' (o bé té dificultats per entendre’l).
+|1=té un coneixement '''[[:Category:User ca-1|bàsic]]''' de '''[[:Category:User ca|català]]'''.
+|2=té un coneixement '''[[:Category:User ca-2|mitjà]]''' de '''[[:Category:User ca|català]]'''.
+|3=té un coneixement '''[[:Category:User ca-3|avançat]]''' de '''[[:Category:User ca|català]]'''.
+|4=té un coneixement '''[[:Category:User ca-4|gairebé natiu]]''' de '''[[:Category:User ca|català]]'''.
+|5=té un coneixement '''[[:Category:User ca-5|professional]]''' del '''[[:Category:User ca|català]]'''.
+|és un parlant '''[[:Category:User ca-N|natiu]]''' de '''[[:Category:User ca|català]]'''.
+}}<!-- Ends {{subst:Iso639|ca}} -->
+|ceb=<!-- Starts {{subst:Iso639|ceb}} -->{{#switch:{{{2|}}}
+|0=Kining maong gumagamit '''[[:Category:User ceb-0|dili makasabot]]''' og '''[[:Category:User ceb|Binisayang Sinugboanon]]'''.
+|1=Kining maong gumagamit makatampo og '''[[:Category:User ceb-1|taphaw]]''' nga matang sa '''[[:Category:User ceb|Sinugboanong Binisaya]]'''.
+|2=Kining maong gumagamit makatampo og '''[[:Category:User ceb-2|tunga-tunga]]''' nga matang sa '''[[:Category:User ceb|Sinugboanon]]'''.
+|3=Kining maong gumagamit makatampo og '''[[:Category:User ceb-3|hataas]]''' nga matang sa '''[[:Category:User ceb|Sinugboanong Binisaya]]'''.
+|4=Kining maong gumagamit makatampo og '''[[:Category:User ceb-4|daw-lumad]]''' nga matang sa '''[[:Category:User ceb|Sinugboanon]]'''.
+|5=
+|Ang '''[[:Category:User ceb|Binisaya/Sinugboanon]]''' nianing tawhana susama sa usa ka '''[[:Category:User ceb-N|lumad]]'''.
+}}<!-- Ends {{subst:Iso639|ceb}} -->
+|chr=<!-- Starts {{subst:Iso639|chr}} -->{{#switch:{{{2|}}}
+|0=ᏗᎦᎴᏴᏗᏍᎩ ᎥᏝ Ᏹ'''[[:Category:User chr-0|ᎥᏝ Ᏹ]]''' ᎪᎵᏍᏗ '''[[:Category:User chr|ᏣᎳᎩ]]'''.
+|1='''[[:Category:User chr|ᏣᎳᎩ]]''' ᏲᏁᎦ ᏗᏕᏠᏆᏍᏙᏗ '''[[:Category:User chr-1|ᏲᏁᎦ]]'''.
+|2='''[[:Category:User chr-2|ᎤᏍᏗ]]''' '''[[:Category:User chr|ᏣᎳᎩ]]''' ᎦᏬᏂᎭ.
+|3='''[[:Category:User chr|ᏣᎳᎩ]]''' '''[[:Category:User chr-3|ᎣᏍᏓᏛ]]''' ᎦᏬᏂᎭ.
+|4='''[[:Category:User chr|ᏣᎳᎩ]]''' '''[[:Category:User chr-4|ᎣᎯᏍᏗ]]''' ᎦᏬᏂᎭ.
+|5=
+|'''[[:Category:User chr-N|ᏥᏬᏂᎭ]]''' '''[[:Category:User chr|ᏣᎳᎩ]].'''
+}}<!-- Ends {{subst:Iso639|chr}} -->
+|cmn=<!-- Starts {{subst:Iso639|cmn}} -->
+{{#switch:{{{2|}}}
+|0=該用户完全'''[[:Category:User cmn-0|不懂]]'''得'''[[:Category:User cmn|官話中文/普通話中文]]'''。<br />该用户完全'''[[:Category:User cmn-0|不懂]]'''得'''[[:Category:User cmn|官话中文/普通话中文]]'''。
+|1=該用戶能以'''[[:Category:User cmn-1|基本]]'''的'''[[:Category:User cmn|官話中文/普通話中文]]'''進行交流。
+|2=該用戶能以'''[[:Category:User cmn-2|一般]]'''的'''[[:Category:User cmn|官話中文/普通話中文]]'''進行交流。<br />该用户能以'''[[:Category:User cmn-2|一般]]'''的'''[[:Category:User cmn|官话中文/普通话中文]]'''进行交流。
+|3=該用戶能以'''[[:Category:User cmn-3|熟練]]'''的'''[[:Category:User cmn|官話中文/普通話中文]]'''進行交流。<br />该用户能以'''[[:Category:User cmn-3|熟练]]'''的'''[[:Category:User cmn|官话中文/普通话中文]]'''进行交流。
+|4=該用戶能以'''[[:Category:User cmn-4|道地]]'''的'''[[:Category:User cmn|官話中文/普通話中文]]'''進行交流。<br />该用户能以'''[[:Category:User cmn-4|地道]]'''的'''[[:Category:User cmn|官话中文/普通话中文]]'''进行交流。
+|5=該用戶能以'''[[:Category:User cmn-5|專業]]'''的'''[[:Category:User cmn|官話中文/普通話中文]]'''進行交流。<br />该用户能以'''[[:Category:User cmn-5|专业]]'''的'''[[:Category:User cmn|官话中文/普通话中文]]'''进行交流。
+|這個用戶的'''[[:Category:User cmn-N|母語]]'''是'''[[:Category:User cmn|官話中文/普通話中文]]'''。 <br />这个用户的'''[[:Category:User cmn-N|母语]]'''是'''[[:Category:User cmn|官话中文/普通话中文]]'''。
+}}<!-- Ends {{subst:Iso639|cmn}} -->
+|cs=<!-- Starts {{subst:Iso639|cs}} -->
+{{#switch:{{{2|}}}
+|0=Tento uživatel '''[[:Category:User cs-0|nerozumí]]''' '''[[:Category:User cs|česky]]''', (nebo rozumí se značnými obtížemi).
+|1=Tento uživatel má '''[[:Category:User cs-1|základní]]''' znalosti '''[[:Category:User cs|češtiny]]'''.
+|2=Tento uživatel má '''[[:Category:User cs-2|středně pokročilé]]''' znalosti '''[[:Category:User cs|češtiny]]'''.
+|3=Tento uživatel je schopen '''[[:Category:User cs-3|plynně]]''' komunikovat '''[[:Category:User cs|česky]]'''.
+|4=Tento uživatel má znalosti '''[[:Category:User cs|češtiny]]''' srovnatelné s '''[[:Category:User cs-4|rodilým mluvčím]]'''.
+|5=Tento uživatel ovládá '''[[:Category:User cs|češtiny]]''' na '''[[:Category:User cs-5|profesionální úrovni]]'''.
+|'''[[:Category:User cs-N|Mateřským jazykem]]''' toho uživatele je '''[[:Category:User cs|čeština]]'''.
+}}<!-- Ends {{subst:Iso639|cs}} -->
+|csb=<!-- Starts {{subst:Iso639|csb}} -->
+{{#switch:{{{2|}}}
+|0=Nen brëkòwnik '''[[:Category:User csb-0|nie znaje]] [[:Category:User csb|kaszëbsczégò]]'''.
+|1=Nen brëkòwnik mô '''[[:Category:User csb-1|spòdlową]]''' znajemnotã '''[[:Category:User csb|kaszëbsczégò]]'''.
+|2=Nen brëkòwnik mô '''[[:Category:User csb-2|strzédnozaawansowóną]]''' znajemnotã '''[[:Category:User csb|kaszëbsczégò]]'''.
+|3=Nen brëkòwnik mô '''[[:Category:User csb-3|zaawansowóną]]''' znajemnotã '''[[:Category:User csb|kaszëbsczégò]]'''.
+|4=Nen brëkòwnik gôdô pò '''[[:Category:User csb|kaszëbskù]]''' jak swòj '''[[:Category:User csb-4|rodny jãzëk]]'''.
+|5=
+|'''[[:Category:User csb|Kaszëbsczi]]''' je '''[[:Category:User csb-N|rodną mòwą]]''' negò brëkòwnika.
+}}<!-- Ends {{subst:Iso639|csb}} -->
+|cy=<!-- Starts {{subst:Iso639|cy}} -->
+{{#switch:{{{2|}}}
+|0=Dydy'r defnyddiwr 'ma '''[[:Category:User cy-0|ddim]]''' yn deall y '''[[:Category:User cy|Gymraeg]]'''.
+|1=Fe all y defnyddiwr 'ma gyfrannu ar lefel '''[[:Category:User cy-1|syml]]''' y '''[[:Category:User cy|Gymraeg]]'''.
+|2=Fe all y defnyddiwr 'ma gyfrannu ar lefel '''[[:Category:User cy-2|ganolradd]]''' y '''[[:Category:User cy|Gymraeg]]'''.
+|3=Fe all y defnyddiwr 'ma gyfrannu ar lefel '''[[:Category:User cy-3|uwchraddol]]''' y '''[[:Category:User cy|Gymraeg]]'''.
+|4=Mae'r defnyddiwr 'ma yn siaradwr '''[[:Category:User cy-4|bron-brodorol]]''' y '''[[:Category:User cy|Gymraeg]]'''.
+|5=Mae'r defnyddiwr 'ma yn medru'r '''[[:Category:User cy|Gymraeg]]''' ar lefel '''[[:Category:User cy-5|broffesiynol]]'''.
+|Mae'r defnyddiwr 'ma yn siaradwr '''[[:Category:User cy-N|brodorol]]''' y '''[[:Category:User cy|Gymraeg]]'''.
+}}<!-- Ends {{subst:Iso639|cy}} -->
+|da=<!-- Starts {{subst:Iso639|da}} -->Denne bruger {{#switch:{{{2|}}}
+|0='''[[:Category:User da-0|forstår ikke]]''' '''[[:Category:User da|dansk]]'''.
+|1=kan skrive '''[[:Category:User da|dansk]]''' på et '''[[:Category:User da-1|grundlæggende]]''' niveau.
+|2=kendskab til '''[[:Category:User da|dansk]]''' er på '''[[:Category:User da-2| mellemniveau]]'''.
+|3=kan bidrage på '''[[:Category:User da-3|flydende]]''' '''[[:Category:User da|dansk]]'''.
+|4=taler '''[[:Category:User da|dansk]]''' som en '''[[:Category:User da-4|indfødt]]'''.
+|5=kan bidrage med '''[[:Category:User da|dansk]]''' på et '''[[:Category:User da-5|professionelt]]''' niveau.
+|har '''[[:Category:User da|dansk]]''' '''[[:Category:User da-N|som modersmål]]'''.
+}}<!-- Ends {{subst:Iso639|da}} -->
+|de=<!-- Starts {{subst:Iso639|de}} -->Dieser Benutzer {{#switch:{{{2|}}}
+|0=hat '''[[:Category:User de-0|kaum oder keine]]''' '''[[:Category:User de|Deutschkenntnisse]]'''.
+|1=hat '''[[:Category:User de-1|grundlegende]]''' '''[[:Category:User de|Deutschkenntnisse]]'''.
+|2=hat '''[[:Category:User de-2|fortgeschrittene]]''' '''[[:Category:User de|Deutschkenntnisse]]'''.
+|3=hat '''[[:Category:User de-3|sehr gute]]''' '''[[:Category:User de|Deutschkenntnisse]]'''.
+|4=beherrscht '''[[:Category:User de|Deutsch]]''' auf annähernd '''[[:Category:User de-4|muttersprachlichem Niveau]]'''.
+|5=spricht '''[[:Category:User de|Deutsch]]''' auf einem '''[[:Category:User de-5| professionellen Niveau]]'''.
+|spricht '''[[:Category:User de|Deutsch]]''' als '''[[:Category:User de-N|Muttersprache]]'''.
+}}<!-- Ends {{subst:Iso639|de}} -->
+|dv=<!-- Starts {{subst:Iso639|dv}} -->
+{{#switch:{{{2|}}}
+|0=މި ބޭފުޅާއަށް  '''[[:Category:User dv|ދިވެހި ބަސް]]''' އެނގިވަޑައެއްނުގަނޭ
+|1=މި ބޭފުޅާއަށް ކުޑަކޮށް  '''[[:Category:user dv|ދިވެހި ބަސް]]''' އެނގިވަޑައިގަނޭ
+|2=މި ބޭފުޅާއަށް ކޮންމެވެސް ވަރަކަށް  '''[[:Category:User dv|ދިވެހި ބަސް]]''' އެނގިވަޑައިގަނޭ
+|3=މި ބޭފުޅާއަށް ރަނގަޅަށް  '''[[:Category:User dv|ދިވެހި ބަސް]]''' އެނގިވަޑައިގަނޭ
+|4=މިބޭފުޅާއަށް އޭނާގެ މާދަރީ ބަހާއި ގާތްގަނޑަކަށް އެއްފެންވަރަށް '''[[:Category:User dv|ދިވެހިބަސް]]''' އެނގިލައްވާ
+|5=
+|މީނާގެ މާދަރީ ބަހަކީ '''[[:Category:User dv|ދިވެހިބަސް]]'''
+}}<!-- Ends {{subst:Iso639|dv}} -->
+|el=<!-- Starts {{subst:Iso639|el}} -->
+{{#switch:{{{2|}}}
+|0=Αυτός ο χρήστης '''[[:Category:User el-0|δεν καταλαβαίνει]]''' τα '''[[:Category:User el|Ελληνικά]]''' (ή με μεγάλη δυσκολία).
+|1=Αυτός ο χρήστης μπορεί να συνεισφέρει σε '''[[:Category:User el-1|βασικού]]''' επιπέδου '''[[:Category:User el|Ελληνικά]]'''.
+|2=Αυτός ο χρήστης μπορεί να συνεισφέρει σε '''[[:Category:User el-2|μετρίου]]''' επιπέδου '''[[:Category:User el|Ελληνικά]]''' .
+|3=Αυτός ο χρήστης μπορεί να συνεισφέρει σε '''[[:Category:User el-3|προχωρημένου]] ''' επιπέδου'''[[:Category:User el|Ελληνικά]]'''.
+|4=Αυτός ο χρήστης μιλά '''[[:Category:User el|Ελληνικά]]''' '''[[:Category:User el-4|σχεδόν σαν μητρική γλώσσα]]'''.
+|5=Αυτός ο χρήστης συνεισφέρει με '''[[:Category:User el-5|επιστημονικού]]''' επιπέδου '''[[:Category:User el|Ελληνικά]]'''.
+|Αυτός ο χρήστης έχει ως '''[[:Category:User el-N|μητρική γλώσσα]]''' την '''[[:Category:User el|Ελληνική]]'''.
+}}<!-- Ends {{subst:Iso639|el}} -->
+|eml=<!-- Starts {{subst:Iso639|eml}} -->Cl'utèint ché {{#switch:{{{2|}}}
+|0='''[[:Category:User eml-0|an n'é mìa in grêd ed comunichêr]]''' in '''[[:Category:User eml|Emiliàn e rumagnól]]'''.
+|1=al pōl dêr 'na mân cun un livèl '''[[:Category:User eml-1|bâs]]''' d' '''[[:Category:User eml|Emiliàn e rumagnól]]'''.
+|2=al pōl dêr 'na mân cun un livèl '''[[:Category:User eml-2|bòun]]''' d' '''[[:Category:User eml|Emiliàn e rumagnól]]'''.
+|3=al pōl dêr 'na mân cun un livèl '''[[:Category:User eml-3|dimòndi bòun]]''' d' '''[[:Category:User eml|Emiliàn e rumagnól]]'''.
+|4=al pōl dêr 'na mân cun un livèl '''[[:Category:User eml-4|quêşi cme léngua mêdra]]''' d' '''[[:Category:User eml|Emiliàn e rumagnól]]'''.
+|5=al pōl dêr 'na mân cun un livèl '''[[:Category:User eml-5|professionêl]]''' d' '''[[:Category:User eml|Emiliàn e rumagnól]]'''.
+|al pōl dêr 'na mân cun un livèl ed '''[[:Category:User eml-N|léngua mêdra]]''' in '''[[:Category:User eml|Emiliàn e rumagnól]]'''.
+}}<!-- Ends {{subst:Iso639|eml}} -->
+|en-gb=<!-- Starts {{subst:Iso639|en-gb}} -->This user {{#switch:{{{2|}}}
+|0=       '''[[:Category:User en-gb-0|does not understand]]''' '''[[:Category:User en-gb|British English]]''' (or understands it with considerable difficulties).
+|1=has a  '''[[:Category:User en-gb-1|basic]]'''        level of '''[[:Category:User en-gb|British English]]'''.
+|2=has an '''[[:Category:User en-gb-2|intermediate]]''' level of '''[[:Category:User en-gb|British English]]'''.
+|3=has an '''[[:Category:User en-gb-3|advanced]]'''     level of '''[[:Category:User en-gb|British English]]'''.
+|4=can contribute with a '''[[:Category:User en-gb-4|near-native]]''' level of '''[[:Category:User en-gb|British English]]'''.
+|5=can contribute with a '''[[:Category:User en-gb-5|professional]]''' level of '''[[:Category:User en-gb|British English]]'''.
+|is a '''[[:Category:User en-gb-N|native speaker]]''' of '''[[:Category:User en-gb|British English]]'''.
+}}<!-- Ends {{subst:Iso639|en-gb}} -->
+|en-ph=<!-- Starts {{subst:Iso639|en-ph}} -->This user {{#switch:{{{2|}}}
+|0=       '''[[:Category:User en-ph-0|does not understand]]''' '''[[:Category:User en-ph|Philippine English]]''' (or understands it with considerable difficulties).
+|1=has a  '''[[:Category:User en-ph-1|basic]]'''        level of '''[[:Category:User en-ph|Philippine English]]'''.
+|2=has an '''[[:Category:User en-ph-2|intermediate]]''' level of '''[[:Category:User en-ph|Philippine English]]'''.
+|3=has an '''[[:Category:User en-ph-3|advanced]]'''     level of '''[[:Category:User en-ph|Philippine English]]'''.
+|4=can contribute with a '''[[:Category:User en-ph-4|near-native]]''' level of '''[[:Category:User en-ph|Philippine English]]'''.
+|5=can contribute with a '''[[:Category:User en-ph-5|professional]]''' level of '''[[:Category:User en-ph|Philippine English]]'''.
+|is a '''[[:Category:User en-ph-N|native speaker]]''' of '''[[:Category:User en-ph|Philippine English]]'''.
+}}<!-- Ends {{subst:Iso639|en-ph}} -->
+|en-us=<!-- Starts {{subst:Iso639|en-us}} -->This user {{#switch:{{{2|}}}
+|0=       '''[[:Category:User en-us-0|does not understand]]''' '''[[:Category:User en-us|American English]]''' (or understands it with considerable difficulties).
+|1=has a  '''[[:Category:User en-us-1|basic]]'''        level of '''[[:Category:User en-us|American English]]'''.
+|2=has an '''[[:Category:User en-us-2|intermediate]]''' level of '''[[:Category:User en-us|American English]]'''.
+|3=has an '''[[:Category:User en-us-3|advanced]]'''     level of '''[[:Category:User en-us|American English]]'''.
+|4=can contribute with a '''[[:Category:User en-us-4|near-native]]''' level of '''[[:Category:User en-us|American English]]'''.
+|5=can contribute with a '''[[:Category:User en-us-5|professional]]''' level of '''[[:Category:User en-us|American English]]'''.
+|is a '''[[:Category:User en-us-N|native speaker]]''' of '''[[:Category:User en-us|American English]]'''.
+}}<!-- Ends {{subst:Iso639|en-us}} -->
+|eo=<!-- Starts {{subst:Iso639|eo}} -->Ĉi tiu uzanto {{#switch:{{{2|}}}
+|0='''[[:Category:User eo-0|ne komprenas]]''' aŭ tre malfacile komprenas la lingvon '''[[:Category:User eo|Esperanto]]'''.
+|1=povas komuniki per '''[[:Category:User eo-1|baza]]''' nivelo de '''[[:Category:User eo|Esperanto]]'''.
+|2=povas komuniki per '''[[:Category:User eo-2|meza]]''' nivelo de '''[[:Category:User eo|Esperanto]]'''.
+|3=povas komuniki per '''[[:Category:User eo-3|alta aŭ flua]]''' nivelo de '''[[:Category:User eo|Esperanto]]'''.
+|4=parolas '''[[:Category:User eo|Esperanton]]''' '''[[:Category:User eo-4|preskaŭ kiel denaskulo]]'''.
+|5=estas '''[[:Category:User eo-5|profesia]]''' parolanto de '''[[:Category:User eo|Esperanto]]'''.
+|estas '''[[:Category:User eo-N|denaska]]''' parolanto de '''[[:Category:User eo|Esperanto]]'''.
+}}<!-- Ends {{subst:Iso639|eo}} -->
+|es=<!-- Starts {{subst:Iso639|es}} -->Este usuario {{#switch:{{{2|}}}
+|0='''[[:Category:User es-0|no entiende]]''' '''[[:Category:User es|español]]''' (o lo entiende con dificultad).
+|1=puede contribuir con un nivel '''[[:Category:User es-1|básico]]''' de '''[[:Category:User es|español]]'''.
+|2=puede contribuir con un nivel '''[[:Category:User es-2|intermedio]]''' de '''[[:Category:User es|español]]'''.
+|3=puede contribuir con un nivel '''[[:Category:User es-3|avanzado]]''' de '''[[:Category:User es|español]]'''.
+|4=tiene un conocimiento '''[[:Category:User es-4|casi nativo]]''' del '''[[:Category:User es|español]]'''.
+|5=puede contribuir con un nivel '''[[:Category:User es-5|profesional]]''' de '''[[:Category:User es|español]]'''.
+|es '''[[:Category:User es-N|hablante nativo]]''' de '''[[:Category:User es|español]]'''.
+}}<!-- Ends {{subst:Iso639|es}} -->
+|et=<!-- Starts {{subst:Iso639|et}} -->
+{{#switch:{{{2|}}}
+|0=Kasutaja '''[[:Category:User et-0|ei oska]]''' '''[[:Category:User et|eesti keelt]]'''  (või mõistab seda tõsiste raskustega).
+|1=See kasutaja suudab '''[[:Category:User et|eesti keelt]]''' kaastööd teha '''[[:Category:User et-1|algaja]]''' tasemel.
+|2=See kasutaja suudab '''[[:Category:User et|eesti keelt]]''' kaastööd teha '''[[:Category:User et-2|keskmisel]]''' tasemel.
+|3=See kasutaja suudab '''[[:Category:User et|eesti keelt]]''' kaastööd teha '''[[:Category:User et-3|väga heal]]''' tasemel.
+|4=See kasutaja suudab '''[[:Category:User et|eesti keelt]]''' kaastööd teha '''[[:Category:User et-4|emakeelega võrreldaval]]''' tasemel.
+|5=See kasutaja suudab '''[[:Category:User et|eesti keelt]]''' kaastööd teha '''[[:Category:User et-5|professionaalsel]]''' tasemel.
+|Selle kasutaja '''[[:Category:User et-N|emakeel]]''' on '''[[:Category:User et|eesti keelt]]'''.
+}}<!-- Ends {{subst:Iso639|et}} -->
+|eu=<!-- Starts {{subst:Iso639|eu}} -->
+{{#switch:{{{2|}}}
+|0=Erabiltzaile honek '''[[:Category:User eu|euskararik]]''' '''[[:Category:User eu-0|ez du ulertzen]]''' (edo nekez ulertzen du).
+|1=Erabiltzaile honek '''[[:Category:User eu-1|oinarrizko mailan]]''' lagun dezake '''[[:Category:User eu|euskaraz]]'''.
+|2=Erabiltzaile honek '''[[:Category:User eu|euskara]]''' maila '''[[:Category:User eu-2|ertaina]]'''z lagun dezake.
+|3=Erabiltzaile honek '''[[:Category:User eu|euskara]]''' maila '''[[:Category:User eu-3|aurreratua]]'''z lagun dezake.
+|4=Erabiltzaile honek '''[[:Category:User eu-4|euskaldun zahar]]'''ren maila du '''[[:Category:User eu|euskaraz]]'''.
+|5=Erabiltzaile hau '''[[:Category:User eu|euskaraz]]''' hitz egin ahal du maila '''[[:Category:User eu-5|profesional]]''' batean.
+|Erabiltzaile hau '''[[:Category:User eu-N|euskaldun zaharra]]''' da (lehen hizkuntza du '''[[:Category:User eu|euskara]]''').
+}}<!-- Ends {{subst:Iso639|eu}} -->
+|ext=<!-- Starts {{subst:Iso639|ext}} -->Esti usuáriu {{#switch:{{{2|}}}
+|0='''[[:Category:User ext-0|nu entiendi]]''' el '''[[:Category:User ext|estremeñu]]''' (u lo entiendi con amargullu).
+|1=puei colabutal con un nivel '''[[:Category:User ext-1|básicu]]''' d''''[[:Category:User ext|estremeñu]]'''.
+|2=puei colabutal con un nivel '''[[:Category:User ext-2|meyu]]''' d''''[[:Category:User ext|estremeñu]]'''.
+|3=puei colabutal con un nivel '''[[:Category:User ext-3|avançau]]''' d''''[[:Category:User ext|estremeñu]]'''.
+|4=puei colabutal con un nivel '''[[:Category:User ext-4|dun palranti nativu]]''' d''''[[:Category:User ext|estremeñu]]'''.
+|5=puei colabutal con un nivel '''[[:Category:User ext-5|profesional]]''' d''''[[:Category:User ext|estremeñu]]'''.
+|es un '''[[:Category:User ext-N|palranti nativu]]''' d''''[[:Category:User ext|estremeñu]]'''.
+}}<!-- Ends {{subst:Iso639|ext}} -->
+|fa=<!-- Starts {{subst:Iso639|fa}} -->
+{{#switch:{{{2|}}}
+|0=این کاربر '''[[:Category:User fa|زبان فارسی]]''' '''[[:Category:User fa-0|نمیداند]]'''.
+|1=دانش '''[[:Category:User fa|فارسی]]''' این کاربر درسطح
+'''[[:Category:User fa-1|مبتدی]]''' است.
+|2=دانش '''[[:Category:User fa|فارسی]]''' این کاربر در سطح '''[[:Category:User fa-2|متوسط]]''' است.
+|3=دانش '''[[:Category:User fa|فارسی]]''' این کاربر درسطح '''[[:Category:User fa-3|پیشرفته]]'''  است.
+|4=تسلط این کاربر  به '''[[:Category:User fa|زبان فارسی]]''' '''[[:Category:User fa-4|در حد زبان مادری]]''' است.
+|5=این کاربر در '''[[:Category:User fa-5|حد تخصصی]]'''  به '''[[:Category:User fa|زبان فارسی]]''' تسلط دارد.
+|زبان '''[[:Category:User fa-N|مادری]]''' این کاربر '''[[:Category:User fa|فارسی]]''' است.
+}}<!-- Ends  {{subst:Iso639|fa}} -->
+|fi=<!-- Starts {{subst:Iso639|fi}} -->
+{{#switch:{{{2|}}}
+|0=Tämä käyttäjä osaa hyvin vähän tai '''[[:Category:User fi-0|ei lainkaan]]''' '''[[:Category:User fi|suomea]]'''.
+|1=Tämä käyttäjä osaa '''[[:Category:User fi|suomen kieltä]]''' '''[[:Category:User fi-1|perusasiat]]'''.
+|2=Tämä käyttäjä osaa '''[[:Category:User fi|suomea]]''' '''[[:Category:User fi-2|kohtalaisesti]]'''.
+|3=Tämä käyttäjä osaa '''[[:Category:User fi|suomea]]''' '''[[:Category:User fi-3|edistyneellä tasolla]]'''.
+|4=Tämä käyttäjä osaa '''[[:Category:User fi|suomea]]''' '''[[:Category:User fi-4|äidinkielen tavoin]]'''.
+|5=Tämä käyttäjä osaa '''[[:Category:User fi|suomea]]''' '''[[:Category:User fi-5|ammatillisella tasolla]]'''.
+|'''[[:Category:User fi|Suomen kieli]]''' on tämän käyttäjän '''[[:Category:User fi-N|äidinkieli]]'''.
+}}<!-- Ends  {{subst:Iso639|fi}} -->
+|fil=<!-- Starts {{subst:Iso639|fil}} -->
+{{#switch:{{{2|}}}
+|0='''[[:Category:User fil-0|Hindi]]''' nagsasalita ng [[:Category:User fil|wikang '''Filipino''']] ang user na ito.
+|1='''[[:Category:User fil-1|Panimulang]]''' nagsasalita ng [[:Category:User fil|wikang '''Filipino''']] ang user na ito.
+|2='''[[:Category:User fil-2|Mainam]]''' na nagsasalita ng [[:Category:User fil|wikang '''Filipino''']] ang user na ito.
+|3='''[[:Category:User fil-3|Mahusay]]''' na nagsasalita ng [[:Category:User fil|wikang '''Filipino''']] ang user na ito.
+|4='''[[:Category:User fil-4|Bihasang]]''' nagsasalita ng [[:Category:User fil|wikang '''Filipino''']] ang user na ito.
+|5='''[[:Category:User fil-5|Propesyonal]]''' na nagsasalita ng [[:Category:User fil|wikang '''Filipino''']] ang user na ito.
+|'''[[:Category:User fil-N|Katutubong]]''' nagsasalita ng [[:Category:User fil|wikang '''Filipino''']] ang user na ito.
+}}<!-- Ends  {{subst:Iso639|fil}} -->
+|fo=<!-- Starts {{subst:Iso639|fo}} -->
+{{#switch:{{{2|}}}
+|0=Hesin brúkarin '''[[:Category:User fo-0|skilur ikki]]''' '''[[:Category:User fo|føroyskt]]'''.
+|1=Hesin brúkarin hevur '''[[:Category:User fo-1|grundleggjandi kunnleika]]''' til '''[[:Category:User fo|føroyskt]]'''.
+|2=Hesin brúkarin dugir '''[[:Category:User fo|føroyskt]]''' '''[[:Category:User fo-2|hampuliga væl]]'''.
+|3=Denne bruger kan bidrage på '''[[:Category:User fo-3|flydende]]''' '''[[:Category:User fo|føroyskt]]'''.
+|4=Denne bruger taler '''[[:Category:User fo|Føroyskt]]''' som en '''[[:Category:User fo-4|indfødt]]'''.
+|5=Hesin brúkarin dugir og skrivar '''[[:Category:User fo|føroyskt]]''' eins og ein '''[[:Category:User fo-5|professari]]'''.
+|Hesin brúkarin hevur '''[[:Category:User fo|føroyskt]]''' sum '''[[:Category:User fo-N|móðurmál]]'''.
+}}<!-- Ends  {{subst:Iso639|fo}} -->
+|fr=<!-- Starts {{subst:Iso639|fr}} -->
+{{#switch:{{{2|}}}
+|0=Je '''[[:Category:User fr-0|ne comprends pas]]''' le '''[[:Category:User fr|français]]''', ou seulement avec des difficultés notables.
+|1=Cette personne peut contribuer avec un niveau '''[[:Category:User fr-1|élémentaire]]''' de '''[[:Category:User fr|français]]'''.
+|2=Cette personne peut contribuer avec un niveau '''[[:Category:User fr-2|moyen]]''' de '''[[:Category:User fr|français]]'''.
+|3=Cette personne peut contribuer avec un niveau '''[[:Category:User fr-3|avancé]]''' de '''[[:Category:User fr|français]]'''.
+|4=Cette personne dispose de connaissances '''[[:Category:User fr-4|proches de la langue maternelle]]''' en '''[[:Category:User fr|français]]'''.
+|5=Cette personne peut contribuer avec un niveau '''[[:Category:User fr-5|professionnel]]''' de '''[[:Category:User fr|français]]'''.
+|Le '''[[:Category:User fr|français]]''' est la '''[[:Category:User fr-N|langue maternelle]]''' de cette personne.
+}}<!-- Ends {{subst:Iso639|fr}} -->
+
+|fr-ca=<!-- Starts {{subst:Iso639|fr-ca}} -->
+{{#switch:{{{2|}}}
+|0=
+|1=Cet utilisateur a une compréhension de '''[[:Category:User fr-ca-1|base]]''' du '''[[:Category:User fr-ca|français québécois]]'''.
+|2=Cet utilisateur peut contribuer avec un niveau '''[[:Category:User fr-ca-2|moyen]]''' de '''[[:Category:User fr-ca|français québécois]]'''.
+|3=Cet utilisateur peut contribuer avec un niveau '''[[:Category:User fr-ca-3|avancé]]''' de '''[[:Category:User fr-ca|français québécois]]'''.
+|4=Cet utilisateur parle '''[[:Category:User fr-ca|français québécois]]''' à un niveau '''[[:Category:User fr-ca-4|comparable à la langue maternelle]]'''.
+|5=
+|Cet utilisateur parle le '''[[:Category:User fr-ca|français québécois]]'''.
+}}<!-- Ends {{subst:Iso639|fr-ca}} -->
+|fro=<!-- Starts {{subst:Iso639|fro}} -->
+{{#switch:{{{2|fro}}}
+|0=Ne puis ne lire ni '''[[:Category:User fro-0|escrire]]''' el franceis.
+|1=Puis contribuer a nivel '''[[:Category:User fro-1|simple]]''' el '''[[:Category:User fro|franceis]]'''.
+|2=Puis contribuer a nivel '''[[:Category:User fro-2|moien]]''' el '''[[:Category:User fro|franceis]]'''.
+|3=Puis contribuer a nivel '''[[:Category:User fro-3|bon]]''' el '''[[:Category:User fro|franceis]]'''.
+|4=
+|5=
+|Puis lire e puis '''[[:Category:User fro-N|escrire]]''' el '''[[:Category:User fro|franceis]]'''.
+}}<!-- Ends {{subst:Iso639|fro}} -->
+|frr=<!-- Starts {{subst:Iso639|frr}} -->
+{{#switch:{{{2|}}}
+|0=
+|1=Dideere brüker koon '''[[:Category:User frr-1|en lait]]''' '''[[:Category:User frr|nordfrasch]]''' snååke en leese.
+|2=Didiar Brüker '''[[:Category:User frr-2|keent höm üt]]''' me jen fan di '''[[:Category:User frr|nuurđfriisk]]''' Spreekwiisen.
+|3=Didiar brüker koon '''[[:Category:User frr-3|gud]]''' lees an skriiw uun en '''[[:Category:User frr|nuurdfresk]]''' spriakwiis.
+|4=Didiar brüker koon '''[[:Category:User frr-4|bütj a miaten]]''' gud snaake an skriiw uun en '''[[:Category:User frr|nuurdfresk]]''' spriakwiis.
+|5=
+|Didiar brüker snaaket en '''[[:Category:User frr|nuurdfresk]]''' spriakwiis üs '''[[:Category:User frr-N|mamenspriak]].'''
+}}<!-- Ends {{subst:Iso639|frr}} -->
+|fy=<!-- Starts {{subst:Iso639|fy}} -->
+{{#switch:{{{2|}}}
+|0=Dizze meidogger praat '''[[:Category:User fy-0|gjin]]''' '''[[:Category:User fy|Frysk]]'''. 
+|1=It '''[[:Category:User fy|Frysk]]''' fan dizze brûker is '''[[:Category:User fy-1|min]]'''.
+|2=It '''[[:Category:User fy|Frysk]]''' fan dizze meidogger is '''[[:Category:User fy-2|ridlik]]'''.
+|3=It '''[[:Category:User fy|Frysk]]''' fan dizze meidogger is '''[[:Category:User fy-3|treflik]]'''.
+|4=It '''[[:Category:User fy|Frysk]]''' fan dizze brûker is krekt of is it syn '''[[:Category:User fy-4|memmetaal]]'''.
+|5=It '''[[:Category:User fy|Frysk]]''' fan dizze meidogger is genôch '''[[:Category:User fy-5|profesjoneel]]'''.
+|It '''[[:Category:User fy|Frysk]]''' is de '''[[:Category:User fy-N|memmetaal]]''' fan dizze meidogger.
+}}<!-- Ends {{subst:Iso639|fy}} -->
+|ga=<!-- Starts {{subst:Iso639|ga}} -->
+{{#switch:{{{2|}}}
+|0='''[[:Category:User ga-0|Níl]]''' '''[[:Category:User ga|Gaeilge]]''' ag an úsáideoir seo, nó is beag atá sí aige.
+|1=Tá '''[[:Category:User ga-1|bun]]-[[:Category:User ga|Gaeilge]]''' ag an úsáideoir seo.
+|2=Tá leibhéal '''[[:Category:User ga-2|meánach]]''' na '''[[:Category:User ga|Gaeilge]]''' ag an úsáideoir seo.
+|3=Tá '''[[:Category:User ga-3|ard]]-[[:Category:User ga|Gaeilge]]''' ag an úsáideoir seo.
+|4=Tá '''[[:Category:User ga|Gaeilge]]''' '''[[:Category:User ga-4|beagnach dúchasach]]''' ag an úsáideoir seo.
+|5=Is '''[[:Category:User ga|Gaeilgeoir]]''' '''[[:Category:User ga-5|gairmiúil]]''' é an t-úsáideoir seo.
+|Is '''[[:Category:User ga|Gaeilgeoir]]''' '''[[:Category:User ga-N|dúchasach]]''' é an t-úsáideoir seo.
+}}<!-- Ends {{subst:Iso639|ga}} -->
+|gd=<!-- Starts {{subst:Iso639|gd}} -->
+{{#switch:{{{2|}}}
+|0='''[[:Category:User gd-0|Cha tuig]]''' an cleachdaiche seo '''[[:Category:User gd|Gàidhlig]]''' idir.
+|1=Tha comas labhairt '''[[:Category:User gd-1|bunaiteach]]''' sa '''[[:Category:User gd|Ghàidhlig]]''' aig a' chleachdaiche seo.
+|2=Tha comas labhairt '''[[:Category:User gd-2|meadhanach]]''' sa '''[[:Category:User gd|Ghàidhlig]]''' aig a' chleachdaiche seo.
+|3=Tha comas labhairt '''[[:Category:User gd-3|adhartach]]''' sa '''[[:Category:User gd|Ghàidhlig]]''' aig a' chleachdaiche seo.
+|4=Tha comas labhairt sa '''[[:Category:User gd|Ghàidhlig]]''' aig a' chleachdaiche seo cha mhòr mar chuideigin aig a bheil i '''[[:Category:User gd-4|on ghlùn]]'''.
+|5=Tha an neach seo 'na chleachdaiche '''[[:Category:User gd-5|proifeiseanta]]''' na '''[[:Category:User gd|Gàidhlig]]'''.
+|Tha '''[[:Category:User gd|Gàidhlig]]''' '''[[:Category:User gd-N|on ghlùn]]''' aig a' cleachdaiche seo.
+}}<!-- Ends {{subst:Iso639|gd}} -->
+|gl=<!-- Starts {{subst:Iso639|gl}} -->
+{{#switch:{{{2|}}}
+|0=Este usuario '''[[:Category:User gl-0|non ten ningún coñecemento]]''' de '''[[:Category:User gl|galego]]''' (ou ten dificultades para entendelo).
+|1=Este usuario pode contribuir cun nivel '''[[:Category:User gl-1|básico]]''' de '''[[:Category:User gl|galego]]'''.
+|2=Este usuario pode contribuir cun nivel '''[[:Category:User gl-2|intermedio]]''' de '''[[:Category:User gl|galego]]'''.
+|3=Este usuario pode contribuir cun nivel '''[[:Category:User gl-3|avanzado]]''' de '''[[:Category:User gl|galego]]'''.
+|4=Este usuario ten un coñecemento '''[[:Category:User gl-4|similar ao dun nativo]]''' de '''[[:Category:User gl|galego]]'''.
+|5=Este usuario pode contribuir cun nivel '''[[:Category:User gl-5|profesional]]''' de '''[[:Category:User gl|galego]]'''.
+|Este usuario é '''[[:Category:User gl-N|falante nativo]]''' de '''[[:Category:User gl|galego]]'''.
+}}<!-- Ends {{subst:Iso639|gl}} -->
+|gn=<!-- Starts {{subst:Iso639|gn}} -->
+{{#switch:{{{2|}}}
+|0=Ko puruhára '''[[:Category:User gn-0|ndoñe'ẽkuaái ete]]''' '''[[:Category:User gn|avañe'ẽ]].'''
+|1=Ko puruhára '''[[:Category:User gn-1|sa’i]]''' oñe’ẽkuaa '''[[:Category:User gn|guaraníme]]'''.
+|2=Ko puruhára ikatu ogueru pytyvõ '''[[:Category:User gn|avañe'ẽ]]'''-ri yvatekue '''[[:Category:User gn-2|mbytepegua]]'''.
+|3=Ko puruhára '''[[:Category:User gn-3|porã]]''' oñe’ẽkuaa '''[[:Category:User gn|guaraníme]]'''.
+|4=Ko puruhára oñe’ẽkuaa '''[[:Category:User gn|guaraníme]]''' '''[[:Category:User gn-4|haimete iñe’ẽteerõguáicha]]'''.
+|5=Ko puruhara oñe’ẽkuaa '''[[:Category:User gn|avañe'ẽ]]''' '''[[Category:User gn-5|iñe’ẽteerõguáicha]]'''.
+|Ko puruhára oguereko '''[[:Category:User gn|guarani ñe’ẽ]]''' '''[[:Category:User gn-N|iñe’ẽteérõ]]'''.
+}}<!-- Ends {{subst:Iso639|gn}} -->
+|grc=<!-- Starts {{subst:Iso639|grc}} -->
+{{#switch:{{{2|}}}
+|0=
+|1=ὁ ἐγκυκλο&shy;παιδει&shy;ουργὸς '''[[:Category:User grc-1|σμικρῶς]]''' '''[[:Category:User grc|ἀρχαίως Ἑλληνιστὶ]]''' γράφειν οἷος τ' ἐστί.
+|2=
+|3=
+|4=
+|5=
+|
+}}<!-- Ends {{subst:Iso639|grc}} -->
+|gsw=<!-- Starts {{subst:Iso639|gsw}} -->
+{{#switch:{{{2|}}}
+|0=Dä Benutzer '''[[:Category:User gsw-0|verstoot nid]]''' '''[[:Category:User gsw|Schwiizerdütsch]]'''.
+|1=Dä Benutzer redet '''[[:Category:User gsw-1|es bizzeli]] [[:Category:User gsw|Schwizerdütsch]]'''.
+|2=Dä Benutzer hät '''[[:Category:User gsw-2|fortgschritteni]]''' '''[[:Category:User gsw|Schwiizerdütschkenntnis]]'''.
+|3=Dä Benutzer hät '''[[:Category:User gsw-3|sehr gueti]]''' '''[[:Category:User gsw|Schwiizerdütschkenntnis]]'''.
+|4=Dä Benutzer het '''[[:Category:User gsw|Schwiizerdütschkenntnis]]''' uf '''[[:Category:User gsw-4|muetersprochlechem Niveau]]'''.
+|5=Dä Benutzer het '''[[:Category:User gsw|Schwiizerdütschkenntnis]]''' uf '''[[:Category:User gsw-5|professionellem Niveau]]'''.
+|Däm Benutzer sy '''[[:Category:User gsw-N|Muetersproch]]''' isch '''[[:Category:User gsw|Schwiizerdütsch]]'''.
+}}<!-- Ends {{subst:Iso639|gsw}} -->
+|gu=<!-- Starts {{subst:Iso639|gu}} -->
+{{#switch:{{{2|}}}
+|0=આ સભ્યને '''[[:Category:User gu|ગુજરાતી]] નથી આવડતું''' (અથવા મહા મુસીબતે સમજી શકે છે).
+|1=આ સભ્ય '''[[:Category:User gu|ગુજરાતી]]''' ભાષામાં '''[[:Category:User gu-1|પ્રારંભિક]]''' કક્ષાનું પ્રદાન કરી શકે તેમ છે.
+|2=આ સભ્ય '''[[:Category:User gu|ગુજરાતી]]''' ભાષામાં '''[[:Category:User gu-2|મધ્યમ]]''' કક્ષાનું પ્રદાન કરી શકે તેમ છે.
+|3=આ સભ્ય '''[[:Category:User gu|ગુજરાતી]]''' ભાષામાં '''[[:Category:User gu-3|પ્રવીણ]]''' છે.
+|4=આ સભ્યની માતૃભાષા '''[[:Category:User gu|ગુજરાતી]]''' નથી પરંતુ તે '''[[:Category:User gu-4|ઉચ્ચ કક્ષાનું]]''' ગુજરાતી લખી શકે છે.
+|5=આ '''[[:Category:User gu-5|સભ્ય]]''' ઉચ્ચ કક્ષાનું '''[[:Category:User gu|ગુજરાતી]]''' લખી શકે છે.
+|આ સભ્યની '''[[:Category:User gu-N|માતૃભાષા]]''' '''[[:Category:User gu|ગુજરાતી]]''' છે.
+}}<!-- Ends {{subst:Iso639|gu}} -->
+|gv=<!-- Starts {{subst:Iso639|gv}} -->
+{{#switch:{{{2|}}}
+|0='''[[:Category:User gv-0|Cha nel]]''' '''[[:Category:User gv|Gaelg]]''' ec y pheiagh-ymmydee shoh.
+|1=Ta '''[[:Category:User gv|Gaelg]]''' '''[[:Category:User gv-1|veg]]''' ec y pheiagh-ymmydee shoh.
+|2=Ta tushtey  '''[[:Category:User gv-2|meanagh]]''' ny  '''[[:Category:User gv|Gaelgey]]''' ec y pheiagh-ymmydee shoh.
+|3=Ta '''[[:Category:User gv|Gaelg]]''' '''[[:Category:User gv-3|vie]]''' ec y pheiagh-ymmydee shoh.
+|4=Ta '''[[:Category:User gv|Gaelg]]''' '''[[:Category:User gv-4|feer vie]]''' ec y pheiagh-ymmydee shoh.
+|5=Ta '''[[:Category:User gv|Gaelg]]''' '''[[:Category:User gv-5|ghlen]]''' ec y pheiagh-ymmydee shoh.
+|Ta '''[[:Category:User gv|Gaelg]]''' '''[[:Category:User gv-N|flaaoil]]''' ec yn ymmydeyr shoh.
+}}<!-- Ends {{subst:Iso639|gv}} -->
+|ha=<!-- Starts {{subst:Iso639|ha}} -->
+{{#switch:{{{2|}}}
+|0=
+|1=
+|2=
+|3=
+|This user is a '''[[:Category:User ha-N|native]]''' speaker of '''[[:Category:User ha|Hausa]]'''. <br/> Ya iya Hausa "kaman jakin kano".
+}}<!-- Ends {{subst:Iso639|ha}} -->
+|he=<!-- Starts {{subst:Iso639|he}} -->
+{{#switch:{{{2|}}}
+|0=משתמש זה '''[[:Category:User he-0|אינו מבין]]''' '''[[:Category:User he|עברית]] (או מבין אותה בקשיים ניכרים)'''.
+|1=משתמש זה מסוגל לתרום ברמה '''[[:Category:User he-1|בסיסית]]''' של '''[[:Category:User he|עברית]]'''.
+|2=משתמש זה מסוגל לתרום ברמה '''[[:Category:User he-2|בינונית]]''' של '''[[:Category:User he|עברית]]'''.
+|3=משתמש זה מסוגל לתרום ברמה '''[[:Category:User he-3|מתקדמת]]''' של '''[[:Category:User he|עברית]]'''.
+|4=משתמש זה מסוגל לתרום ברמה '''[[:Category:User he-4|קרובה לשפת אם]]''' של '''[[:Category:User he|עברית]]'''.
+|5=משתמש זה מסוגל לתרום ברמה '''[[:Category:User he-5|מקצועית]]''' של '''[[:Category:User he|עברית]]'''.
+|משתמש זה דובר '''[[:Category:User he|עברית]]''' כ '''[[:Category:User he-N|שפת אם]]'''.
+}}<!-- Ends {{subst:Iso639|he}} -->
+|hes=<!-- Starts {{subst:Iso639|hes}} -->
+{{#switch:{{{2|}}}
+|0=
+|1=Des Mädsche/Der Jung  kann '''[[:Category:User hes-1|a klein wenisch]] [[:Category:User hes|Hessisch]].'''
+|2=Des Mädsche/Der Jung  babbelt '''[[:Category:User hes-2|schon gut]] [[:Category:User hes|Hessisch]].'''
+|3=Des Mädsche/Der Jung  babbelt '''[[:Category:User hes-3|rischdisch gut]] [[:Category:User hes|Hessisch]].'''
+|4=Des Mädsche/Der Jung  babbelt '''[[:Category:User hes|Hessisch]],''' als wärs sei '''[[:Category:User hes-4|Muddersprach]].'''
+|5=Des Mädsche/Der Jung babbelt '''[[:Category:User hes|Hessisch]]''' uff '''[[:Category:User hes-5|Moaschderniveau]]'''.
+|Des Mädsche/Der Buu  babbelt '''[[:Category:User hes|Hessisch]]''' als '''[[:Category:User hes-N|Muddersprach]].'''
+}}<!-- Ends {{subst:Iso639|hes}} -->
+|hi=<!-- Starts {{subst:Iso639|hi}} -->
+{{#switch:{{{2|}}}
+|0=इस सदस्य को '''[[:Category:User hi|हिन्दी]] [[:Category:User hi-0|नहीं आती]]''' (या इनको हिन्दी समझने में बहुत कठिनाई होती है)।
+|1=यह सदस्य ''''''[[:Category:User hi|हिन्दी]]''' भाषा का ''''''[[:Category:User hi-1|प्रारंभिक]]''' स्तर का ज्ञान रखते हैं।
+|2=यह सदस्य '''[[:Category:User hi|हिन्दी]]''' भाषा का '''[[:Category:User hi-2|मध्यम]]''' स्तर का ज्ञान रखते हैं।
+|3=यह सदस्य '''[[:Category:User hi|हिन्दी]]''' भाषा मे '''[[:Category:User hi-3|प्रवीण]]''' हैं।
+|4=यह सदस्य '''[[:Category:User hi|हिन्दी]]''' '''[[:Category:User hi-4|का, मातृभाषा जैसा  ज्ञान]]''' रखते है।
+|5=यह सदस्य '''[[:Category:User hi-5|उन्नत]]''' '''[[:Category:User hi|हिन्दी]]''' लिख सकता है।
+|इस सभ्य की '''[[:Category:User hi-N|मातृभाषा]]''' '''[[:Category:User hi|हिन्दी]]''' है।
+}}<!-- Ends {{subst:Iso639|hi}} -->
+|hr=<!-- Starts {{subst:Iso639|hr}} -->Ovaj suradnik {{#switch:{{{2|}}}
+|0='''[[:Category:User hr-0|ne govori]]''' '''[[:Category:User hr|hrvatski jezik]]''' (ili ga slabo razumije).
+|1=posjeduje '''[[:Category:User hr-1|osnovno znanje]]''' '''[[:Category:User hr|hrvatskog]]''' jezika.
+|2='''[[:Category:User hr-2|osrednje]]''' govori '''[[:Category:User hr|hrvatski jezik]]'''.
+|3='''[[:Category:User hr-3|vrlo dobro]]''' govori '''[[:Category:User hr|hrvatski jezik]]'''.
+|4='''[[:Category:User hr-4|hrvatski]]''' razumije kao da mu je '''[[:Category:User hr|materinski jezik]]'''.
+|5='''[[:Category:User hr-5|odlično]]''' govori '''[[:Category:User hr|Hrvatski]]'''.
+|govori '''[[:Category:User hr|hrvatski]]''' kao '''[[:Category:User hr-N|materinski jezik]]'''.
+}}<!-- Ends {{subst:Iso639|hr}} -->
+|hu=<!-- Starts {{subst:Iso639|hu}} -->
+{{#switch:{{{2|}}}
+|0=Ez a szerkesztő '''[[:Category:User hu-0|nem]]''' tud '''[[:Category:User hu|magyarul]]'''.
+|1=Ez a szerkesztő '''[[:Category:User hu-1|alapszinten]]''' beszéli a '''[[:Category:User hu|magyar]]''' nyelvet.
+|2=Ez a szerkesztő '''[[:Category:User hu-2|középszinten]]''' beszéli a '''[[:Category:User hu|magyar]]''' nyelvet.
+|3=Ez a szerkesztő '''[[:Category:User hu-3|magas]]''' szinten beszéli a '''[[:Category:User hu|magyar]]''' nyelvet.
+|4=Ez a szerkesztő '''[[:Category:User hu-4|anyanyelvi]]''' szinten beszél '''[[:Category:User hu|magyarul]]'''.
+|5=Ez a felhasználó '''[[:Category:User hu-5|szakértői szinten]]''' szinten beszéli a '''[[:Category:User hu|magyar]]''' nyelvet.
+|Ennek a szerkesztőnek '''[[:Category:User hu|magyar]]''' az '''[[:Category:User hu-N|anyanyelve]]'''.
+}}<!-- Ends {{subst:Iso639|hu}} -->
+|hy=<!-- Starts {{subst:Iso639|hy}} -->
+{{#switch:{{{2|}}}
+|0=Այս անձը '''[[:Category:User hy-0|չի տիրապետում]]''' '''[[:Category:User hy|հայերենը]]''':
+|1=Այս անձը տիրապետում է '''[[:Category:User hy|հայերենը]] [[:Category:User hy-1|սկսնակի]]''' մակարդակով:
+|2=Այս անձը տիրապետում է '''[[:Category:User hy|հայերենը]] [[:Category:User hy-2|միջին]]''' մակարդակով:
+|3=Այս անձը տիրապետում է '''[[:Category:User hy|հայերենը]] [[:Category:User hy-3|բարձր]]''' մակարդակով:
+|4=Այս անձը տիրապետում է '''[[:Category:User hy|հայերենը]] [[:Category:User hy-4|գրեթե մայրենիի]]''' մակարդակով:
+|5=Այս անձը տիրապետում է '''[[:Category:User hy|հայերենը]]''' '''[[:Category:User hy-5|մասնագիտական]]''' մակարդակով:
+|'''[[:Category:User hy|Հայերենն]]''' այս անձի '''[[:Category:User hy-N|մայրենի լեզուն]]''' է:
+}}<!-- Ends {{subst:Iso639|hy}} -->
+|id=<!-- Starts {{subst:Iso639|id}} -->
+{{#switch:{{{2|}}}
+|0=Pengguna ini '''[[:Category:User id-0|tidak memahami]]''' '''[[:Category:User id|Bahasa Indonesia]]''' (atau memahami dengan kesulitan yang cukup besar).
+|1=Pengguna ini bisa berbahasa '''[[:Category:User id|Bahasa Indonesia]]''' '''[[:Category:User id-1|dalam tingkat dasar]]'''.
+|2=Pengguna ini mampu bersumbangsih dengan '''[[:Category:User id|Bahasa Indonesia]]''' tingkat '''[[:Category:User id-2|menengah]]'''.
+|3=Pengguna ini mampu bersumbangsih dengan '''[[:Category:User id|Bahasa Indonesia]]''' tingkat '''[[:Category:User id-3|mahir]]'''.
+|4=Pengguna ini mampu bersumbangsih dengan '''[[:Category:User id|Bahasa Indonesia]]''' '''[[:Category:User id-4|mendekati penutur ibu]]'''.
+|5=Pengguna ini mampu bersumbangsih dengan '''[[:Category:User id|Bahasa Indonesia]]''' tingkat '''[[:Category:User id-5|sangat mahir]]'''.
+|Pengguna ini merupakan '''[[:Category:User id-N|penutur ibu]]''' '''[[:Category:User id|bahasa Indonesia]]'''.
+}}<!-- Ends {{subst:Iso639|id}} -->
+|io=<!-- Starts {{subst:Iso639|io}} -->
+{{#switch:{{{2|}}}
+|0=Ta uzanto '''[[:Category:User io-0|ne komprenas]] [[:Category:User io|Ido]]''', o havas multa desfacileso komprenar.
+|1=Ta uzanto povas komunikar per '''[[:Category:User io-1|baza]]''' nivelo de '''[[:Category:User io|Ido]]'''.
+|2=Ta uzanto povas komunikar per '''[[:Category:User io-2|meza]]''' nivelo di '''[[:Category:User io|Ido]]'''.
+|3=Ta uzanto povas kontributar kun '''[[:Category:User io-3|alta]]''' nivelo di '''[[:Category:User io|Ido]]'''.
+|4=Ta uzanto intelektas '''[[:Category:User io|Ido]]''' en '''[[:Category:User io-4|maternala nivelo]]'''.
+|5=
+|Ta uzanto havas '''[[:Category:User io|Ido]]''' kom '''[[:Category:User io-N|lingua maternala]]'''.
+}}<!-- Ends {{subst:Iso639|io}} -->
+|is=<!-- Starts {{subst:Iso639|is}} -->
+{{#switch:{{{2|}}}
+|0=Þessi notandi talar '''[[:Category:User is-0|ekki]] [[:Category:User is|íslensku]]''' (á erfitt með að skilja hana eða kýs að tala hana ekki).
+|1=Þessi notandi hefur '''[[:Category:User is-1|grundvallarkunnáttu]]''' á '''[[:Category:User is|íslensku]]''' máli.
+|2=Þessi notandi hefur '''[[:Category:User is-2|miðlungs&shy;þekkingu]]''' á '''[[:Category:User is|íslensku]]''' máli.
+|3=Þessi notandi hefur '''[[:Category:User is-3|mjög góð tök]]''' á '''[[:Category:User is|íslensku]]''' máli.
+|4=Þessi notandi talar '''[[:Category:User is|íslensku]]''' eins og '''[[:Category:User is-4|innfæddur]]'''.
+|5=Þessi notandi talar '''[[:Category:User is-5|fagmannlega]]''' '''[[:Category:User is|íslensku]]'''.
+|Þessi notandi hefur '''[[:Category:User is|íslensku]]''' að '''[[:Category:User is-N|móðurmáli]]'''.
+}}<!-- Ends {{subst:Iso639|is}} -->
+|it=<!-- Starts {{subst:Iso639|it}} -->Questo utente {{#switch:{{{2|}}}
+|0='''[[:Category:User it-0|non capisce]]''' l''''[[:Category:User it|italiano]]''' (o lo capisce con difficoltà).
+|1=può contribuire con un livello '''[[:Category:User it-1|semplice]]''' di '''[[:Category:User it|italiano]]'''.
+|2=può contribuire con un livello '''[[:Category:User it-2|intermedio]]''' di '''[[:Category:User it|italiano]]'''.
+|3=può contribuire con un livello '''[[:Category:User it-3|avanzato]]''' di '''[[:Category:User it|italiano]]'''.
+|4=può contribuire con un livello '''[[:Category:User it-4|quasi madrelingua]]''' di '''[[:Category:User it|italiano]]'''.
+|5=può contribuire con un '''[[:Category:User it|italiano]]''' a livello '''[[:Category:User it-5|professionale]]'''.
+|parla l''''[[:Category:User it|italiano]]''' come '''[[:Category:User it-N|lingua madre]]'''.
+}}<!-- Ends {{subst:Iso639|it}} -->
+|ja=<!-- Starts {{Iso639|ja}} -->このユーザーは {{#switch:{{{2|}}}
+|0='''[[:Category:User ja|日本語]]'''が'''[[:Category:User ja-0|わかりません]]'''。（または理解するのがかなり困難です。）
+|1='''[[:Category:User ja-1|簡単]]'''な'''[[:Category:User ja|日本語]]'''を話します。
+|2='''[[:Category:User ja|日本語]]'''を'''[[:Category:User ja-2|ある程度]]'''話します。
+|3='''[[:Category:User ja-3|流暢]]'''な'''[[:Category:User ja|日本語]]'''を話します。
+|4='''[[:Category:User ja-4|母語に近いレベル]]'''で'''[[:Category:User ja|日本語]]'''を話します。
+|5='''[[:Category:User ja-5|専門家並み]]'''の'''[[:Category:User ja|日本語]]'''ができます。
+|'''[[:Category:User ja|日本語]]'''を'''[[:Category:User ja-N|母語]]'''としています。
+}}<!-- Ends {{subst:Iso639|ja}} -->
+|jbo=<!-- Starts {{Iso639|jbo}} --> 
+{{#switch:{{{2|}}}
+|0=ti poi pilno [[:Category:User jbo-0|na se bangu]] [[:Category:User jbo|la lojban]].
+|1=ti poi prenu cu ka'e cusku je jimpe [[:Category:User jbo-1|lo sampu]] bau [[:Category:User jbo|la lojban]].
+|2=ti poi prenu cu [[:Category:User jbo-2|banzu]] plika'e [[:Category:User jbo|la lojban]].
+|3=ti poi prenu cu [[:Category:User jbo-3|mutce]] plika'e [[:Category:User jbo|la lojban]].
+|4=ti [[:Category:User jbo-3|jbirarpli]] [[:Category:User jbo|la lojban]].
+|ti poi prenu cu [[:Category:User jbo|jbojbe]].
+}}<!-- Ends {{subst:Iso639|jbo}} -->
+|ka=<!-- Starts {{subst:Iso639|ka}} -->
+{{#switch:{{{2|}}}
+|0=ამ მომხმარებელს '''[[:Category:User ka-0|არ ესმის]]''' '''[[:Category:User ka|ქართული]]''' (ან უჭირს გაგება).
+|1=ამ მომხმარებელს შეუძლია წვლილი შეიტანოს '''[[:Category:User ka|ქართული ენის]]''' ცოდნის '''[[:Category:User ka-1|ელემენტარულ]]''' დონეზე.
+|2=ამ მომხმარებელს შეუძლია წვლილი შეიტანოს '''[[:Category:User ka|ქართული ენის]]''' ცოდნის '''[[:Category:User ka-2|საშუალო]]''' დონეზე.
+|3=ამ მომხმარებელს შეუძლია წვლილი შეიტანოს '''[[:Category:User ka|ქართული ენის]]''' ცოდნის '''[[:Category:User ka-3|მაღალ]]''' დონეზე.
+|4=ამ მომხმარებელმა '''[[:Category:User ka|ქართული ენა]]''' იცის თითქმის '''[[:Category:User ka-4|მშობლიური ენის]]''' დონეზე.
+|5=ეს მომხმარებელი '''[[:Category:User ka-5|ზედმიწევნით]]''' ფლობს '''[[:Category:User ka|ქართულს]]'''.
+|ამ მომხმარებლის '''[[:Category:User ka-N|მშობლიური ენა]]''' არის '''[[:Category:User ka|ქართული]]'''.
+}}<!-- Ends {{subst:Iso639|ka}} -->
+|kk=<!-- Starts {{subst:Iso639|kk}} -->
+{{#switch:{{{2|}}}
+|0=Бұл қатысушы '''[[:Category:User kk|қазақ тілін]]''' '''[[:Category:User kk-0|меңгермейді]]''' (немесе айтарлықтай қиыншылықпен түсінеді).
+|1=Бұл қатысушы '''[[:Category:User kk|қазақ тілін]]''' '''[[:Category:User kk-1|бастапқы деңгейде]]''' меңгереді.
+|2=Бұл қатысушы '''[[:Category:User kk|қазақ тілін]]''' '''[[:Category:User kk-2|орташа деңгейде]]''' меңгереді.
+|3=Бұл қатысушы '''[[:Category:User kk|қазақ тілін]]''' '''[[:Category:User kk-3|жоғары деңгейде]]''' меңгереді.
+|4=Бұл қатысушы '''[[:Category:User kk|қазақ тілін]]''' '''[[:Category:User kk-4|ана тіліне жақын деңгейде]]''' меңгереді.
+|5=Бұл қатысушы '''[[:Category:User kk-5|қазақ тілін]]''' '''[[:Category:User kk-5|кәсіби деңгейде]]''' біледі.
+|'''[[:Category:User kk|Қазақ тілі]]''' бұл қатысушының '''[[:Category:User kk-N|ана тілі]]''' боп саналады.
+}}<!-- Ends {{subst:Iso639|kk}} -->
+|kn=<!-- Starts {{subst:Iso639|kn}} -->
+{{#switch:{{{2|}}}
+|0=ಈ ಸದಸ್ಯರಿಗೆ [[:Category:User kn|ಕನ್ನಡ]]''' '''[[:Category:User kn-0|ಅರ್ಥವಾಗುವುದಿಲ್ಲ]] (ಅಥವ ಅರ್ಥವಾಗಲು ಬಹಳ ಯತ್ನ ಬೇಕಾಗುತ್ತದೆ)
+|1=ಈ ಬಳಕೆಗಾರನಿಗೆ 
+'''[[:Category:ಸದಸ್ಯರು kn-1|ಸ್ವಲ್ಪ]]''' '''[[:Category:ಸದಸ್ಯರು kn|ಕನ್ನಡ]]''' ತಿಳಿದಿದೆ  
+|2=ಈ ಸದಸ್ಯನಿಗೆ '''[[:Category:User kn-2|ಮಧ್ಯಮ ಮಟ್ಟದ]]''' '''[[:Category:User kn|ಕನ್ನಡ]]''' ಜ್ಞಾನವಿದೆ
+|3=ಈ ಸದಸ್ಯನ '''[[:Category:User kn|ಕನ್ನಡ]]''' '''[[:Category:User kn-3|
+ಸೊಗಸಾಗಿದೆ]]'''.
+|4=ಈ ಸದಸ್ಯ '''[[:Category:User kn|ಕನ್ನಡದ]]''' '''[[:Category:User kn-4|ಪರಿಣಿತಿ ಹೊಂದಿದ್ದಾರೆ]]'''.
+|5=ಈ ಸದಸ್ಯರಿಗೆ  '''[[:Category:User kn-5|ಅತ್ಯುತ್ತಮವಾದ]]''' '''[[:Category:User kn|ಕನ್ನಡ]]''' ಜ್ಞಾನವಿದೆ
+|N=ಇವರ '''[[:Category:User kn-N|ಮಾತೃ ಭಾಷೆ]] [[:Category:User kn|ಕನ್ನಡ]]'''.
+}}<!-- Ends {{subst:Iso639|kn}} -->
+|ko=<!-- Starts {{subst:Iso639|ko}} -->
+{{#switch:{{{2|}}}
+|0=이 사용자는 '''[[:Category:User ko|한국어]]'''를 '''[[:Category:User ko-0|모르거나]]''', 이해하는 데 어려움이 있습니다.
+|1=이 사용자는 '''[[:Category:User ko|한국어]]'''를 '''[[:Category:User ko-1|조금]]''' 구사할 수 있습니다.
+|2=이 사용자는 '''[[:Category:User ko|한국어]]'''를 '''[[:Category:User ko-2|어느 정도]]''' 합니다.
+|3=이 사용자는 '''[[:Category:User ko|한국어]]'''를 '''[[:Category:User ko-3|유창하게]]''' 할 수 있습니다.
+|4=이 사용자는  '''[[:Category:User ko|한국어]]'''를 '''[[:Category:User ko-4|모국어에 준하는]]''' 수준으로 할 수 있습니다.
+|5=
+|이 사용자는 '''[[:Category:User ko|한국어]]'''가 '''[[:Category:User ko-N|모국어]]'''입니다.
+}}<!-- Ends {{subst:Iso639|ko}} -->
+|kw=<!-- Starts {{subst:Iso639|kw}} -->
+{{#switch:{{{2|}}}
+|0='''[[:Category:User kw-0|Ny wor]]''' an devnydhyer-ma konvedhes '''[[:Category:User kw|Kernewek]]'''.
+|1=An devnydhyer-ma a wor skrifa '''[[:Category:User kw|Kernewek]]''' orth nivel '''[[:Category:User kw-1|sempel]]'''.
+|2=An devnydhyer-ma a wor skrifa '''[[:Category:User kw|Kernewek]]''' orth nivel '''[[:Category:User kw-2|kres]]'''.
+|3=An devnydhyer-ma a wor skrifa '''[[:Category:User kw|Kernewek]]''' orth nivel '''[[:Category:User kw-3|avonsys]]'''.
+|4=An devnydhyer-ma a wor skrifa '''[[:Category:User kw|Kernewek]]''' '''[[:Category:User kw-4|kepar ha mammyeth]]'''.
+|5=An devnydhyer-ma a wor skrifa '''[[:Category:User kw|Kernewek]]''' orth nivel '''[[:Category:User kw-5|galwansek]]'''.
+|'''[[:Category:User kw|Kernewek]]''' yw '''[[:Category:User kw-N|mammyeth]]''' an devnydhyer-ma.
+}}<!-- Ends {{subst:Iso639|kw}} -->
+|la=<!-- Starts {{subst:Iso639|la}} -->
+{{#switch:{{{2|}}}
+|0=Hic usor '''[[:Category:User la-0|nullo pacto]]''' aut ægre '''[[:Category:User la|latinitate]]''' contribuere potest.
+|1=Hic usor '''[[:Category:User la-1|simplice]]''' '''[[:Category:User la|latinitate]]''' contribuere potest.
+|2=Hic usor '''[[:Category:User la-2|media]]''' '''[[:Category:User la|latinitate]]''' contribuere potest.
+|3=Hic usor '''[[:Category:User la-3|callidissima]]''' '''[[:Category:User la|latinitate]]''' contribuere potest.
+|4=Hic usor '''[[:Category:User la-4|simile nativi]]''' '''[[:Category:User la|latine]]''' loquitur atque contribuere potest.
+|5=Hic usor '''[[:Category:User la-5|professio]]''' '''[[:Category:User la|latine]]''' loquitur atque contribuere potest.
+|Hic usor aut '''[[:Category:User la-N|naturaliter]]''' '''[[:Category:User la|latine]]''' loquitur atque contribuere potest aut potius mentitur.
+}}<!-- Ends {{subst:Iso639|la}} -->
+|li=<!-- Starts {{subst:Iso639|li}} -->
+{{#switch:{{{2|}}}
+|0=Deze gebroeker '''[[:Category:User li-0|kalt gei]]''' '''[[:Category:User li|Limburgs]]'''.
+|1=Deze gebroeker haet 'n '''[[:Category:User li-1|basiskènnis]]'''  van 't '''[[:Category:User li|Limburgs]]'''.
+|2=Deze gebroeker haet 'n '''[[:Category:User li-2|matige kènnes]]''' van 't '''[[:Category:User  li|Limburgs]]'''.
+|3=Deze gebroeker kalt '''[[:Category:User li-3|hoegwaerdig]]''' '''[[:Category:User li|Limburgs]]'''.
+|4=Deze gebroeker kalt '''[[:Category:User li|Limburgs]]''' '''[[:Category:User li-4|wie 'ne mojertaalsjpraeker]]'''.
+|5=
+|Deze gebroeker haet '''[[:Category:User li|Limburgs]]''' es '''[[:Category:User li-N|mojertaal]]'''.
+}}<!-- Ends {{subst:Iso639|li}} -->
+|lt=<!-- Starts {{subst:Iso639|lt}} -->
+{{#switch:{{{2|}}}
+|0=Šis naudotojas '''[[:Category:User lt-0|nesupranta]] [[:Category:User lt|lietuvių kalbos]]''' (arba supranta labai ribotai).
+|1=Šis naudotojas gali prisidėti prie projekto '''[[:Category:User lt-1|pradinio lygio]]'''  '''[[:Category:User lt|lietuvių]]''' kalba.
+|2=Šis naudotojas gali prisidėti prie projekto '''[[:Category:User lt-2|vidutinio lygio]]'''  '''[[:Category:User lt|lietuvių]]''' kalba.
+|3=Šis naudotojas gali prisidėti prie projekto '''[[:Category:User lt-3|aukšto lygio]]'''  '''[[:Category:User lt|lietuvių]]''' kalba.
+|4=Šis vartotojas '''[[:Category:User lt|lietuviškai]]''' kalba beveik taip, lyg ši kalba būtų jo '''[[:Category:User lt-4|gimtoji kalba]]'''.
+|5=Šis dalyvis '''[[:Category:User lt|lietuviškai]]''' kalba taip pat gerai ar net '''[[:Category:User lt-5|geriau negu gimtąja kalba]]'''
+|Šio naudotojo '''[[:Category:User lt-N|gimtoji kalba]]''' yra '''[[:Category:User lt|lietuvių]]'''.
+}}<!-- Ends {{subst:Iso639|lt}} -->
+|lv=<!-- Starts {{subst:Iso639|lv}} -->
+{{#switch:{{{2|}}}
+|0=Šis lietotājs '''[[:Category:User lv|latviešu valodu]]''' '''[[:Category:User lv-0|neprot]]''' (vai saprot ar ievērojamām grūtībām).
+|1=Šis lietotājs '''[[:Category:User lv|latviešu valodu]]''' prot '''[[:Category:User lv-1|pamatlīmenī]]'''.
+|2=Šis lietotājs '''[[:Category:User lv|latviešu valodu]]''' prot '''[[:Category:User lv-2|vidējā līmenī]]'''.
+|3=Šis lietotājs '''[[:Category:User lv|latviešu valodu]]''' prot '''[[:Category:User lv-3|padziļinātā līmenī]]'''.
+|4=Šis lietotājs '''[[:Category:User lv|latviešu valodu]]''' pārzina '''[[:Category:User lv-4|gandrīz kā dzimto valodu]]'''.
+|5=Šis lietotājs '''[[:Category:User lv|latviešu valodu]]''' prot '''[[:Category:User lv-5|profesionālā līmenī]]'''.
+|Šim lietotājam '''[[:Category:User lv|latviešu valoda]]''' ir '''[[:Category:User lv-N|dzimtā valoda]]'''.
+}}<!-- Ends {{subst:Iso639|lt}} -->
+|lzh=<!-- Starts {{subst:Iso639|lzh}} -->此君{{#switch:{{{2|}}}
+|0='''[[:Category:User lzh-0|不通]][[:Category:User lzh|文言]]'''也。
+|1='''[[:Category:User lzh-1|粗通]][[:Category:User lzh|文言]]'''也。
+|2='''[[:Category:User lzh-2|有志]][[:Category:User lzh|文言]]'''也。
+|3='''[[:Category:User lzh-3|工於]][[:Category:User lzh|文言]]'''也。
+|4='''[[:Category:User lzh-4|出口成文]]'''，精於'''[[:Category:User lzh|文言]]'''之道也。
+|#default='''[[:Category:User lzh|下筆]][[:Category:User lzh-N|如有神]]'''。
+}}<!-- Ends {{subst:Iso639|lzh}} -->
+|mi=<!-- Starts {{subst:Iso639|mi}} -->
+{{#switch:{{{2|}}}
+|0=He '''[[:Category:User mi-0|kore mōhio]]''' tēnei tangata ki '''[[:Category:User mi|te reo Māori]]'''.
+|1=Kua taea e tēnei tangata te '''[[:Category:User mi-1|taumata waiwai]]''' mō '''[[:Category:User mi|te reo Māori]]'''.
+|2=Kua taea e tēnei tangata te '''[[:Category:User mi-2|taumata waengarahi]]''' mō '''[[:Category:User mi|te reo Māori]]'''.
+|3=He '''[[:Category:User mi-3|matatau]]''' tēnei tangata ki '''[[:Category:User mi|te reo Māori]]'''.
+|4=He '''[[:Category:User mi-4|tino matatau]]''' tēnei tangata ki '''[[:Category:User mi|te reo Māori]]'''.
+|5=
+|Ko '''[[:Category:User mi|te reo Māori]]''' te '''[[:Category:User mi-N|reo tupu]]''' o tēnei tangata.
+}}<!-- Ends {{subst:Iso639|mi}} -->
+|mk=<!-- Starts {{subst:Iso639|mk}} -->
+{{#switch:{{{2|}}}
+|0=Корисникот воопшто '''[[:Category:User mk-0|не разбира]] [[:Category:User mk|македонски]]'''. 
+|1=Корисникот '''[[:Category:User mk-1|почетнички]]''' зборува '''[[:Category:User mk|македонски]]'''.
+|2=Корисникот '''[[:Category:User mk-2|средно]]''' зборува '''[[:Category:User mk|македонски]]'''.
+|3=Корисникот '''[[:Category:User mk-3|напредно]]''' зборува '''[[:Category:User mk|македонски]]'''.
+|4=Овој корисник зборува '''[[:Category:User mk|македонски]]''' '''[[:Category:User mk-4|скоро како мајчин јазик]]'''.
+|5=Овој корисник можи да контрибуира со '''[[:Category:User mk-5|професионално]]''' познавање на '''[[:Category:User mk|македонскиот јазик]]'''.
+|'''[[:Category:User mk-N|Mајчиниот јазик]]''' на овој корисник е '''[[:Category:User mk|македонскиот јазик]]'''.
+}}<!-- Ends {{subst:Iso639|mk}} -->
+|ml=<!-- Starts {{subst:Iso639|ml}} -->
+{{#switch:{{{2|}}}
+|0=ഈ  വ്യക്തിക്കു '''[[:Category:User ml|മലയാളം]]''' അറിഞ്ഞുകൂടാ .
+|1='''[[:Category:User ml|മലയാളത്തില്]]''' '''[[:Category:User ml-1|പ്രാരംഭ]]''' നിലവാരം മാത്രമുള്ള വ്യക്തി.
+|2='''[[:Category:User ml|മലയാളത്തില്]]''' '''[[:Category:User ml-2|ഇടത്തരം]]''' നിലവാരമുള്ള വ്യക്തി.
+|3='''[[:Category:User ml|മലയാളത്തില്]]''' '''[[:Category:User ml-3|പ്രാവീണ്യമുള്ള]]''' വ്യക്തി.
+|4='''[[:Category:User ml|മലയാളത്തില്]]''' മാതൃഭാഷയിലെന്നവണ്ണം '''[[:Category:User ml-4|പ്രാവീണ്യമുള്ള]]''' വ്യക്തി.
+|5=
+|'''[[:Category:User ml|മലയാളം]]''' '''[[:Category:User ml-N|മാതൃഭാഷയായുള്ള]]''' വ്യക്തി.
+}}<!-- Ends {{subst:Iso639|ml}} -->
+|mn=<!-- Starts {{subst:Iso639|mn}} -->
+{{#switch:{{{2|}}}
+|0=Энэ хэрэглэгч '''[[:Category:User mn|монгол хэлийг]]''' '''[[:Category:User mn-0|ойлгодоггүй]]''' (эсвэл маш хүндрэлтэйгээр ойлгодог).
+|1=Энэ хэрэглэгч '''[[:Category:User mn|монгол хэлний]]''' '''[[:Category:User mn-1|анхан шатны]]''' мэдлэгтэй.
+|2=Энэ хэрэглэгч '''[[:Category:User mn|монгол хэлний]]''' '''[[:Category:User mn-2|дунд шатны]]''' мэдлэгтэй.
+|3=Энэ хэрэглэгч '''[[:Category:User mn|монгол хэлийг]]''' '''[[:Category:User mn-3|сайн]]''' мэддэг.
+|4=Энэ хэрэглэгч '''[[:Category:User mn|монгол хэлийг]]''' '''[[:Category:User mn-4|төрөлх хэл шигээ]]''' мэддэг.
+|5=Энэ хэрэглэгч '''[[:Category:User mn|монгол хэлний]]''' '''[[:Category:User mn-5|мэргэжлийн]]''' түвшний мэдлэгтэй.
+|Энэ хэрэглэгчийн '''[[:Category:User mn-N|төрөлх хэл]]''' нь '''[[:Category:User mn|монгол хэл]]'''.
+}}<!-- Ends {{subst:Iso639|mn}} -->
+|mo=<!-- Starts {{subst:Iso639|mo}} -->{{#switch:{{{2|}}}
+|0=Ачест юзер '''[[:Category:User mo-0|ну грэеште]]''' '''[[:Category:User mo|молдовеняскэ]]''' (сау ынцелеӂе ку маре дификултате).
+|1=Ачест юзер поате контрибуи ку ун нивел '''[[:Category:User mo-1|де базэ]]''' де '''[[:Category:User mo|молдовеняскэ]]'''.
+|2=Ачест юзер поате контрибуи ку ун нивел '''[[:Category:User mo-2|медиу]]''' де '''[[:Category:User mo|молдовеняскэ]]'''.
+|3=Ачест юзер поате контрибуи ку ун нивел '''[[:Category:User mo-3|авансат]]''' де '''[[:Category:User mo|молдовеняскэ]]'''.
+|4=Ачест юзер поате контрибуи ку ун нивел '''[[:Category:User mo-4|апроапе натив]]''' де '''[[:Category:User mo|молдовеняскэ]]'''.
+|5=Ачест юзер поате контрибуи ку ун нивел '''[[:Category:User mo-5|професйонал]]''' де '''[[:Category:User mo|молдовеняскэ]]'''.
+|Ачест юзер грэеште '''[[:Category:User mo|молдовеняскэ]]''' ла '''[[:Category:User mo-N|нивел натив]]'''.
+}}<!-- Ends {{subst:Iso639|mo}} -->
+|ms=<!-- Starts {{subst:Iso639|ms}} -->
+{{#switch:{{{2|}}}
+|0=Pengguna ini '''[[:Category:User ms-0|tidak memahami]] [[:Category:User ms|Bahasa Melayu]]''', ataupun hanya dengan penuh kesukaran.
+|1=Pengguna ini boleh menyumbang dengan tahap '''[[:Category:User ms-1|asas]]''' dalam '''[[:Category:User ms|Bahasa Melayu]]'''.
+|2=Pengguna ini boleh menyumbang dengan taraf yang '''[[:Category:User ms-2|sederhana]]''' dalam '''[[:Category:User ms|Bahasa Melayu]]'''.
+|3=Pengguna ini boleh menyumbang dengan taraf yang '''[[:Category:User ms-3|baik]]''' dalam '''[[:Category:User ms|Bahasa Melayu]]'''.
+|4=Pengguna ini memiliki pengetahuan '''[[:Category:User ms|Bahasa Melayu]]''' yang '''[[:Category:User ms-4|hampir sempurna]]'''.
+|5=Pengguna ini boleh menyumbang dengan taraf '''[[:Category:User ms-5|profesional]]''' dalam '''[[:Category:User ms|Bahasa Melayu]]'''.
+|'''[[:Category:User ms-N|Bahasa ibunda]]''' pengguna ini adalah '''[[:Category:User ms|Bahasa Melayu]]'''.
+}}<!-- Ends {{subst:Iso639|ms}} -->
+|mz=<!-- Starts {{subst:Iso639|mz}} -->
+{{#switch:{{{2|}}}
+|0=
+|1=Der Benutzer kann ebbes '''[[:Category:User mz|Meenzerisch]] [[:Category:User mz-1|babbeln]].'''
+|2=Der Benutzer kann schon ebbes mehr '''[[:Category:User mz|Meenzerisch]] [[:Category:User mz-2|babbeln]].'''
+|3=Der Benutzer babbelt '''[[:Category:User mz|Meenzerisch]]''' allweil '''[[:Category:User mz-3|scho ganz gut]].'''
+|4=Der Benutzer babbelt '''[[:Category:User mz|Meenzerisch]]''' allweil '''[[:Category:User mz-4|wie enn Muddersprach]].'''
+|5=
+|Der Benutzer babbelt '''[[:Category:User mz|Meenzerisch]]''' als '''[[:Category:User mz-N|Muddersprach]].'''
+}}<!-- Ends {{subst:Iso639|mz}} -->
+|m2=<!-- Starts {{subst:Iso639|m2}} -->
+{{#switch:{{{2|}}}
+|0=Akeṭ usuari '''[[:Category:User m2-0|nw enṭén]]''' ľ'''[[:Category:User m2|M2]]''' o ṭé diḟikulṭaṭs por enṭendra’l.
+|1=Akeṭ usuari poṭ kznṭribuí and 1 nivey [[:Category:User m2-1|bâsik]] ď'''[[:Category:User m2|M2]]'''.
+|2=Akeṭ usuari poṭ kznṭribuí and 1 nivey [[:Category:User m2-2|miḣ]] ď'''[[:Category:User m2|M2]]'''.
+|3=Akeṭ usuari poṭ kznṭribuí and 1 nivey [[:Category:User m2-3|avancaṭ]] ď'''[[:Category:User m2|M2]]'''.
+|4=Akeṭ usuari poṭ kznṭribuí and 1 nivey '''[[:Category:User m2-4|kasi naṭiw]]''' ď'''[[:Category:User m2|M2]]'''.
+|5=Akeṭ usuari poṭ kznṭribuí and 1 nivey [[:Category:User m2-5|przḟessiznal]] ď'''[[:Category:User m2|M2]]'''.
+|Akeṭ usuari parla ľ'''[[:Category:User m2|M2]]''' kom a '''[[:Category:User m2-N|yenġua pamaṭerna]]'''.
+}}<!-- Ends {{subst:Iso639|m2}} -->
+|nap=<!-- Starts {{subst:Iso639|nap}} -->St'utente {{#switch:{{{2|}}}
+|0='''[[:Category:User nap-0|nun sape]]''' 'o '''[[:Category:User nap|napulitano]]''' (o pure 'u capisce malamente).
+|1=tene nu livello '''[[:Category:User nap-1|base]]''' e' '''[[:Category:User nap|napulitano]]'''.
+|2=tene nu livello '''[[:Category:User nap-2|mezo]]''' e' '''[[:Category:User nap|napulitano]]'''.
+|3=tene nu livello '''[[:Category:User nap-3|aveto]]''' e' '''[[:Category:User nap|napulitano]]'''.
+|4=tene nu livello '''[[:Category:User nap-4|comme fosse quase nativo]]''' e' '''[[:Category:User nap|napulitano]]'''.
+|5=tene nu livello '''[[:Category:User nap-5|professionale]]''' e' '''[[:Category:User nap|napulitano]]'''.
+|è de '''[[:Category:User nap-N|madrelèngua]]''' '''[[:Category:User nap|napulitana]]'''.
+}}<!-- Ends {{subst:Iso639|nap}} -->
+|nds=<!-- Starts {{subst:Iso639|nds}} -->
+{{#switch:{{{2|}}}
+|0=Disse Bruker snackt '''[[:Category:User nds-0|keen]]''' '''[[:Category:User nds|Plattdüütsch]]'''.
+|1=Disse Bruker snackt '''[[:Category:User nds-1|’n beten]]''' '''[[:Category:User nds|Plattdüütsch]]'''.
+|2=Disse Bruker snackt '''[[:Category:User nds-2|ganz good]]''' '''[[:Category:User nds|Plattdüütsch]]'''.
+|3=Disse Bruker snackt '''[[:Category:User nds-3|bannig good]]''' '''[[:Category:User nds|Plattdüütsch]]'''.
+|4=Disse Bruker kann so good '''[[:Category:User nds|Plattdüütsch]]''' snacken, as wenn dat sien '''[[:Category:User nds-4|Moderspraak]]''' was.
+|5=Disse Bruker snackt '''[[:Category:User nds|Plattdüütsch]]''' püük as 'n '''[[:Category:User nds-5|richticher Snaterbüdel]]'''.
+|Disse Bruker snackt '''[[:Category:User nds|Plattdüütsch]]''' as '''[[:Category:User nds-N|Moderspraak]]'''.
+}}<!-- Ends {{subst:Iso639|nds}} -->
+|ni=<!-- Starts {{subst:Iso639|ni}} -->
+{{#switch:{{{2|ni}}}
+|0=Aquela persona '''[[:Category:User ni-0|noun capite]]''' lou nissart.
+|1=Aquela persona puo parlare ave un nivo '''[[:Category:User ni-1|elementari]]''' de '''[[:Category:User ni|nissart]]'''.
+|2=Aquela persona puo parlare ave un nivo '''[[:Category:User ni-2|mejan]]''' de '''[[:Category:User ni|nissart]]'''.
+|3=Aquela persona puo parlare ave un nivo '''[[:Category:User ni-3|avança]]''' de '''[[:Category:User ni|nissart]]'''.
+|Lou '''[[:Category:User ni|nissart]]''' ès un veire nissart che parla'''[[:Catégorie:User ni|mai ben]]''' de nissart.
+}}<!-- Ends {{subst:Iso639|ni}} -->
+|nl=<!-- Starts {{subst:Iso639|nl}} -->
+{{#switch:{{{2|}}}
+|0=Deze gebruiker '''[[:Category:User nl-0|begrijpt geen]]''' '''[[:Category:User nl|Nederlands]]''' (of spreekt het met heel veel moeite).
+|1=Deze gebruiker bezit '''[[:Category:User nl-1|beginnende kennis]]''' van het '''[[:Category:User nl|Nederlands]]'''.
+|2=Deze gebruiker heeft een '''[[:Category:User nl-2|middelmatige kennis]]''' van het '''[[:Category:User nl|Nederlands]]'''.
+|3=Deze gebruiker spreekt '''[[:Category:User nl-3|uitstekend]]''' '''[[:Category:User nl|Nederlands]]'''.
+|4=Deze gebruiker spreekt '''[[:Category:User nl-4|vloeiend en foutloos]]''' '''[[:Category:User nl|Nederlands]]'''.
+|5=Deze gebruiker spreekt '''[[:Category:User nl|Nederlands]]''' op '''[[:Category:User nl-5|professioneel niveau]]'''.
+|Deze gebruiker spreekt '''[[:Category:User nl|Nederlands]]''' '''[[:Category:User nl-N|als moedertaal]]'''.
+}}<!-- Ends {{subst:Iso639|nl}} -->
+|nn=<!-- Starts {{subst:Iso639|nn}} -->
+{{#switch:{{{2|}}}
+|0=Denne brukaren har '''[[:Category:User nn-0|liten eller ingen kjennskap]]''' til '''[[:Category:User nn|norsk (nynorsk)]]'''.
+|1=Denne brukaren kan '''[[:Category:User nn-1|litt]]''' '''[[:Category:User nn|norsk (nynorsk)]]'''.
+|2=Denne brukaren har '''[[:Category:User nn-2|god kjennskap]]''' til '''[[:Category:User nn|norsk (nynorsk)]]'''.
+|3=Denne brukaren meistrar '''[[:Category:User nn|norsk (nynorsk)]]''' '''[[:Category:User nn-3|flytande]]'''.
+|4=Denne brukaren meistrar '''[[:Category:User nn|norsk (nynorsk)]]''' på '''[[:Category:User nn-4|morsmålsnivå]]''' .
+|5=
+|Denne brukaren har '''norsk''' som '''[[:Category:User nn-N|morsmål]]''', og skriv '''[[:Category:User nn|nynorsk]]'''.
+}}<!-- Ends {{subst:Iso639|nn}} -->
+|no=<!-- Starts {{subst:Iso639|no}} -->Denne brukeren 
+{{#switch:{{{2|}}}
+|0=har '''[[:Category:User no-0|liten eller ingen kjennskap]]''' til '''[[:Category:User no|norsk]]'''.
+|1=kan '''[[:Category:User no-1|litt]]''' '''[[:Category:User no|norsk]]'''.
+|2=har '''[[:Category:User no-2|god kjennskap]]''' til '''[[:Category:User no|norsk]]'''.
+|3=behersker '''[[:Category:User no|norsk]]''' '''[[:Category:User no-3|flytende]]'''.
+|4=behersker '''[[:Category:User no|norsk]]''' på '''[[:Category:User no-4|morsmålsnivå]]'''.
+|5=kan bidra med '''[[:Category:User no|norsk]]''' på et/eit '''[[:Category:User no-5|profesjonelt]]''' nivå.
+|har '''[[:Category:User no|norsk]]''' som '''[[:Category:User no-N|morsmål]]'''.
+}}<!-- Ends {{subst:Iso639|no}} -->
+|non=<!-- Starts {{subst:Iso639|non}} -->
+{{#switch:{{{2|}}}
+|0=Þessi njótr kunnusta sinn á '''[[:Category:User non|norrœnt mál]]''' er '''[[:Category:User non-0|elpti syna]]'''.
+|1=Þessum njót er '''[[:Category:User non-1|mj{{Unicode|ǫ}}k stirt]]''' um '''[[:Category:User non|norr&oelig;nt mál]]'''.
+|2=Þessum njót er '''[[:Category:User non-2|stirt]]'''  '''[[:Category:User non|norr&oelig;nt mál]]'''.
+|3=Sjá njótr er '''[[:Category:User non-3|ágætr]]''' at orðfimi  í '''[[:Category:User non|danskri tungu]]'''.
+|4=Sjá njótr er '''[[:Category:User non-4|mest]]''' at '''[[:Category:User non|norr&oelig;nu máls]]''' orðfimi.
+|5=Sjá njótr er '''[[:Category:User non-5|ágœtr]]''' at '''[[:Category:User non|norrœnu máls]]''' orðfimi.
+|
+}}<!-- Ends {{subst:Iso639|non}} -->
+|non-gut=<!-- Starts {{subst:Iso639|non-gut}} -->
+{{#switch:{{{2|}}}
+|0=Þissi sun heþfr '''[[:Category:User non-gut-0|elptj]]''' '''[[:Category:User non-gut|elzti gutlandi tungu]]'''.
+|1=Þissi sun heþfr '''[[:Category:User non-gut-1|elptj gut]]''' '''[[:Category:User non-gut|elzti gutlandi tungu]]'''.
+|2=Þissi sun heþfr '''[[:Category:User non-gut-2|gut]]''' '''[[:Category:User non-gut|elzti gutlandi tungu]]'''.
+|3=Þissi sun heþfr '''[[:Category:User non-gut-3|mikit]]''' '''[[:Category:User non-gut|elzti gutlandi tungu]]'''.
+|4=Þissi sun heþfr '''[[:Category:User non-gut|gutlandi tungu]]''' si mikit '''[[:Category:User non-gut-4|líki fyrsti agutlandi]]'''.
+|5=
+|
+}}<!-- Ends {{subst:Iso639|non-gut}} -->
+|nrn-ork=<!-- Starts {{subst:Iso639|nrn-ork}} -->{{#switch:{{{2|}}}
+|0=Ita min kadn '''[[:Category:User nrn-ork-0|iki]]''' '''[[:Category:User nrn-ork|Norn o Orkneyar]]'''.
+|1=Ita min kadn '''[[:Category:User nrn-ork-1|iki]]''' '''[[:Category:User nrn-ork|gouga Norn o Orkneyar]]'''.
+|2=Ita min kadn '''[[:Category:User nrn-ork-2|gouga]]''' '''[[:Category:User nrn-ork|Norn o Orkneyar]]'''.
+|3=Ita min kadn '''[[:Category:User nrn-ork-3|mege gouga]]''' '''[[:Category:User nrn-ork|Norn o Orkneyar]]'''.
+|4=Ita min kadn '''[[:Category:User nrn-ork|Norn]]''' so gouga '''[[:Category:User nrn-ork-4|san/sin min o Orkneyar]]'''.
+|5=
+|
+}}<!-- Ends {{subst:Iso639|nrn-orc}} -->
+|nrn-zet=<!-- Starts {{subst:Iso639|nrn-zet}} -->{{#switch:{{{2|}}}
+|0=Ita man kadn '''[[:Category:User nrn-zet-0|iki]]''' '''[[:Category:User nrn-zet|Norn o Hjatland]]'''.
+|1=Ita man kadn '''[[:Category:User nrn-zet-1|iki gouga]]''' '''[[:Category:User nrn-zet|Norn o Hjatland]]'''.
+|2=Ita man kadn '''[[:Category:User nrn-zet-2|gouga]]''' '''[[:Category:User nrn-zet|Norn o Hjatland]]'''.
+|3=Ita man kadn '''[[:Category:User nrn-zet-3|mege gouga]]''' '''[[:Category:User nrn-zet|Norn o Hjatland]]'''.
+|4=Ita man kadn '''[[:Category:User nrn-zet|Norn]]''' so gouga '''[[:Category:User nrn-zet-4|san/sin mien o Hjatland]]'''.
+|5=
+|
+}}<!-- Ends {{subst:Iso639|nrn-zet}} -->
+|oc=<!-- Starts {{subst:Iso639|oc}} -->
+{{#switch:{{{2|}}}
+|0=Aquel utilizaire '''[[:Category:User oc-0|a pas cap de coneissença]]''' en '''[[:Category:User oc|occitan]]''' (o lo compren amb de dificultats grandas).
+|1=Aquel utilizaire pòt contribuir amb un nivèl '''[[:Category:User oc-1|basic]]''' en '''[[:Category:User oc|occitan]]'''.
+|2=Aquel utilizaire pòt contribuir amb un nivèl '''[[:Category:User oc-2|mejan]]''' en '''[[:Category:User oc|occitan]]'''.
+|3=Aquel utilizaire pòt contribuir amb un nivèl '''[[:Category:User oc-3|avançat]]''' en '''[[:Category:User oc|occitan]]'''.
+|4=Aquel utilizaire pòt contribuir amb un nivèl '''[[:Category:User oc-4|prèp de la lenga mairala]]''' en '''[[:Category:User oc|occitan]]'''.
+|5=Aquel utilizaire dispausa d'un nivèl de coneissenças '''[[:Category:User oc-5|professional]]''' en '''[[:Category:User oc|occitan]]'''.
+|L''''[[:Category:User oc|occitan]]''' es la '''[[:Category:User oc-N|lenga mairala]]''' d'aquel utilizaire.
+}}<!-- Ends {{subst:Iso639|oc}} -->
+|pl=<!-- Starts {{subst:Iso639|pl}} -->
+{{#switch:{{{2|}}}
+|0=Ten użytkownik '''[[:Category:User pl-0|nie zna]]''' '''[[:Category:User pl|języka polskiego]]''' (lub ma z nim olbrzymie trudności).
+|1=Ten użytkownik posługuje się '''[[:Category:User pl|językiem polskim]]''' na poziomie '''[[:Category:User pl-1|podstawowym]]'''.
+|2=Ten użytkownik posługuje się  '''[[:Category:User pl|językiem polskim]]''' na poziomie '''[[:Category:User pl-2|średnio zaawansowanym]]'''.
+|3=Ten użytkownik posługuje się  '''[[:Category:User pl|językiem polskim]]''' na poziomie '''[[:Category:User pl-3|zaawansowanym]]'''.
+|4=Ta osoba posługuje się '''[[:Category:User pl|językiem polskim]]''' '''[[:Category:User pl-4|niemal tak dobrze]]''', jak jego rodowity użytkownik.
+|5=Ten użytkownik włada  '''[[:Category:User pl|językiem polskim]]''' na poziomie '''[[:Category:User pl-5|profesjonalnym]]'''.
+|'''[[:Category:User pl|Polski]]''' jest '''[[:Category:User pl-N|językiem ojczystym]]''' tego użytkownika.
+}}<!-- Ends {{subst:Iso639|pl}} -->
+|ps=<!-- Starts {{subst:Iso639|ps}} -->
+{{#switch:{{{2|}}}
+|0=دا کارن په '''[[:Category:User ps|پښتو]]''' ژبه هېڅ نه پوهېږي (او يا هم په ډېرې سختۍ سره ډېر لږ پرې پوهېږي).
+|1=دا کارن تر '''[[:Category:User ps-1|بنسټيزې کچې]]''' په '''[[:Category:User ps|پښتو]]''' ژبې پوهېږي.
+|2=دا کارن تر '''[[:Category:User ps-2|منځوۍ کچې]]''' په '''[[:Category:User ps|پښتو]] ژبې پوهېږي'''.
+|3=دا کارن تر '''[[:Category:User ps-3|پرمختللې کچې]]''' په '''[[:Category:User ps|پښتو]] ژبې پوهېږي'''.
+|4=دا کارن تر '''[[:Category:User ps-4|مورنۍ کچې]]''' په '''[[:Category:User ps|پښتو]]''' ژبې پوهېږي.
+|5=
+|د دې کارن '''[[:Category:User ps-N|مورنۍ ژبه]]''' '''[[:Category:User ps|پښتو]]''' ده.
+}}<!-- Ends {{subst:Iso639|ps}} -->
+|pt=<!-- Starts {{subst:Iso639|pt}} -->Este utilizador {{#switch:{{{2|}}}
+|0='''[[:Category:User pt-0|não compreende]]''' o '''[[:Category:User pt|português]]''' (ou compreende com grande dificuldade).
+|1=pode contribuir com um '''[[:Category:User pt-1|nível básico]]''' de '''[[:Category:User pt|português]]'''.
+|2=pode contribuir com um '''[[:Category:User pt-2|nível intermédio]]''' de '''[[:Category:User pt|português]]'''.
+|3=pode contribuir com um '''[[:Category:User pt-3|nível avançado]]''' de '''[[:Category:User pt|português]]'''.
+|4=tem domínio do '''[[:Category:User pt|português]]''' '''[[:Category:User pt-4|similar ao dum nativo]]'''.
+|5=pode contribuir com um '''[[:Category:User pt-5|nível professional]]''' de '''[[:Category:User pt|português]]'''.
+|tem como [[:Category:User pt-N|língua '''materna''']] o '''[[:Category:User pt|português]]'''.
+}}<!-- Ends {{subst:Iso639|pt}} -->
+|pt-br=<!-- Starts {{subst:Iso639|pt-br}} -->Este usuário {{#switch:{{{2|}}}
+|0='''[[:Category:User pt-br-0|não compreende]]''' o '''[[:Category:User pt-br|português do Brasil]]''' (ou compreende com grande dificuldade).
+|1=pode contribuir com um '''[[:Category:User pt-br-1|nível básico]]''' de '''[[:Category:User pt-br|português do Brasil]]'''.
+|2=pode contribuir com um '''[[:Category:User pt-br-2|nível intermédio]]''' de '''[[:Category:User pt-br|português do Brasil]]'''.
+|3=pode contribuir com um '''[[:Category:User pt-br-3|nível avançado]]''' de '''[[:Category:User pt-br|português do Brasil]]'''.
+|4=tem domínio do '''[[:Category:User pt-br|português do Brasil]]''' '''[[:Category:User pt-br-4|similar ao de um nativo]]'''.
+|5=pode contribuir com um '''[[:Category:User pt-br-5|nível professional]]''' de '''[[:Category:User pt-br|português do Brasil]]'''.
+|tem como [[:Category:User pt-br-N|língua '''materna''']] o '''[[:Category:User pt-br|português do Brasil]]'''.}}<!-- Ends {{subst:Iso639|pt-br}} -->
+|pt-pt=<!-- Starts {{subst:Iso639|pt-pt}} -->Este utilizador {{#switch:{{{2|}}}
+|0='''[[:Category:User pt-pt-0|não compreende]]''' o '''[[:Category:User pt-pt|português europeu]]''' (ou compreende-o com grande dificuldade).
+|1=pode contribuir com um '''[[:Category:User pt-pt-1|nível básico]]''' de '''[[:Category:User pt-pt|português europeu]]'''.
+|2=pode contribuir com um '''[[:Category:User pt-pt-2|nível intermédio]]''' de '''[[:Category:User pt-pt|português europeu]]'''.
+|3=pode contribuir com um '''[[:Category:User pt-pt-3|nível avançado]]''' de '''[[:Category:User pt-pt|português europeu]]'''.
+|4=tem domínio do '''[[:Category:User pt-pt|português europeu]]''' '''[[:Category:User pt-pt-4|similar ao dum nativo]]'''.
+|5=pode contribuir com um '''[[:Category:User pt-pt-5|nível professional]]''' de '''[[:Category:User pt-pt|português europeu]]'''.
+|tem como [[:Category:User pt-pt-N|língua '''materna''']] o '''[[:Category:User pt-pt|português europeu]]'''.
+}}<!-- Ends {{subst:Iso639|pt-pt}} -->
+|qya=<!-- Starts {{subst:Iso639|qya}} --> {{#switch:{{{2|}}}
+|0=Yuhtaro sina '''la istas [[:Category:User qya|Quenya]]'''.
+|1=Yuhtaro sina ná '''[[:Category:User qya-1|sundo]]''' hanyo '''[[:Category:User qya|quenyanen]]'''.
+|2=Yuhtaro sina ná '''[[:Category:User qya-2|mára]]''' hanyo '''[[:Category:User qya|quenyanen]]'''.<br/>These users are able to contribute with an '''intermediate''' knowledge of '''[[Quenya]]'''.
+|3=Yuhtaro sina ná '''[[:Category:User qya-3|maitë]]''' hanyo '''[[:Category:User qya|quenyanen]]'''.
+|4=Yuhtaro sina ná '''[[:Category:User qya-4|nóla]]''' hanyo '''[[:Category:User qya|quenyanen]]'''.
+|5=Yuhtaro sina ná '''[[:Category:User qya-5|quendë]]''' '''[[:Category:User qya|quenyanen]]'''.
+|Yuhtaro sina ná '''[[:Noldor|Ñoldo]]'''.[[Category:User qya|{{PAGENAME}}]]
+}}<!-- Ends {{subst:Iso639|qya}} -->
+|rm=<!-- Starts {{subst:Iso639|rm}} -->{{#switch:{{{2|}}}
+|0=Quest utilisader '''[[:Category:User rm-0|na sa betg]]''' '''[[:Category:User rm|rumantsch]]''' (u chapescha be cun grondas difficultads).
+|1=Quest utilisader ha '''[[:Category:User rm-1|enconuschientschas da basa]]''' da la '''[[:Category:User rm|lingua rumantscha]]'''.
+|2=Quest utilisader ha '''[[:Category:User rm-2|detg bunas enconuschientschas]]''' da '''[[:Category:User rm|rumantsch]]'''.
+|3=Quest utilisater ha '''[[:Category:User rm-3|bunas fin fitg bunas enconuschientschas]]''' da '''[[:Category:User rm|rumantsch]]'''.
+|4=Quest utilisader sa bunamain uschè bain '''[[:Category:User rm|rumantsch]]''' '''[[:Category:User rm-4|sco ina persuna da lingua materna rumantscha]]'''.
+|5=
+|'''[[:Category:User rm|Rumantsch]]''' è la '''[[:Category:User rm-N|lingua materna]]''' da quest utilisader.
+}}<!-- Ends {{subst:Iso639|rm}} -->
+|ro=<!-- Starts {{subst:Iso639|ro}} -->{{#switch:{{{2|}}}
+|0=Acest utilizator '''[[:Category:User ro-0|nu vorbeşte]]''' '''[[:Category:User ro|română]]''' (sau înţelege cu mare dificultate).
+|1=Acest utilizator poate contribui cu un nivel '''[[:Category:User ro-1|de bază]]''' de '''[[:Category:User ro|română]]'''.
+|2= Acest utilizator poate contribui cu un nivel '''[[:Category:User ro-2|intermediar]]''' de '''[[:Category:User ro|română]]'''.
+|3=Acest utilizator poate contribui cu un nivel '''[[:Category:User ro-3|avansat]]''' de '''[[:Category:User ro|română]]'''.
+|4=Acest utilizator poate contribui cu un nivel '''[[:Category:User ro-4|aproape nativ]]''' de '''[[:Category:User ro|română]]'''.
+|5=Acest utilizator contribuie folosind un nivel '''[[:Category:User ro-5|profesional]]''' de '''[[:Category:User ro|română]]'''.
+|Acest utilizator este un vorbitor '''[[:Category:User ro-N|nativ]]''' al '''[[:Category:User ro|limbii române]]'''.
+}}<!-- Ends {{subst:Iso639|ro}} -->
+|ru=<!-- Starts {{subst:Iso639|ru}} -->{{#switch:{{{2|}}}
+|0=Этот участник '''[[:Category:User ru-0|не понимает или слабо понимает]]''' '''[[:Category:User ru|русский язык]].'''
+|1=Этот участник владеет '''[[:Category:User ru|русским языком]]''' на '''[[:Category:User ru-1|начальном уровне]]'''.
+|2=Этот участник владеет '''[[:Category:User ru|русским языком]]''' на '''[[:Category:User ru-2|среднем уровне]]'''.
+|3=Этот участник владеет '''[[:Category:User ru|русским языком]]''' на '''[[:Category:User ru-3|высоком уровне]]'''.
+|4=Этот участник владеет '''[[:Category:User ru|русским языком]]''' '''[[:Category:User ru-4|почти как родным]]'''.
+|5=Этот участник '''[[:Category:User ru-5|профессионально]]''' владеет '''[[:Category:User ru|русским языком]]'''.
+|'''[[:Category:User ru|Русский язык]]''' для данного участника является '''[[:Category:User ru-N|родным]]'''.
+}}<!-- Ends {{subst:Iso639|ru}} -->
+|sc=<!-- Starts {{subst:Iso639|sc}} -->{{#switch:{{{2|}}}
+|0=Custu impitadore '''[[:Category:User sc-0|non cumprendet su Sardu]]''', o ddu cumprendet cun aprentu mannu.
+|1=Custu impitadore podet azudare, ca unu '''[[:Category:User sc-1|azicu]]''' de '''[[:Category:User sc|Sardu]]''' lu connoschet.
+|2=Custu impitadore podet azudare, ca connoschet su '''[[:Category:User sc|Sardu]]''' e lu '''[[:Category:User sc-2|cumprendet]]'''.
+|3=Custu impitadore potet azudare '''[[:Category:User sc-3|meda]]''' pro ite ischit faeddare e iscrìere su '''[[:Category:User sc|Sardu]]'''.
+|4=Custu impitadore faeddat su '''[[:Category:User sc|Sardu]]''' in modu '''[[:Category:User sc-4|perfetu]]'''.
+|5=
+|Custu impitadore faeddat su '''[[:Category:User sc|Sardu]]''' comente '''[[:Category:User sc-N|limba mama]]'''.
+}}<!-- Ends {{subst:Iso639|sc}} -->
+|sco=<!-- Starts {{subst:Iso639|sco}} -->{{#switch:{{{2|}}}
+|0=This uiser '''[[:Category:User sco-0|disna]]''' ken hou tae speak '''[[:Category:User sco|Scots]]'''.
+|1=This uiser can contreibute wi a '''[[:Category:User sco-1|laich]]''' level o '''[[:Category:User sco|Scots]]'''.
+|2=This uiser can contreibute wi a '''[[:Category:User sco-2|middlin]]''' level o '''[[:Category:User sco|Scots]]'''.
+|3=This uiser can contreibute wi a '''[[:Category:User sco-3|heich]]''' level o '''[[:Category:User sco|Scots]]'''.
+|4=This uiser's the '''[[:Category:User sco-4|stang o the trump]]''' whan it comes tae contreibutin in '''[[:Category:User sco|Scots]]'''.
+|5=
+|This uiser haes '''[[:Category:User sco|Scots]]''' as a  '''[[:Category:User sco-N|mither tung]]'''.
+}}<!-- Ends {{subst:Iso639|sco}} -->
+|sk=<!-- Starts {{subst:Iso639|sk}} -->
+{{#switch:{{{2|}}}
+|0=Tento redaktor '''[[:Category:User sk-1|nerozumie]]''' po '''[[:Category:User sk|slovenčiny]]'''.
+|1=Tento redaktor má '''[[:Category:User sk-1|základné]]''' znalosti '''[[:Category:User sk|slovenčiny]]'''.
+|2=Tento redaktor má '''[[:Category:User sk-2|stredné]]''' znalosti '''[[:Category:User sk|slovenčiny]]'''.
+|3=Tento redaktor má '''[[:Category:User sk-3|pokročilé]]''' znalosti '''[[:Category:User sk|slovenčiny]]'''.
+|4=Tento redaktor má porovnateľné znalosti '''[[:Category:User sk|slovenčiny]]''' ako '''[[:Category:User sk-4|rodený Slovák]]'''.
+|5=
+|Tento redaktor má '''[[:Category:User sk|slovenčinu]]''' ako '''[[:Category:User sk-N|materinský jazyk]]'''.
+}}<!-- Ends {{subst:Iso639|sk}} -->
+|sl=<!-- Starts {{subst:Iso639|sl}} -->
+{{#switch:{{{2|}}}
+|0=Uporabnik '''[[:Category:User sl-0|ne govori]] [[:Category:User sl|slovenščine]]''' oz. ima velike težave pri razumevanju.
+|1=Uporabnik pozna '''[[:Category:User sl-1|osnove]]''' '''[[:Category:User sl|slovenščine]]'''.
+|2=Uporabnik '''[[:Category:User sl-2|srednje dobro]]''' govori '''[[:Category:User sl|slovenščino]]'''.
+|3=Uporabnik '''[[:Category:User sl-3|zelo dobro]]''' govori '''[[:Category:User sl|slovenščino]]'''.
+|4=Uporabnik govori '''[[:Category:User sl|slovenščino]]''' '''[[:Category:User sl-4|skoraj tako dobro kot materinščino]]'''.
+|5=Uporabnik obvlada '''[[:Category:User sl|slovenščino]]''' na '''[[:Category:User sl-5|profesionalni ravni]]'''.
+|Uporabnik govori '''[[:Category:User sl|slovenščino]]''' kot '''[[:Category:User sl-N|materni jezik]]'''.
+}}<!-- Ends {{subst:Iso639|sl}} -->
+|sli=<!-- Starts {{subst:Iso639|sli}} -->
+{{#switch:{{{2|}}}
+|0=Diese Person spricht '''[[:Category:User sli|Schläsch]]''' '''[[:Category:User sli-0|goarnee]]'''.
+|1=Diese Person hoatt '''[[:Category:User sli-1|grundlegende]]''' '''[[:Category:User sli|Schläschkenntnisse]]'''.
+|2=Diese Person hoatt '''[[:Category:User sli-2|fortgeschrittene]]''' '''[[:Category:User sli|Schläschkenntnisse]]'''.
+|3=Diese Person hoatt '''[[:Category:User sli-3|sehr gude]]''' '''[[:Category:User sli|Schläschkenntnisse]]'''.
+|4=Diese Person beherrscht '''[[:Category:User sli|Schläsch]]''' uff '''[[:Category:User sli-4|muttersproachlichem Niveau]]'''.
+|5=Diese Person hoatt '''[[:Category:User sli-5|profeschionelle]]''' '''[[:Category:User sli|Schläschkenntnisse]]'''.
+|Dieser Benutzer spricht '''[[:Category:User sli|Schläsch]]''' als '''[[:Category:User sli-N|Muttersproache]]'''.
+}}<!-- Ends {{subst:Iso639|sli}} -->
+|so=<!-- Starts {{subst:Iso639|so}} -->
+{{#switch:{{{2|}}}
+|0=Isticmaalahan waxba kama yaqaano af '''[[:Category:User so|Soomaaliga]]''' (ama wuxuu ka yaqaanaa wax aad iyo '''[[:Category:User so-0|aad u yar]])'''.
+|1=Isticmaalahan wuxuu '''[[:Category:User so|Soomaaliga]]''' ugu hadlaa si '''[[:Category:User so-1|aad u yar]]'''.
+|2=Isticmaalahan wuxuu '''[[:Category:User so|Soomaaliga]]''' ugu hadlaa si '''[[:Category:User so-2|dhaxdhaxaad ah]]'''.
+|3=Isticmaalahan wuxuu '''[[:Category:User so|Soomaaliga]]''' ugu hadlaa si '''[[:Category:User so-3|aad u fiican]]'''.
+|4=Isticmaalahan wuxuu '''[[:Category:User so|Soomaaliga]]''' ugu hadlaa sida afkiisa '''[[:Category:User so-4|hooyo]]''' oo kale.
+|5=
+|Isticmaalahan '''[[:Category:User so|Soomaaliga]] waa''' '''[[:Category:User so-N|afkiisa hooyo]]'''.
+}}<!-- Ends {{subst:Iso639|so}} -->
+|sq=<!-- Starts {{subst:Iso639|sq}} -->
+{{#switch:{{{2|}}}
+|0={{GENDER:{{PAGENAME}}|Ky përdorues|Kjo përdoruese|Ky përdorues}} '''[[:Category:User sq-0|nuk kupton]]''' '''[[:Category:User sq|shqip]]''' (ose kupton me vështirësi).
+|1={{GENDER:{{PAGENAME}}|Ky përdorues|Kjo përdoruese|Ky përdorues}} mund të kuptojë '''[[:Category:User sq|gjuhën shqipe]]''' në një nivel '''[[:Category:User sq-1|fillestar]]'''.
+|2={{GENDER:{{PAGENAME}}|Ky përdorues|Kjo përdoruese|Ky përdorues}} mund të kuptojë '''[[:Category:User sq|gjuhën shqipe]]''' në një nivel '''[[:Category:User sq-2|mesatar]]'''.
+|3={{GENDER:PAGENAME|Ky përdorues|Kjo përdoruese|Ky përdorues}} mund të kuptojë '''[[:Category:User sq|gjuhën shqipe]]''' në një nivel të '''[[:Category:User sq-3|përparuar]]'''.
+|4={{GENDER:{{PAGENAME}}|Ky përdorues|Kjo përdoruese|Ky përdorues}} njeh '''[[:Category:User sq|shqipen]]''' në '''[[:Category:User sq-4|nivel të gjuhës amtare]]'''.
+|5={{GENDER:{{PAGENAME}}|Ky përdorues|Kjo përdoruese|Ky përdorues}} mund të kumtojë në nivel '''[[:Category:User sq-5|profesional]]''' të '''[[:Category:User sq|shqipes]]'''.
+|Gjuha '''[[:Category:User sq-N|amtare]]''' e {{GENDER:{{PAGENAME}}|këtij përdoruesi|kësaj përdorueseje|këtij përdoruesi}} është '''[[:Category:User sq|shqipja]]'''.
+}}<!-- Ends {{subst:Iso639|sq}} -->
+|sr=<!-- Starts {{subst:Iso639|sr}} -->{{#switch:{{{2|}}}
+|0=Овај корисник '''[[:Category:User sr-0|не зна]]''' '''[[:Category:User sr|српски језик]]''' (или га разуме са знатним потешкоћама).
+|1=Овај корисник разуме '''[[:Category:User sr|српски језик]]''' на '''[[:Category:User sr-1|основном]]''' нивоу.
+|2=Овај корисник разуме '''[[:Category:User sr|српски језик]]''' на '''[[:Category:User sr-2|средњем]]''' нивоу.
+|3=Овај корисник разуме '''[[:Category:User sr|српски језик]]''' на '''[[:Category:User sr-3|напредном]]''' нивоу.
+|4=Овај корисник '''[[:Category:User sr-4|течно]]''' говори '''[[:Category:User sr|српски језик]]'''.
+|5=Овај корисник разуме '''[[:Category:User sr|српски језик]]''' на '''[[:Category:User sr-5|професионалном]]''' нивоу.
+|'''[[:Category:User sr-N|Матерњи језик]]''' овог корисника је '''[[:Category:User sr|српски]]'''.
+}}<!-- Ends {{subst:Iso639|sr}} -->
+|stq=<!-- Starts {{subst:Iso639|stq}} -->
+{{#switch:{{{2|}}}
+|0=
+|1=Dissen Benutser boalt '''[[:Category:User stq-1|n Bitje]]''' '''[[:Category:User stq|Seeltersk]].'''
+|2=Dissen Benutser kon '''[[:Category:User stq-2|oarich]]''' '''[[:Category:User stq|Seeltersk]]''' baale.
+|3=
+|4=
+|5=
+|
+}}<!-- Ends {{subst:Iso639|stq}} -->
+|sv=<!-- Starts {{subst:Iso639|sv}} -->
+{{#switch:{{{2|}}}
+|0=Denna användare '''[[:Category:User sv-0|förstår ej]]''' '''[[:Category:User sv|svenska]]''' (eller kan förstå det, men med svårigheter).
+|1=Denna avändare talar '''[[:Category:User sv|svenska]]''' på '''[[:Category:User sv-1|basnivå]]'''.
+|2=Denna avändare talar '''[[:Category:User sv|svenska]]''' på '''[[:Category:User sv-2|mellannivå]]'''.
+|3=Denna avändare talar '''[[:Category:User sv-3|avancerad]]''' '''[[:Category:User sv|svenska]]'''.
+|4=Denna användare har '''[[:Category:User sv-4|modersmålsliknande kunskaper]]''' i '''[[:Category:User sv|svenska]]'''.
+|5=Denna användare kan bidra med en '''[[:Category:User sv-5|professionell]]''' nivå av '''[[:Category:User sv|svenska]]'''.
+|Denna användare har '''[[:Category:User sv|svenska]]''' '''[[:Category:User sv-N|som modersmål]]'''.
+}}<!-- Ends {{subst:Iso639|sv}} -->
+|szl=<!-- Starts {{subst:Iso639|szl}} -->
+{{#switch:{{{2|}}}
+|0=Tyn sprowjorz '''[[:Category:User szl-0|ńy godo]]''' we '''[[:Category:User szl|ślůnskij godce]]''' (abo mo ś ńům wjelge trudnośći).
+|1=Tyn sprowjorz wjy jyno '''[[:Category:User szl-1|źdźebko]]''' '''[[:Category:User szl|ślůnsko godka]]'''.
+|2=Tyn sprowjorz mo '''[[:Category:User szl-2|strzedńe]]''' wjadůmośći '''[[:Category:User szl|ślůnskij godki]]'''.
+|3=Tyn sprowjorz mo '''[[:Category:User szl-3|fest dobre]]''' wjadůmośći '''[[:Category:User szl|ślůnskij godki]]'''.
+|4=Tyn sprowjorz wjy '''[[:Category:User szl|ślůnsko godka]]''' '''[[:Category:User szl-4|bezmałaś jako uojczysto]]'''.
+|5=Dowańy ajnzacu we projekt ze '''[[:Category:User szl-5|profesjůnalnům]]''' wjadůmośćům '''[[:Category:User szl|ślůnskij godki]]''' je możebne lo tygo sprowjorza.
+|'''[[:Category:User szl|Ślůnsko godka]]''' je '''[[:Category:User szl-N|uojczysto]]''' lo tygo sprowjorza.
+}}<!-- Ends {{subst:Iso639|szl}} -->
+|ta=<!-- Starts {{subst:Iso639|ta}} -->
+{{#switch:{{{2|}}}
+|0=இந்தப் பயனர் '''[[:Category:User ta|தமிழில்]]''' '''[[:Category:User ta-0|பயிற்சி]]'''  இல்லாதவர்.
+|1=இந்தப் பயனாளர் '''[[:Category:User ta|தமிழில்]] [[:Category:User ta-1|அடிப்படையான]]''' அளவில் பங்களித்து உதவமுடியும்.
+|2=இந்த பயனாளர் '''[[:Category:User ta|தமிழில் ]]''' '''[[:Category:User ta-2|இடைபட்ட]]''' அளவில் பங்களித்து உதவமுடியும்.
+|3=இந்த பயனாளர் '''[[:Category:User ta|தமிழில் ]]''' '''[[:Category:User ta-3|உயர்தரமான ]]''' அளவில் பங்களித்து உதவமுடியும்.
+|4=இந்த பயனர் '''[[:Category:User ta|தமிழில் ]]''' '''[[:Category:User ta-4|தாய் மொழிக்கு]]''' நிகரான அளவில் பங்களித்து உதவமுடியும்.
+|5=
+|இந்தப் பயனரின் '''[[:Category:User ta-N|தாய்மொழி]]''' '''[[:Category:User ta|தமிழ்]]''' ஆகும்.
+}}<!-- Ends {{subst:Iso639|ta}} -->
+|tcy=<!-- Starts {{subst:Iso639|tcy}} -->{{#switch:{{{2|}}}
+|0=[[:Category:User tcy|ಈ ಬಳಕೆದಾರೆರ್ಗ್]] ತುಳುತ ಬಗ್ಗೆ ಶೂನ್ಯ ಜ್ನಾನ ಉ೦ಡು (ಅತ್ತ೦ಡ ಭಾರಿ ಕಷ್ಟೊಡು ಅರ್ಥ ಮಲ್ತೊನ್ವೆರ್).
+|1=[[:Category:User tcy|ಈ ಬಳಕೆದಾರೆರ್ಗ್]] ತುಳುತ ಬಗ್ಗೆ ಪ್ರಾಥಮಿಕ ಜ್ನಾನ ಉ೦ಡು.
+}}<!-- Ends {{subst:Iso639|tcy}} -->
+|th=<!-- Starts {{subst:Iso639|th}} -->
+{{#switch:{{{2|}}}
+|0=ผู้ใช้คนนี้'''[[:Category:User th-0|ไม่เข้าใจ]]''' '''[[:Category:User th|ภาษาไทย]]''' (หรือ เข้าใจด้วยความยากลำบาก).
+|1=ผู้ใช้คนนี้สามารถใช้'''[[:Category:User th|ภาษาไทย]] '''ได้ใน'''[[:Category:User th-1|ระดับพื้นฐาน]]'''
+|2=ผู้ใช้คนนี้สามารถใช้'''[[:Category:User th|ภาษาไทย]] '''ได้ใน'''[[:Category:User th-2|ระดับปานกลาง]]'''
+|3=ผู้ใช้คนนี้สามารถใช้'''[[:Category:User th|ภาษาไทย]]''' ได้ใน'''[[:Category:User th-3|ระดับสูง]]'''
+|4=ผู้ใช้คนนี้ใช้'''[[:Category:User th|ภาษาไทย]]'''ได้ในระดับ[[:Category:User th-4|ชำนาญ]]
+|5=ผู้ใช้คนนี้ใช้'''[[:Category:User th|ภาษาไทย]]'''ได้ในระดับ[[:Category:User th-5|เจ้าของภาษา]]
+|ผู้ใช้คนนี้ใช้'''[[:Category:User th|ภาษาไทย]]''' เป็น'''[[:Category:User th-N|ภาษาแม่]]'''
+}}<!-- Ends {{subst:Iso639|th}} -->
+|tl=<!-- Starts {{subst:Iso639|tl}} -->
+{{#switch:{{{2|}}}
+|0=Ang tagagamit na ito ay '''[[:Category:User tl-0|hindi nakakaunawa]]''' ng [[:Category:User tl|'''Tagalog''']].
+|1=Ang tagagamit na ito ay nakakapag-ambag ng '''[[:Category:User tl|Tagalog]]''' sa '''[[:Category:User tl-1|mababang]]''' antas.
+|2=Ang tagagamit na ito ay nakakapag-ambag ng '''[[:Category:User tl|Tagalog]]''' sa '''[[:Category:User tl-2|panggitnang]]''' antas.
+|3=Ang tagagamit na ito ay nakakapag-ambag ng '''[[:Category:User tl|Tagalog]]''' sa '''[[:Category:User tl-3|mataas]]''' na antas.
+|4=Ang tagagamit na ito ay nakakapagsalita ng '''[[:Category:User tl|Tagalog]]''' sa '''[[:Category:User tl-4|malakatutubong]]''' antas.
+|5=Ang tagagamit na ito ay nakakapag-ambag ng '''[[:Category:User tl|Tagalog]]''' sa '''[[:Category:User tl-5|dalubhasang]]''' antas.
+|Ang tagagamit na ito ay '''[[:Category:User tl-N|taal]]''' na tagapagsalita ng '''[[:Category:User tl|Tagalog]]'''.
+}}<!-- Ends {{subst:Iso639|tl}} -->
+|tlh=<!-- Starts {{subst:Iso639|tlh}} -->
+{{#switch:{{{2|}}}
+|0='''[[:Category:User tl|tlhİngan Hol]] [[:Category:User tlh-0|jatlhbe’]]''' lo’wİ’vam.
+|1='''[[:Category:User tlh-1|loQ]] [[:Category:User tlh|tlhİngan Hol]]''' jatlh lo’wİ’vam.
+|2='''[[:Category:User tlh|tlhİngan Hol]]''' [[:Category:User tlh-2|jatlh]]''' lo’wİ’vam.
+|3=tlhoS '''[[:Category:User tlh|tlhİngan Hol]]''' [[:Category:User tlh-3|jatlhchu’]]''' lo’wİ’vam.
+|4='''[[:Category:User tlh|tlhİngan Hol]]''' jatlhtaHvİS lo’wİ’vam, '''[[:Category:User tlh-4|tlhİnganna’]]]''' rur.
+|5=
+|[[:Category:User tlh|tlhİngan Hol]] [[:Category:User tlh-N|jatlhchu’ lo’wİ’vam]].
+}}<!-- Ends {{subst:Iso639|tlh}} -->
+|tr=<!-- Starts {{subst:Iso639|tr}} -->
+{{#switch:{{{2|}}}
+|0=Bu kullanıcı '''[[:Category:User tr|Türkçe]]''' '''[[:Category:User tr-0|anlamıyor]]''' (veya anlamakta büyük güçlük çekiyor).
+|1=Bu kullanıcı '''[[:Category:User tr-1|düşük seviyede]]''' '''[[:Category:User tr|Türkçe]]''' anlıyor.
+|2=Bu kullanıcı '''[[:Category:User tr-2|orta seviyede]]''' '''[[:Category:User tr|Türkçe]]''' anlıyor.
+|3=Bu kullanıcı '''[[:Category:User tr-3|yüksek seviyede]]''' '''[[:Category:User tr|Türkçe]]''' anlıyor.
+|4=Bu kullanıcı  '''[[:Category:User tr|Türkçe]]yi''' '''[[:Category:User tr-4|ana dili gibi]]''' anlıyor.
+|5=Bu kullanıcı, '''[[:Category:User tr|Türkçe]]yi''' '''[[:Category:User tr-5|uzman seviyede]]''' konuşabiliyor.
+|Bu kullanıcının '''[[:Category:User tr-N|ana dili]]''' '''[[:Category:User tr|Türkçe]]''''dir.
+}}<!-- Ends {{subst:Iso639|tr}} -->
+|tt=<!-- Starts {{subst:Iso639|tt}} -->
+{{#switch:{{{2|}}}
+|0=Бу кулланучы '''[[:Category:User tt|татарча]]''' '''[[:Category:User tt-0|аңламый]]'''.
+|1=Бу кулланучы '''[[:Category:User tt-1|башлангыч дәрәҗәдә]]''' '''[[:Category:User tt|татарча]]''' белә.
+|2=Бу кулланучы '''[[:Category:User tt-2|урта дәрәҗәдә]]''' '''[[:Category:User tt|татарча]]''' белә.
+|3=Бу кулланучы '''[[:Category:User tt-3|югары дәрәҗәдә]]''' '''[[:Category:User tt|татарча]]''' белә.
+|4=Бу кулланучы '''[[:Category:User tt|татар телен]]''' '''[[:Category:User tt-4|туган теле]]''' дәрәҗәсендә белә.
+|5=
+|Бу кулланучының  '''[[:Category:User tt-N|туган теле]]''' — '''[[:Category:User tt|татар теле]]'''.
+}}<!-- Ends {{subst:Iso639|tt}} -->
+|uk=<!-- Starts {{subst:Iso639|uk}} -->{{#switch:{{{2|}}}
+|0=Цей користувач '''[[:Category:User uk-0|не розуміє]]''' '''[[:Category:User uk|української мови]]''' (або розуміє зі значними труднощами).
+|1=Цей користувач володіє '''[[:Category:User uk|українською мовою]]''' на '''[[:Category:User uk-1|початковому рівні]]'''.
+|2=Цей користувач володіє '''[[:Category:User uk|українською мовою]]''' на '''[[:Category:User uk-2|середньому рівні]]'''.
+|3=Цей користувач володіє '''[[:Category:User uk|українською мовою]]''' на '''[[:Category:User uk-3|високому рівні]]'''.
+|4=Користувач володiє '''[[:Category:User uk|українською мовою]]'''  '''[[:Category:User uk-4|майже як рiдною]]'''.
+|5=Цей користувач '''[[:Category:User uk-5|професійно]]''' володіє '''[[:Category:User uk|українською мовою]]'''.
+|'''[[:Category:User uk|Українська мова]]''' для цього користувача є '''[[:Category:User uk-N|рідною]]'''.
+}}<!-- Ends {{subst:Iso639|uk}} -->
+|ur=<!-- Starts {{subst:Iso639|ur}} -->
+{{#switch:{{{2|}}}
+|0=یہ صارف '''[[:Category:User ur-0|اردو]]''' نہیں جانتا (یا اِسے کافی مشکل سے سمجھتا ہے).
+|1=اس صارف کو '''[[:Category:User ur|اردو]]''' زبان کا '''[[:Category:User ur-1|ابتدائی]]''' علم ہے۔
+|2=اس صارف کو '''[[:Category:User ur|اردو]]''' زبان پہ '''[[:Category:User ur-2|متوسط]]''' درجے تک عبور حاصل ہے۔
+|3=یہ کارکن '''[[:Category:User ur-3| اردو ]]'''زبان میں مہارت رکھتا ہے
+|4='''ﺍﺲ ﺷﺨﺺ ﻛﻮ [[:Category:User ur|ﺍﺭﺩﻭ]]ﻣﺎﺩﺭﻯ ﺯﺑﺎﻥ ﺟﺘﻨﻰ ﭐﺗﻰ ﮨﮯ'''
+|5=
+|یہ صارف '''[[:Category:User ur|اردو]]''' کا صاحبِ زبان ہے۔
+}}<!-- Ends {{subst:Iso639|ur}} -->
+|val=<!-- Starts {{subst:Iso639|val}} -->
+{{#switch:{{{2|}}}
+|0=Este usuari '''[[:Category:User val-0|no entén]]''' '''[[:Category:User val|valencià]]''' (o ho entén en molta dificultat).
+|1=Este usuari pot contribuir en un nivell '''[[:Category:User val-1|bàsic]]''' de '''[[:Category:User val|valencià]]'''. 
+|2=Este usuari pot contribuir en un nivell '''[[:Category:User val-2|intermig]]''' de '''[[:Category:User val|valencià]]'''.
+|3=Este usuari pot contribuir en un nivell '''[[:Category:User val-3|alvançat]]''' de '''[[:Category:User val|valencià]]'''.
+|4=El nivell ďeste usuari correspon al ďun '''[[:Category:User val-4|parlant casi natiu]]''' del '''[[:Category:User val|valencià]]'''.
+|5=Este usuari pot contribuir en un nivell '''[[:Category:User val-5|professional]]''' de '''[[:Category:User val|valencià]]'''.
+|El '''[[:Category:User val|valencià]]''' és la '''[[:Category:User val-N|llengua materna]]''' ďeste usuari.
+}}<!-- Ends {{subst:Iso639|val}} -->
+|vi=<!-- Starts {{subst:Iso639|vi}} -->
+{{#switch:{{{2|}}}
+|0=Người này '''[[:Category:User vi-0|không hiểu]]''' '''[[:Category:User vi|tiếng Việt]]''' (hay trình độ rất thấp).
+|1=Thành viên này sử dụng '''[[:Category:User vi|tiếng Việt]]''' với trình độ '''[[:Category:User vi-1|cơ bản]]'''.
+|2=Thành viên này sử dụng '''[[:Category:User vi|tiếng Việt]]''' với trình độ '''[[:Category:User vi-2|trung bình]]'''.
+|3=Thành viên này sử dụng '''[[:Category:User vi|tiếng Việt]]''' với trình độ '''[[:Category:User vi-3|lưu loát]]'''.
+|4=Thành viên này sử dụng '''[[:Category:User vi|tiếng Việt]]''' gần như ngôn ngữ '''[[:Category:User vi-4|mẹ đẻ]]'''.
+|5=Thành viên này sử dụng '''[[:Category:User vi|tiếng Việt]]''' như ngôn ngữ '''[[:Category:User vi-5|mẹ đẻ]]'''.
+|Thành viên này sử dụng '''[[:Category:User vi|tiếng Việt]]''' làm ngôn ngữ '''[[:Category:User vi-N|mẹ đẻ]]'''.
+}}<!-- Ends {{subst:Iso639|vi}} -->
+|vls=<!-- Starts {{subst:Iso639|vls}} -->
+{{#switch:{{{2|}}}
+|0=Deze gebruker kan '''[[:Category:User vls-0|niet te vet vele]]''' '''[[:Category:User vls|Vlams]]''' klappn.
+|1=Deze gebruker kan '''[[:Category:User vls-1|e hêel klêen bitje ]]''' e koutnansje voern in 't '''[[:Category:User vls|Vlams]]'''.
+|2=Deze gebruker kan '''[[:Category:User vls|Vlams]]''' klapp'n van e '''[[:Category:User vls-2|middelmoatig]]''' niveau.
+|3='t Niveau van '''[[:Category:User vls|Vlams]]''' van deze gebruker es '''[[:Category:User vls-3|styf ôge]]'''.
+|4=Dizzn gebruker klapt '''[[:Category:User vls|Vlams]]''' gelik '''[[:Category:User vls-4|nen echtn]]'''.
+|5=
+|Deze gebruker eit '''[[:Category:User vls|Vlams]]''' as '''[[:Category:User vls-N|moedertoale]]'''.
+}}<!-- Ends {{subst:Iso639|vls}} -->
+|vmf=<!-- Starts {{subst:Iso639|vmf}} -->
+{{#switch:{{{2|}}}
+|0=Der Moo/Die Fraa spricht '''[[:Category:User vmf-0|kein]]''' '''[[:Category:User vmf|Mååfrängisch]]'''.
+|1=Der Moo/Die Fraa spricht '''[[:Category:User vmf-1|a wengerla]]''' '''[[:Category:User vmf|Mååfrängisch]]'''.
+|2=Der Moo/Die Fraa spricht a '''[[:Category:User vmf-2|gschaids]]''' '''[[:Category:User vmf|Mååfrängisch]]'''.
+|3=Der Moo/Die Fraa spricht a '''[[:Category:User vmf-3|ziemlich gschaids]]''' '''[[:Category:User vmf|Mååfrängisch]]'''.
+|4=Der Moo/Die Fraa kenn '''[[:Category:User vmf-4|bfundich]]''' '''[[:Category:User vmf|Mååfrängisch]]''' wie die Franggng.
+|5=Der Moo/Die Fraa kenn bei den Franggng mid sain '''[[:Category:User vmf|Mååfrängisch]]''' '''[[:Category:User vmf-5|oogeem]]'''.
+|Der Moo/Die Fraa spricht '''[[:Category:User vmf|Mååfrängisch]]''' als '''[[:Category:User vmf-N|Mudderschbrouch]]'''.
+}}<!-- Ends {{subst:Iso639|vmf}} -->
+|yi=<!-- Starts {{subst:Iso639|yi}} -->
+{{#switch:{{{2|}}}
+|0=דער באַניצער רעדט נישט, און פארשטייט  '''[[:Category:User yi-0|נישט]]''' קיין [[:Category:User yi|ייִדיש]].
+|1=דער באַניצער קען ביישטייערן מיט אַ '''[[:Category:User yi-1|גרונטלעכער<!--a-->]] דרגה פון [[:Category:User yi|ייִדיש]]'''.
+|2=דער באַניצער קען בײַשטײַערן מיט אַ '''[[:Category:User yi-2|מיטלער]]''' דרגה פֿון '''[[:Category:User yi|ייִדיש]]'''.
+|3=דער באַניצער קען בײַשטײַערן מיט אַ '''[[:Category:User yi-3|פֿאָרגעשריטענער]]'''  דרגה פֿון; '''[[:Category:User yi|ייִדיש]]'''.
+|4=דער באַניצער האָט '''[[:Category:User yi|ייִדיש]]''' '''[[:Category:User yi-4|כמעט ווי מוטערשפּראַך]]'''.
+|5=
+|דער באַניצער האָט '''[[:Category:User yi|ייִדיש]]''' װי '''[[:Category:User yi-N|מוטער־שפּראַך]]'''.
+}}<!-- Ends {{subst:Iso639|yi}} -->
+|yue=<!-- Starts {{subst:Iso639|yue}} -->
+{{#switch:{{{2|}}}
+|0=呢個用戶'''[[:Category:User yue-0|無法]]'''理解'''[[:Category:User yue|粵語]]'''。<br />呢个用户'''[[:Category:User yue-0|无法]]'''理解'''[[:Category:User yue|粤语]]'''。
+|1=呢個用戶可以用'''[[:Category:User yue-1|簡單]]'''嘅'''[[:Category:User yue|粵語]]'''進行交流。<br />呢个用户可以用'''[[:Category:User yue-1|简单]]'''嘅'''[[:Category:User yue|粤语]]'''进行交流。
+|2=呢個用戶可以用'''[[:Category:User yue-2|一般]]'''嘅'''[[:Category:User yue|粵語]]'''進行交流。<br />呢个用户可以用'''[[:Category:User yue-2|一般]]'''嘅'''[[:Category:User yue|粤语]]'''进行交流。
+|3=呢個用戶可以用'''[[:Category:User yue-3|熟練]]'''嘅'''[[:Category:User yue|粵語]]'''進行交流。<br />呢个用户可以用'''[[:Category:User yue-3|熟练]]'''嘅'''[[:Category:User yue|粤语]]'''进行交流。
+|4=呢個用戶可以用'''[[:Category:User yue-4|接近母語]]'''程度嘅'''[[:Category:User yue|粵語]]'''進行交流。<br />呢个用户可以用'''[[:Category:User yue-4|接近母语]]'''程度嘅'''[[:Category:User yue|粤语]]'''进行交流。
+|5=呢個用戶可以用'''[[:Category:User yue-5|母語水平]]'''嘅'''[[:Category:User yue|粵語]]'''進行交流。<br />呢个用户可以用'''[[:Category:User yue-5|母语水平]]'''嘅'''[[:Category:User yue|粤语]]'''进行交流。
+|#default=呢位用戶嘅'''[[:Category:User yue-N|母語]]'''係'''[[:Category:User yue|粵語]]'''/'''[[:Category:User yue|廣州話]]'''。<br />呢位用户嘅'''[[:Category:User yue-N|母语]]'''系'''[[:Category:User yue|粤语]]'''/'''[[:Category:User yue|广州话]]'''。
+}}<!-- Ends {{subst:Iso639|yue}} -->
+|zh=<!-- Starts {{subst:Iso639|zh}} -->
+{{#switch:{{{2|}}}
+|0=<span lang="zh-Hant">這個用戶'''[[:Category:User zh-0|不會]]'''說'''[[:Category:User zh|中文]]'''。</span><br /><span lang="zh-Hans">这个用户'''[[:Category:User zh-0|不会]]'''说'''[[:Category:User zh|中文]]'''。</span>
+|1=<span lang="zh-Hant">該用戶能以'''[[:Category:User zh-1|基本]]'''的'''[[:Category:User zh|中文]]'''進行交流。</span><br /><span lang="zh-Hans">该用户能以'''[[:Category:User zh-1|基本]]'''的'''[[:Category:User zh|中文]]'''进行交流。</span>
+|2=<span lang="zh-Hant">該用戶能以'''[[:Category:User zh-2|一般]]'''的'''[[:Category:User zh|中文]]'''進行交流。</span><br /><span lang="zh-Hans">该用户能以'''[[:Category:User zh-2|一般]]'''的'''[[:Category:User zh|中文]]'''进行交流。</span>
+|3=<span lang="zh-Hant">該用戶能以'''[[:Category:User zh-3|熟練]]'''的'''[[:Category:User zh|中文]]'''進行交流。</span><br /><span lang="zh-Hans">该用户能以'''[[:Category:User zh-3|熟练]]'''的'''[[:Category:User zh|中文]]'''进行交流。</span>
+|4=<span lang="zh-Hant">該用戶能以'''[[:Category:User zh-4|地道]]'''的'''[[:Category:User zh|中文]]'''進行交流。</span><br /><span lang="zh-Hans">该用户能以'''[[:Category:User zh-4|地道]]'''的'''[[:Category:User zh|中文]]'''进行交流。</span>
+|5=<span lang="zh-Hant">該用戶能以'''[[:Category:User zh-5|專業]]'''的'''[[:Category:User zh|中文]]'''進行交流。</span><br /><span lang="zh-Hans">该用户能以'''[[:Category:User zh-5|专业]]'''的'''[[:Category:User zh|中文]]'''进行交流。</span>
+|#default=<span lang="zh-Hant">這個用戶的'''[[:Category:User zh-N|母語]]'''是'''[[:Category:User zh|中文]]'''。</span><br /><span lang="zh-Hans">这个用户的'''[[:Category:User zh-N|母语]]'''是'''[[:Category:User zh|中文]]'''。</span>
+}}<!-- Ends {{subst:Iso639|zh}} -->
+|zu=<!-- Starts {{subst:Iso639|zu}} -->
+{{#switch:{{{2|}}}
+|0=Lo msebenzisi ukwazi ukusiza ezingeni lesi'''[[:Category:User zu|Zulu]]''' '''[[:Category:User zu-0|langanci]]'''.
+|1=Lo msebenzisi ukwazi ukusiza ezingeni lesi'''[[:Category:User zu|Zulu]]''' '''[[:Category:User zu-1|langanci]]'''.
+|2=Lo msebenzisi ukwazi ukusiza ezingeni lesi'''[[:Category:User zu|Zulu]]''' '''[[:Category:User zu-2|langaphakathi]]'''.
+|3=
+|4=
+|5=
+|Lo msebenzisi ukwazi ukusiza ezingeni lesi'''[[:Category:User zu|Zulu]]''' '''[[:Category:User zu-N|soqobo]]'''.
+}}<!-- Ends {{subst:Iso639|zu}} -->
+|en|#default=<!-- Starts English -->
+This user {{#switch:{{{2|}}}
+|0=       '''[[:Category:User en-0|does not understand]]''' '''[[:Category:User en|English]]''' (or understands it with considerable difficulties).
+|1=has a  '''[[:Category:User en-1|basic]]'''        level of '''[[:Category:User en|English]]'''.
+|2=has an '''[[:Category:User en-2|intermediate]]''' level of '''[[:Category:User en|English]]'''.
+|3=has an '''[[:Category:User en-3|advanced]]'''     level of '''[[:Category:User en|English]]'''.
+|4=can contribute with a '''[[:Category:User en-4|near-native]]''' level of '''[[:Category:User en|English]]'''.
+|5=can contribute with a '''[[:Category:User en-5|professional]]''' level of '''[[:Category:User en|English]]'''.
+|is a '''[[:Category:User en-N|native speaker]]''' of '''[[:Category:User en|English]]'''.
+}}<!-- Ends English -->
+}}</div>
+{{#if: {{{translation|}}}|<hr>{{{translation}}}| }}
+}}<includeonly>{{#if:{{{nocat|}}}||[[Category:User {{#switch:{{lc:{{{1|}}}}}|aa=aa|af=af|an=an|ar=ar|ast=ast|az=az|bar=bar|be=be|bg=bg|bn=bn|bo=bo|br=br|bs=bs|ca=ca|ceb=ceb|chr=chr|cmn=cmn|cs=cs|csb=csb|cy=cy|da=da|de=de|dv=dv|el=el|eml=eml|en=en|en-gb=en-gb|en-ph=en-ph|en-us=en-us|eo=eo|es=es|et=et|eu=eu|ext=ext|fa=fa|fi=fi|fil=fil|fo=fo|fr=fr|fr-ca=fr-ca|fro=fro|frr=frr|fy=fy|ga=ga|gd=gd|gl=gl|gn=gn|grc=grc|gsw=gsw|gu=gu|gv=gv|ha=ha|he=he|hes=hes|hi=hi|hr=hr|hu=hu|hy=hy|id=id|io=io|is=is|it=it|ja=ja|jbo=jbo|ka=ka|kk=kk|kn=kn|ko=ko|kw=kw|la=la|li=li|lt=lt|lv=lv|lzh=lzh|mi=mi|mk=mk|ml=ml|mn=mn|mo=mo|ms=ms|mz=mz|m2=m2|nap=nap|nds=nds|ni=ni|nl=nl|nn=nn|no=no|non=non|non-gut=non-gut|nrn-ork=nrn-ork|nrn-zet=nrn-zet|oc=oc|pl=pl|ps=ps|pt=pt|pt-br=pt-br|pt-pt=pt-pt|qya=qya|rm=rm|ro=ro|ru=ru|sc=sc|sco=sco|sk=sk|sl=sl|sli=sli|so=so|sq=sq|sr=sr|stq=stq|sv=sv|szl=szl|ta=ta|tcy=tcy|th=th|tl=tl|tlh=tlh|tr=tr|tt=tt|uk=uk|ur=ur|val=val|vi=vi|vls=vls|vmf=vmf|yi=yi|yue=yue|zh=zh|zu=zu|#default=en}}{{#switch:{{{2|}}}|0=-0|1=-1|2=-2|3=-3|4=-4|5=-5|-N}}|{{PAGENAME}}]]}}</includeonly></onlyinclude><noinclude>
+{{documentation}}</noinclude>

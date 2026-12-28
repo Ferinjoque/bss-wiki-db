@@ -1,0 +1,147 @@
+.beequipTemplateNoDisplay {
+	display: none;
+}
+
+.beequipTemplateDefault {
+	font-size: 16px !important; 
+	color: #000 !important; 
+	border: none;
+}
+
+.beequipTemplateTitle {
+	text-align: center;
+	padding: 7px;
+	background: #D2E6F3;
+    color: #000 !important;
+    font-size: 3vh !important; 
+}
+
+.beequipTemplateDisplayTable {
+	border-radius: 10px;
+    border-collapse: separate;
+	width: 280px;
+	background: #D2E6F3;
+	padding: 5px;
+}
+
+.beequipTemplateImageBox {
+	border-radius: 5px;
+	background: #88959E;
+	width: 50%;
+}
+
+.beequipTemplateImageBox img {
+	min-height: 100px;
+	width: auto;
+    border: none;
+}
+
+.fandommobile-infobox .beequipTemplateImageBox img {
+	min-height: 125px;
+}
+
+.beequipTemplateSidebars {
+	font-size: 14px !important;
+    color: #000 !important;
+	height: 100%;
+	position: absolute;
+	top: 0;
+	right: 0;
+	left: 0;
+	bottom: 0;
+	width: 100%;
+}
+
+.beequipTemplateSidebar {
+	border-radius: 5px;
+	width: 50%;
+	padding-left: 3px;
+	font-size: 15px !important;
+	height: 33.33%;
+	height: calc(100% / 3);
+	background: #B4C5D0;
+}
+
+.beequipTemplateSidebarBackgroundRed {
+	background: #EF9A9A;
+}
+
+.beequipTemplateSidebarBackgroundBlue {
+	background: #90CAF9;
+}
+
+.beequipTemplateSidebar > p {
+	margin: 0;
+}
+
+.beequipTemplateDesc {
+    color: #000 !important;
+	text-align: center; 
+	font-style: italic;
+    font-size: 16px !important;
+}
+
+.beequipTemplateBeesmasBar {
+	border-radius: 3px;
+	background: #DC5C5C;
+	padding: 4px;
+	color: #C5FFCA;
+	font-weight: bold;
+}
+
+.beequipTemplateRequirementsBar {
+	font-size: 13px !important;
+	background: #8F9DA5;
+	width: 270px;
+	border-radius: 8px;
+	padding-left: 7px;
+	margin: 10px auto;
+}
+
+.beequipTemplateRequirementsBar > p {
+	margin: 0;
+}
+
+.beequipTemplateStatsBoxOutline {
+	border-radius: 10px;
+	width: 280px;
+	background: #D2E6F3;
+	padding: 5px;
+	font-size: 15px !important;
+	margin-top: 10px;
+}
+
+.beequipTemplateStatsBox {
+	border-radius: 5px;
+	background: #96A5AD;
+	padding-left: 15px;
+}
+
+.beequipTemplateOuterBarColor {
+	background-color: #A8B8C2;
+}
+
+.beequipTemplateOuterBar {
+	padding: 8px;
+}
+
+.beequipTemplateSidebarsWrapper {
+	width: 50%;
+	position: relative;
+}
+
+.beequipTemplateNegativeStat {
+	color: red;
+}
+
+.beequipTemplatePositiveBee {
+	color: #C5FFCA;
+}
+
+.beequipTemplatePositiveHive {
+	color: #FFEC89;
+}
+
+.beequipTemplatePositiveAbility {
+	color: #C5FFCA;
+}

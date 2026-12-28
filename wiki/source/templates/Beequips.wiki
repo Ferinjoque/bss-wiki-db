@@ -1,0 +1,18 @@
+{{clear}}
+<templatestyles src="Template:Items/styles.css" />
+{| class="mw-collapsible mw-collapsed NavTable"
+! colspan="2" class="NavTitle" | Beequips
+
+<!-- Non-seasonal -->
+|-
+! class="NavCategory" | Non-seasonal
+| class="NavLinks NavLinksBasicOdd" | '''{{ILink|Thimble}} • {{ILink|Sweatband}} • {{ILink|Bandage}} • {{ILink|Thumbtack}} • {{ILink|Camo Bandana}} • {{ILink|Bottle Cap}} • {{ILink|Kazoo}} • {{ILink|Smiley Sticker}} • {{ILink|Whistle}} • {{ILink|Charm Bracelet}} • {{ILink|Paperclip}} • {{ILink|Beret}} • {{ILink|Bang Snap}} • {{ILink|Bead Lizard}} • {{ILink|Pink Shades}} • {{ILink|Lei}} • {{ILink|Demon Talisman}} • {{ILink|Camphor Lip Balm}} • {{ILink|Autumn Sunhat}} • {{ILink|Rose Headband}} • {{ILink|Pink Eraser}} • {{ILink|Candy Ring}}'''
+
+<!-- Beesmas -->
+|-
+! class="NavCategory" | Beesmas
+| class="NavLinks NavLinksBasicEven" | '''{{ILink|Elf Cap}} • {{ILink|Single Mitten}} • {{ILink|Warm Scarf}} • {{ILink|Peppermint Antennas}} • {{ILink|Beesmas Top}} • {{ILink|Pinecone}} • {{ILink|Icicles}}  • {{ILink|Beesmas Tree Hat}} • {{ILink|Bubble Light}} • {{ILink|Snow Tiara}} • {{ILink|Snowglobe}} • {{ILink|Reindeer Antlers}} • {{ILink|Toy Horn}} • {{ILink|Paper Angel}} • {{ILink|Toy Drum}} • {{ILink|Lump Of Coal}} • {{ILink|Poinsettia}} • {{ILink|Electric Candle}} • {{ILink|Festive Wreath}}'''
+
+|}<noinclude>[[Category:Templates]]
+[[Category:Templates_used_on_any_main_page]]
+</noinclude>

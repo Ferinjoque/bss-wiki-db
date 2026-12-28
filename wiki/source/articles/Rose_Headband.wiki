@@ -1,0 +1,20 @@
+{{Beequip}}
+__TOC__
+The {{Color|Rose Headband}} is a [[Bond|level]] 13 [[Beequip]]. It has an equip limit of one. There is no color requirement. It can only be equipped to [[Basic Bee|Basic]], [[Rascal Bee|Rascal]], [[Riley Bee|Riley]], [[Diamond Bee|Diamond]], [[Windy Bee|Windy]] and [[Vicious Bee|Vicious]] [[bees]].
+{{clear}}
+== Possible Stats ==
+{{BeequipStatsTable}}
+== Probabilities ==
+The tables below give the probability of a stat of Rose Headband falling within a given range, and being upgraded within a given range by a wax point. Note that only stats that have a range of base/upgrade stats are shown. 
+
+For smaller ranges, see [[/Probability|the linked subpage]].
+
+{{#invoke:Beequip Stats|main|GetProbabilityTables|Rose Headband|true}}
+==Ways to obtain== 
+*Can be purchased from [[Dapper Bear's Shop|Dapper Bear's Beequip Shop.]]
+*As a very rare drop from the {{Cost|Red Clay Planter|||0}}.
+{{Items}}
+[[Category:Beequips]]
+[[Category:Items]]
+[[Category:Inventory]]
+[[zh-tw:玫瑰頭帶]]

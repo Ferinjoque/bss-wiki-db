@@ -1,0 +1,63 @@
+<infobox>
+  <title source="title1"/>
+  <image source="image1">
+    <caption source="caption1"/>
+  </image>
+  <data source="cost">
+    <label>Cost</label>
+  </data>
+  <data source="requires">
+    <label>Requires</label>
+  </data>
+  <data source="count">
+    <label>Count</label>
+  </data>
+  <data source="radius">
+    <label>Radius</label>
+  </data>
+  <data source="power">
+    <label>Power</label>
+  </data>
+  <data source="rate">
+    <label>Rate</label>
+  </data>
+  <data source="setup">
+    <label>Setup</label>
+  </data>
+  <data source="bonus_stats">
+    <label>Bonus Stats</label>
+  </data>
+</infobox>
+<noinclude>
+Example usage:
+<pre>
+{{Sprinkler w/ Bonus Stats
+
+  | title1=Example
+
+  | image1=Example
+
+  | caption1=Example
+
+  | cost=Example
+
+  | requires=Example
+
+  | count=Example
+
+  | radius=Example
+
+  | power=Example
+
+  | rate=Example
+
+  | setup=Example
+
+  | bonus_stats=Example
+
+}}
+</pre>
+<templatedata>
+{"params":{"title1":{"suggested":true},"image1":{"suggested":true},"caption1":{"suggested":true},"cost":{"suggested":true},"requires":{"suggested":true},"count":{"suggested":true},"radius":{"suggested":true},"power":{"suggested":true},"rate":{"suggested":true},"setup":{"suggested":true},"bonus_stats":{"suggested":true}},"sets":[],"maps":{}}
+</templatedata>
+</noinclude>

@@ -1,0 +1,269 @@
+local funcs = require('Module:StatParser/Bee/Functions')
+
+local beeStats = {
+	--A
+	["AttackAdd"] = {
+		Name = 'Bee Attack',
+		Link = 'Stats#Attack',
+		Op = 'Add',
+		Tag = 'AA',
+	},
+	["AttackMul"] = {
+		Name = 'Bee Attack',
+		Link = 'Stats#Attack',
+		Op = 'Mul',
+		Tag = 'AM',
+	},
+	['AbilityRate'] = {
+		Name = 'Ability Rate',
+		Op = 'Mul',
+		Tag = 'AR',
+	},
+	['AbilityPollen'] = {
+		Name = 'Ability Pollen',
+		Link = 'System Page#Bee Ability Pollen',
+		Op = 'Mul',
+		Tag = 'ABP',
+	},
+	--B
+	["BubblePollen"] = {
+		Name = 'Bubble Pollen',
+		Op = 'Mul',
+		Tag = 'BUP',
+	},
+	["BubbleChance"] = {
+		Name = 'Gathering Bubbles Chance',
+		Link = '',
+		Op = 'Add',
+		Tag = "BC",
+		Funcs = funcs.addByPer
+	},
+	["BombPollen"] = {
+		Name = 'Bomb Pollen',
+		Op = 'Mul',
+		Tag = 'BP',
+	},
+	["BuzzBombPollen"] = {
+		Name = 'Buzz Bomb Pollen',
+		Op = 'Mul',
+		Tag = 'BPZ',
+	},
+	["BlueBombPollen"] = {
+		Name = 'Blue Bomb Pollen',
+		Op = 'Mul',
+		Tag = 'BPB',
+	},
+	--C
+	["ConvertAdd"] = {
+		Name = "Convert Amount",
+		Link = 'Stats#Production Amount',
+		Op = "Add",
+		Tag = 'CA',
+	},
+	["ConvertMul"] = {
+		Name = "Convert Amount",
+		Link = 'Stats#Production Amount',
+		Op = "Mul",
+		Tag = "CM",
+	},
+	['ConvertAtHiveAdd'] = {
+		Name = 'Convert Rate At Hive',
+		Op = 'Add',
+		Tag = 'CHA',
+	},
+	['ConvertAtHiveMul'] = {
+		Name = 'Convert Rate At Hive',
+		Op = 'Mul',
+		Tag = 'CHM',
+	},
+	["CriticalPower"] = {
+		Name = 'Critical Power',
+		Op = 'Add',
+		Tag = 'CRP',
+		Funcs = funcs.addByPer
+	},
+	["CriticalChance"] = {
+		Name = 'Critical Chance',
+		Op = 'Add',
+		Tag = 'CRC',
+		Funcs = funcs.addByPer
+	},
+	--E
+	["EnergyAdd"] = {
+		Name = 'Energy',
+		Link = 'Stats#Energy',
+		Op = 'Add',
+		Tag = 'EA',
+	},
+	["EnergyMul"] = {
+		Name = 'Energy',
+		Link = 'Stats#Energy',
+		Op = 'Mul',
+		Tag = 'EM',
+	},
+	--F
+	["FlamePollen"] = {
+		Name = 'Flame Pollen',
+		Op = 'Mul',
+		Tag = 'FLP',
+	},
+	["FlameChance"] = {
+		Name = 'Gathering Flames Chance',
+		Link = '',
+		Op = 'Add',
+		Tag = 'FLC',
+		Funcs = funcs.addByPer
+	},
+	--G
+	["GatherAdd"] = {
+		Name = 'Gather Amount',
+		Op = 'Add',
+		Tag = 'GA',
+	},
+	["GatherMul"] = {
+		Name = 'Gather Amount',
+		Link = 'Stats#Gather Amount',
+		Op = 'Mul',
+		Tag = 'GM',
+	},
+	["GatherRedMul"] = {
+		Name = 'Red Gather Amount',
+		Link = '',
+		Op = 'Mul',
+		Tag = 'GMR',
+	},
+	["GatherWhiteMul"] = {
+		Name = 'White Gather Amount',
+		Link = '',
+		Op = 'Mul',
+		Tag = 'GMW',
+	},
+	["GatherBlueMul"] = {
+		Name = 'Blue Gather Amount',
+		Link = '',
+		Op = 'Mul',
+		Tag = 'GMB',
+	},
+	["GatherPollinationChance"] = {
+		Name = 'Gather Pollination Chance',
+		Link = '',
+		Op = 'Add',
+		Tag = 'GPC',
+		Funcs = funcs.addByPer
+	},
+	--I
+	["InstantConversion"] = {
+		Name = 'Instant Conversion',
+		Link = '',
+		Op = 'Add',
+		Tag = 'IC',
+		Funcs = funcs.addByPer
+	},
+	--M
+	["MovespeedAdd"] = {
+		Name = 'Movespeed',
+		Link = 'Stats#Speed',
+		Op = 'Add',
+		Tag = 'MVA',
+	},
+	["MovespeedMul"] = {
+		Name = 'Movespeed',
+		Link = 'Stats#Speed',
+		Op = 'Mul',
+		Tag = 'MVM',
+	},
+	["MarkDur"] = {
+		Name = 'Mark Duration',
+		Link = '',
+		Op = 'Mul',
+		Tag = 'MD',
+	},
+	--R
+	["RedBombPollen"] = {
+		Name = 'Red Bomb Pollen',
+		Op = 'Mul',
+		Tag = 'BPR',
+	},
+	--S
+	["SuperCritPower"] = {
+		Name = 'Super-Crit Power',
+		Op = 'Add',
+		Tag = "SCP",
+		Funcs = funcs.addByPer
+	},
+	["SuperCritChance"] = {
+		Name = 'Super-Crit Chance',
+		Op = "Add",
+		Tag = "SCC",
+		Funcs = funcs.addByPer
+	},
+}
+
+for id, stat in pairs(beeStats) do
+	if (not stat.Funcs) then
+		if (stat.Op == "Add") then beeStats[id].Funcs = funcs.addByOne
+		elseif (stat.Op == "Mul") then beeStats[id].Funcs = funcs.mulByPer
+		end
+	end
+end
+
+function getOp(stat)
+	return beeStats[stat.Id].Op
+end
+
+function getDefaultResolution(stat)
+	local id = stat.Id
+	local funcs = beeStats[id].Funcs
+	
+	return funcs.getDefaultResolution()
+end
+
+function getBaseResolution(stat)
+	local base = stat.Base
+	if (base and base.Resolution) then return base.Resolution end
+	return nil
+end
+
+function getUpgradeResolution(stat)
+	local upgrade = stat.Upgrade
+	if (upgrade and upgrade.Resolution) then return upgrade.Resolution end
+	return nil
+end
+
+function getName(stat, link)
+	local id = stat.Id
+	local name = beeStats[id].Name
+	if (not link) then return name end
+	
+	local link = beeStats[id].Link
+	if (link == nil) then return "[[System Page#" .. name .. "|" .. name .. "]]"
+	elseif (link == '') then return name
+	else return "[[" .. link .. "|" .. name .. "]]"
+	end
+end
+
+function getDesc(stat, link)
+	local id = stat.Id
+	local funcs = beeStats[id].Funcs
+	return funcs.getDesc(stat, getName(stat, link))
+end
+
+function getSignedValue(stat, value, isUpgrade, isInterval)
+	local id = stat.Id
+	local funcs = beeStats[id].Funcs
+	-- i don't like the solution
+	if ((isUpgrade or isInterval) and stat.Op == "Mul") then
+		value = value + 1
+	end
+	return funcs.getSignedValue(stat, value, isUpgrade, isInterval)
+end
+
+return {
+	getOp = getOp,
+	getDefaultResolution = getDefaultResolution, 
+	getBaseResolution = getBaseResolution,
+	getUpgradeResolution = getUpgradeResolution,
+	getName = getName,
+	getDesc = getDesc,
+	getSignedValue = getSignedValue,
+}

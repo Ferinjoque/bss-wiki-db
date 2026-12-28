@@ -1,0 +1,6 @@
+<templatestyles src="Template:Notification/styles.css"/>
+<div class="notificationTemplateBase notificationTemplate-{{#invoke:Sanitize|main|{{lc:{{{1|Default}}}}}}}" style="font-size: {{{3|20}}}px">{{{2}}}</div>
+<noinclude>
+
+heh this template is the same as [[Template:Notification]] except its div instead of span and some things are modified and i stole the code because i had no idea what i was doing - acethm[[Category:Templates]]
+</noinclude>

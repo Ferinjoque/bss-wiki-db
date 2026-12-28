@@ -1,0 +1,53 @@
+<templatestyles src="Template:Staff/styles.css" />
+<includeonly><div class="staff-template-border"> <!-- {{Staff}} -->
+<div class="staff-template-user-avi">{{User Avi|{{{1|{{{user|User}}}}}}|60|link = User:{{{1|{{{user|User}}}}}}}}</div>
+<div class="staff-template-user-info"> <!-- user stuff -->
+<div><big><!--using <big> cause its easier than using css-->[[User:{{{1|{{{user|User}}}}}}|{{{1|{{{user|User}}}}}}]]{{#if:{{{4|{{{botowner|}}}}}}|<span /> (Owned by [[User:{{{4|{{{botowner}}}}}}|{{{4|{{{botowner}}}}}}]])}}</big></div>
+<div><span class="staff-template-discord-text">[[File:Hivesticker_gamer_chat_icon.png|20px|frameless|link=]]{{{2|{{{discord|Discord}}}}}}</span>{{#if:{{{3|{{{roblox|}}}}}}|<span /> &bull; [[File:Hivesticker_grey_diamond_logo.png|20px|frameless|link=]]{{{3|{{{roblox|Roblox}}}}}}}}</div>
+</div> <!-- user stuff -->
+</div> <!-- /{{Staff}} -->
+</includeonly><noinclude>
+{{:{{FULLPAGENAME}}|BSSWikiBot|qrupafjzm1||Qrupafjzvm}}
+<templatedata>
+{
+	"params": {
+		"user": {
+			"aliases": [
+				"1"
+			],
+			"label": "Fandom username",
+			"type": "string",
+			"required": true
+		},
+		"botowner": {
+			"aliases": [
+				"4"
+			],
+			"label": "Bot's owner",
+			"description": "Only needed for bot accounts",
+			"type": "string"
+		},
+		"discord": {
+			"aliases": [
+				"2"
+			],
+			"label": "Discord username",
+			"type": "string",
+			"suggested": true
+		},
+		"roblox": {
+			"aliases": [
+				"3"
+			],
+			"label": "Roblox username",
+			"type": "string"
+		}
+	},
+	"paramOrder": [
+		"user",
+		"discord",
+		"roblox",
+		"botowner"
+	]
+}
+</templatedata></noinclude>

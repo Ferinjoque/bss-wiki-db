@@ -1,0 +1,58 @@
+<infobox>
+  <title source="title1"/>
+  <data source="damage">
+    <label>Damage</label>
+  </data>
+  <data source="ability_tokens">
+    <label>Ability tokens</label>
+  </data>
+  <data source="energy">
+    <label>Energy</label>
+  </data>
+  <data source="honey_making_rate">
+    <label>Honey making rate</label>
+  </data>
+  <data source="pollen_collecting_rate">
+    <label>Pollen collecting rate</label>
+  </data>
+  <data source="gifted_bonus">
+    <label>Gifted bonus</label>
+  </data>
+  <data source="gifted_hive_bonus">
+    <label>Gifted hive bonus</label>
+  </data>
+  <data source="color">
+    <label>Color</label>
+  </data>
+  <data source="rarity">
+    <label>Rarity</label>
+  </data>
+  <data source="gifted_ability_token_boosts">
+    <label>Gifted ability token boosts</label>
+  </data>
+  <data source="gifted-exclusive_ability_tokens">
+    <label>Gifted-exclusive ability tokens</label>
+  </data>
+  <data source="how_to_obtain">
+    <label>How to obtain</label>
+  </data>
+</infobox>
+<noinclude>
+Example usage:<pre>
+{{FanmadeBeeCreeper
+|title1=Example
+|damage=Example
+|ability_tokens=Example
+|energy=Example
+|honey_making_rate=Example
+|pollen_collecting_rate=Example
+|gifted_bonus=Example
+|gifted_hive_bonus=Example
+|color=Example
+|rarity=Example
+|gifted_ability_token_boosts=Example
+|gifted-exclusive_ability_tokens=Example
+|how_to_obtain=Example
+}}
+</pre>
+</noinclude>

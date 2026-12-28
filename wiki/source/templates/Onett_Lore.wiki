@@ -1,0 +1,60 @@
+<infobox>
+  <title source="title1">
+    <default>{{PAGENAME}}</default>
+  </title>
+  <image source="image1">
+    <caption source="caption1"/>
+  </image>
+  <data source="personality">
+    <label>Personality</label>
+  </data>
+  <data source="relationships">
+    <label>Relationships</label>
+  </data>
+  <data source="trauma">
+    <label>Trauma</label>
+  </data>
+  <data source="abilities">
+    <label>Abilities</label>
+  </data>
+  <data source="onetts_bees">
+    <label>Onett's Bees</label>
+  </data>
+  <data source="character_development">
+    <label>Character Development</label>
+  </data>
+  <data source="likes_and_dislikes">
+    <label>Likes and dislikes</label>
+  </data>
+</infobox>
+<noinclude>
+Example usage:
+<pre>
+{{Onett Lore
+
+  | title1=Example
+
+  | image1=Example
+
+  | caption1=Example
+
+  | personality=Example
+
+  | relationships=Example
+
+  | trauma=Example
+
+  | abilities=Example
+
+  | onetts_bees=Example
+
+  | character_development=Example
+
+  | likes_and_dislikes=Example
+
+}}
+</pre>
+<templatedata>
+{"params":{"title1":{"suggested":true},"image1":{"suggested":true},"caption1":{"suggested":true},"personality":{"suggested":true},"relationships":{"suggested":true},"trauma":{"suggested":true},"abilities":{"suggested":true},"onetts_bees":{"suggested":true},"character_development":{"suggested":true},"likes_and_dislikes":{"suggested":true}},"sets":[],"maps":{}}
+</templatedata>
+</noinclude>

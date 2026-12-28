@@ -1,0 +1,225 @@
+local colorTemplate = require('Module:Color template')
+local ModifiedResolve = require('Module:RQValue').ModifiedResolve
+local resolve = function(stat, quality, rng, oldRNG)
+	local errorMargin = 1E-6
+	local function equal(x1, x2)
+		return math.abs(x1 - x2) < errorMargin
+	end
+	local editRounded = function(block)
+		if (block.resolution and block.roundedMin) then
+			if (equal(block.roundedMin, block.minValue - block.resolution * 0.5)) then
+				block.roundedMin = block.roundedMin + block.resolution
+			end
+			if (equal(block.roundedMax, block.maxValue + block.resolution * 0.5)) then
+				block.roundedMax = block.roundedMax - block.resolution
+			end
+		end
+	end
+	
+	local rq = ModifiedResolve(stat, quality, rng, oldRNG)
+	if (rq.chance) then editRounded(rq.chance) end
+	if (rq.value) then editRounded(rq.value) end
+	return rq
+end
+-- local costTemplate = require('Module:Cost template')
+
+local utility = require('Module:Utility')
+local spairs = utility.spairs 
+local idpairs = function(t)
+	local __sortFunc = function(t, a, b) 
+		return t[a].NumberId < t[b].NumberId
+	end
+	return spairs(t, __sortFunc)
+end
+
+local statParser = require('Module:StatParser')
+local getDesc = statParser.getDesc
+local getSignedValue = statParser.getSignedValue
+local getBaseResolution = statParser.getBaseResolution
+local getUpgradeResolution = statParser.getUpgradeResolution
+
+local function generateHover(displayText, hoverText)
+	return '<span title="' .. hoverText ..'" style="border-bottom:1px dotted;">' .. displayText .. '</span>'
+end
+
+local function boldText(text)
+    return "'''" .. tostring(text) .. "'''" 
+end
+
+function generateGeneralInfotableRow(stat, oldrng)
+	local ret = {"|-"}
+	
+	local getDataCell = function(rq, callType, isUpgrade)
+		if (rq == nil) then return "-" end -- should never happen
+		
+		local getValue = function(value, isResolution)
+			if (callType == 'Chance') then
+				return (value * 100) .. "%"
+			elseif (callType == 'Weight') then
+				return value
+			else
+				return getSignedValue(stat, value, isUpgrade, isResolution)
+			end
+		end
+		local clarification = function (str)
+			return generateHover(str, "Due to the special interval value of this stat, the real range of values is different from the expected range of values. The bolded text gives the real range of values, and the text in brackets give the expected range of values.")
+		end
+		local ret = {}
+		
+		local typeString = "An exact value between "
+		if (rq.randomBias) then typeString = "A random value between " end
+		
+		if (not rq.minValue) then -- single number
+			if (rq.roundedValue) then
+				ret[#ret + 1] = clarification(boldText(getValue(rq.roundedValue)))
+				ret[#ret + 1] = clarification("(" .. getValue(rq.value) .. ")")
+			else
+				ret[#ret + 1] = boldText(getValue(rq.value)) 
+			end
+		else
+			if (rq.roundedMin) then
+				if (rq.roundedMin == rq.roundedMax) then
+					ret[#ret + 1] = clarification(boldText(getValue(rq.roundedMin)))
+				else
+					ret[#ret + 1] = typeString .. clarification(boldText(getValue(rq.roundedMin) .. 
+								" - " .. getValue(rq.roundedMax)))
+				end
+				
+				if (rq.minValue == rq.maxValue) then
+					ret[#ret + 1] = clarification("(" .. getValue(rq.minValue) .. ")")
+				else
+					ret[#ret + 1] = typeString .. clarification("(" .. getValue(rq.minValue) .. 
+								" - " .. getValue(rq.maxValue) .. ")")
+				end
+			else
+				if (rq.minValue == rq.maxValue) then
+					ret[#ret + 1] = boldText(getValue(rq.minValue))
+				else
+					ret[#ret + 1] = typeString .. boldText(getValue(rq.minValue)) .. 
+									'-' .. boldText(getValue(rq.maxValue))
+				end
+			end
+		end
+		
+		if (rq.resolution) then
+			ret[#ret + 1] = 'Intervals of ' .. getValue(rq.resolution, true)
+		end
+		if (rq.linear) then
+			ret[#ret + 1] = 'Linear scaling by a factor of ' .. rq.linear
+		end
+		if (rq.scalingPower) then
+			ret[#ret + 1] = 'Scaling power: ' .. rq.scalingPower
+		end
+		if (rq.randomBias) then
+			if (rq.bias and rq.bias[1] ~= rq.bias[2]) then
+				ret[#ret + 1] = 'Bias: {' .. rq.bias[1] .. ", " .. rq.bias[2] .. '}'
+			else
+				ret[#ret + 1] = 'Bias scales linearly'
+			end
+		end
+		
+		return table.concat(ret, '<br/>')
+	end
+	
+	local base = stat.Base
+	local upgrade = stat.Upgrade
+	
+	-- stat name
+	local name = getDesc(stat, true)
+	local isCaustic = ''
+	if (upgrade and upgrade.CausticOnly) then
+		isCaustic = '<br>' .. colorTemplate.span('Caustic Wax', 'Caustic') .. ' Points Only'
+	end
+	ret[#ret + 1] = '| ' .. name .. isCaustic
+	
+	
+	if (base) then
+		-- base chance
+		local rq = resolve(base, 0.5, nil, oldrng)
+		ret[#ret + 1] = '| ' .. getDataCell(rq.chance, 'Chance', false)
+		-- base value
+		ret[#ret + 1] = '| ' .. getDataCell(rq.value, 'Value', false)
+	else
+		ret[#ret + 1] = '| -'
+		ret[#ret + 1] = '| -'
+	end
+	
+	if (upgrade) then
+		-- upgrade chance
+		local rqWeight = resolve(upgrade.Chance, 0.5, nil, oldrng)
+		ret[#ret + 1] = '| ' .. getDataCell(rqWeight.value, 'Weight', true)
+		-- upgrade value
+		local rqValue = resolve(upgrade.Value, 0.5, nil, oldrng)
+		ret[#ret + 1] = '| ' .. getDataCell(rqValue.value, 'Value', true)
+		-- upgrade max
+		ret[#ret + 1] = '| ' .. boldText((upgrade.Max or 1))
+	else
+		ret[#ret + 1] = '| -'
+		ret[#ret + 1] = '| -'
+		ret[#ret + 1] = '| -'
+	end
+
+	-- value range
+	if (stat.minVal) then
+		ret[#ret + 1] = '| ' .. boldText(getSignedValue(stat, stat.minVal) .. " - " .. getSignedValue(stat, stat.maxVal))
+	else
+		ret[#ret + 1] = '| -'
+	end
+	
+	return table.concat(ret, '\n')
+end
+
+local function generateGeneralInfotable(beequip)
+	-- part 2 of the pain
+	-- fun fact: it's 12 am
+	local ret = {[[{| class="wikitable" style="border:2px solid"
+|+Hover over column headers for more information. <br>
+Check the ]] .. '[[Beequip#Generation]]' .. [[ article for a short explanation on how the game generates Beequips. <br>
+Credit: ]] .. '[[User:Pawselfie|Pawselfie]]' .. [[ - [https://docs.google.com/spreadsheets/d/1DFvWFNN7euft6ELtkif0BgORQIppZ3PnrLWwk0dfAEQ/edit Original spreadsheet]
+|-
+| colspan="7" | <center>This beequip ''']] .. ((beequip.OldRNG and "uses") or "does not use") .. [[''' the old RNG functions.</center>
+|-
+! rowspan="2" | Stat <br>]] .. generateHover('Caustic Req.', 'Stats that can only be upgraded with points from a Caustic Wax. Note that this does not apply to the beequip\'s base stats.') .. [[&nbsp;
+! colspan="2" | ]] .. generateHover('Base', 'Stats the beequip can have without using any waxes.') .. [[&nbsp;
+! colspan="3" | ]] .. generateHover('Upgrades', 'Stats the beequip can get from using waxes.') .. [[&nbsp;
+! rowspan="2" | ]] .. generateHover('Range', 'The range of values of that stat the beequip can receive, including using waxes.') .. [[&nbsp;
+|-
+! ]] .. generateHover('Chance', 'Probabiity of the beequip having the stat without using any waxes. Note that multiple of these stats can be picked.') .. [[&nbsp;
+! ]] .. generateHover('Value', 'The range of the strength of the stat without using any waxes.') .. [[&nbsp;
+! ]] .. generateHover('Weight', 'The range of the stat\'s weight, used to find its probability of being upgraded from a wax point. Note that a wax point can only pick 1 of the listed stats.') .. [[&nbsp;
+! ]] .. generateHover('Value', 'The range of how much a wax point can upgrade the stat.') .. [[&nbsp;
+! ]] .. generateHover('Limit', 'Limit of how many wax points can upgrade the stat.')}
+	
+	local addRows = function(group)
+		for statName, stat in idpairs(group) do
+			ret[#ret + 1] = generateGeneralInfotableRow(stat, beequip.OldRNG)
+		end
+	end
+	addRows(beequip.Modifiers)
+	if (next(beequip.Abilities) ~= nil) then
+		ret[#ret + 1] = [[|-
+! colspan="7" | Ability]]
+		addRows(beequip.Abilities)
+	end
+	if (next(beequip.HiveBonuses) ~= nil) then
+		ret[#ret + 1] = [[|-
+! colspan="7" | Hive Bonus]]
+		addRows(beequip.HiveBonuses)
+	end
+	
+	ret[#ret + 1] = '|}'
+	return table.concat(ret, '\n')
+end
+
+local function sandbox()
+	local parse = require('Module:Beequip Stats/BeequipParser').parseBeequipData
+	local data = mw.loadData('Module:Beequip Stats/data')
+	local beequip = parse(data["Candy Ring"])
+	
+	return generateGeneralInfotable(beequip)
+end
+
+return {
+	sandbox = sandbox,
+	generateGeneralInfotable = generateGeneralInfotable,
+}

@@ -1,0 +1,21 @@
+<infobox>
+  <title source="title2"/>
+  <data source="row3">
+    <label>Label</label>
+  </data>
+</infobox>
+<noinclude>
+Example usage:
+<pre>
+{{Textbox for notices, extra info and others
+
+  | title2=Example
+
+  | row3=Example
+
+}}
+</pre>
+<templatedata>
+{"params":{"title2":{"suggested":true},"row3":{"suggested":true}},"sets":[],"maps":{}}
+</templatedata>
+</noinclude>

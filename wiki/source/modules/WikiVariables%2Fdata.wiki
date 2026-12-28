@@ -1,0 +1,68 @@
+--[[
+New variables can be added in the form below:
+(note: remove the <> brackets, they are used to indicate places you need to fill in)
+
+["<the name of the variable>"] = {
+	["value"] = <value of variable, if the value is a string then surround it with quotes "">,
+	["description"] = '<a short description of what the variable is>',
+},
+]]--
+
+return {
+	["LeaderboardCount"] = {
+		["value"] = 64,
+		["description"] = 'The number of leaderboards that currently exist in the game.',
+	},
+	["MobCount"] = {
+		["value"] = 34,
+		["description"] = 'The number of mobs that currently exist in the game.',
+	},
+	["BeeCount"] = {
+		["value"] = 46,
+		["description"] = 'The number of bees that currently exist in the game.',
+	},
+	["ToolCount"] = {
+		["value"] = 21,
+		["description"] = 'The number of tools that currently exist in the game.',
+	},
+	["TotalFieldCount"] = {
+		["value"] = 23, -- includes brick + ant + hub fields
+		["description"] = 'The number of ALL fields that currently exist in the game.',
+	},
+	["MainFieldCount"] = {
+		["value"] = 19, -- includes ant + hub fields
+		["description"] = 'The number of fields that currently exist in the game, excluding the Retro Swarm Challenge.',
+	},
+	["RegCubCount"] = {
+		["value"] = 5,
+		["description"] = 'The number of regular cub skins, always obtainable.',
+	},
+	["TempCubCount"] = {
+		["value"] = 7,
+		["description"] = 'The number of temporary cub skins.',
+	},
+	["TotalCubCount"] = {
+		["value"] = 12,
+		["description"] = 'The total number of cub skins.',
+	},
+	["PlanterCount"] = {
+		["value"] = 14,
+		["description"] = 'The total number of planters.',
+	},
+	["BlackBearCount"] = {
+		["value"] = 75,
+		["description"] = 'The number of normal Black Bear quests.',
+	},
+    ["BlackBearBeesmasCount"] = {
+		["value"] = 6, -- includes 2019 ornament quest
+		["description"] = 'The number of Beesmas Black Bear quests.',
+	},
+    ["BlackBearEggCount"] = {
+		["value"] = 2,
+		["description"] = 'The number of Egg Hunt Black Bear quests.',
+	},
+    ["BlackBearRepeatableCount"] = {
+		["value"] = 18, -- does not include old repeatable quests
+		["description"] = 'The number of repeatable Black Bear quests.',
+	},
+}

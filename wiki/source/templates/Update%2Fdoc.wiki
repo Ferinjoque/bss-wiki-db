@@ -1,0 +1,40 @@
+<noinclude>{{Documentation/notice}}</noinclude>
+
+
+; Usage
+: Type {{T|Update}} onto a page to add the notice. To change the description text, use {{T|Update|New text}}.
+
+
+{{T|Update}} results in 
+{{Update}}
+
+{{T|Update|Statistics for the backpack need to be updated.}} results in 
+{{Update|Statistics for the backpack need to be updated.|id=1}}
+
+<includeonly><templatedata>
+{
+	"params": {
+		"1": {
+			"label": "changes needed",
+			"description": "what needs to be changed for this template to be removed",
+			"example": "",
+			"type": "string",
+			"suggested": true
+		},
+		"ID": {
+			"label": "MessageBox collapse ID",
+			"description": "Usually this doesn't need to be changed unless the template is used twice in the same page",
+			"default": "update",
+			"type": "string"
+		}
+	},
+	"paramOrder": [
+		"1",
+		"ID"
+	],
+	"format": "inline"
+}
+</templatedata></includeonly>
+
+<!-- Insert any TemplateData, categories, interlanguage links, or other data here -->
+<noinclude>[[Category:Template documentation]]</noinclude>

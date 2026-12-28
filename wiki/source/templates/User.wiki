@@ -1,0 +1,48 @@
+<infobox>
+  <title source="title1">
+    <default>{{PAGENAME}}</default>
+  </title>
+  <image source="image1">
+    <caption source="caption1"/>
+  </image>
+  <group collapse="open">
+    <header>Section Header</header>
+    <data source="row3">
+      <label>Label</label>
+    </data>
+    <data source="row4">
+      <label>Label</label>
+    </data>
+    <data source="row5">
+      <label>Label</label>
+    </data>
+    <data source="row6">
+      <label>Label</label>
+    </data>
+    <data source="row7">
+      <label>Label</label>
+    </data>
+    <data source="row8">
+      <label>Label</label>
+    </data>
+    <data source="row9">
+      <label>Label</label>
+    </data>
+  </group>
+</infobox>
+<noinclude>
+Example usage:<pre>
+{{User
+|title1=Example
+|image1=Example
+|caption1=Example
+|row3=Example
+|row4=Example
+|row5=Example
+|row6=Example
+|row7=Example
+|row8=Example
+|row9=Example
+}}
+</pre>
+</noinclude>

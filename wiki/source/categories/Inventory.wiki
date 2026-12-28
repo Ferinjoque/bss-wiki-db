@@ -1,0 +1,3 @@
+This category houses all pages about '''inventory items''', which is a sub-category of [[items]]. This type of item is accessible through the inventory. There are currently 65 <!-- need better way to tally. For reference, this statistic ignored: individual eggs/drives/treats/jellies (inc. Star Jelly), beequip case and sprinkler builder, beequips, removed items (eviction and plastic egg). imo the individuals mentioned at the start should count per item --> inventory items that can be obtained. 
+
+[[Category:Items]]

@@ -1,0 +1,2 @@
+This category is for all templates that are used on any main page. It exists to keep track of all templates that are important to the wiki.
+[[Category:Templates]]

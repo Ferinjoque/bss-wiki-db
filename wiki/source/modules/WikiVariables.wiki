@@ -1,0 +1,62 @@
+local p = {}
+
+local getArgs = require('Dev:Arguments').getArgs -- easy way to get args
+local intToNumString = require('Module:Utility')._intToNumString -- convert int to num string
+local variables = mw.loadData('Module:WikiVariables/data')
+
+-- help function that is similar to `pairs()`, but sorts the output
+local function spairs(t, order)
+    -- collect the keys
+    local keys = {}
+    for k in pairs(t) do keys[#keys+1] = k end
+
+    -- if order function given, sort by it by passing the table and keys a, b,
+    -- otherwise just sort the keys 
+    if order then
+        table.sort(keys, function(a,b) return order(t, a, b) end)
+    else
+        table.sort(keys)
+    end
+
+    -- return the iterator function
+    local i = 0
+    return function()
+        i = i + 1
+        if keys[i] then
+            return keys[i], t[keys[i]]
+        end
+    end
+end
+
+function p.main(frame)
+	local args = getArgs(frame, {
+		parentOnly = true,
+		removeBlanks = true,
+	})
+	
+	if (variables[args[1]] == nil) then
+		return error("Variable does not exist! Please add the variable to [[Module:WikiVariables/data|the database]]")
+	end
+	if (args[2] ~= nil) then
+		return intToNumString(variables[args[1]]["value"])
+	else
+		return variables[args[1]]["value"]
+	end
+end	
+
+function p.docsList()
+	local ret = {'<dl>'}
+	for name, data in spairs(variables) do 
+		ret[#ret + 1] = "<dt>" .. name .. "</dt>"
+		ret[#ret + 1] = "<dd>" .. data.description .. "</dd>"
+		ret[#ret + 1] = "<dd>" .. "Current value: ''" .. data.value .. "''</dd>"
+		if (type(data.value) == "number") then
+			ret[#ret + 1] = "<dd>" .. "In spoken form: ''" .. intToNumString(data.value) .. "''</dd>"
+		end
+	end
+	ret[#ret + 1] = '</dl>' 
+	
+	return table.concat(ret, '\n')
+end
+
+return p

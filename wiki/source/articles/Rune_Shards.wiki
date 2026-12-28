@@ -1,0 +1,27 @@
+{{Consumables
+|image=Rune Shards.png
+|description=Activates an Anomaly on the field. Can only be used on certain fields.
+|cooldown=4 minutes
+}}
+
+{{Color|Rune Shards}} are consumable items released in the 12-26-26 Update. They are used to activate an [[Anomaly]] without activating [[Runes]].
+
+== Ways to Obtain ==
+* As a reward for completing the [[Bamboo Shoots]].
+* A Rune Shard token can be found under the ramp leading to [[Onett]] in the 30 Bee Zone.
+* Opening the [[Gift Boxes/2026|Liliac Gift Box]] awards {{Cost|Rune Shards|1}}.
+* Opening the [[Gift Boxes/2026|Puffy Gift Box]] awards {{Cost|Rune Shards|3}}.
+* Opening the [[Gift Boxes/2026|Rainbow Gift Box]] awards {{Cost|Rune Shards|3}}.
+* Opening the [[Gift Boxes/2026|Mythic Gift Box]] awards {{Cost|Rune Shards|3}}.
+* Opening the [[Gift Boxes/2026|Corrugated Gift Box]] awards {{Cost|Rune Shards|3}}.
+* Purchasing the "Runes of Ruins" offer from [[Bee Bear's Catalog]] during Beesmas 2026 awards {{Cost|Rune Shards|10}}.
+* By donating [[Slot-Swapper|Slot-Swappers]] to the [[Wind Shrine]].
+
+==Gallery==
+<gallery>
+File:already an anomaly.png|The notification for when a player attempts to use a Rune Shard in a field with an active anomaly.
+File:AnomalyIncompatible.png|The notification for when a player attempts to use a Rune Shard in a field without an anomaly assigned to it.
+</gallery>
+
+[[Category:Items]]
+[[Category:Inventory]]

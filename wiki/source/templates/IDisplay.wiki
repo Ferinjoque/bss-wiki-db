@@ -1,0 +1,2 @@
+<includeonly>[[File:{{{1}}}.png|center|60px]]<div style="text-align: center;">{{Color|{{{1}}}}}</div></includeonly>
+<noinclude>{{IDisplay|Red Extract}}</noinclude>

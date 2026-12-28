@@ -1,0 +1,94 @@
+local StatParser = require('Module:StatParser')
+local getTag = StatParser.getTag
+
+local ModifiedResolve = require('Module:RQValue').ModifiedResolve
+local resolve = function(stat, quality, rng, oldRNG)
+	local errorMargin = 1E-6
+	local function equal(x1, x2)
+		return math.abs(x1 - x2) < errorMargin
+	end
+	local editRounded = function(block)
+		if (block.resolution and block.roundedMin) then
+			if (equal(block.roundedMin, block.minValue - block.resolution * 0.5)) then
+				block.roundedMin = block.roundedMin + block.resolution
+			end
+			if (equal(block.roundedMax, block.maxValue + block.resolution * 0.5)) then
+				block.roundedMax = block.roundedMax - block.resolution
+			end
+		end
+	end
+	
+	local rq = ModifiedResolve(stat, quality, rng, oldRNG)
+	if (rq.chance) then editRounded(rq.chance) end
+	if (rq.value) then editRounded(rq.value) end
+	return rq
+end
+
+local defaultPrecision = -5
+local utility = require('Module:Utility')
+local roundInterval = utility.roundWithInterval
+local roundPrecise = function (num, override)
+	local prec = override or defaultPrecision
+	return utility.roundToNonZeroDecimal(num, 2, -prec, -prec-2)
+end
+
+local function generateWaxedProbabilityTable_Ability_NonCaustic(stat, quality, causWeights, notCausWeights, oldRNG, useTableInterval)
+	-- as of right now this does not exist
+	-- so...
+	 return ""
+end
+
+local function generateWaxedProbabilityTable_Ability_Caustic(stat, quality, causWeights, oldRNG, useTableInterval)
+	-- initialize table
+	local ret = {"''This ability can only be unlocked by wax points from a Caustic or Debug Wax. As such, probabilities are only displayed in intervals of 4 wax points (or 1 wax).''"}
+	ret[#ret + 1] = [[{| class="wikitable" style="border:2px solid"
+|-
+! Number of Caustic/Debug Waxes (wax points)
+! Probability of unlocking]]
+
+	local totalFailChance = 1
+	
+	-- build base row
+	if (stat.Base) then
+		ret[#ret + 1] = '|-'
+		-- rq query
+		local baseRQ = resolve(stat.Base, quality, nil, oldRNG)
+		local baseChance = baseRQ.chance
+		totalFailChance = 1 - baseChance
+		
+		-- process chance
+		if (baseChance.randomBias) then baseChance = rqAverageValue(baseChance)
+		else baseChance = baseChance.roundedValue or baseChance.value
+		end
+		
+		ret[#ret + 1] = "| 0 waxes (Base stats)"
+		ret[#ret + 1] = "| " .. roundPrecise(baseChance * 100) .. "%"
+	end
+	
+	-- build caustic rows
+	local tag = getTag(stat)
+	local upgCausChance
+	if (causWeights.hasRandomBias) then
+		upgCausChance = causWeights[tag][3] / causWeights.averageWeight
+	else
+		upgCausChance = causWeights[tag] / causWeights.sumWeight
+	end
+	for causCnt = 1, 5, 1 do
+		ret[#ret + 1] = '|-'
+		local waxString = " waxes ("
+		if (causCnt == 1) then waxString = " wax (" end
+		ret[#ret + 1] = "| " .. causCnt .. waxString .. (causCnt * 4) .. " points)"
+		
+		totalFailChance = totalFailChance * math.pow(1 - upgCausChance, 4)
+		local successChance = 1 - totalFailChance
+		ret[#ret + 1] = "| " .. roundPrecise(successChance * 100) .. "%"
+	end
+	
+	ret[#ret + 1] = '|}'
+	return table.concat(ret, '\n')
+end
+
+return {
+	generateWaxedProbabilityTable_Ability_NonCaustic = generateWaxedProbabilityTable_Ability_NonCaustic,
+	generateWaxedProbabilityTable_Ability_Caustic = generateWaxedProbabilityTable_Ability_Caustic
+}

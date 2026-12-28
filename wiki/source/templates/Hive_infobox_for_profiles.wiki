@@ -1,0 +1,38 @@
+<infobox>
+  <image source="image1">
+    <caption source="caption1"/>
+  </image>
+  <group>
+    <header>Bees</header>
+    <data source="gifteds:">
+      <label>Gifteds:</label>
+    </data>
+    <data source="best_gifted">
+      <label>Best gifted</label>
+    </data>
+    <data source="bee_count">
+      <label>Bee count</label>
+    </data>
+  </group>
+</infobox>
+<noinclude>
+Example usage:
+<pre>
+{{Hive infobox for profiles
+
+  | image1=Example
+
+  | caption1=Example
+
+  | gifteds:=Example
+
+  | best_gifted=Example
+
+  | bee_count=Example
+
+}}
+</pre>
+<templatedata>
+{"params":{"image1":{"suggested":true},"caption1":{"suggested":true},"gifteds:":{"suggested":true},"best_gifted":{"suggested":true},"bee_count":{"suggested":true}},"sets":[],"maps":{}}
+</templatedata>
+</noinclude>

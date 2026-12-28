@@ -1,0 +1,7 @@
+{| style="font-size:1.5vh; color:#000; width:100%; background:#9B412F; padding: 15px 0; border:none; color:#FFF; border-left:15px solid #F85833; margin-bottom:15px"
+|-
+|style="padding-left:10px; width:100px"|[[File:Rage Bee.png|100px|link= ]] 
+|style="padding: 0.25em 0.5em;"|'''''Bees like you belong in the spider cave.'''''
+
+<p style="padding-left:15px; color:rgba(240,200,160,0.9)">{{{1|You have been causing problems on our wiki by either not following our '''[[Editing Guidelines|<span style="color:rgba(255,255,255,0.9)">Editing Guidelines</span>]]''', not following our '''[[Codes#Notes_about_Comments|<span style="color:rgba(255,255,255,0.9)">code posting rules</span>]]''', being a disruptive user, or vandalizing pages. This is to warn you about your actions, and for you to make sure to not to do them again.}}}</p>
+|}

@@ -1,0 +1,73 @@
+<templatestyles src="Template:Infobox/styles.css" />
+<includeonly>
+<div class="infobox-template-container infobox-field-template-bg-2 infobox-field-template-border">
+<div class="infobox-template-title infobox-field-template-bg-1 text-stroke">{{{title|{{PAGENAME}}}}}</div>
+<div class="infobox-template-img-no-padding"><center>[[File:{{{image|}}}|275px]]
+</center></div>
+<div class="infobox-template-header infobox-field-template-bg-1">FIELD COLOR</div>
+<div class="infobox-template-row">{{{fieldcolor|}}}</div>
+<div class="infobox-template-header infobox-field-template-bg-1">BEE PREREQUISITES</div>
+<div class="infobox-template-row">{{{bees}}} {{#switch:{{{bees}}}|#Default=bees|none|None|no|No|0|n= }}</div>
+{{#if:{{{nectar|}}}|
+<div class="infobox-template-header infobox-field-template-bg-1">NECTAR TYPE</div>
+<div class="infobox-template-row">{{i|{{{nectar}}} Vial}}{{{nectar}}} Nectar</div>
+|}}{{#if:{{{width|}}}|
+<div class="infobox-template-cell-container">
+<div class="infobox-template-half-cell">
+<div class="infobox-template-header infobox-field-template-bg-1">FIELD DIMENSIONS</div>
+<div class="infobox-template-row">{{{width}}} × {{{height}}} flowers</div>
+</div>
+<div class="infobox-template-half-cell">|}}
+<div class="infobox-template-header infobox-field-template-bg-1">FLOWER COUNT</div>
+<div class="infobox-template-row">{{#if:{{{flowercount|}}}|{{{flowercount}}}|{{#expr:{{{width}}}*{{{height}}}}}}}</div>
+{{#if:{{{width|}}}|</div>
+</div>|}}
+<div class="infobox-template-header infobox-field-template-bg-1">BEE PREFERENCES</div>
+<div class="infobox-template-cell-container">
+<div class="infobox-template-half-cell">
+<div class="infobox-template-header infobox-field-template-bg-1">LIKE</div>
+<div class="infobox-template-row">{{{like|{{#invoke:Field Preferences|beeicons|{{{title|{{PAGENAME}}}}}|liked}}}}}</div>
+</div>
+<div class="infobox-template-half-cell">
+<div class="infobox-template-header infobox-field-template-bg-1">DISLIKE</div>
+<div class="infobox-template-row">{{{dislike|{{#invoke:Field Preferences|beeicons|{{{title|{{PAGENAME}}}}}|disliked}}}}}</div>
+</div>
+</div>
+</div>
+{{#ifeq:{{NAMESPACE}}|{{ns:0}}|[[Category:Locations]][[Category:Fields]]}}
+</includeonly>
+<includeonly>{{#ifeq:{{NAMESPACE}}|{{ns:0}}|[[Category:Locations]][[Category:Fields]]}}</includeonly>
+<noinclude>
+{{Field
+ | title = Sunflower Field
+ | image = Sunflower Field.png
+ | fieldcolor = White
+ | bees = None
+ | nectar = Invigorating
+ | flowercount = 200
+}}
+{{Documentation}}
+<templatedata>
+{
+	"params": {
+		"title": {
+			"description": "Not usually needed in mainspace pages"
+		},
+		"image": {},
+		"fieldcolor": {},
+		"bees": {},
+		"nectar": {},
+		"width": {},
+		"height": {},
+		"flowercount": {
+			"description": "Only needed for non-rectangular fields."
+		},
+		"like": {
+			"description": "Do not add in mainspace articles – use to display images of bees that like the field"
+		},
+		"dislike": {
+			"description": "Do not add in mainspace articles – use to display images of bees that like the field"
+		}
+	}
+}
+</templatedata></noinclude>

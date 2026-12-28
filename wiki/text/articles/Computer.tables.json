@@ -1,0 +1,31 @@
+[
+[
+"Puzzles",
+[
+[
+"Puzzle",
+"Guide",
+"Example",
+"Reward"
+],
+[
+"Puzzle 1",
+"Upon interacting with The Computer, Digital Bee will flash 4 symbols, acting as a code. Go to the Dandelion Field and use your collector to reveal and change to the appropriate symbols left to right, with the first symbol closest to the Sunflower Field. If done right, a sound will play, and the symbols are replaced with happy faces.",
+"Digital Bee signals ? * ~ {. Therefore, the first symbol is ?, then *, then ~, and last {.",
+"1 Royal Jelly, Honey"
+],
+[
+"Puzzle 2",
+"After the first puzzle is done, upon interacting with The Computer, Digital Bee will disappear, and begin teleporting around the Sunflower, Clover, and Mushroom Field. At a field, Digital Bee will continuously flash 3 symbols, & ~ *. Then, you will have to uncover the hidden symbols with your collector and change them into the right sequence. The combination is always: / Sunflower = & / Clover = * / Mushroom = ~ / When entered, the symbols will change into happy faces and a sound will play.",
+"N/A",
+"1 Royal Jelly, 8 Gumdrops"
+],
+[
+"Puzzle 3",
+"After the second puzzle is done, upon interacting with The Computer, Digital Bee will flash 4 letters. The 4 letters are Sunflower, Dandelion, Mushroom, and Clover. In each of the 4 fields, a symbol can be revealed with your collector. In the order of the fields flashed by Digital Bee, reveal the symbols left to right in the Blue Flower Field, with the first symbol closest to the 5 Bee Gate. If done right, a sound will play, and the symbols are replaced with happy faces.",
+"Digital Bee flashes DSMC. / Dandelion shows * / Sunflower shows & / Mushroom shows ? / Clover shows ~ / Therefore, the right combination in this example is *&?~.",
+"1 Atomic Treat / 8 Tickets"
+]
+]
+]
+]

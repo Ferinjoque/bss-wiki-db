@@ -1,0 +1,180 @@
+{| class=wikitable style="text-align:center; width:75%" align="center"
+!Honey Production with {{texttip|Science Enhancement|without any in-game clothing.}}
+|-
+|{{#tag:tabber|
+Levels 1-16=
+<table class=wikitable style="text-align:center;" align="center">
+<tr>
+<th>''Science Enhancement''
+<th>Production Rate
+<th>{{texttip|Honey per second (Basic Bee)|value still varies on other bees}}
+</tr>
+<tr>
+<td>1
+<td>{{#expr:25*1}}%
+<td>{{#expr:{{{honey|20}}} + {{{honey|20}}}*(.25*1)}}
+</tr>
+<tr>
+<td>2
+<td>{{#expr:25*2}}%
+<td>{{#expr:{{{honey|20}}} + {{{honey|20}}}*(.25*2)}}
+</tr>
+<tr>
+<td>3
+<td>{{#expr:25*3}}%
+<td>{{#expr:{{{honey|20}}} + {{{honey|20}}}*(.25*3)}}
+</tr>
+<tr>
+<td>4
+<td>{{#expr:25*4}}%
+<td>{{#expr:{{{honey|20}}} + {{{honey|20}}}*(.25*4)}}
+</tr>
+<tr>
+<td>5
+<td>{{#expr:25*5}}%
+<td>{{#expr:{{{honey|20}}} + {{{honey|20}}}*(.25*5)}}
+</tr>
+<tr>
+<td>6
+<td>{{#expr:25*6}}%
+<td>{{#expr:{{{honey|20}}} + {{{honey|20}}}*(.25*6)}}
+</tr>
+<tr>
+<td>7
+<td>{{#expr:25*7}}%
+<td>{{#expr:{{{honey|20}}} + {{{honey|20}}}*(.25*7)}}
+</tr>
+<tr>
+<td>8
+<td>{{#expr:25*8}}%
+<td>{{#expr:{{{honey|20}}} + {{{honey|20}}}*(.25*8)}}
+</tr>
+<tr>
+<td>9
+<td>{{#expr:25*9}}%
+<td>{{#expr:{{{honey|20}}} + {{{honey|20}}}*(.25*9)}}
+</tr>
+<tr>
+<td>10
+<td>{{#expr:25*10}}%
+<td>{{#expr:{{{honey|20}}} + {{{honey|20}}}*(.25*10)}}
+</tr>
+<tr>
+<td>11
+<td>{{#expr:25*11}}%
+<td>{{#expr:{{{honey|20}}} + {{{honey|20}}}*(.25*11)}}
+</tr>
+<tr>
+<td>12
+<td>{{#expr:25*12}}%
+<td>{{#expr:{{{honey|20}}} + {{{honey|20}}}*(.25*12)}}
+</tr>
+<tr>
+<td>13
+<td>{{#expr:25*13}}%
+<td>{{#expr:{{{honey|20}}} + {{{honey|20}}}*(.25*13)}}
+</tr>
+<tr>
+<td>14
+<td>{{#expr:25*14}}%
+<td>{{#expr:{{{honey|20}}} + {{{honey|20}}}*(.25*14)}}
+</tr>
+<tr>
+<td>15
+<td>{{#expr:25*15}}%
+<td>{{#expr:{{{honey|20}}} + {{{honey|20}}}*(.25*15)}}
+</tr>
+<tr>
+<td>16
+<td>{{#expr:25*16}}%
+<td>{{#expr:{{{honey|20}}} + {{{honey|20}}}*(.25*16)}}
+</tr>
+</table>
+{{!}}-{{!}}
+Levels 17-31=
+<table class=wikitable style="text-align:center;" align="center">
+<tr>
+<th>''Science Enhancement''
+<th>Production Rate
+<th>{{texttip|Honey per second (Basic Bee)|value still varies on other bees}}
+</tr>
+<tr>
+<td>17
+<td>{{#expr:25*17}}%
+<td>{{#expr:{{{honey|20}}} + {{{honey|20}}}*(.25*17)}}
+</tr>
+<tr>
+<td>18
+<td>{{#expr:25*18}}%
+<td>{{#expr:{{{honey|20}}} + {{{honey|20}}}*(.25*18)}}
+</tr>
+<tr>
+<td>19
+<td>{{#expr:25*19}}%
+<td>{{#expr:{{{honey|20}}} + {{{honey|20}}}*(.25*19)}}
+</tr>
+<tr>
+<td>20
+<td>{{#expr:25*20}}%
+<td>{{#expr:{{{honey|20}}} + {{{honey|20}}}*(.25*20)}}
+</tr>
+<tr>
+<td>21
+<td>{{#expr:25*21}}%
+<td>{{#expr:{{{honey|20}}} + {{{honey|20}}}*(.25*21)}}
+</tr>
+<tr>
+<td>22
+<td>{{#expr:25*22}}%
+<td>{{#expr:{{{honey|20}}} + {{{honey|20}}}*(.25*22)}}
+</tr>
+<tr>
+<td>23
+<td>{{#expr:25*23}}%
+<td>{{#expr:{{{honey|20}}} + {{{honey|20}}}*(.25*23)}}
+</tr>
+<tr>
+<td>24
+<td>{{#expr:25*24}}%
+<td>{{#expr:{{{honey|20}}} + {{{honey|20}}}*(.25*24)}}
+</tr>
+<tr>
+<td>25
+<td>{{#expr:25*25}}%
+<td>{{#expr:{{{honey|20}}} + {{{honey|20}}}*(.25*25)}}
+</tr>
+<tr>
+<td>26
+<td>{{#expr:25*26}}%
+<td>{{#expr:{{{honey|20}}} + {{{honey|20}}}*(.25*26)}}
+</tr>
+<tr>
+<td>27<gallery type="slider">
+</gallery>
+<td>{{#expr:25*27}}%
+<td>{{#expr:{{{honey|20}}} + {{{honey|20}}}*(.25*27)}}
+</tr>
+<tr>
+<td>28
+<td>{{#expr:25*28}}%
+<td>{{#expr:{{{honey|20}}} + {{{honey|20}}}*(.25*28)}}
+</tr>
+<tr>
+<td>29
+<td>{{#expr:25*29}}%
+<td>{{#expr:{{{honey|20}}} + {{{honey|20}}}*(.25*29)}}
+</tr>
+<tr>
+<td>30
+<td>{{#expr:25*30}}%
+<td>{{#expr:{{{honey|20}}} + {{{honey|20}}}*(.25*30)}}
+</tr>
+<tr>
+<td>31
+<td>{{#expr:25*31}}%
+<td>{{#expr:{{{honey|20}}} + {{{honey|20}}}*(.25*31)}}
+</tr>
+</table>
+
+}}
+|}

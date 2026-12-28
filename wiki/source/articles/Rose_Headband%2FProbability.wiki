@@ -1,0 +1,5 @@
+The tables below give the probability of a stat of Rose Headband falling within a more precise range, and being upgraded within a more precise range by a wax point. Note that only stats that have a range of base/upgrade stats are shown. 
+
+Due to the size of the tables affecting readability, it has been moved to a separate subpage.
+
+{{#invoke:Beequip Stats|main|GetProbabilityTables|Rose Headband|false}}

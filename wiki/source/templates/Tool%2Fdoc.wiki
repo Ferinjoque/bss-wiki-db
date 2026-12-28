@@ -1,0 +1,54 @@
+==Usage==
+{|class=wikitable align=center width=100%
+!Parameter
+!Accepted Inputs
+!Description
+|-
+|style="font-family:monospace; text-align:center"|image
+|style="font-family:monospace; text-align:center"|image file
+|shows image profile of a pollen collector.
+|-
+|style="font-family:monospace; text-align:center"|price
+|style="font-family:monospace; text-align:center"|number
+|shows price required to buy a pollen collector.
+|-
+|style="font-family:monospace; text-align:center"|store
+|style="font-family:monospace; text-align:center"|name
+|shows location where the pollen collector is seen/bought.
+|-
+|style="font-family:monospace; text-align:center"|range
+|style="font-family:monospace; text-align:center"|number
+|shows the pollen collection covers the field. Range is counted by how many the pollen collector collects.
+|-
+|style="font-family:monospace; text-align:center"|image
+|style="font-family:monospace; text-align:center"|image file
+|shows image profile of a bear.
+|-
+|style="font-family:monospace; text-align:center"|pattern
+|style="font-family:monospace; text-align:center"|surround, line, single
+|shows the collecting pattern of the pollen collector.
+|-
+|style="font-family:monospace; text-align:center"|time
+|style="font-family:monospace; text-align:center"|number
+|shows the rate of collection.
+|-
+|style="font-family:monospace; text-align:center"|collectbase
+|style="font-family:monospace; text-align:center"|number
+|shows how many pollen it collects per flower tile.
+|-
+|style="font-family:monospace; text-align:center"|whitemultiplier
+|style="font-family:monospace; text-align:center"|number
+|white pollen multiplier
+|-
+|style="font-family:monospace; text-align:center"|redmultiplier
+|style="font-family:monospace; text-align:center"|number
+|red pollen multiplier
+|-
+|style="font-family:monospace; text-align:center"|bluemultiplier
+|style="font-family:monospace; text-align:center"|number
+|blue pollen multiplier
+|-
+|style="font-family:monospace; text-align:center"|specialmultiplier
+|style="font-family:monospace; text-align:center"|word
+|shows description of the pollen collector about color-based multipliers.
+|}

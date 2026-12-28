@@ -1,0 +1,203 @@
+-- General functions that are useful nearly everywhere, placed in one file to import
+
+-- DECLARATIONS
+local p = {}
+
+-- libraries
+local getArgs = require('Dev:Arguments').getArgs
+
+-- global functions
+local append, concat, floor, abs = table.insert, table.concat, math.floor, math.abs
+
+-- TABLE FUNCTIONS
+-- helper function that is similar to `pairs()`, but sorts the output
+function p.spairs(t, order)
+    -- collect the keys
+    local keys = {}
+    for k in pairs(t) do keys[#keys+1] = k end
+
+    -- if order function given, sort by it by passing the table and keys a, b,
+    -- otherwise just sort the keys 
+    if order then
+        table.sort(keys, function(a,b) return order(t, a, b) end)
+    else
+        table.sort(keys)
+    end
+
+    -- return the iterator function
+    local i = 0
+    return function()
+        i = i + 1
+        if keys[i] then
+            return keys[i], t[keys[i]]
+        end
+    end
+end
+
+-- copy a table
+-- Source - http://lua-users.org/wiki/CopyTable
+function deepcopy(orig, copies)
+    copies = copies or {}
+    local orig_type = type(orig)
+    local copy
+    if orig_type == 'table' then
+        if copies[orig] then
+            copy = copies[orig]
+        else
+            copy = {}
+            copies[orig] = copy
+            for orig_key, orig_value in next, orig, nil do
+                copy[deepcopy(orig_key, copies)] = deepcopy(orig_value, copies)
+            end
+            setmetatable(copy, deepcopy(getmetatable(orig), copies))
+        end
+    else -- number, string, boolean, etc
+        copy = orig
+    end
+    return copy
+end
+p.deepcopy = deepcopy
+
+-- get size of table
+function p.getTableSize(t)
+    local count = 0
+    for _, _ in pairs(t) do
+        count = count + 1
+    end
+    return count
+end
+
+-- STRING FUNCTION
+-- hash a string (for seed generation)
+function p.hash(str)
+    local h = 5381
+
+    for i = 1, #str do
+       h = mth_fmod(h*32 + h + str:byte(i), MOD)
+    end
+    return h
+end
+
+-- split a string with a separator
+-- note: fails if sep has #, {, or }
+-- adapted from https://stackoverflow.com/questions/1426954/split-string-in-lua
+function p.split(inputstr, sep) 
+	sep = sep or '%s' 
+	local t = {}  
+	for field, s in string.gmatch(inputstr, "([^"..sep.."]*)("..sep.."?)") do 
+		table.insert(t, field)  
+		if (s == "") then 
+			return t 
+		end 
+	end 
+end
+
+-- MISC FUNCTIONS
+-- dealing with truthy/falsy value
+function p.conditional(value, falseTable)
+	local falsy = (type(falseTable) == "table" and falseTable) or {0, "", false}
+	for _, fal in pairs(falsy) do 
+		if (value == fal) then
+			return false
+		end
+	end
+	return (value ~= nil) 
+end
+
+-- copied from https://stackoverflow.com/questions/46535491/changing-number-as-a-word-to-the-number-value
+local num = {'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven',
+   'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen'}
+local tens = {'twenty', 'thirty', 'forty', 'fifty', 'sixty', 'seventy', 'eighty', 'ninety'}
+local bases = {{floor(1e18), ' quintillion'}, {floor(1e15), ' quadrillion'}, {floor(1e12), ' trillion'},
+   {floor(1e9), ' billion'}, {1000000, ' million'}, {1000, ' thousand'}, {100, ' hundred'}}
+
+local insert_word_AND = true  -- 101 = "one hundred and one" / "one hundred one"
+
+-- Helper function
+function p._intToNumString(n)
+   -- Returns a string (spelling of integer number n)
+   -- n should be from -2^53 to 2^53  (-2^63 < n < 2^63 for integer argument in Lua 5.3)
+   local str = {}
+   if n < 0 then
+      append(str, "minus")
+   end
+   n = floor(abs(n))
+   if n == 0 then
+      return "zero"
+   end
+   if n >= 1e21 then
+      append(str, "infinity")
+   else
+      local AND
+      for _, base in ipairs(bases) do
+         local value = base[1]
+         if n >= value then
+            append(str, p._intToNumString(n / value)..base[2])
+            n, AND = n % value, insert_word_AND or nil
+         end
+      end
+      if n > 0 then
+         append(str, AND and "and")   -- a nice pun !
+         append(str, num[n] or tens[floor(n/10)-1]..(n%10 ~= 0 and '-'..num[n%10] or ''))
+      end
+   end
+   return concat(str, ' ')
+end
+
+function p.intToNumString(frame)
+	local args = getArgs(frame, {
+		frameOnly = true,
+		removeBlanks = true,
+	})
+	
+	if (tonumber(args[1]) == nil) then
+		return error("[[Module:Utility]] error! Argument is not a number.<br>Given argument:" .. args[1])
+	end
+	return intToNumString(tonumber(args[1]))
+end
+
+-- round to an interval (default to 1)
+-- example: 23.45 round to 1 -> 23
+-- 23.45 round to 0,1 -> 23.5
+-- 23.45 round to 10 -> 20
+function p.roundWithInterval(num, interval)
+	interval = interval or 1
+	return math.floor(num / interval + 0.5) * interval
+end
+
+-- round to a digit (default to 4)
+-- positive: round to 10, 100,...
+-- negative: round to 0.1, 0.01,...
+function p.roundToDigit(num, digit)
+	digit = digit or 4
+	return p.roundWithInterval(num, math.pow(10, digit))
+end
+
+-- round to first "digits" decimals after first non-zero decimal (default to 2)
+-- clamp the value between minDigits and maxDigits
+function p.roundToNonZeroDecimal(num, digits, minDigits, maxDigits)
+	digits = digits or 2
+	local decimals = math.abs(num) % 1
+	local safeLog10 = function (a)
+		if (a <= 0) then return 0 end
+		return math.log10(a)
+	end
+	local rnddigits = -(math.ceil(-safeLog10(decimals)) + digits - 1)
+	if (minDigits) then rnddigits = math.max(rnddigits, -minDigits) end
+	if (maxDigits) then rnddigits = math.min(rnddigits, -maxDigits) end
+	return p.roundToDigit(num, rnddigits)
+end
+
+-- greatest common divisor
+function p.gcd(a, b)
+	if (b == 0) then return a
+	else return p.gcd(b, a % b)
+	end
+end
+
+-- lowest common multiplier
+function p.lcm(a, b)
+	return a * b / p.gcd(a, b)
+end
+
+return p

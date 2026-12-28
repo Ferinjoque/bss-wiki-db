@@ -1,0 +1,30 @@
+{{Beequip}}
+__TOC__
+The {{Color|Candy Ring}} is a [[Bond|level]] 14 [[Beequip]]. It has an equip limit of one. There is no color requirement. It can only be equipped to [[Stubborn Bee|Stubborn]], [[Bumble Bee|Bumble]], [[Honey Bee|Honey]], [[Diamond Bee|Diamond]], [[Festive Bee|Festive]] and [[Gummy Bee|Gummy]] [[bees]]. 
+{{clear}}
+== Possible Stats ==
+{{BeequipStatsTable}}
+== Probabilities ==
+The tables below give the probability of a stat of Candy Ring falling within a given range, and being upgraded within a given range by a wax point. Note that only stats that have a range of base/upgrade stats are shown. 
+
+For smaller ranges, see [[/Probability|the linked subpage]].
+
+{{#invoke:Beequip Stats|main|GetProbabilityTables|Candy Ring|true}}
+==Ways to Obtain==
+* Can be purchased from [[Dapper Bear's Shop|Dapper Bear's Beequip Shop]].
+* As a reward from the [[Ant Challenge]].
+* As a reward from the [[Robo Bear Challenge]].
+* As a drop from {{Cost|Hydroponic Planter|4=0}} in the [[Stump Field]], [[Blue Flower Field]], [[Sunflower Field]], and the [[Pine Tree Forest]].
+* As a drop from {{Cost|Petal Planter|4=0}}.
+=== Outdated Methods ===
+{| class="mw-collapsible mw-collapsed article-table"
+|+
+|-
+|
+* As a reward from completing [[Gummy Bear|Gummy Bear's]] Beesmas Summer or Winter 2024 quests.
+|}
+{{Items}}
+[[Category:Beequips]]
+[[Category:Items]]
+[[Category:Inventory]]
+[[zh-tw:糖果戒指]]

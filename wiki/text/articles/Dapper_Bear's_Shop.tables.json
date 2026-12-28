@@ -1,0 +1,362 @@
+[
+[
+"Planter Shop",
+[
+[
+"Item",
+"Cost",
+"Description"
+],
+[
+"Plastic Planter",
+"750,000 Honey / 3 Magic Beans / 1 Soft Wax",
+"A reusable planter that grows in about 2 hours. Stores around 250k Pollen. Harvest to collect random items and Nectar boosts!"
+],
+[
+"Candy Planter",
+"5,000,000 Honey / 5 Magic Beans / 30 Gumdrops / 3 Jelly Beans / 5 Soft Waxes",
+"Alone, grows in about 4 hours and stores around 1 million Pollen. Grants bonus Gumdrops and Jellybeans. / Grows 25% faster in the Strawberry Field / Pineapple Patch, and Coconut Field. / Gives 10% bonus White pollen from harvests. / Grants +20% Motivating Nectar"
+],
+[
+"Tacky Planter",
+"50,000,000 Honey / 10 Magic Beans / 1 Purple Potion / 5 Hard Waxes / 20 Soft Waxes",
+"Alone, grows in about 8 hours and stores around 15 million Pollen. Grants bonus Field Dice and Sunflower Seeds. / Grows 25% faster and grants +100% Pollen in the starting zone. / Grants +25% Satisfying and Comforting Nectar"
+],
+[
+"Pesticide Planter",
+"750,000,000 Honey / 25 Magic Beans / [Neonberry] 25 Neonberries / 15 Glues / 3 Caustic Waxes / 10 Hard Waxes",
+"Alone, grows in about 10 hours and stores around 200m Pollen. Grants bonus Bitterberries and Neonberries. / Grows 30% faster and grants +50% pollen on harvest in the 5 Bee Zone. / Bees with mutations are 25% more likely to sip Nectar from this. / Grants +30% Satisfying and Motivating Nectar"
+],
+[
+"The Planter Of Plenty",
+"100T Honey / 500 Magic Beans / 100 Super Smoothies / 100 Swirled Waxes / 100 Caustic Waxes / 25 Turpentines",
+"Alone, grows in about 16 hours and stores around 1 trillion Pollen. Grants many bonus items, including Neonberries, Waxes, and Turpentine. / Grows 50% faster and grants +50% more pollen on harvest in the Pepper Patch and Stump, Coconut, and Mountain Top Fields. / Gifted bees are 50% more likely to sip Nectar from this. / Grants +50% of all Nectar types"
+]
+]
+],
+[
+"Beequip Shop",
+[
+[
+"Beequip",
+"Minimum Cost",
+"Maximum Cost",
+"Slots Available"
+],
+[
+"Autumn Sunhat",
+"10B Honey / 75 Tickets",
+"10T Honey / 150 Tickets",
+"3, 4, 5, 6"
+],
+[
+"Bandage",
+"250K Honey / 5 Tickets",
+"20M Honey / 15 Tickets",
+"1, 2, 3, 4"
+],
+[
+"Bang Snap",
+"100M Honey / Unknown Tickets",
+"100B Honey / 100 Tickets",
+"5, 6"
+],
+[
+"Bead Lizard",
+"50M Honey / 25 Tickets",
+"50B Honey / 70 Tickets",
+"5, 6"
+],
+[
+"Beret",
+"100M Honey / Unknown Tickets",
+"100B Honey / 75 Tickets",
+"5, 6"
+],
+[
+"Bottle Cap",
+"2.5M Honey / 10 Tickets",
+"2.5B Honey / 25 Tickets",
+"1, 2, 3, 4"
+],
+[
+"Camo Bandana",
+"10M Honey / 15 Tickets",
+"10B Honey / 60 Tickets",
+"3, 4, 5, 6"
+],
+[
+"Camphor Lip Balm",
+"400M Honey / 25 Tickets",
+"400B Honey / 75 Tickets",
+"3, 4, 5, 6"
+],
+[
+"Candy Ring",
+"1B Honey / 100 Tickets",
+"1T Honey / 200 Tickets",
+"3, 4, 5, 6"
+],
+[
+"Charm Bracelet",
+"500M Honey / 50 Tickets",
+"500B Honey / 150 Tickets",
+"5, 6"
+],
+[
+"Demon Talisman",
+"1B Honey / 400 Tickets",
+"1T Honey / 650 Tickets",
+"4, 5, 6"
+],
+[
+"Kazoo",
+"100M Honey / 75 Tickets",
+"100B Honey / 100 Tickets",
+"5, 6"
+],
+[
+"Paperclip",
+"20M Honey / 15 Tickets",
+"20B Honey / 75 Tickets",
+"1, 2, 3, 4, 5"
+],
+[
+"Pink Eraser",
+"250M Honey / 50 Tickets",
+"250B Honey / 100 Tickets",
+"3, 4, 5, 6"
+],
+[
+"Rose Headband",
+"500M Honey / 75 Tickets",
+"500B Honey / 100 Tickets",
+"3, 4, 5, 6"
+],
+[
+"Smiley Sticker",
+"10M Honey / 15 Tickets",
+"15B Honey / 75 Tickets",
+"2, 3, 4, 5, 6"
+],
+[
+"Sweatband",
+"1M Honey / 5 Tickets",
+"1B Honey / 25 Tickets",
+"2, 3, 4, 5"
+],
+[
+"Thimble",
+"250K Honey / 5 Tickets",
+"20M Honey / 15 Tickets",
+"1, 2, 3, 4"
+],
+[
+"Thumbtack",
+"10M Honey / 10 Tickets",
+"10B Honey / 45 Tickets",
+"2, 3, 4, 5"
+],
+[
+"Whistle",
+"100M Honey / 75 Tickets",
+"100B Honey / 100 Tickets",
+"4, 5, 6"
+]
+]
+],
+[
+"Beequip Shop",
+[
+[
+"Beequip",
+"Slot 1",
+"Slot 2",
+"Slot 3",
+"Slot 4",
+"Slot 5",
+"Slot 6"
+],
+[
+"Autumn Sunhat",
+"N/A",
+"N/A",
+"0-2 stars",
+"0-3 stars",
+"2-4 stars",
+"2-5 stars"
+],
+[
+"Bandage",
+"0-2 stars",
+"2-4 stars",
+"3-5 stars",
+"4-5 stars",
+"N/A",
+"N/A"
+],
+[
+"Bang Snap",
+"N/A",
+"N/A",
+"N/A",
+"N/A",
+"Unknown",
+"2-5 stars"
+],
+[
+"Bead Lizard",
+"N/A",
+"N/A",
+"N/A",
+"N/A",
+"0-3 stars",
+"2-5 stars"
+],
+[
+"Beret",
+"N/A",
+"N/A",
+"N/A",
+"N/A",
+"2-4 stars",
+"3-5 stars"
+],
+[
+"Bottle Cap",
+"0-1 stars",
+"1-3 stars",
+"3-4 stars",
+"4-5 stars",
+"N/A",
+"N/A"
+],
+[
+"Camo Bandana",
+"N/A",
+"N/A",
+"0-2 stars",
+"0-2 stars",
+"2-4 stars",
+"4-5 stars"
+],
+[
+"Camphor Lip Balm",
+"N/A",
+"N/A",
+"0-2 stars",
+"0-3 stars",
+"2-4 stars",
+"3-5 stars"
+],
+[
+"Candy Ring",
+"N/A",
+"N/A",
+"0-2 stars",
+"0-3 stars",
+"2-4 stars",
+"2-5 stars"
+],
+[
+"Charm Bracelet",
+"N/A",
+"N/A",
+"N/A",
+"N/A",
+"0-2 stars",
+"2-5 stars"
+],
+[
+"Demon Talisman",
+"N/A",
+"N/A",
+"N/A",
+"0-2 stars",
+"0-5 stars",
+"2-5 stars"
+],
+[
+"Kazoo",
+"N/A",
+"N/A",
+"N/A",
+"N/A",
+"0-2 stars",
+"2-5 stars"
+],
+[
+"Paperclip",
+"0-1 stars",
+"0-2 stars",
+"1-4 stars",
+"3-4 stars",
+"4-5 stars",
+"N/A"
+],
+[
+"Pink Eraser",
+"N/A",
+"N/A",
+"0-2 stars",
+"1-3 stars",
+"2-4 stars",
+"3-5 stars"
+],
+[
+"Rose Headband",
+"N/A",
+"N/A",
+"0-2 stars",
+"0-3 stars",
+"2-4 stars",
+"3-5 stars"
+],
+[
+"Smiley Sticker",
+"N/A",
+"0-1 stars",
+"0-2 stars",
+"2-4 stars",
+"3-5 stars",
+"4-5 stars"
+],
+[
+"Sweatband",
+"N/A",
+"0-2 stars",
+"2-4 stars",
+"3-4 stars",
+"4-5 stars",
+"N/A"
+],
+[
+"Thimble",
+"0-2 stars",
+"2-4 stars",
+"3-5 stars",
+"4-5 stars",
+"N/A",
+"N/A"
+],
+[
+"Thumbtack",
+"N/A",
+"0-2 stars",
+"2-4 stars",
+"3-4 stars",
+"4-5 stars",
+"N/A"
+],
+[
+"Whistle",
+"N/A",
+"N/A",
+"N/A",
+"0-2 stars",
+"1-3 stars",
+"3-5 stars"
+]
+]
+]
+]

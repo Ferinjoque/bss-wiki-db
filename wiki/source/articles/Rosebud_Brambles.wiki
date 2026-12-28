@@ -1,0 +1,44 @@
+{{Update}}
+
+
+'''Rosebud Brambles''' is the name of the [[Anomaly]] that spawns in the [[Rose Field]]. It can be activated through [[Runes]] on the right wall of the [[Red HQ]].
+
+==Mechanics==
+A Rosebud will spawn in the center of the Rose Field, as it summons Brambles in the two opposite sides of the field that start to engulf the field. The players must fend off Brambles in order to upgrade the level of the Rosebud. The higher the level, the more rewards the players can get.
+
+==Mobs==
+*Rosebud
+*Brambles
+*Tenacious Brambles
+*Regenerating Brambles
+
+==Ranked Rewards==
+After unlocking [[Badges#Hive Combo Badges|Hive Combo Ace]], the ranked version of Rosebud Brambles is unlocked. There are special rewards every time the player completes a Rosebud Bramble run with a 2 hour cooldown and a Rune Shape Change every 2 hours.
+{| class="mw-collapsible mw-collapsed fandom-table"
+!Rank
+!Rewards
+|-
+|1
+|TBA
+|-
+|2
+|TBA
+|-
+|3
+|TBA
+|-
+|4
+|TBA
+|-
+|5
+|TBA
+|}
+
+==Rewards==
+There are two different rewards. One are dropped by defeated Brambles and the other is the Rosebud's rewards.
+
+==Tips==
+*It is recommended to have as many Sprinklers active in the field due to a strong demand to collecting pollen to defeating brambles.
+*It is also recommended to have your hive build and equipment oriented in collecting Red Pollen due to its location.
+*Precise Bee is heavily recommended as it is capable of collecting pollen in large quantities and is useful in higher stages with the Regenerating Brambles.
+[[Category:Anomalies]]

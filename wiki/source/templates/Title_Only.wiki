@@ -1,0 +1,16 @@
+<infobox>
+  <title source="title1"/>
+</infobox>
+<noinclude>
+Example usage:
+<pre>
+{{Title Only
+
+  | title1=Example
+
+}}
+</pre>
+<templatedata>
+{"params":{"title1":{"suggested":true}},"sets":[],"maps":{}}
+</templatedata>
+</noinclude>

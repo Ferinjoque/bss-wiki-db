@@ -1,0 +1,11 @@
+Josh gets headshotted by his Ninja Bee and dies.mp4
+<br /><br /><br /><br />
+<div style="z-index:2;position:relative;transform: translate(0px,10px)">
+<div style="position:absolute;transform:translate(0px,-80px)">[[File:Ninja_Bee.png|200px]]</div>
+<div style="position:absolute;">[[File:Sniper_rifle_PNG3.png|200px]]</div>
+<div style="transform:translate(180px, 0px)">
+<div style="z-index:2;position:absolute;animation:joshbanreplay 0.1s linear infinite backwards;"><div style="position:static;font-size:5vh;">
+•
+</div></div></div></div>
+<div style="Position:relative;transform:translate(620px,-10px);">
+<div style="animation: joshded 0.001s 0.7s forwards linear; position:absolute;z-index:1;">[[File:Joshua.png|150px]]</div></div><br /><br /><br /><br /><br /><br /><br /><br /><br />

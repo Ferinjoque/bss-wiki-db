@@ -1,0 +1,43 @@
+{{Unobtainable}}
+{{Beequip}}
+{{Color|Icicles}} are a [[Bond|level]] 10 [[:Category:Beesmas|Beesmas]] [[beequip]]. They have an equip limit of two. They have a blue color requirement. They can only be equipped to bees that know the [[Ability Tokens#Bomb|Blue Bomb]] ability. 
+__TOC__
+{{clear}}
+== Possible Stats ==
+{{BeequipStatsTable}}
+== Probabilities ==
+The tables below give the probability of a stat of Icicles falling within a given range, and being upgraded within a given range by a wax point. Note that only stats that have a range of base/upgrade stats are shown. 
+
+For smaller ranges, see [[/Probability|the linked subpage]].
+
+{{#invoke:Beequip Stats|main|GetProbabilityTables|Icicles|true}}
+== Ways to Obtain ==
+'''There are currently no ways to obtain {{Cost|Icicles|||0}} without trading.'''
+===Outdated Ways===
+{| class="mw-collapsible mw-collapsed article-table"
+|+
+|-
+|
+*Buying the Beequip Bundle in [[Bee Bear’s Catalog]].
+*As a drop from a level 15 [[Snowbear]] during Beesmas 2021 and beyond.
+*As a reward for completing [[Gummy Bear]]'s Beesmas 2021 quest.
+* Purchasing the Jolly Jumbo Pack in the [[Robux Shop]]. 
+* As a drop from [[Rogue Vicious Bee]] during [[Beesmas]]. The higher level the Rogue Vicious Bee is, the higher chance it has of dropping Icicles.
+* As a drop from the [[Gift Boxes/2025|Intimidating Gift Box]].
+|}
+== Gallery ==
+<gallery>
+File:Screenshot 2023-05-16 194246.png|Icicles in the Beequip Case.
+File:Screenshot 2023-05-16 194157.png|Icicles equipped to a Vicious Bee.
+File:Screenshot 2024-08-02 210538.png|A Rogue Vicious Bee dropping icicles. 
+</gallery>
+== Trivia ==
+* Briefly after Beesmas 2020 ended, all Beesmas beequips were made unobtainable with the exception of Icicles from Rogue Vicious Bee, which were accidentally left behind. This was quickly fixed, however.
+** This makes the Icicles the first Beequip obtainable outside of Beesmas with the [[Poinsettia]] being the second.
+* Previously it used to have a max cap of 3, but this was changed in an unknown update to 2 only, however anyone who had 3 equipped already keeps them equipped.
+{{Items}}
+[[Category:Beequips]]
+[[Category:Beesmas]]
+[[Category:Items]]
+[[Category:Blue]]
+[[zh-tw:冰錐]]

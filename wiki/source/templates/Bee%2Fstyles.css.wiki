@@ -1,0 +1,771 @@
+.templateBeeDefault {
+	font-size: 14px; 
+	width: 300px;
+	background-color: #e3dab0;
+	padding: 0; 
+	border: none !important; 
+	color: #000;
+}
+
+.templateBeeRedBackground {
+	background-color: #EF9A9A;
+}
+
+.templateBeeBlueBackground {
+	background-color: #90CAF9;
+}
+
+.templateBeeTitle {
+	font-size: 2vh; 
+	text-align: center; 
+	padding: 15px 0;
+	background-color: #ceab10;
+	color: #000;
+}
+
+.templateBeeHeader {
+	font-size: 1.5vh;
+	text-align: center;
+	background-color: #ceab10;
+	color: #000;
+}
+
+.templateBeeEventText {
+	background-color: #337800;
+	color: #fff;
+}
+
+.templateBeeRareText {
+	background-color: #fff;
+}
+
+.templateBeeEpicText {
+	background-color: #FFD500;
+}
+
+.templateBeeLegendaryText {
+	background-color: #00ced8;
+}
+
+.templateBeeMythicText { 
+	background-color: #a0a0ec;
+}
+
+.templateBeeTabber .wds-tabs__tab {
+	color: #989898;
+}
+
+.templateBeeTabber .wds-tabs__tab:hover {
+	color: #848482;
+}
+
+.templateBeeTabber .wds-tabs__tab.wds-is-current {
+	color: #0D98BA;
+}
+
+.templateBeeDesc {
+	text-align: center;
+	padding-left: 5px;
+}
+
+.templateBeeDefaultCell {
+    vertical-align: middle;
+	padding-left: 5px;
+}
+
+.templateBeeStatCell {
+	padding:5px 0; 
+	text-align:center; 
+}
+
+.templateBeeGoodStat {
+	background-color: #77e278;
+}
+
+.templateBeeBadStat {
+	background-color: #e2777d;	
+}
+
+.templateBeeDefaultStripeTable {
+	text-align: center;
+	margin: auto;
+}
+
+.templateBeeLeftStripeBar {
+	padding: 42.5px 24px; 
+	color: #000; 
+	float: left; 
+	border-radius: 10px 0 0 0;
+	background-color: #FFF;
+}
+
+.templateBeeMiddleStripeBar {
+	padding: 42.5px 23px; 
+	color: #000; 
+	float: left;
+	background-color: #000;
+}
+
+.templateBeeRightStripeBar {
+	padding: 42.5px 24px; 
+	color: #000; 
+	float: left; 
+	border-radius: 0 10px 0 0;
+	background-color: #FFF;
+}
+
+.templateBeeSeparator1 {
+	margin: 0;
+}
+
+.templateBeeSeparator2 {
+	clear: left;
+	padding: 0;
+}
+
+.templateBeeColorBox {
+	background: #FFF; 
+	padding: 5px 0 5px 10px; 
+	color: #000; 
+	margin: 0 auto; 
+	border-radius: 0 0 10px 10px;
+}
+
+.templateBeeSkinColorHeader {
+	margin: 0 auto; 
+	font-weight: 700; 
+	font-size: 150%; 
+	font-family: Source Sans Pro;
+}
+
+.templateBeeSkinColorText {
+	margin: 0 auto;
+	font-size: 90%;
+	height: 15px; 
+}
+
+.templateBeeSkinColorText1 {
+	line-height: 150%;
+}
+
+.templateBeeSkinColorText2 {
+	line-height: 100%;
+}
+
+.templateBeeSkinColorText3 {
+	line-height: 50%;
+}
+
+
+/*
+	--black: 
+rgb(27, 42, 53);
+
+	--yellow: 
+rgb(229, 207, 56);
+
+	--grey: 
+rgb(159, 159, 159);
+
+	--white: 
+rgb(241, 241, 241);
+
+	--lionorange: 
+rgb(229, 178, 56);
+
+	--tabbyorange: 
+rgb(249, 157, 39);
+
+	--tabbybrown: 
+rgb(100, 73, 38);
+
+	--ragepeach: 
+rgb(231, 167, 105);
+
+	--maroon: 
+rgb(157, 41, 22);
+
+	--blue: 
+rgb(59, 142, 209);
+
+	--red: 
+rgb(243, 73, 45);
+
+	--darkblue: 
+rgb(59, 94, 157);
+
+	--lightblue: 
+rgb(175, 215, 246);
+
+	--green: 
+rgb(50, 190, 78);
+
+	--teal: 
+rgb(33, 255, 172);
+
+	--pink: 
+rgb(242, 129, 255);
+
+	--babyblue: 
+rgb(136, 220, 232);
+
+	--bearbrown: 
+rgb(160, 95, 53);
+	
+*/
+
+
+/* Bee color stripes */
+/* I don't have any ideas on how to parse the variables without JS */
+/* So this will suffice */
+.templateBeeBasicBeeSkinColor1 {
+	background-color: rgb(229, 207, 56);
+}
+
+.templateBeeBasicBeeSkinColor2 {
+	background-color: rgb(27, 42, 53);
+}
+
+.templateBeeBasicBeeSkinColor3 {
+	background-color: rgb(229, 207, 56);
+}
+
+.templateBeeBomberBeeSkinColor1 {
+	background-color: #f1f1f1;
+}
+
+.templateBeeBomberBeeSkinColor2 {
+	background-color: #1b2a35;
+}
+
+.templateBeeBomberBeeSkinColor3 {
+	background-color: #f1f1f1;
+}
+
+.templateBeeBraveBeeSkinColor1 {
+	background-color: #9f9f9f;
+}
+
+.templateBeeBraveBeeSkinColor2 {
+	background-color: #f1f1f1;
+}
+
+.templateBeeBraveBeeSkinColor3 {
+	background-color: #9f9f9f;
+}
+
+.templateBeeBumbleBeeSkinColor1 {
+	background-color: #1b2a35;
+}
+
+.templateBeeBumbleBeeSkinColor2 {
+	background-color: #3b8ed1;
+}
+
+.templateBeeBumbleBeeSkinColor3 {
+	background-color: #1b2a35;
+}
+
+.templateBeeCoolBeeSkinColor1 {
+	background-color: #3b5e9d;
+}
+
+.templateBeeCoolBeeSkinColor2 {
+	background-color: #3b8ed1;
+}
+
+.templateBeeCoolBeeSkinColor3 {
+	background-color: #3b5e9d;
+}
+
+.templateBeeHastyBeeSkinColor1 {
+	background-color: #f1f1f1;
+}
+
+.templateBeeHastyBeeSkinColor2 {
+	background-color: #e5cf38;
+}
+
+.templateBeeHastyBeeSkinColor3 {
+	background-color: #f1f1f1;
+}
+
+.templateBeeLookerBeeSkinColor1 {
+	background-color: #32be4e;
+}
+
+.templateBeeLookerBeeSkinColor2 {
+	background-color: #1b2a35;
+}
+
+.templateBeeLookerBeeSkinColor3 {
+	background-color: #32be4e;
+}
+
+.templateBeeRadBeeSkinColor1 {
+	background-color: #f1f1f1;
+}
+
+.templateBeeRadBeeSkinColor2 {
+	background-color: #f3492d;
+}
+
+.templateBeeRadBeeSkinColor3 {
+	background-color: #f1f1f1;
+}
+
+.templateBeeRascalBeeSkinColor1 {
+	background-color: #1b2a35;
+}
+
+.templateBeeRascalBeeSkinColor2 {
+	background-color: #f3492d;
+}
+
+.templateBeeRascalBeeSkinColor3 {
+	background-color: #1b2a35;
+}
+
+.templateBeeStubbornBeeSkinColor1 {
+	background-color: #1b2b36;
+}
+
+.templateBeeStubbornBeeSkinColor2 {
+	background-color: #fdffbc;
+}
+
+.templateBeeStubbornBeeSkinColor3 {
+	background-color: #1b2b36;
+}
+
+.templateBeeBubbleBeeSkinColor1 {
+	background-color: #afd7f6;
+}
+
+.templateBeeBubbleBeeSkinColor2 {
+	background-color: #3b8ed1;
+}
+
+.templateBeeBubbleBeeSkinColor3 {
+	background-color: #afd7f6;
+}
+
+.templateBeeBuckoBeeSkinColor1 {
+	background-color: #1b2a35;
+}
+
+.templateBeeBuckoBeeSkinColor2 {
+	background-color: #3b8ed1;
+}
+
+.templateBeeBuckoBeeSkinColor3 {
+	background-color: #1b2a35;
+}
+
+.templateBeeCommanderBeeSkinColor1 {
+	background-color: #32be4e;
+}
+
+.templateBeeCommanderBeeSkinColor2 {
+	background-color: #1b2a35;
+}
+
+.templateBeeCommanderBeeSkinColor3 {
+	background-color: #32be4e;
+}
+
+.templateBeeDemoBeeSkinColor1 {
+	background-color: #1b2a35;
+}
+
+.templateBeeDemoBeeSkinColor2 {
+	background-color: #e5cf38;
+}
+
+.templateBeeDemoBeeSkinColor3 {
+	background-color: #1b2a35;
+}
+
+.templateBeeExhaustedBeeSkinColor1 {
+	background-color: #1b2a36;
+}
+
+.templateBeeExhaustedBeeSkinColor2 {
+	background-color: #9f9f9f;
+}
+
+.templateBeeExhaustedBeeSkinColor3 {
+	background-color: #1b2a36;
+}
+
+.templateBeeFireBeeSkinColor1 {
+	background-color: #9d2916;
+}
+
+.templateBeeFireBeeSkinColor2 {
+	background-color: #f3492d;
+}
+
+.templateBeeFireBeeSkinColor3 {
+	background-color: #9d2916;
+}
+
+.templateBeeFrostyBeeSkinColor1 {
+	background-color: #f1f1f1;
+}
+
+.templateBeeFrostyBeeSkinColor2 {
+	background-color: #3b8ed1;
+}
+
+.templateBeeFrostyBeeSkinColor3 {
+	background-color: #f1f1f1;
+}
+
+.templateBeeHoneyBeeSkinColor1 {
+	background-color: #e5cf38;
+}
+
+.templateBeeHoneyBeeSkinColor2 {
+	background-color: #1b2a35;
+}
+
+.templateBeeHoneyBeeSkinColor3 {
+	background-color: #e5cf38;
+}
+
+.templateBeeRageBeeSkinColor1 {
+	background-color: #ab4334;
+}
+
+.templateBeeRageBeeSkinColor2 {
+	background-color: #f4492d;
+}
+
+.templateBeeRageBeeSkinColor3 {
+	background-color: #e7a669;
+}
+
+.templateBeeRileyBeeSkinColor1 {
+	background-color: #1b2a35;
+}
+
+.templateBeeRileyBeeSkinColor2 {
+	background-color: #f3492d;
+}
+
+.templateBeeRileyBeeSkinColor3 {
+	background-color: #1b2a35;
+}
+
+.templateBeeShockedBeeSkinColor1 {
+	background-color: #1b2a35;
+}
+
+.templateBeeShockedBeeSkinColor2 {
+	background-color: #f1f1f1;
+}
+
+.templateBeeShockedBeeSkinColor3 {
+	background-color: #1b2a35;
+}
+
+.templateBeeBabyBeeSkinColor1 {
+	background-color: #f1f1f1;
+}
+
+.templateBeeBabyBeeSkinColor2 {
+	background-color: #88dce8;
+}
+
+.templateBeeBabyBeeSkinColor3 {
+	background-color: #1b2a35;
+}
+
+.templateBeeCarpenterBeeSkinColor1 {
+	background-color: #966A55;
+}
+
+.templateBeeCarpenterBeeSkinColor2 {
+	background-color: #FFC812;
+}
+
+.templateBeeCarpenterBeeSkinColor3 {
+	background-color: #966A55;
+}
+
+.templateBeeDemonBeeSkinColor1 {
+	background-color: #1b2a35;
+}
+
+.templateBeeDemonBeeSkinColor2 {
+	background-color: #f3492d;
+}
+
+.templateBeeDemonBeeSkinColor3 {
+	background-color: #1b2a35;
+}
+
+.templateBeeDiamondBeeSkinColor1 {
+	background-color: #afd7f6;
+}
+
+.templateBeeDiamondBeeSkinColor2 {
+	background-color: #f1f1f1;
+}
+
+.templateBeeDiamondBeeSkinColor3 {
+	background-color: #afd7f6;
+}
+
+.templateBeeLionBeeSkinColor1 {
+	background-color: #e5b238;
+}
+
+.templateBeeLionBeeSkinColor2 {
+	background-color: #e5cf38;
+}
+
+.templateBeeLionBeeSkinColor3 {
+	background-color: #e5b238;
+}
+
+.templateBeeMusicBeeSkinColor1 {
+	background-color: #1b2a35;
+}
+
+.templateBeeMusicBeeSkinColor2 {
+	background-color: #f1f1f1;
+}
+
+.templateBeeMusicBeeSkinColor3 {
+	background-color: #1b2a35;
+}
+
+.templateBeeNinjaBeeSkinColor1 {
+	background-color: #1b2a35;
+}
+
+.templateBeeNinjaBeeSkinColor2 {
+	background-color: #1b2a35;
+}
+
+.templateBeeNinjaBeeSkinColor3 {
+	background-color: #1b2a35;
+}
+
+.templateBeeShyBeeSkinColor1 {
+	background-color: #9f9f9f;
+}
+
+.templateBeeShyBeeSkinColor2 {
+	background-color: #9f9f9f;
+}
+
+.templateBeeShyBeeSkinColor3 {
+	background-color: #9f9f9f;
+}
+
+.templateBeeBuoyantBeeSkinColor1 {
+	background-color: #1658bb;
+}
+
+.templateBeeBuoyantBeeSkinColor2 {
+	background-color: #b6b619;
+}
+
+.templateBeeBuoyantBeeSkinColor3 {
+	background-color: #1658bb;
+}
+
+.templateBeeFuzzyBeeSkinColor1 {
+	background-color: #ab8062;
+}
+
+.templateBeeFuzzyBeeSkinColor2 {
+	background-color: #ab8062;
+}
+
+.templateBeeFuzzyBeeSkinColor3 {
+	background-color: #ab8062;
+}
+
+.templateBeePreciseBeeSkinColor1 {
+	background-color: #450302;
+}
+
+.templateBeePreciseBeeSkinColor2 {
+	background-color: #cb4144;
+}
+
+.templateBeePreciseBeeSkinColor3 {
+	background-color: #840909;
+}
+
+.templateBeeSpicyBeeSkinColor1 {
+	background-color: #cf2013;
+}
+
+.templateBeeSpicyBeeSkinColor2 {
+	background-color: #2e0600;
+}
+
+.templateBeeSpicyBeeSkinColor3 {
+	background-color: #cf2013;
+}
+
+.templateBeeTadpoleBeeSkinColor1 {
+	background-color: #45c496;
+}
+
+.templateBeeTadpoleBeeSkinColor2 {
+	background-color: #2197A5;
+}
+
+.templateBeeTadpoleBeeSkinColor3 {
+	background-color: #45c496;
+}
+
+.templateBeeVectorBeeSkinColor1 {
+	background-color: #b7bcc8;
+}
+
+.templateBeeVectorBeeSkinColor2 {
+	background-color: #ffffff;
+}
+
+.templateBeeVectorBeeSkinColor3 {
+	background-color: #b7bcc8;
+}
+
+.templateBeeBearBeeSkinColor1 {
+	background-color: #a05f41;
+}
+
+.templateBeeBearBeeSkinColor2 {
+	background-color: #232313;
+}
+
+.templateBeeBearBeeSkinColor3 {
+	background-color: #a05f41;
+}
+
+.templateBeeCobaltBeeSkinColor1 {
+	background-color: #0000ff;
+}
+
+.templateBeeCobaltBeeSkinColor2 {
+	background-color: #ffffff;
+}
+
+.templateBeeCobaltBeeSkinColor3 {
+	background-color: #0000ff;
+}
+
+.templateBeeCrimsonBeeSkinColor1 {
+	background-color: #ff0000;
+}
+
+.templateBeeCrimsonBeeSkinColor2 {
+	background-color: #ffffff;
+}
+
+.templateBeeCrimsonBeeSkinColor3 {
+	background-color: #ff0000;
+}
+
+.templateBeeDigitalBeeSkinColor1 {
+	background-color: #717779;
+}
+
+.templateBeeDigitalBeeSkinColor2 {
+	background-color: #bab088;
+}
+
+.templateBeeDigitalBeeSkinColor3 {
+	background-color: #e7daaa;
+}
+
+.templateBeeFestiveBeeSkinColor1 {
+	background-color: #ad2222;
+}
+
+.templateBeeFestiveBeeSkinColor2 {
+	background-color: #227d3d;
+}
+
+.templateBeeFestiveBeeSkinColor3 {
+	background-color: #ad2222;
+}
+
+.templateBeeGummyBeeSkinColor1 {
+	background-color: #ff77f4;
+}
+
+.templateBeeGummyBeeSkinColor2 {
+	background-color: #1aff6b;
+}
+
+.templateBeeGummyBeeSkinColor3 {
+	background-color: #ff77f4;
+}
+
+.templateBeePhotonBeeSkinColor1 {
+	background-color: #e7ff2c;
+}
+
+.templateBeePhotonBeeSkinColor2 {
+	background-color: #f1f1f1;
+}
+
+.templateBeePhotonBeeSkinColor3 {
+	background-color: #e7ff2c;
+}
+
+.templateBeePuppyBeeSkinColor1 {
+	background-color: #ffe089;
+}
+
+.templateBeePuppyBeeSkinColor2 {
+	background-color: #453529;
+}
+
+.templateBeePuppyBeeSkinColor3 {
+	background-color: #ffe089;
+}
+
+.templateBeeTabbyBeeSkinColor1 {
+	background-color: #f99d28;
+}
+
+.templateBeeTabbyBeeSkinColor2 {
+	background-color: #634927;
+}
+
+.templateBeeTabbyBeeSkinColor3 {
+	background-color: #f99d28;
+}
+
+.templateBeeViciousBeeSkinColor1 {
+	background-color: #0e141e;
+}
+
+.templateBeeViciousBeeSkinColor2 {
+	background-color: #2f4e66;
+}
+
+.templateBeeViciousBeeSkinColor3 {
+	background-color: #0e141e;
+}
+
+.templateBeeWindyBeeSkinColor1 {
+	background-color: #f2ffff;
+}
+
+.templateBeeWindyBeeSkinColor2 {
+	background-color: #f2ffff;
+}
+
+.templateBeeWindyBeeSkinColor3 {
+	background-color: #f2ffff;
+}

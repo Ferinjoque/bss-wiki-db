@@ -1,0 +1,7 @@
+{{MessageBox
+|class = update
+|image = Waving-hand-sign_1f44b.png
+|header = Returning content
+|text = The following content is currently removed, but will be added back in a future update.
+|id = {{{id|returningcontent}}}
+}}<noinclude>{{Documentation}}[[Category:Notice Templates]]</noinclude>

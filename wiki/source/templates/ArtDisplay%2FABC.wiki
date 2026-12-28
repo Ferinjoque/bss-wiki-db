@@ -1,0 +1,14 @@
+<includeonly>{{ArtDisplay
+|BorderColor={{{BorderColor|black}}}
+|MaxHeight={{{MaxHeight|300px}}}
+|ImageDirection={{{ImageDirection|left}}}
+|Image={{{Image}}}
+|Description=
+{{#if:{{{Day|}}}|'''Day:''' {{{Day}}}<br/>|}}
+{{#if:{{{Artist|}}}|'''Artist:''' [[User:{{{Artist}}}|{{{Artist}}}]]<br/>|}}
+'''Prompt:''' {{{Prompts}}}<br/>
+{{#if:{{{Link|}}}|'''Post:''' [{{{Link}}} Link]<br/>|}}
+<br/>
+{{{Description}}}}}</includeonly><noinclude>
+{{ArtDisplay/ABC|Image=t182.png|Prompts=ena5|Description=me getting t182 in ena5 (this is for testing if it isn't obvious)}}
+</noinclude>

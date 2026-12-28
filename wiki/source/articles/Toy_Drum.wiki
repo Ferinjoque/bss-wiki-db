@@ -1,0 +1,51 @@
+{{Beequip}}
+A {{Color|Toy Drum}} is a [[Bond|level]] 7 [[:Category:Beesmas|Beesmas]] [[beequip]]. It has an equip limit of two. It has no color requirement. It can only be equipped to [[Brave Bee|Brave]], [[Demo Bee|Demo]], [[Bucko Bee|Bucko]], or [[Riley Bee|Riley]] [[Bees]]. 
+__TOC__
+{{clear}}
+== Possible Stats ==
+{{BeequipStatsTable}}
+== Probabilities ==
+The tables below at have a range of base/upgrade stats are shown. 
+
+For smaller ranges, see [[/Probability|the linked subpage]].
+
+{{#invoke:Beequip Stats|main|GetProbabilityTables|Toy Drum|true}}
+==Ways to Obtain ==
+
+*As a possible drop from the [[Stockings]].
+*Purchasing the Drummer Boy Bundle from [[Bee Bear's Catalog]] gives 1 Toy Drum + other items.
+**Purchasing the Lion's Royal Riches offer for {{Cost|Robux|800}} gave 1 Toy Drum + other items.
+
+===Outdated Ways===
+{| class="mw-collapsible mw-collapsed article-table"
+|+
+|-
+|
+*From certain [[Gift Boxes]] around the map:
+**As a reward from the Aureolin Gift Box.
+**As a reward from the Obnoxious Gift Box.
+**As a reward from the Tan Gift Box.
+*As an item from the Merry Mythic Pack in the [[Robux Shop]].
+*Purchasing the Beequip Pack from [[Bee Bear’s Catalog]] gave 1 Toy Drum + other items.
+*Purchasing the Percusive Bundle from [[Bee Bear’s Catalog]] gave 1 Toy Drum + other items.
+* Purchasing the Musical Mega-Bundle from [[Bee Bear's Catalog]] gave 1 Toy Drum + other items.
+* Completing [[Gummy Bear|Gummy Bear's]] Beesmas [[Quests|quest]] during Beesmas 2021 gave 1 Toy Drum + other items.
+*Purchasing certain offers from the [[Robux Shop]]:
+**Purchasing the Merry Mythic Pack for {{Cost|Robux|800}} gave 1 Toy Drum + other items.
+**Purchasing the Merry Mythic Mondo-Haul for {{Cost|Robux|4500}} gave 1 Toy Drum + other items.
+|}
+==Gallery ==
+<gallery>
+ToyDrum1.png|A Toy Drum equipped to a Riley Bee.
+ToyDrum2.png|A Toy Drum in the Beequip Case.
+</gallery>
+==Trivia==
+*This is one of three instrumental Beequips.
+**The other two are {{Cost|Toy Horn|4=0}} and {{Cost|Kazoo|4=0}}.
+*This is one of eight beequips to give a negative stat.
+**The other seven are the {{Cost|Kazoo|4=0}}, {{Cost|Whistle|4=0}}, {{Cost|Beesmas Top|4=0}}, {{Cost|Toy Horn|4=0}}, {{Cost|Demon Talisman|4=0}}, {{Cost|Pink Eraser|4=0}} and {{Cost|Lump Of Coal|4=0}}.
+{{Items}}
+[[Category:Beequips]]
+[[Category:Beesmas]]
+[[Category:Items]]
+[[zh-tw:玩具鼓]]

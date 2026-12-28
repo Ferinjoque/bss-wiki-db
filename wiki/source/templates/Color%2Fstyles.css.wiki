@@ -1,0 +1,2531 @@
+/** Template stylings
+* 
+* To add a new CSS class, first add the item to [[Module:Item data]]
+* After that replace uppercase letters with the lowercase ones and replace spaces with `-`
+* F.e.: template input: `Instant Rose Field Conversion`; CSS class: `color-template-instant-rose-field-conversion`,
+* Now use this template to add the style, otherwise the edit will be flagged by AbuseFilter
+* .mw-parser-output <classname> {
+*     <attributes>
+* }
+* See more details on [[Template:Color]] or [[Module:Color template]]
+* 
+* NOTE: DO NOT ADD `background-clip: text` TO THIS CSS PAGE, ADD IT TO [[Module:Item data]] INSTEAD
+* (For more information on this read [https://www.mediawiki.org/wiki/Extension:TemplateStyles])
+* If your edit was flagged by AbuseFilter and you think the edit is fine, contact [[User:Qrupafjzvm]]
+* or an active staff member
+**/
+
+.mw-parser-output .color-template {
+	font-weight: bold;
+}
+
+.mw-parser-output .color-template-bumble-bee-egg,
+.mw-parser-output .color-template-bumble-bee-jelly {
+  background: linear-gradient(
+    45deg,
+    #1b2a35,
+    #1b2a35,
+    #3b8ed1,
+    #3b8ed1,
+    #1b2a35,
+    #1b2a35
+  );
+}
+
+.mw-parser-output .color-template-tough-potato-sticker {
+  background: linear-gradient(
+    45deg,
+    #f9e8d8,
+    #f9e8d8,
+    #ce9a63,
+    #ce9a63,
+    #8b867f,
+    #8b867f
+  );
+}
+
+.mw-parser-output .color-template-gifted-diamond-bee-egg,
+.mw-parser-output .color-template-gifted-diamond-bee-jelly {
+  background: linear-gradient(
+    45deg,
+    #0b7afa,
+    #0b7afa,
+    #75abf9,
+    #75abf9,
+    #0b7afa,
+    #0b7afa
+  );
+}
+
+.mw-parser-output .color-template-gifted-carpenter-bee-egg,
+.mw-parser-output .color-template-gifted-carpenter-bee-jelly {
+  background: linear-gradient(
+    45deg,
+	#e1e2a4,
+    #e1e2a4,
+    #969c77,
+    #969c77,
+    #e1e2a4,
+    #e1e2a4
+  );
+}
+
+.mw-parser-output .color-template-gifted-bubble-bee-egg,
+.mw-parser-output .color-template-gifted-bubble-bee-jelly {
+  background: linear-gradient(
+    45deg,
+    #86ECDA,
+	#3E7772,
+	#86ECDA
+  );
+}
+
+.mw-parser-output .color-template-digital-bee-egg,
+.mw-parser-output .color-template-digital-bee-jelly {
+  background: linear-gradient(
+    45deg,
+    #717779,
+    #717779,
+    #BAB088,
+    #BAB088,
+    #E7DAAA,
+    #E7DAAA
+  );
+}
+
+.mw-parser-output .color-template-festive-bee-egg,
+.mw-parser-output .color-template-festive-bee-jelly {
+  background: linear-gradient(
+    45deg,
+    #ad2222,
+    #ad2222,
+    #227d3d,
+    #227d3d,
+    #ad2222,
+    #ad2222
+  );
+}
+
+.mw-parser-output .color-template-gummy-bee-egg,
+.mw-parser-output .color-template-gummy-bee-jelly {
+  background: linear-gradient(
+    45deg,
+    #ff77f4,
+    #ff77f4,
+    #ff77f4,
+    #5cffc3,
+    #5cffc3,
+    #ff77f4,
+    #ff77f4,
+    #ff77f4
+  );
+}
+
+.mw-parser-output .color-template-bear-bee-egg,
+.mw-parser-output .color-template-bear-bee-jelly {
+  background: linear-gradient(
+    45deg,
+    #a05f41,
+    #a05f41,
+    #232313,
+    #232313,
+    #a05f41,
+    #a05f41
+  );
+}
+
+.mw-parser-output .color-template-cobalt-bee-egg,
+.mw-parser-output .color-template-cobalt-bee-jelly {
+  background: linear-gradient(
+    90deg,
+    #0000FF,
+    #0000FF,
+    #FFFFFF,
+    #FFFFFF,
+    #0000FF,
+    #0000FF
+  );
+}
+
+.mw-parser-output .color-template-crimson-bee-egg,
+.mw-parser-output .color-template-crimson-bee-jelly {
+  background: linear-gradient(
+    90deg,
+    #FF0000,
+    #FF0000,
+    #FFFFFF,
+    #FFFFFF,
+    #FF0000,
+    #FF0000
+  );
+}
+
+.mw-parser-output .color-template-bubble-bee-egg,
+.mw-parser-output .color-template-bubble-bee-jelly {
+  background: linear-gradient(
+    45deg,
+    #afd7f6,
+    #afd7f6,
+    #3b8ed1,
+    #3b8ed1,
+    #afd7f6,
+    #afd7f6
+  );
+}
+
+.mw-parser-output .color-template-commander-bee-egg,
+.mw-parser-output .color-template-commander-bee-jelly {
+  background: linear-gradient(
+    45deg,
+    #32be4e,
+    #32be4e,
+    #1b2a35,
+    #1b2a35,
+    #32be4e,
+    #32be4e
+  );
+}
+
+.mw-parser-output .color-template-buoyant-bee-egg,
+.mw-parser-output .color-template-buoyant-bee-jelly {
+  background: linear-gradient(
+    45deg,
+    #1658BB,
+    #1658BB,
+    #3FC1C3,
+    #3FC1C3,
+    #B6B619,
+    #B6B619
+  );
+}
+
+.mw-parser-output .color-template-precise-bee-egg,
+.mw-parser-output .color-template-precise-bee-jelly {
+  background: linear-gradient(
+    45deg,
+    #450302,
+    #450302,
+    #CB4144,
+    #CB4144,
+    #840909,
+    #840909
+  );
+}
+
+.mw-parser-output .color-template-rascal-bee-egg,
+.mw-parser-output .color-template-rascal-bee-jelly {
+  background: linear-gradient(
+    45deg,
+    #1b2a35,
+    #1b2a35,
+    #f3492d,
+    #f3492d,
+    #1b2a35,
+    #1b2a35
+  );
+}
+
+.mw-parser-output .color-template-baby-bee-egg,
+.mw-parser-output .color-template-baby-bee-jelly {
+  background: linear-gradient(
+    45deg,
+    #f1f1f1,
+    #f1f1f1,
+    #88dce8,
+    #88dce8,
+    #1b2a35,
+    #1b2a35
+  );
+}
+
+.mw-parser-output .color-template-photon-bee-egg,
+.mw-parser-output .color-template-photon-bee-jelly {
+  background: linear-gradient(
+    45deg,
+    #e7ff2c,
+    #e7ff2c,
+    #f1f1f1,
+    #f1f1f1,
+    #e7ff2c,
+    #e7ff2c
+  );
+}
+
+.mw-parser-output .color-template-tabby-bee-egg,
+.mw-parser-output .color-template-tabby-bee-jelly {
+  background: linear-gradient(
+    90deg,
+    #f99d28,
+    #f99d28,
+    #634927,
+    #634927,
+    #f99d28,
+    #f99d28
+  );
+}
+
+.mw-parser-output .color-template-vicious-bee-egg,
+.mw-parser-output .color-template-vicious-bee-jelly {
+  background: linear-gradient(
+    135deg,
+    #0E141E,
+    #0E141E,
+    #2F4E66,
+    #2F4E66,
+    #0E141E,
+    #0E141E
+  );
+}
+
+.mw-parser-output .color-template-windy-bee-egg,
+.mw-parser-output .color-template-windy-bee-jelly {
+  background: linear-gradient(
+  135deg,
+  #d4ebed,
+  #f2ffff,
+  #d4ebed,
+  #f2ffff
+  );
+}
+
+.mw-parser-output .color-template-puppy-bee-egg,
+.mw-parser-output .color-template-puppy-bee-jelly {
+  background: linear-gradient(
+    90deg,
+    #FFE089,
+    #FFE089,
+    #453529,
+    #453529,
+    #FFE089,
+    #FFE089
+  );
+}
+
+.mw-parser-output .color-template-honey-bee-egg,
+.mw-parser-output .color-template-honey-bee-jelly {
+  background: linear-gradient(
+    45deg,
+    #e5cf38,
+    #e5cf38,
+    #1b2a35,
+    #1b2a35,
+    #e5cf38,
+    #e5cf38
+  );
+}
+
+.mw-parser-output .color-template-fuzzy-bee-egg,
+.mw-parser-output .color-template-fuzzy-bee-jelly {
+  background: linear-gradient(
+    45deg,
+    #AB8062,
+    #AB8062,
+    #AB8062,
+    #AB8062,
+    #AB8062,
+    #AB8062
+  );
+}
+
+.mw-parser-output .color-template-tadpole-bee-egg,
+.mw-parser-output .color-template-tadpole-bee-jelly {
+  background: linear-gradient(
+    90deg,
+    #45C496,
+    #45C496,
+    #2197A5,
+    #2197A5,
+    #45C496,
+    #45C496
+  );
+}
+
+.mw-parser-output .color-template-robux {
+	background: linear-gradient(0deg,#f6efc7,#ecdda0,#b29d64,#ecdda0,#f6efc7);
+}
+
+.mw-parser-output .color-template-honey {
+	color: #efb838;
+}
+
+.mw-parser-output .color-template-brick {
+	background: linear-gradient(90deg,#50ab53,#297a28);
+}
+
+.mw-parser-output .color-template-ticket {
+  background: linear-gradient(90deg, #e3a13f, #ffd523, #e3a13f);
+}
+
+.mw-parser-output .color-template-ant-pass {
+  background: linear-gradient(
+    90deg,
+    #4fa928,
+    #eff2b8,
+    #4fa928,
+    #eff2b8,
+    #4fa928
+  );
+}
+
+.mw-parser-output .color-template-robo-pass {
+  background: linear-gradient(
+    90deg,
+    #8b8b8b,
+    #c6fcbb,
+    #8b8b8b,
+    #c6fcbb,
+    #8b8b8b
+  );
+}
+
+.mw-parser-output .color-template-cog {
+  background: linear-gradient(90deg, #2fd962, #00bd17);
+}
+
+.mw-parser-output .color-template-white-drive {
+  background: linear-gradient(90deg, #6d747f, #dbdbdb, #6d747f);
+}
+
+.mw-parser-output .color-template-broken-drive {
+  background: linear-gradient(90deg, #6d747f, #dbdbdb, #6d747f);
+}
+
+.mw-parser-output .color-template-red-drive {
+  background: linear-gradient(90deg, #6d747f, #d63232, #6d747f);
+}
+
+.mw-parser-output .color-template-blue-drive {
+  background: linear-gradient(90deg, #6d747f, #4251f9, #6d747f);
+}
+
+.mw-parser-output .color-template-glitched-drive {
+  background: linear-gradient(
+    90deg,
+    #6d747f,
+    #6d747f,
+    #9ec5ff,
+    #f9b0fc,
+    #dada00,
+    #6d747f,
+    #6d747f
+  );
+}
+
+.mw-parser-output .color-template-micro-converter {
+  background: linear-gradient(
+    90deg,
+    #eaeaea 0%,
+    #dad435 5%,
+    #13a035 27%,
+    #dad435 50%,
+    #13a035 72%,
+    #dad435 95%,
+    #eaeaea 100%
+  );
+}
+
+.mw-parser-output .color-template-magic-bean {
+  background: linear-gradient(90deg, #98cf23, #6fd164, #74e816, #77a200);
+}
+
+.mw-parser-output .color-template-festive-bean {
+  background: linear-gradient(135deg, #f4f4f4, #afb0b0, #e85d5d);
+}
+
+.mw-parser-output .color-template-treat {
+  color: #d7ae27;
+}
+
+.mw-parser-output .color-template-star-treat {
+  background: linear-gradient(
+    90deg,
+    #c59909,
+    #fff95b,
+    #ffffff,
+    #fff95b,
+    #c59909
+  );
+}
+
+.mw-parser-output .color-template-sunflower-seed {
+  background: linear-gradient(90deg, #e3dfbf, #7c7a6f, #e3dfbf, #7c7a6f);
+}
+
+.mw-parser-output .color-template-blueberry {
+  background: linear-gradient(90deg, #4091da, #503a5c);
+}
+
+.mw-parser-output .color-template-strawberry {
+  background: linear-gradient(90deg, #f12727, #a13737);
+}
+
+.mw-parser-output .color-template-pineapple {
+  background: linear-gradient(90deg, #fff447, #dccb55);
+}
+
+.mw-parser-output .color-template-moon-charm {
+  background: linear-gradient(135deg, #fdf296, #afb383);
+}
+
+.mw-parser-output .color-template-bitterberry {
+  background: linear-gradient(135deg, #9d4b68 5%, #fdf8b7 70%, #f0e660 100%);
+}
+
+.mw-parser-output .color-template-neonberry {
+  background: linear-gradient(
+    90deg,
+    #a9ff80 0%,
+    #7cb15c 30%,
+    #b7e295 40%,
+    #b7e295 60%,
+    #7cb15c 70%,
+    #a9ff80 100%
+  );
+}
+
+.mw-parser-output .color-template-atomic-treat {
+  background: linear-gradient(
+    90deg,
+    #8b9c57,
+    #808853,
+    #8ade66,
+    #808853,
+    #8b9c57
+  );
+}
+
+.mw-parser-output .color-template-gingerbread-bear {
+  background: linear-gradient(
+    90deg,
+    #b07446,
+    #d9d7d5,
+    #b07446,
+    #d9d7d5,
+    #b07446
+  );
+}
+
+.mw-parser-output .color-template-aged-gingerbread-bear {
+  background: linear-gradient(
+    90deg,
+    #b07446,
+    #d9d7d5,
+    #b07446,
+    #d9d7d5,
+    #b07446
+  );
+}
+
+.mw-parser-output .color-template-gumdrops {
+  background: linear-gradient(
+    45deg,
+    #46f2b4 0%,
+    #46f2b4 50%,
+    #e585ef 51%,
+    #e585ef 100%
+  );
+}
+
+.mw-parser-output .color-template-jelly-beans {
+  background: linear-gradient(135deg, #c14c4c, #90bef8, #b5b778);
+}
+
+.mw-parser-output .color-template-snowflake {
+  background: linear-gradient(135deg, #fdffff 20%, #bfd6e5 65%, #91aaba 100%);
+}
+
+.mw-parser-output .color-template-red-extract {
+  background: linear-gradient(135deg, #e54040, #9f1e1e);
+}
+
+.mw-parser-output .color-template-blue-extract {
+  background: linear-gradient(135deg, #2c4b9d, #223977);
+}
+
+.mw-parser-output .color-template-oil {
+  background: linear-gradient(135deg, #ffef9a, #cdb853);
+}
+
+.mw-parser-output .color-template-enzymes {
+  background: linear-gradient(135deg, #afdab5, #e3e370);
+}
+
+.mw-parser-output .color-template-glue {
+  background: linear-gradient(135deg, #46f2b4, #e585ef);
+}
+
+.mw-parser-output .color-template-glitter {
+  background: linear-gradient(135deg, #e6fffb, #c9e6e2);
+}
+
+.mw-parser-output .color-template-tropical-drink {
+  background: linear-gradient(180deg, #d4d4d4 20%, #6e502e 100%);
+}
+
+.mw-parser-output .color-template-purple-potion {
+  background: linear-gradient(135deg, #b289d0, #7a4f98, #5e3779);
+}
+
+.mw-parser-output .color-template-super-smoothie {
+  background: linear-gradient(135deg, #bbde91, #a1ce60, #81c554);
+}
+
+.mw-parser-output .color-template-marshmallow-bee {
+  background: linear-gradient(135deg, #f6ef85, #7c733f, #f4ed86);
+}
+
+.mw-parser-output .color-template-box-o-frogs {
+  background: linear-gradient(
+    135deg,
+    #d7c491,
+    #51b397,
+    #387762,
+    #51b397,
+    #387762,
+    #51b397,
+    #d7c491
+  );
+}
+
+.mw-parser-output .color-template-whirligig {
+  background: linear-gradient(135deg, #ca8f4d 0%, #8c6539 70%, #94ad4f 100%);
+}
+
+.mw-parser-output .color-template-honeysuckle {
+  background: linear-gradient(135deg, #ffe780 0%, #fecb24 50%, #85bc25 100%);
+}
+
+.mw-parser-output .color-template-stinger {
+  background: linear-gradient(135deg, #d4ebed, #6a858f);
+}
+
+.mw-parser-output .color-template-coconut {
+  background: linear-gradient(135deg, #6a5946, #644525);
+}
+
+.mw-parser-output .color-template-field-dice {
+  background: linear-gradient(135deg, #dadada, #b3b4b5);
+}
+
+.mw-parser-output .color-template-smooth-dice {
+  background: linear-gradient(135deg, #a9d4d8, #d1d1a8);
+}
+
+.mw-parser-output .color-template-loaded-dice {
+  background: linear-gradient(135deg, #c2c2c2, #767676, #343c4c);
+}
+
+.mw-parser-output .color-template-pink-balloon {
+  background: linear-gradient(135deg, #d792cf, #c36dba);
+}
+
+.mw-parser-output .color-template-red-balloon {
+  background: linear-gradient(135deg, #d34d4d, #bb3030);
+}
+
+.mw-parser-output .color-template-white-balloon {
+  background: linear-gradient(135deg, #dadada, #cecece);
+}
+
+.mw-parser-output .color-template-black-balloon {
+  color: #131313;
+  text-shadow: 0.7px 0.7px 0 #ffffff, -0.7px -0.7px 0 #ffffff,
+    0.7px -0.7px 0 #ffffff, -0.7px 0.7px 0 #ffffff;
+}
+
+.mw-parser-output .color-template-cloud-vial {
+  background: linear-gradient(
+    90deg,
+    #bebebe 10%,
+    #949494 30%,
+    #eff0f0 70%,
+    #949494 80%,
+    #bebebe 100%
+  );
+}
+
+.mw-parser-output .color-template-satisfying-vial {
+  background: linear-gradient(135deg, #dcbbd2, #ff99e0);
+}
+
+.mw-parser-output .color-template-refreshing-vial {
+  background: linear-gradient(135deg, #87dd93, #68c878);
+}
+
+.mw-parser-output .color-template-invigorating-vial {
+  background: linear-gradient(135deg, #fe7863, #d54d45);
+}
+
+.mw-parser-output .color-template-motivating-vial {
+  background: linear-gradient(135deg, #9a76ea, #8644e7);
+}
+
+.mw-parser-output .color-template-comforting-vial {
+  background: linear-gradient(135deg, #5dcefe, #3db1e8);
+}
+
+.mw-parser-output .color-template-nectar-shower-vial {
+  background: linear-gradient(135deg, #fe7863 7%, #5dcefe, #9a76ea, #87dd93, #9a76ea, #dcbbd2 93%)
+}
+
+.mw-parser-output .color-template-basic-egg,
+.mw-parser-output .color-template-basic-bee-jelly {
+  background: linear-gradient(135deg, #f9ec8c, #ffe41f, #595959, #ffe41f);
+}
+
+.mw-parser-output .color-template-silver-egg {
+  background: linear-gradient(
+    135deg,
+    #acadad,
+    #e8e8e8,
+    #acadad,
+    #e8e8e8,
+    #acadad,
+    #e8e8e8,
+    #acadad
+  );
+}
+
+.mw-parser-output .color-template-gifted-silver-egg {
+  background: linear-gradient(
+    135deg,
+    #acadad,
+    #e8e8e8,
+    #acadad,
+    #fbdf5f,
+    #acadad,
+    #e8e8e8,
+    #acadad
+  );
+}
+
+.mw-parser-output .color-template-gold-egg {
+  background: linear-gradient(135deg, #ffe500, #ffb91b);
+}
+
+.mw-parser-output .color-template-gifted-gold-egg {
+  background: linear-gradient(135deg, #ffe500, #fbdf5f, #ffb91b);
+}
+
+.mw-parser-output .color-template-diamond-egg {
+  background: linear-gradient(135deg, #bdf6ff, #88a8ad);
+}
+
+.mw-parser-output .color-template-gifted-diamond-egg {
+  background: linear-gradient(
+    135deg,
+    #f6f6f6,
+    #bdf6ff,
+    #f9db59,
+    #bdf6ff,
+    #88a8ad
+  );
+}
+
+.mw-parser-output .color-template-mythic-egg {
+  background: linear-gradient(
+    135deg,
+    #b473e3,
+    #7330aa,
+    #f5f6f6,
+    #7330aa,
+    #62398b
+  );
+}
+
+.mw-parser-output .color-template-choose-a-mythic-egg {
+  background: linear-gradient(
+    135deg,
+    #b473e3,
+    #7330aa,
+    #e1a6ff,
+    #7330aa,
+    #62398b
+  );
+}
+
+.mw-parser-output .color-template-gifted-mythic-egg {
+  background: linear-gradient(
+    135deg,
+    #b473e3,
+    #7330aa,
+    #fbdf5f,
+    #7330aa,
+    #62398b
+  );
+}
+
+.mw-parser-output .color-template-star-egg {
+  background: linear-gradient(
+    135deg,
+    #f5f6f6,
+    #e8e8e8,
+    #fadc56,
+    #e8e8e8,
+    #acadad
+  );
+}
+
+.mw-parser-output .color-template-plastic-egg {
+  background: linear-gradient(135deg, #a0c5f4, #3e8bea, #3e8bea, #4771a1);
+}
+
+.mw-parser-output .color-template-eviction {
+  color: #e12323;
+  text-shadow: 0.7px 0.7px 0 #333333, -0.7px -0.7px 0 #333333,
+    0.7px -0.7px 0 #333333, -0.7px 0.7px 0 #333333;
+}
+
+.mw-parser-output .color-template-royal-jelly {
+  background: linear-gradient(135deg, #d8f9f5, #60ddd0, #cf94e9);
+}
+
+.mw-parser-output .color-template-star-jelly {
+  background: linear-gradient(135deg, #d8f9f5, #60ddd0, #fbe372);
+}
+
+.mw-parser-output .color-template-soft-wax {
+  color: #faf0be;
+}
+
+.mw-parser-output .color-template-hard-wax {
+  color: #e3693a;
+}
+
+.mw-parser-output .color-template-swirled-wax {
+  background: linear-gradient(135deg, #f9f8c5, #d9d93b, #777669);
+}
+
+.mw-parser-output .color-template-caustic-wax {
+  color: #5bcd69;
+}
+
+.mw-parser-output .color-template-debug-wax {
+  color: #5bcd69;
+}
+
+.mw-parser-output .color-template-turpentine {
+  background: linear-gradient(135deg, #eea253 0%, #ae7a44 50%, #8e5a22 100%);
+}
+
+.mw-parser-output .color-template-spirit-petal {
+  background: linear-gradient(
+    135deg,
+    #fffff6 10%,
+    #b3b0a5 50%,
+    #908b91 80%,
+    #b3b0a5 100%
+  );
+}
+
+.mw-parser-output .color-template-7-pronged-cog {
+  background: linear-gradient(135deg, #86918a 90%, #5a595b 100%);
+}
+
+.mw-parser-output .color-template-night-bell {
+  background: linear-gradient(
+    135deg,
+    #cad4d7 0%,
+    #969696 30%,
+    #cad4d7 60%,
+    #8a8a8a 100%
+  );
+}
+
+.mw-parser-output .color-template-present {
+  background: linear-gradient(
+    135deg,
+    #ca3232,
+    #e9bf51,
+    #ca3232,
+    #e9bf51,
+    #ca3232
+  );
+}
+
+.mw-parser-output .color-template-translator {
+  background: linear-gradient(
+    45deg,
+    #6e6e6e,
+    #6e6e6e,
+    #f1ca00,
+    #7e0000,
+    #6e6e6e,
+    #6e6e6e,
+    #f1f1f1,
+    #f1f1f1
+  );
+}
+
+.mw-parser-output .color-template-beequip-case {
+  background: linear-gradient(
+    135deg,
+    #ff9516,
+    #67fdce,
+    #e4d040,
+    #e4d040,
+    #e4d040
+  );
+}
+
+.mw-parser-output .color-template-bottle-cap {
+  background: linear-gradient(135deg, #ffbcaa, #fd2500);
+}
+
+.mw-parser-output .color-template-beret {
+  background: linear-gradient(135deg, #5c7fc7, #2a4985, #1b3462);
+}
+
+.mw-parser-output .color-template-whistle {
+  background: linear-gradient(135deg, #feee65, #efdc20, #ddcb2e);
+}
+
+.mw-parser-output .color-template-pink-shades {
+  background: linear-gradient(135deg, #cb2ae7, #b333c9);
+}
+
+.mw-parser-output .color-template-sweatband {
+  background: linear-gradient(135deg, #f84a2d, #c8c9c9, #3558c2);
+}
+
+.mw-parser-output .color-template-lei {
+  background: linear-gradient(
+    135deg,
+    #00db4b,
+    #f7f1f9,
+    #f2e884,
+    #f7f1f9,
+    #f2e884,
+    #f7f1f9,
+    #00db4b
+  );
+}
+
+.mw-parser-output .color-template-bead-lizard {
+  background: linear-gradient(135deg, #00f80d, #00ba3e, #c1cd07);
+}
+
+.mw-parser-output .color-template-smiley-sticker {
+  background: linear-gradient(90deg, #dee3e7, #f8d500, #dee3e7);
+}
+
+.mw-parser-output .color-template-kazoo {
+  background: linear-gradient(135deg, #38fa7c, #1cbd24, #bd52d8);
+}
+
+.mw-parser-output .color-template-charm-bracelet {
+  background: linear-gradient(135deg, #bdbdbe, #95999b);
+}
+
+.mw-parser-output .color-template-toy-drum {
+  background: linear-gradient(135deg, #aaa9a7, #e4bb3a, #d32c27);
+}
+
+.mw-parser-output .color-template-lump-of-coal {
+  background: linear-gradient(
+    135deg,
+    #d53c3c,
+    #d32c27,
+    #2f302e,
+    #3f403e,
+    #2f302e
+  );
+}
+
+.mw-parser-output .color-template-beesmas-top {
+  background: linear-gradient(
+    135deg,
+    #eac685,
+    #eac685,
+    #bc9d64,
+    #bc9d64,
+    #84bdeb,
+    #bc9d64,
+    #bc9d64,
+    #7f6a46,
+    #7f6a46
+  );
+}
+
+.mw-parser-output .color-template-paperclip {
+  background: linear-gradient(135deg, #dad9d9, #dad9d9);
+}
+
+.mw-parser-output .color-template-thumbtack {
+  background: linear-gradient(
+    45deg,
+    #7a7a7a,
+    #cacaca,
+    #b43117,
+    #ff2500,
+    #ff5532
+  );
+}
+
+.mw-parser-output .color-template-demon-talisman {
+  background: linear-gradient(135deg, #706f6c, #da3f2b, #8a3328);
+}
+
+.mw-parser-output .color-template-bandage {
+  background: linear-gradient(
+    135deg,
+    #d4ae6d,
+    #cfa251,
+    #f2f1eb,
+    #cfa251,
+    #d4ae6d
+  );
+}
+
+.mw-parser-output .color-template-thimble {
+  background: linear-gradient(135deg, #a6a49d, #979692, #d5d5d5, #7e7d79);
+}
+
+.mw-parser-output .color-template-bang-snap {
+  background: linear-gradient(
+    45deg,
+    #ffde6f,
+    #ffca00,
+    #f2eee4,
+    #a3a19a,
+    #f2eee4
+  );
+}
+
+.mw-parser-output .color-template-rose-headband {
+  background: linear-gradient(
+    135deg,
+    #bb0c2b,
+    #2e7c4c,
+    #811a26,
+    #2e7c4c,
+    #811a26,
+    #2e7c4c,
+    #bb0c2b
+  );
+}
+
+.mw-parser-output .color-template-autumn-sunhat {
+  background: linear-gradient(135deg, #fbff77, #ff9d00, #b3a850, #fbed76);
+}
+
+.mw-parser-output .color-template-poinsettia {
+  background: linear-gradient(
+    135deg,
+    #19b041,
+    #d55c6a,
+    #d11a30,
+    #caae26,
+    #d11a30,
+    #d55c6a,
+    #19b041
+  );
+}
+
+.mw-parser-output .color-template-peppermint-antennas {
+  background: linear-gradient(
+    135deg,
+    #ebeae9,
+    #e9130b,
+    #ebeae9,
+    #e9130b,
+    #ebeae9,
+    #e9130b,
+    #ebeae9
+  );
+}
+
+.mw-parser-output .color-template-reindeer-antlers {
+  background: linear-gradient(
+    90deg,
+    #75533b,
+    #519556,
+    #a34035,
+    #519556,
+    #75533b
+  );
+}
+
+.mw-parser-output .color-template-paper-angel {
+  background: linear-gradient(
+    135deg,
+    #ededeb,
+    #c4c4bd,
+    #ededeb,
+    #848476,
+    #ededeb,
+    #c4c4bd,
+    #ededeb
+  );
+}
+
+.mw-parser-output .color-template-toy-horn {
+  background: linear-gradient(45deg, #ba4235, #bf9551, #fadc8d);
+}
+
+.mw-parser-output .color-template-nectar-tester {
+  background: linear-gradient(135deg, #f9ec8c, #ffe41f, #595959, #ffe41f);
+}
+
+.mw-parser-output .color-template-bbm\'s-apology {
+  background: linear-gradient(45deg, #2661A2 20%, #A25B16, #D27C2A, #A25B16, #2661A2 80%);
+}
+
+.mw-parser-output .color-template-electric-candle {
+  background: linear-gradient(135deg, #eaaf3d, #faf8d6, #d2d0a8, #ec5454);
+}
+
+.mw-parser-output .color-template-elf-cap {
+  background: linear-gradient(
+    45deg,
+    #478150,
+    #478150,
+    #b13727,
+    #b13727,
+    #f9dc8e
+  );
+}
+
+.mw-parser-output .color-template-beesmas-tree-hat {
+  background: linear-gradient(
+    135deg,
+    #fadb8e,
+    #4f8b5b,
+    #4f8b5b,
+    #3f6e4c,
+    #3f6e4c
+  );
+}
+
+.mw-parser-output .color-template-snowglobe {
+  background: linear-gradient(135deg, #808f92, #d2d8d9, #808f92, #674829);
+}
+
+.mw-parser-output .color-template-camphor-lip-balm {
+  background: linear-gradient(
+    45deg,
+    #b72415,
+    #b72415,
+    #ffe900,
+    #ffe900,
+    #ffe900,
+    #ffe900,
+    #cfd2d6
+  );
+}
+
+.mw-parser-output .color-template-pink-eraser {
+  background: linear-gradient(135deg, #f783fa, #e281e4);
+}
+
+.mw-parser-output .color-template-camo-bandana {
+  background: linear-gradient(
+    135deg,
+    #728d27,
+    #728d27,
+    #4e4429,
+    #728d27,
+    #728d27,
+    #3a402a,
+    #728d27,
+    #728d27
+  );
+}
+
+.mw-parser-output .color-template-icicles {
+  background: linear-gradient(135deg, #bbc9d3, #7dbef0, #6290ba, #45627d);
+}
+
+.mw-parser-output .color-template-snow-tiara {
+  background: linear-gradient(180deg, #f0f8fa, #f0f8fa, #8ca0a7, #b5ced4);
+}
+
+.mw-parser-output .color-template-single-mitten {
+  background: linear-gradient(
+    180deg,
+    #cd463a,
+    #cd463a,
+    #cd463a,
+    #c3c2c2,
+    #c3c2c2
+  );
+}
+
+.mw-parser-output .color-template-candy-ring {
+  background: linear-gradient(135deg, #9fd937, #8db44f, #8144b3, #9731ed);
+}
+
+.mw-parser-output .color-template-festive-wreath {
+  background: linear-gradient(135deg, #d9d9d9, #45824f, #ec5c4d);
+}
+
+.mw-parser-output .color-template-warm-scarf {
+  background: linear-gradient(135deg, #cd463a, #a14139, #c3c2c2);
+}
+
+.mw-parser-output .color-template-pinecone {
+  background: linear-gradient(
+    45deg,
+    #507e5e,
+    #3b5e45,
+    #9d7958,
+    #9d7958,
+    #5e4531,
+    #5e4531
+  );
+}
+
+.mw-parser-output .color-template-bubble-light {
+  background: linear-gradient(
+    45deg,
+    #2c9250,
+    #2c9250,
+    #c53730,
+    #c53730,
+    #f6f782,
+    #d7d7d7
+  );
+}
+
+.mw-parser-output .color-template-paper-planter {
+  background: linear-gradient(135deg, #d0aa63, #997f4e);
+}
+
+.mw-parser-output .color-template-ticket-planter {
+  background: linear-gradient(135deg, #fee03d, #f58d23, #fee03d, #f58d23);
+}
+
+.mw-parser-output .color-template-festive-planter {
+  background: linear-gradient(135deg, #2fac36, #ffd946, #cc1919);
+}
+
+.mw-parser-output .color-template-sticker-planter {
+  background: linear-gradient(
+    135deg,
+    #fe5c39,
+    #fab104,
+    #00e500,
+    #0ad5fe,
+    #dd85fe,
+    #fe1efe,
+    #fe2c27
+  );
+}
+
+.mw-parser-output .color-template-plastic-planter {
+  background: linear-gradient(135deg, #fff0a0, #ffe13e, #dcc549);
+}
+
+.mw-parser-output .color-template-candy-planter {
+  background: linear-gradient(
+    135deg,
+    #edb4f6,
+    #dbf8fe,
+    #edb4f6,
+    #dbf8fe,
+    #edb4f6,
+    #dbf8fe
+  );
+}
+
+.mw-parser-output .color-template-blue-clay-planter {
+  background: linear-gradient(135deg, #4166cf, #3859ba);
+}
+
+.mw-parser-output .color-template-red-clay-planter {
+  background: linear-gradient(135deg, #e25433, #b04c35);
+}
+
+.mw-parser-output .color-template-tacky-planter {
+  background: linear-gradient(135deg, #eaf4f6, #e3cf05, #a7c186, #a7c186);
+}
+
+.mw-parser-output .color-template-pesticide-planter {
+  background: linear-gradient(
+    135deg,
+    #4bc858,
+    #4bc858,
+    #e1dd17,
+    #414139,
+    #e1dd17,
+    #4bc858,
+    #4bc858
+  );
+}
+
+.mw-parser-output .color-template-heat-treated-planter {
+  background: linear-gradient(
+    135deg,
+    #57180d,
+    #a65011,
+    #a13314,
+    #a13314,
+    #a65011
+  );
+}
+
+.mw-parser-output .color-template-hydroponic-planter {
+  background: linear-gradient(
+    135deg,
+    #b2bebf,
+    #b2bebf,
+    #b2bebf,
+    #4283da,
+    #84b0b3,
+    #84b0b3
+  );
+}
+
+.mw-parser-output .color-template-petal-planter {
+  background: linear-gradient(135deg, #eeeced, #ffed6a, #e3dc9b);
+}
+
+.mw-parser-output .color-template-the-planter-of-plenty {
+  background: linear-gradient(
+    135deg,
+    #57ffe3,
+    #f2b032,
+    #fff257,
+    #39d535,
+    #fff257,
+    #f2b032
+  );
+}
+
+.mw-parser-output .color-template-flying-festive-bee-sticker {
+  color: #ffffff;
+  background: linear-gradient(90deg, #a0acb7, #c3221b, #00a43a, #c3221b, #a0acb7);
+}
+
+.mw-parser-output .color-template-flying-bee-bear-sticker {
+  color: #ffffff;
+  background: linear-gradient(90deg, #fadc56, #000000, #fadc56, #000000);
+}
+
+.mw-parser-output .color-template-pale-heart-sticker {
+  background: linear-gradient(135deg, #ffb6a3, #ffb6a3);
+}
+
+.mw-parser-output .color-template-sitting-mother-bear-sticker {
+  background: linear-gradient(135deg, #d7d166, #c1b861, #df8be1);
+}
+
+.mw-parser-output .color-template-dark-flame-sticker {
+  background: linear-gradient(135deg, #b928e8, #723d84, #b928e8);
+}
+
+.mw-parser-output .color-template-jack-o-lantern-sticker {
+  background: linear-gradient(135deg, #cf7a0c 30%, #523715, #cf7a0c 70%);
+}
+
+.mw-parser-output .color-template-cyan-hilted-sword-sticker {
+  background: linear-gradient(
+    180deg,
+    #0cccb1 40%,
+    #e4ff36 50%,
+    #dcdddd 60%,
+    #dddede 100%
+  );
+}
+
+.mw-parser-output .color-template-ant-field-stamp-sticker {
+  background: linear-gradient(90deg, #65b725, #8e6119, #52872a);
+}
+
+.mw-parser-output .color-template-left-facing-ant-sticker {
+  background: linear-gradient(
+    45deg,
+    #ff0000 0%,
+    #2f2f2f 5%,
+    #2f2f2f 95%,
+    #ff0000 100%
+  );
+}
+
+.mw-parser-output .color-template-colorful-buttons-sticker {
+  background: linear-gradient(135deg, #0066ff, #04ff04, #f6f147, #ff291b);
+}
+
+.mw-parser-output .color-template-dapper-from-above-sticker {
+  background: linear-gradient(135deg, #2471b4, #a07b4f, #a7a7a7, #df683b);
+}
+
+.mw-parser-output .color-template-cool-backpack-sticker {
+  background: linear-gradient(135deg, #2763e1, #2a64de);
+}
+
+.mw-parser-output .color-template-simple-cloud-sticker {
+  background: linear-gradient(135deg, #c9c9c9, #c9c9c9);
+}
+
+.mw-parser-output .color-template-grey-raining-cloud-sticker {
+  background: linear-gradient(135deg, #4d5356, #4d5356);
+}
+
+.mw-parser-output .color-template-tornado-sticker {
+  background: linear-gradient(135deg, #c5c5c5, #737373, #c5c5c5);
+}
+
+.mw-parser-output .color-template-stretched-head-bear-sticker {
+  background: linear-gradient(135deg, #4a4844, #4a4844);
+}
+
+.mw-parser-output .color-template-glowing-smile-sticker {
+  background: linear-gradient(135deg, #f9ed78, #f9ed78);
+}
+
+.mw-parser-output .color-template-waxing-crescent-moon-sticker {
+  background: linear-gradient(135deg, #f6ff89, #fff189);
+}
+
+.mw-parser-output .color-template-cyan-star-sticker {
+  color: #20d8e6;
+  text-shadow: 0.7px 0.7px 0 #ccb627, -1px -1px 0 #ccb627, 1px -1px 0 #ccb627,
+    -1px 1px 0 #ccb627;
+}
+
+.mw-parser-output .color-template-shining-star-sticker {
+  background: linear-gradient(135deg, #fffbc8, #fff400, #fffbc8);
+}
+
+.mw-parser-output .color-template-black-star-sticker {
+  color: #171817;
+  text-shadow: 0.7px 0.7px 0 #ffffff, -0.7px -0.7px 0 #ffffff,
+    0.7px -0.7px 0 #ffffff, -0.7px 0.7px 0 #ffffff;
+}
+
+.mw-parser-output .color-template-black-diamond-sticker {
+  color: #222222;
+  text-shadow: 0.7px 0.7px 0 #ffffff, -0.7px -0.7px 0 #ffffff,
+    0.7px -0.7px 0 #ffffff, -0.7px 0.7px 0 #ffffff;
+}
+
+.mw-parser-output .color-template-forward-facing-aphid-sticker {
+  background: linear-gradient(180deg, #4eff00 80%, #ff0000 100%);
+}
+
+.mw-parser-output .color-template-forward-facing-spider-sticker {
+  background: linear-gradient(105deg, #262626, #b80000, #262626, #b80000, #262626);
+}
+
+.mw-parser-output .color-template-right-facing-stump-snail-sticker {
+  background: linear-gradient(90deg, #854e23 40%, #a7c78c 80%, #e62215 100%);
+}
+
+.mw-parser-output .color-template-left-gold-swirl-fleuron-sticker {
+  background: linear-gradient(90deg, #fed730, #fef1c3, #fed730);
+}
+
+.mw-parser-output .color-template-right-gold-swirl-fleuron-sticker {
+  background: linear-gradient(90deg, #fed730, #fef1c3, #fed730);
+}
+
+.mw-parser-output .color-template-red-wailing-cry-sticker {
+  background: linear-gradient(180deg, #ff3a00, #ff3a00);
+}
+
+.mw-parser-output .color-template-small-shield-sticker {
+  background: linear-gradient(180deg, #73949c, #bcd0d5, #73949c);
+}
+
+.mw-parser-output .color-template-diamond-cluster-sticker {
+  background: linear-gradient(135deg, #d8fffb, #6efbef, #60c1b8);
+}
+
+.mw-parser-output .color-template-sunflower-field-stamp-sticker {
+  background: linear-gradient(105deg, #aba79d, #2a7d0e, #b9d104, #8c5d2e);
+}
+
+.mw-parser-output .color-template-dandelion-field-stamp-sticker {
+  background: linear-gradient(105deg, #aba79d, #2a7d0e, #d9d9d9);
+}
+
+.mw-parser-output .color-template-mushroom-field-stamp-sticker {
+  background: linear-gradient(105deg, #aba79d, #2a7d0e, #f70029 80%, #d9d9d9 90%, #f70029);
+}
+
+.mw-parser-output .color-template-blue-flower-field-stamp-sticker {
+  background: linear-gradient(105deg, #aba79d, #2a7d0e, #2319e6);
+}
+
+.mw-parser-output .color-template-clover-field-stamp-sticker {
+  background: linear-gradient(105deg, #aba79d, #2a7d0e, #19e645);
+}
+
+.mw-parser-output .color-template-strawberry-field-stamp-sticker {
+  background: linear-gradient(105deg, #aba79d, #2a7d0e, #f70029);
+}
+
+.mw-parser-output .color-template-spider-field-stamp-sticker {
+  background: linear-gradient(105deg, #aba79d, #2a7d0e, #d9d9d9);
+}
+
+.mw-parser-output .color-template-bamboo-field-stamp-sticker {
+  background: linear-gradient(105deg, #aba79d, #2a7d0e, #00a357);
+}
+
+.mw-parser-output .color-template-pineapple-patch-stamp-sticker {
+  background: linear-gradient(105deg, #aba79d, #2a7d0e, #b5a12d, #34e35a);
+}
+
+.mw-parser-output .color-template-stump-field-stamp-sticker {
+  background: linear-gradient(105deg, #aba79d, #2a7d0e, #2e2012);
+}
+
+.mw-parser-output .color-template-cactus-field-stamp-sticker {
+  background: linear-gradient(105deg, #aba79d, #2a7d0e, #25e310);
+}
+
+.mw-parser-output .color-template-pumpkin-patch-stamp-sticker {
+  background: linear-gradient(105deg, #aba79d, #2a7d0e, #db7500);
+}
+
+.mw-parser-output .color-template-pine-tree-forest-stamp-sticker {
+  background: linear-gradient(105deg, #aba79d, #2a7d0e, #1b8f42);
+}
+
+.mw-parser-output .color-template-rose-field-stamp-sticker {
+  background: linear-gradient(105deg, #aba79d, #2a7d0e, #ff002f);
+}
+
+.mw-parser-output .color-template-hub-field-stamp-sticker {
+  background: linear-gradient(105deg, #aba79d, #2a7d0e, #a7c400, #2c87db);
+}
+
+.mw-parser-output .color-template-mountain-top-field-stamp-sticker {
+  background: linear-gradient(105deg, #aba79d, #2a7d0e, #383838, #a3a3a3);
+}
+
+.mw-parser-output .color-template-pepper-patch-stamp-sticker {
+  background: linear-gradient(105deg, #aba79d, #2a7d0e, #eb0000, #e8c810);
+}
+
+.mw-parser-output .color-template-coconut-field-stamp-sticker {
+  background: linear-gradient(105deg, #aba79d, #2a7d0e, #40290e, #25e310);
+}
+
+.mw-parser-output .color-template-ant-field-stamp-sticker {
+  background: linear-gradient(105deg, #aba79d, #2a7d0e, #664825, #0f0000);
+}
+
+.mw-parser-output .color-template-diamond-trim-sticker {
+  background: linear-gradient(135deg, #d4f6fd, #b5e9f2, #75bbcb);
+}
+
+.mw-parser-output .color-template-small-blue-chick-sticker {
+  background: linear-gradient(135deg, #17ddf5, #17ddf5, #f6d600);
+}
+
+.mw-parser-output .color-template-robot-head-sticker {
+  background: linear-gradient(
+    90deg,
+    #808080,
+    #808080,
+    #808080,
+    #fcf115,
+    #808080,
+    #808080,
+    #fcf115,
+    #808080,
+    #808080,
+    #808080
+  );
+}
+
+.mw-parser-output .color-template-party-robo-bear-sticker {
+  background: linear-gradient(
+   125deg, grey 15%,  green 35%, lime, #192c8c, #192c8c, lime, green 65%, grey 85%);
+}
+
+.mw-parser-output .color-template-blowing-leaf-sticker {
+  background: linear-gradient(135deg, #00d56e, #00a253);
+}
+
+.mw-parser-output .color-template-cordate-leaf-sticker {
+  background: linear-gradient(135deg, #a4f400, #00ff54, #a4f400);
+}
+
+.mw-parser-output .color-template-cunate-leaf-sticker {
+  background: linear-gradient(135deg, #c3f377, #c3f377);
+}
+
+.mw-parser-output .color-template-elliptic-leaf-sticker {
+  background: linear-gradient(135deg, #00b83a, #00b83a);
+}
+
+.mw-parser-output .color-template-hastate-leaf-sticker {
+  background: linear-gradient(135deg, #31dcb1, #31dcb1);
+}
+
+.mw-parser-output .color-template-lanceolate-leaf-sticker {
+  background: linear-gradient(135deg, #45f500, #45f500);
+}
+
+.mw-parser-output .color-template-lyrate-leaf-sticker {
+  background: linear-gradient(135deg, #32f247, #32f247);
+}
+
+.mw-parser-output .color-template-oblique-leaf-sticker {
+  background: linear-gradient(135deg, #eaf400, #73cd4b, #eaf400);
+}
+
+.mw-parser-output .color-template-rhomboid-leaf-sticker {
+  background: linear-gradient(135deg, #fff600, #fff600);
+}
+
+.mw-parser-output .color-template-spatulate-leaf-sticker {
+  background: linear-gradient(135deg, #73c619, #ffc500, #73c619);
+}
+
+.mw-parser-output .color-template-reniform-leaf-sticker {
+  background: linear-gradient(135deg, #a2cb00, #c2be02, #a2cb00);
+}
+
+.mw-parser-output .color-template-tiny-house-sticker {
+  background: linear-gradient(45deg, #a25d11 0%, #ffd534 30%, #eb3b01 90%);
+}
+
+.mw-parser-output .color-template-shocked-hive-slot-sticker {
+  color: #fab900;
+  background: linear-gradient(90deg, #cf8437, #cf8437);
+}
+
+.mw-parser-output .color-template-squashed-head-bear-sticker {
+  background: linear-gradient(135deg, #895f27, #895f27);
+}
+
+.mw-parser-output .color-template-atom-symbol-sticker {
+  background: linear-gradient(135deg, #e1e1e1, #e1e1e1);
+}
+
+.mw-parser-output .color-template-traffic-light-sticker {
+  background: linear-gradient(
+    90deg,
+    #535353,
+    #535353,
+    #fb0100,
+    #ecd004,
+    #03fe03,
+    #535353,
+    #535353
+  );
+}
+
+.mw-parser-output .color-template-wobbly-looker-bee-sticker {
+  background: linear-gradient(
+    135deg,
+    #acbbd3,
+    #00e72e,
+    #00e72e,
+    #00e72e,
+    #acbbd3
+  );
+}
+
+.mw-parser-output .color-template-petal-wand-sticker {
+  background: linear-gradient(
+    135deg,
+    #fff198,
+    #fffbdf,
+    #fffbdf,
+    #5fffa0,
+    #ffe935
+  );
+}
+
+.mw-parser-output .color-template-standing-bean-bug-sticker {
+  background: linear-gradient(
+    135deg,
+    #78f801,
+    #7d2dc4,
+    #7d2dc4,
+    #7d2dc4,
+    #e92832,
+    #e7dc00
+  );
+}
+
+.mw-parser-output .color-template-round-rascal-bee-sticker {
+  background: linear-gradient(
+    135deg,
+    #a5c0e5,
+    #bd3624,
+    #2f3434,
+    #bd3624,
+    #a5c0e5
+  );
+}
+
+.mw-parser-output .color-template-little-scorpion-sticker {
+  background: linear-gradient(135deg, #f63000, #f63000);
+}
+
+.mw-parser-output .color-template-red-x-sticker {
+  background: linear-gradient(135deg, #e72424, #e72424);
+}
+
+.mw-parser-output .color-template-afk-sticker {
+  background: linear-gradient(135deg, #f40507, #f40507);
+}
+
+.mw-parser-output .color-template-small-flame-sticker {
+  background: linear-gradient(135deg, #ff4600, #ff9400, #ff4600);
+}
+
+.mw-parser-output .color-template-shrugging-heart-sticker {
+  background: linear-gradient(135deg, #fe1712, #fe1712, #00ed56);
+}
+
+.mw-parser-output .color-template-red-doodle-person-sticker {
+  background: linear-gradient(135deg, #f91414, #f91414);
+}
+
+.mw-parser-output .color-template-scythe-sticker {
+  background: linear-gradient(
+    135deg,
+    #ffb602,
+    #9cbfc2,
+    #ff2e02,
+    #ffee02,
+    #ff2e02
+  );
+}
+
+.mw-parser-output .color-template-dark-scythe-sticker {
+  background: linear-gradient(135deg, #ba0091, #302e2e, #f40505, #641c53);
+}
+
+.mw-parser-output .color-template-flying-rad-bee-sticker {
+  background: linear-gradient(
+    135deg,
+    #a4bfe4,
+    #edeeec,
+    #e34d27,
+    #edeeec,
+    #a4bfe4
+  );
+}
+
+.mw-parser-output .color-template-tadpole-sticker {
+  background: linear-gradient(135deg, #00c892, #00c892);
+}
+
+.mw-parser-output .color-template-bubble-wand-sticker {
+  background: linear-gradient(45deg, #f4f000, #a3ffff, #2869fd, #2869fd);
+}
+
+.mw-parser-output .color-template-tide-popper-sticker {
+  background: linear-gradient(
+    135deg,
+    #05e8fe,
+    #05e8fe,
+    #bbfaff,
+    #05e8fe,
+    #05e8fe,
+    #bbfaff,
+    #05e8fe,
+    #05e8fe
+  );
+}
+
+.mw-parser-output .color-template-flying-ninja-bee-sticker {
+  background: linear-gradient(
+    135deg,
+    #a5c0e5,
+    #404040,
+    #428eec,
+    #404040,
+    #a5c0e5
+  );
+}
+
+.mw-parser-output .color-template-blob-bumble-bee-sticker {
+  background: linear-gradient(
+    135deg,
+    #a4bfe4,
+    #2c3031,
+    #008cd6,
+    #2c3031,
+    #a4bfe4
+  );
+}
+
+.mw-parser-output .color-template-menacing-mantis-sticker {
+  background: linear-gradient(
+    135deg,
+    #009936,
+    #f71a00,
+    #009936,
+    #009936,
+    #009936,
+    #009936
+  );
+}
+
+.mw-parser-output .color-template-royal-symbol-sticker {
+  background: linear-gradient(135deg, #8600e8, #8600e8);
+}
+
+.mw-parser-output .color-template-purple-fleuron-sticker {
+  background: linear-gradient(135deg, #a121db, #a018db);
+}
+
+.mw-parser-output .color-template-royal-bear-sticker {
+  background: linear-gradient(135deg, #f0cb00, #7fdde4, #7fdde4, #8309f3);
+}
+
+.mw-parser-output .color-template-banana-painting-sticker {
+  background: linear-gradient(
+    135deg,
+    #d2d2d2,
+    #d2d2d2,
+    #d8ce0a,
+    #d2d2d2,
+    #d2d2d2
+  );
+}
+
+.mw-parser-output .color-template-abstract-color-painting-sticker {
+  background: linear-gradient(
+    90deg,
+    #e2cf45,
+    #e2cf45,
+    #43423a,
+    #ede6ec,
+    #ede6ec,
+    #b75db2,
+    #b75db2,
+    #b75db2
+  );
+}
+
+.mw-parser-output .color-template-spore-covered-mushroom-sticker {
+  background: linear-gradient(
+    135deg,
+    #836029,
+    #C6A353
+  );
+}
+
+.mw-parser-output .color-template-spore-covered-mushroom-sticker {
+  background: linear-gradient(
+    135deg,
+    #836029,
+    #E4E3AB
+  );
+}
+
+.mw-parser-output .color-template-white-button-mushroom-sticker {
+  background: linear-gradient(
+    135deg,
+    #F2F3EF,
+    #C6A353
+  );
+}
+
+.mw-parser-output .color-template-prismatic-mushroom-sticker {
+  background: linear-gradient(
+    135deg,
+    #fe373f,
+    #f3e737,
+    #49fe37,
+    #37e8e0,
+    #4d46fe,
+    #b75db2,
+    #ea37f2,
+    #fe376d,
+    #bcbcbc,
+    #bcbcbc
+  );
+}
+
+.mw-parser-output .color-template-green-check-mark-sticker {
+  background: linear-gradient(135deg, #03f502, #03f502);
+}
+
+.mw-parser-output .color-template-yellow-right-arrow-sticker {
+  background: linear-gradient(135deg, #fefc03, #fefc03);
+}
+
+.mw-parser-output .color-template-yellow-left-arrow-sticker {
+  background: linear-gradient(135deg, #fefc03, #fefc03);
+}
+
+.mw-parser-output .color-template-simple-sun-sticker {
+  background: linear-gradient(135deg, #f5e100, #f5e100);
+}
+
+.mw-parser-output .color-template-baseball-swing-sticker {
+  background: linear-gradient(45deg, #d0a243, #fcfcea);
+}
+
+.mw-parser-output .color-template-yellow-umbrella-sticker {
+  background: linear-gradient(135deg, #feff00, #feff00);
+}
+
+.mw-parser-output .color-template-yellow-hi-sticker {
+  background: linear-gradient(135deg, #e6dc02, #e6dc02);
+}
+
+.mw-parser-output .color-template-glowering-gummy-bear-sticker {
+  background: linear-gradient(135deg, #5cdebf, #f683f6, #4caf9c);
+}
+
+.mw-parser-output .color-template-purple-4-point-flower-sticker {
+  background: linear-gradient(
+    135deg,
+    #b400fc,
+    #b400fc,
+    #e2c52c,
+    #b400fc,
+    #b400fc,
+    #00e142,
+    #00e142
+  );
+}
+
+.mw-parser-output .color-template-green-sell-sticker {
+  background: linear-gradient(135deg, #00e800, #00e800);
+}
+
+.mw-parser-output .color-template-diamond-cluster-sticker {
+  background: linear-gradient(135deg, #dafffb, #6efbef, #60beb6);
+}
+
+.mw-parser-output .color-template-green-plus-sign-sticker {
+  background: linear-gradient(135deg, #00f600, #00f600);
+}
+
+.mw-parser-output .color-template-green-circle-sticker {
+  background: linear-gradient(135deg, #00d14f, #00d14f);
+}
+
+.mw-parser-output .color-template-sprout-sticker {
+  background: linear-gradient(135deg, #00ed4f, #00ed4f);
+}
+
+.mw-parser-output .color-template-bbm-from-below-sticker {
+  background: linear-gradient(
+    90deg,
+    #181916,
+    #dcb167,
+    #ba8e6d,
+    #d11414,
+    #ba8e6d,
+    #dcb167,
+    #181916
+  );
+}
+
+.mw-parser-output .color-template-hourglass-sticker {
+  background: linear-gradient(
+    90deg,
+    #523b23,
+    #dcb167,
+    #ffd552,
+    #9bfaf0,
+    #ffd552,
+    #dcb167,
+    #523b23
+  );
+}
+
+.mw-parser-output .color-template-yellow-swirled-marble-sticker {
+  background: linear-gradient(
+    135deg,
+    #89b5b4,
+    #7d807f,
+    #ffd552,
+    #ebd104,
+    #ca7509,
+    #7d807f,
+    #89b5b4
+  );
+}
+
+.mw-parser-output .color-template-orange-swirled-marble-sticker {
+  background: linear-gradient(
+    135deg,
+    #89b5b4,
+    #7d807f,
+    #e5510b,
+    #ca7509,
+    #7d807f,
+    #89b5b4
+  );
+}
+
+.mw-parser-output .color-template-blue-and-green-marble-sticker {
+  background: linear-gradient(
+    7deg,
+    #257acd,
+    #3c83d2,
+    #04fa00,
+    #3c83d2,
+    #257acd
+  );
+}
+
+.mw-parser-output .color-template-festive-pufferfish-sticker {
+  background: linear-gradient(360deg, #f0d238, #d3b04a, #f82d26, #dedede);
+}
+
+.mw-parser-output .color-template-standing-caterpillar-sticker {
+  background: linear-gradient(
+    90deg,
+    #00dfbf,
+    #00e221,
+    #fef26b,
+    #00dfbf,
+    #00e221
+  );
+}
+
+.mw-parser-output .color-template-coiled-snake-sticker {
+  background: linear-gradient(135deg, #02c942, #02c942);
+}
+
+.mw-parser-output .color-template-rhubarb-sticker {
+  background: linear-gradient(360deg, #c0082d, #4ae468);
+}
+
+.mw-parser-output .color-template-silly-tongue-sticker {
+  background: linear-gradient(135deg, #ff9ffa, #ff9ffa);
+}
+
+.mw-parser-output .color-template-pink-cupcake-sticker {
+  background: linear-gradient(135deg, #edb8ed, #c6854d, #f0f0f0);
+}
+
+.mw-parser-output .color-template-rubber-duck-sticker {
+  background: linear-gradient(135deg, #cbbf00, #cbbf00);
+}
+
+.mw-parser-output .color-template-mythic-m-sticker {
+  background: linear-gradient(
+    135deg,
+    #848484,
+    #ecebed,
+    #ecebed,
+    #ecebed,
+    #ecebed,
+    #848484
+  );
+}
+
+.mw-parser-output .color-template-fuzz-bomb-sticker {
+  background: linear-gradient(135deg, #885a1c, #885a1c);
+}
+
+.mw-parser-output .color-template-precise-eye-sticker {
+  background: linear-gradient(135deg, #b400fc, #5d0082);
+}
+
+.mw-parser-output .color-template-4-pronged-vector-bee-sticker {
+  background: linear-gradient(135deg, #d4d4d4, #6f6f6f);
+}
+
+.mw-parser-output .color-template-basic-pink-hive-skin {
+  background: linear-gradient(180deg, #ef91ce, #995c83);
+}
+
+.mw-parser-output .color-template-basic-white-hive-skin {
+  background: linear-gradient(135deg, #f2f2f2, #cccccc);
+}
+
+.mw-parser-output .color-template-basic-black-hive-skin {
+  background: linear-gradient(135deg, #454545 30%, #242424, #454545 70%);
+}
+
+.mw-parser-output .color-template-basic-red-hive-skin {
+  background: linear-gradient(135deg, #f75d4b, #922e19);
+}
+
+.mw-parser-output .color-template-basic-blue-hive-skin {
+  background: linear-gradient(135deg, #5675ff, #233f9d);
+}
+
+.mw-parser-output .color-template-basic-green-hive-skin {
+  background: linear-gradient(135deg, #46de55, #0c8324);
+}
+
+.mw-parser-output .color-template-wavy-festive-hive-skin {
+  background: linear-gradient(135deg, #7a1515, #16702a, #f4f4f4);
+}
+
+.mw-parser-output .color-template-wavy-yellow-hive-skin {
+  background: linear-gradient(135deg, #e3c102, #edd758);
+}
+
+.mw-parser-output .color-template-wavy-cyan-hive-skin {
+  background: linear-gradient(135deg, #bdf6ff, #88a8ad);
+}
+
+.mw-parser-output .color-template-wavy-purple-hive-skin {
+  background: linear-gradient(135deg, #4b0094, #5f0ead);
+}
+
+.mw-parser-output .color-template-x2-convert-speed-voucher {
+  background: linear-gradient(135deg, #789c30, #baf100, #fbb10d, #baf100);
+}
+
+.mw-parser-output .color-template-cub-buddy-voucher {
+  background: linear-gradient(135deg, #42924a, #20e029, #5e5d54, #20e029);
+}
+
+.mw-parser-output .color-template-bear-bee-voucher {
+  background: linear-gradient(135deg, #639647, #87e459, #c28b52, #87e459);
+}
+
+.mw-parser-output .color-template-x2-bee-gather-voucher {
+  background: linear-gradient(135deg, #00a14a, #01ff69, #fce77a, #01ff69);
+}
+
+.mw-parser-output .color-template-offline-voucher {
+  background: linear-gradient(135deg, #BBAC7B, #76583E, #BBAC7B, #FFFF45, #BBAC7B, #76583E, #BBAC7B);
+}
+
+.mw-parser-output .color-template-ticket-voucher {
+  background: linear-gradient(135deg, #FFED0D, #FD0F02, #FFED0D, #FD0F02, #FFED0D);
+}
+
+.mw-parser-output .color-template-cub-buddy {
+  background: linear-gradient(
+    135deg,
+    #202528,
+    #202528,
+    #3e4952,
+    #b69f5d,
+    #3e4952,
+    #3e4952,
+    #202528,
+    #202528
+  );
+}
+
+.mw-parser-output .color-template-black-cub {
+  background: linear-gradient(
+    135deg,
+    #202528,
+    #202528,
+    #3e4952,
+    #b69f5d,
+    #3e4952,
+    #3e4952,
+    #202528,
+    #202528
+  );
+}
+
+.mw-parser-output .color-template-gloomy-cub {
+  background: linear-gradient(135deg, #68646c, #40343c, #68646c);
+}
+
+.mw-parser-output .color-template-petal-cub {
+  background: linear-gradient(135deg, #d7d166, #c1b861, #e9b7d7, #df8be1, #d7d166, #c1b861);
+}
+
+.mw-parser-output .color-template-stick-cub {
+  background: linear-gradient(
+    90deg,
+    #663f35,
+    #663f35,
+    #663f35,
+    #ffba1c,
+    #663f35,
+    #663f35,
+    #ffba1c,
+    #663f35,
+    #663f35,
+    #663f35
+  );
+}
+
+.mw-parser-output .color-template-snow-cub {
+  background: linear-gradient(
+    135deg,
+    #1e1b1c,
+    #f9ffff,
+    #f7911f,
+    #f9ffff,
+    #863d4b,
+    #f9ffff,
+    #adadad
+  );
+}
+
+.mw-parser-output .color-template-bee-cub {
+  color: #ffffff;
+  background: linear-gradient(135deg, #000000, #fadc56, #000000);
+}
+
+.mw-parser-output .color-template-noob-cub {
+  background: linear-gradient(
+	120deg, 
+	#b89924 0%, 
+	#ccb55e 16%, 
+	#b89924 33%, 
+	#377aed 34%, 
+	#7fa1db 50%, 
+	#377aed 66%, 
+	#3c691a 67%, 
+	#71b041 83%, 
+	#3c691a 100%
+);
+}
+
+.mw-parser-output .color-template-peppermint-robo-cub {
+  background: linear-gradient(
+    90deg,
+    #e04d55,
+    #f9ffff,
+    #e33738,
+    #f9ffff,
+    #e33738,
+    #f9ffff,
+    #e04d55
+  );
+}
+
+.mw-parser-output .color-template-robo-cub {
+  background: linear-gradient(
+    90deg, 
+    grey, 
+    grey, 
+    green, 
+    lime, 
+    green, 
+    grey, 
+    grey
+  );
+}
+.mw-parser-output .color-template-gingerbread-cub {
+  background: linear-gradient(
+	90deg, 
+	#c97738, 
+	#c97738, 
+	white, 
+	#c97738, 
+	white, 
+	#c97738, 
+	#c97738
+	);
+}
+
+.mw-parser-output .color-template-doodle-cub {
+  background: linear-gradient(
+    135deg,
+    #add8e6,
+    #add8e6,
+    #ffffff,
+    #98fb98,
+    #ff7f7f,
+    #ffffe0,
+    #add8e6
+  );
+}
+
+.mw-parser-output .color-template-wavy-doodle-hive-skin {
+  background: linear-gradient(
+    135deg,
+    #add8e6,
+    #add8e6,
+    #ffffff,
+    #98fb98,
+    #ff7f7f,
+    #ffffe0,
+    #add8e6
+  );
+}
+
+.mw-parser-output .color-template-icy-crowned-hive-skin {
+  background: linear-gradient(
+    135deg,
+    #59abc2,
+    #b0f8ff,
+    #59abc2
+  );
+}
+
+.mw-parser-output .color-template-brown-cub {
+  background: linear-gradient(
+	90deg, 
+	#73622f, 
+	#9c8644, 
+	#73622f, 
+	#9c8644, 
+	#73622f, 
+	#9c8644, 
+	#73622f
+  );
+}
+
+.mw-parser-output .color-template-star-cub {
+  background: linear-gradient(
+	90deg, 
+	#40918e, 
+	#54e3e1, 
+	#54e3e1, 
+	#49bab9, 
+	#54e3e1, 
+	#54e3e1, 
+	#40918e
+  );
+}
+
+.mw-parser-output .color-template-beesmas-cheer {
+  background: linear-gradient(135deg, #00ff00 70%, #ccbd91 100%);
+}
+
+.mw-parser-output .color-template-green-beesmas-light-sticker {
+  background: linear-gradient(105deg, #00de00, #40ff40, #00de00);
+}
+
+.mw-parser-output .color-template-blue-beesmas-light-sticker {
+  background: linear-gradient(105deg, #00f, #3838ff, #00f);
+}
+.mw-parser-output .color-template-red-beesmas-light-sticker {
+  background: linear-gradient(105deg, #d10000, #c21d1d, #d10000);
+}
+
+.mw-parser-output .color-template-yellow-beesmas-light-sticker {
+  background: linear-gradient(105deg, #d1d100, #e3e329, #d1d100);
+}
+
+.mw-parser-output .color-template-robo-party-blessing {
+  background: linear-gradient(
+	135deg, 
+	#666, 
+	#c23e5b 25%, 
+	#82a3ff, 
+	#666, 
+	#c23e5b, 
+	#a1ff6b, 
+	#c23e5b, 
+	#666, 
+	#82a3ff, 
+	#c23e5b 75%, 
+	#666
+  );
+}
+
+.mw-parser-output .color-template-festive-blessing {
+  background: linear-gradient(135deg, #00ff00 70%, #a19228 100%);
+}
+
+.mw-parser-output .color-template-red-boost-token {
+  background: linear-gradient(135deg, #76eb6c 30%, #ed5051 50%, #76eb6c 70%);
+}
+
+.mw-parser-output .color-template-blue-boost-token {
+  background: linear-gradient(135deg, #76eb6c 30%, #4f9af0 50%, #76eb6c 70%);
+}
+
+.mw-parser-output .color-template-melody {
+  background: linear-gradient(
+    100deg,
+    #ffffff,
+    #ffffff,
+    #ffffff,
+    #ffffff,
+    #ffffff,
+    #000000,
+    #ffffff,
+    #ffffff,
+    #ffffff,
+    #ffffff,
+    #ffffff,
+    #000000,
+    #ffffff,
+    #ffffff,
+    #ffffff,
+    #ffffff,
+    #ffffff
+  );
+}
+
+.mw-parser-output .color-template-haste {
+  background: linear-gradient(
+    135deg,
+    #ffffff,
+    #ffffff,
+    #ffffff,
+    #606264,
+    #9a9d9f,
+    #ffffff,
+    #ffffff,
+    #ffffff
+  );
+}
+
+.mw-parser-output .color-template-festive-mark {
+  background: linear-gradient(135deg, #b72424, #d7d7d7, #44814e, #b72424);
+}
+
+.mw-parser-output .color-template-focus {
+  background: linear-gradient(
+    135deg,
+    #00fe00,
+    #00fe00,
+    #00fe00,
+    #333333,
+    #00fe00,
+    #00fe00,
+    #00fe00,
+    #333333,
+    #00fe00,
+    #00fe00,
+    #00fe00
+  );
+}
+
+.mw-parser-output .color-template-energy {
+  color: #ad8b58;
+}
+
+.mw-parser-output .color-template-convert-amount {
+  color: #ffcc42;
+}
+
+.mw-parser-output .color-template-gather-amount {
+  color: #d0ff7f;
+}
+
+.mw-parser-output .color-template-bee-attack {
+  color: #eb3b37;
+}
+
+.mw-parser-output .color-template-movespeed {
+  color: #4fb9f3;
+}
+
+.mw-parser-output .color-template-bee-movespeed {
+  color: #4fb9f3;
+}
+
+.mw-parser-output .color-template-player-movespeed {
+  color: #4fb9f3;
+}
+
+.mw-parser-output .color-template-instant-conversion {
+  color: #f5ff1c;
+}
+
+.mw-parser-output .color-template-bee-ability-rate {
+  color: #b9a5f0;
+}
+
+.mw-parser-output .color-template-critical-power {
+  background: linear-gradient(135deg, #ffe436, #ff2829);
+}
+
+.mw-parser-output .color-template-critical-chance {
+  color: #47d171;
+}
+
+.mw-parser-output .color-template-super-crit-power {
+  background: linear-gradient(135deg, #b83cf9, #fc2832);
+}
+
+.mw-parser-output .color-template-super-crit-chance {
+  color: #b83cf9;
+}
+
+.mw-parser-output .color-template-honey-at-hive {
+  color: #fab900;
+  text-shadow: 0.7px 0.7px 0 #cf8437, -0.7px -0.7px 0 #cf8437,
+    0.7px -0.7px 0 #cf8437, -0.7px 0.7px 0 #cf8437;
+}
+
+.mw-parser-output .color-template-honey-per-goo {
+  background: linear-gradient(135deg, #efb838, #efb838, #46f2b4, #e585ef);
+}
+
+.mw-parser-output .color-template-honey-from-tokens {
+  background: linear-gradient(135deg, #e8c90e, #d6840e);
+}
+
+.mw-parser-output .color-template-convert-rate {
+  color: #fab900;
+}
+
+.mw-parser-output .color-template-ticket-chance {
+  background: linear-gradient(135deg, #e3a13f, #ffd523, #e3a13f, #47d171);
+}
+
+.mw-parser-output .color-template-capacity {
+  color: #ffffff;
+}
+
+.mw-parser-output .color-template-gather-pollination-chance {
+  background: linear-gradient(135deg, #d0ff7f, #ab8062, #47d171);
+}
+
+.mw-parser-output .color-template-red-field-capacity {
+  background: linear-gradient(135deg, #fc482f, #ffffff);
+}
+
+.mw-parser-output .color-template-rose-field-pollen {
+  background: linear-gradient(135deg, #fc482f, #f3d500);
+}
+
+.mw-parser-output .color-template-instant-rose-field-conversion {
+  background: linear-gradient(135deg, #f5ff1c, #fc482f, #ffcc42);
+}
+
+.mw-parser-output .color-template-red-bee-convert-rate {
+  background: linear-gradient(135deg, #fc482f, #ffcc42);
+}
+
+.mw-parser-output .color-template-red-bomb-pollen {
+  background: linear-gradient(135deg, #fc482f, #000000);
+}
+
+.mw-parser-output .color-template-mark-duration {
+  background: linear-gradient(135deg, #9f9f9f, #ffffff, #ffcc42);
+}
+
+.mw-parser-output .color-template-white-flag-sticker {
+  background:linear-gradient(
+  to right,
+  #8e6c41 10%,
+  30%,
+  #c9c9c9 90%
+  )	
+}
+
+.mw-parser-output .color-template-doodle-s-sticker {
+  background:linear-gradient(
+  to right,
+  #c9c9c9 10%,
+  30%,
+  #c9c9c9 90%
+  )	
+}
+
+.mw-parser-output .color-template-fetch {
+	color: #E7FF3C;
+	text-shadow: 0.7px 0.7px 0 #cf8437, -0.7px -0.7px 0 #cf8437,
+				 0.7px -0.7px 0 #cf8437, -0.7px 0.7px 0 #cf8437;
+}
+
+.mw-parser-output .color-template-reindeer-fetch {
+	color: #FF110B;
+	text-shadow: 0.7px 0.7px 0 #cf8437, -0.7px -0.7px 0 #cf8437,
+				 0.7px -0.7px 0 #cf8437, -0.7px 0.7px 0 #cf8437;
+}
+
+.mw-parser-output .color-template-sticker-book {
+	background: linear-gradient(#DD0, #FF0, #DD0);
+}
+
+.mw-parser-output .color-template-bloom-shaker {
+	background: -webkit-linear-gradient(15deg, #A8A19F, #5CD293, #F7E648, #814A24, #F7E648, #5CD293, #A8A19F, #A8A19F);
+}
+
+/* Note: The below must be the last CSS declarations */
+.mw-parser-output .color-template-background-clip {
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    background-clip: text !important;
+}

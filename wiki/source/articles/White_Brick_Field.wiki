@@ -1,0 +1,36 @@
+{{Field
+|fieldcolor = White
+|bees = 10
+|width = 19
+|height = 19
+|image = White Brick Field.png
+}}The '''White Brick Field''' is one of the four [[fields]] located in the [[Retro Swarm Challenge]].
+
+This is a 19x19 field, containing 361 [[flowers]]. The flowers are white, blue, and red, in sizes of single, double, and triple.
+
+This field can produce [[brick]] tokens while collecting [[pollen]].
+
+There are no bees with any preference towards this field.
+
+Since [[planter]]s cannot be used in the Retro Swarm Challenge, there is no confirmed nectar type for this field.
+
+{{FieldTable| flowers = 361 | white = 0.9 | red = 0.05 | blue = 0.05 | single = 0.25 | double = 0.5 | triple = 0.25}}
+
+== Obtaining Boosts ==
+
+* Using {{Cost|Glitter}} in the White Brick Field will grant a 100% White Brick Field pollen boost for 15 minutes.
+
+== Gallery ==
+<gallery>
+File:Sunflower Field Icon.png|The White Brick Field's associated [[Field Boost|boost icon]].
+</gallery>
+
+== Trivia ==
+* This field and three other fields present in the Retro Swarm Challenge are the only fields without an associated field stamp.
+** All of these fields also borrow the [[Sunflower Field]]'s boost icon.
+{{MapNav}}
+
+[[Category:Fields]]
+[[Category:Locations]]
+[[Category:Retro Swarm Challenge]]
+[[Category:Colorless]]

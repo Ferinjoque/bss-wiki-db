@@ -1,0 +1,2 @@
+'''Mini Bosses''' is a sub-category of [[mobs]]. Mobs in this category don't necessarily fit the requirements of a [[:Category:Bosses|boss]] but they exhibit a special property that doesn't fit normal mob requirements either.
+[[Category:Mobs]]

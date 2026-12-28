@@ -1,0 +1,27 @@
+{{Beequip}}
+__TOC__
+A '''Thimble''' is a [[Bond|level]] 3 [[Beequip]]. It has an equip limit of three. There is no color requirement.
+{{clear}}
+== Possible Stats ==
+{{BeequipStatsTable}}
+== Probabilities ==
+The tables below give the probability of a stat of Thimble falling within a given range, and being upgraded within a given range by a wax point. Note that only stats that have a range of base/upgrade stats are shown. 
+
+For smaller ranges, see [[/Probability|the linked subpage]].
+
+{{#invoke:Beequip Stats|main|GetProbabilityTables|Thimble|true}}
+
+== Ways to Obtain ==
+* Can be a product available in [[Dapper Bear's Shop|Dapper Bear's Beequip Shop]].
+== Gallery ==
+<gallery>
+File:Thimble1.png|A Thimble in Dapper Bear's Shop.
+File:Thimble2.png|A Thimble equipped to a Hasty Bee.
+File:Thimble3.png|A Thimble in the Beequip Case.
+</gallery>
+[[Category:Beequips]]
+[[Category:Items]]
+[[zh-tw:頂針]]
+
+{{Items}}
+[[Category:Inventory]]

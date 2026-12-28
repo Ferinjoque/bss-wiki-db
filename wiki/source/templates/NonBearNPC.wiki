@@ -1,0 +1,22 @@
+{| class="infobox" style="font-size:12px; color:white; width:300px; background:#a58b59;padding:0; border:none; color:#FFF;"
+|-
+|colspan=2 style="background-color:#684a12; font-size:2vh; text-align: center; padding: 15px 0; color:#FFF"|'''{{PAGENAME}}'''
+|-
+| colspan="2"|<center> [[File:{{{image}}}|150px]]</center>
+|-
+|colspan=2 style="background-color:#684a12; text-align:center"|Overview
+|-
+| style="padding-left:5px;"|Species
+|{{{type}}}
+|-
+| style="padding-left:5px;"|Location
+|{{{location}}}
+|-
+|style="padding-left:5px;"|Bee Prerequisites
+|{{{bees}}} {{#switch:{{{bees}}}|#Default=bees|none|None|no|No|0|n= }}
+<table>
+</table>
+|}<includeonly>{{#ifeq:{{NAMESPACE}}|{{ns:0}}|[[Category:NPC]]}}</includeonly><noinclude>
+[[Category:Templates]]
+[[Category:Templates used on any main page]]
+</noinclude>

@@ -1,0 +1,44 @@
+<infobox>
+  <title source="title1">
+    <default>{{PAGENAME}}</default>
+  </title>
+  <image source="image1">
+    <caption source="caption1"/>
+  </image>
+  <data source="rarity">
+    <label>Rarity</label>
+  </data>
+  <data source="color">
+    <label>Color</label>
+  </data>
+  <data source="tokens">
+    <label>Tokens</label>
+  </data>
+  <data source="description">
+    <label>Description</label>
+  </data>
+  <group>
+    <header>Gifted</header>
+    <data source="gifted_boost_to_hive">
+      <label>Gifted Boost to Hive</label>
+    </data>
+    <data source="gifted_boost_token">
+      <label>Gifted boost token</label>
+    </data>
+  </group>
+</infobox>
+<noinclude>
+Example usage:<pre>
+{{Fanmade bee
+|title1=Example
+|image1=Example
+|caption1=Example
+|rarity=Example
+|color=Example
+|tokens=Example
+|description=Example
+|gifted_boost_to_hive=Example
+|gifted_boost_token=Example
+}}
+</pre>
+</noinclude>

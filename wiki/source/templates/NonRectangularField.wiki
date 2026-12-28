@@ -1,0 +1,31 @@
+{| class="infobox" style="font-size:12px; color:white; width:300px; background:#e3dab0; padding:0; border:none; color:#000;"
+|-
+|colspan=2 style="background-color:#337800; font-size:2vh; text-align: center; padding: 15px 0; color:#FFF"|'''{{PAGENAME}}'''
+|-
+| colspan="2"|<center> [[File:{{{image}}}|250px]]</center>
+|-
+|Field Color
+|{{{fieldcolor}}}
+|-
+|Bee Prerequisites 
+|{{{bees}}} {{#switch:{{{bees}}}|#Default=bees|none|None|no|No|0|n= }}
+|-
+{{#if:{{{nectar|}}}|
+{{!}}-
+{{!}}Nectar Type
+{{!}}[[File:{{{nectar}}} Vial.png|20px|link=]]{{{nectar}}}|}}
+|-
+|colspan=2 style="text-align:center; border-bottom:#000 solid 1px;"|Field Size
+|-
+|colspan=2|
+Flower Count
+<table style="margin:0 auto"><tr><td> </td>
+<td style="background:white; border-bottom:#000 solid 1px; border-right:#000 solid 1px; border-top:#000 solid 1px; border-left:#000 solid 1px; width:{{#expr:{{{width|30}}}*4}}px; height:{{#expr:{{{height|3}}}*4}}px; text-align:center">{{{flowercount}}}</td></tr></table>
+|-
+|}
+<includeonly>{{#ifeq:{{NAMESPACE}}|{{ns:0}}|[[Category:Locations]][[Category:Fields]]}}</includeonly>
+<noinclude>
+{{Documentation}}
+[[Category:Templates]]
+[[Category:Templates used on any main page]]
+</noinclude>

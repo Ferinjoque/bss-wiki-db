@@ -1,0 +1,19 @@
+{{DailyCheck}}
+''(Leaderboard as of 2026-07-31)''
+
+{{LB
+|name1=littleblacknoser|amount1=28809 Days, 20 Hours, 24 Mins
+|name2=Tansawan0203|amount2=23423 Days, 17 Hours, 30 Mins
+|name3=7Elevenss|amount3=23131 Days, 4 Hours, 12 Mins
+|name4=minuie30|amount5=19007 Days, 13 Hours, 36 Mins
+|name5=lishavgaard|amount4=19544 Days, 7 Hours, 52 Mins
+|name6=StillQONalt|amount6=17330 Days, 4 Hours, 6 Mins
+|name7=ClawOlife|amount7=16486 Days, 4 Hours, 9 Mins
+|name8=20BlackPanter20|amount10=15432 Days, 5 Mins
+|name9=Wx5rltkd5gde|amount9=15746 Days, 2 Hours, 15 Mins
+|name10=disgruntledbear|amount8=16357 Days, 15 Hours, 5 Mins}}
+
+The '''All-Time Top Nectar Collectors''' is one of the {{WikiVariables|LeaderboardCount}} [[leaderboards]] in the game, and is only viewable via the Global Leaderboards menu in the [[System Page]]. This leaderboard shows how much [[Nectar]] players have collected over time. It shows 10 leaderboard positions at a time. The player can scroll down the leaderboard to see more players, all the way to the 100th place. Only legitimate players appear on the leaderboards for lengths of time (hackers/exploiters will be removed).
+
+{{MapNav}}
+[[Category:Leaderboards]]

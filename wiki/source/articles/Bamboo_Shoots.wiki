@@ -1,0 +1,76 @@
+'''Bamboo Shoots''' are the anomalies that occur in [[Bamboo Field]] added in the 12-26-26 update. They can only be acivated by inserting an active Rune in your Hive or by using a Rune Shard.
+
+==Mechanics==
+The Bamboo Shoots starts with a random set of Bamboo that must be grown by collecting pollen, after collecting the pollen needed, the next Bamboo will start to grow. Once all shoots grow out, the player must jump to all the rewards until the top shoot in order to obtain all rewards.
+
+Upon completion, the field returns to its regular state, and gives you [[Field Boost|Bamboo Field Boost]].
+
+==Tips==
+TBA
+
+==Rank Rewards==
+After obtaining [[Badges#Hive Combo Badges|Hive Combo Cadet]], a Ranked mode is unlocked available for the player who unlocked it. It increases every completion. These are the rewards of each rank.
+{| class="mw-collapsible mw-collapsed fandom-table"
+!Rank
+!Rewards
+|-
+|1
+|TBA
+|-
+|2
+|TBA
+|-
+|3
+|TBA
+|-
+|4
+|TBA
+|-
+|5
+|1 [[Slot-Swapper|slot-swapper]]
+{{Cost|Blue Extract|1}}
+{{Cost|Silver Egg|1}}
+|-
+|6
+|1 [[Slot-Swapper|slot-swapper]]
+{{Cost|Blue Extract|2}}
+{{Cost|Smooth Dice|3}}
+|-
+|7
+|1 [[Slot-Swapper]] 2 [[Blue Extract|Blue Extracts]]
+3 [[Smooth Dice]]  or 1 [[Star Jelly]]
+|-
+|8
+|1 [[Slot-Swapper]] 2 [[Blue Extract|Blue Extracts]] 
+5 [[Neonberry|Neonberries]]
+|-
+|9
+|1 [[Slot-Swapper]] 2 [[Blue Extract|Blue Extracts]] 
+1 [[Egg|Gold Egg]]
+|-
+|10 
+|1 [[Slot-Swapper]] 
+2 [[Blue Extract|Blue Extracts]] 1 [[Sticker#Sticker Index|Ticket Voucher]]
+|-
+|11 
+|1 [[Slot-Swapper]] 
+3 [[Blue Extract|Blue Extracts]] 1 [[Loaded Dice]]
+|-
+|12
+|1 [[Slot-Swapper]] 
+3 [[Blue Extract|Blue Extracts]] 10 [[Whirligig|Whirligigs]]
+|}
+
+== Rewards ==
+Separately, Bamboo shoots have their own rewards based on their rarity. Aditionally, when completed, 5 honey tokens will surround a bamboo shoot, and dissapear once the anomaly is over. 
+
+Floor rewards include: Bitterberries, Blueberries
+
+Common rewards include: Blue extract, field dice
+
+Rare rewards include: Common rewards, smooth dice
+
+Epic rewards include: Rare rewards, rune shards
+
+New discover: Diamond Bamboo Shoots can give you a Ticket Voucher as a reward (rank 10)
+[[Category:Anomalies]]

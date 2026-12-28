@@ -1,0 +1,12 @@
+{{Userbox
+| id = [[File:Photon Bee.png|75px]]
+| id-s = 15
+| id-c = #f1f1f1
+| info = This user is a fan of [[Photon Bee]].
+| info-c = Tan
+| info-s = 9
+| info-p = 1pt
+| info-lh = 1.05 em
+| border-c = #e7ff2c
+| border-s = 5
+| category = [[Category:Photon Bee Fans]]}}

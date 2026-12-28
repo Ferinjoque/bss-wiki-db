@@ -1,0 +1,88 @@
+<templatestyles src="Template:Bee/styles.css"/>
+{| class="infobox templateBeeDefault {{#switch:{{{color}}}
+|Red=templateBeeRedBackground
+|Blue=templateBeeBlueBackground
+|#Default=}}"
+|-
+|colspan=3 class="templateBeeTitle {{#switch:{{{rarity}}}
+|Event=templateBeeEventText
+|Rare=templateBeeRareText
+|Epic=templateBeeEpicText
+|Legendary=templateBeeLegendaryText
+|Mythic=templateBeeMythicText
+|#Default=}}"|'''{{{BeeName|{{PAGENAME}}}}}'''
+|-
+| colspan="3" class="templateBeeTabber"|<center> 
+{{Tabber
+|Original|[[File:{{{image-orig}}}|150px]] 
+|Gifted|[[File:{{{image-gifted}}}|150px]]
+}}
+</center>
+|-
+|colspan=3 class="templateBeeDesc"|''"{{{description|Insert description here}}}"''
+|-
+|colspan=3 class="templateBeeDefaultCell"|'''Rarity''' <br /> {{{rarity|Insert rarity of the bee}}}
+|-
+|colspan=3 class="templateBeeDefaultCell"|'''Color''' <br /> {{{color|Color group of the bee}}}
+|-
+|class="templateBeeStatCell {{#ifeq:{{{energy|20}}}|Unlimited|templateBeeGoodStat|{{#ifeq:{{{energy|20}}}|20| |{{#ifexpr:{{{energy|20}}} > 20|templateBeeGoodStat|templateBeeBadStat}}}}}}"|'''Energy''' <br/> {{{energy}}}
+|class="templateBeeStatCell {{#ifeq:{{{speed|14}}}|14| |{{#ifexpr:{{{speed|14}}} > 14|templateBeeGoodStat|templateBeeBadStat}}}}" |'''Speed''' <br/> {{{speed}}}
+|class="templateBeeStatCell {{#ifeq:{{{attack|1}}}|1| |{{#ifexpr:{{{attack|1}}} > 1|templateBeeGoodStat|templateBeeBadStat}}}}" |'''Attack''' <br/> {{{attack}}}
+|-
+|colspan=3 class="templateBeeHeader {{#switch:{{{rarity}}}
+|Event=templateBeeEventText
+|Rare=templateBeeRareText
+|Epic=templateBeeEpicText
+|Legendary=templateBeeLegendaryText
+|Mythic=templateBeeMythicText
+|#Default=}}"|COLOR SCHEME
+|-
+|colspan=3|<table class="templateBeeDefaultStripeTable">
+    <tr>
+<td>
+<!--1--><div class="templateBeeLeftStripeBar templateBee{{#invoke:Sanitize|main|{{#invoke:String|replace|{{{BeeName|{{PAGENAME}}}}}| Bee|}}}}BeeSkinColor1" style="background-color: {{#invoke:Sanitize|main|{{{skincolor1|#FFF}}}}}"> </div>
+<!--2--><div class="templateBeeMiddleStripeBar templateBee{{#invoke:Sanitize|main|{{#invoke:String|replace|{{{BeeName|{{PAGENAME}}}}}| Bee|}}}}BeeSkinColor2" style="background-color: {{#invoke:Sanitize|main|{{{skincolor2|#000}}}}}"> </div>
+<!--3--><div class="templateBeeRightStripeBar templateBee{{#invoke:Sanitize|main|{{#invoke:String|replace|{{{BeeName|{{PAGENAME}}}}}| Bee|}}}}BeeSkinColor3" style="background-color: {{#invoke:Sanitize|main|{{{skincolor3|#FFF}}}}}"> </div>
+<p class="templateBeeSeparator1"><br class="templateBeeSeparator2"/></p>
+        <div class="templateBeeColorBox">
+<p class="templateBeeSkinColorHeader">Skin</p>
+<p class="templateBeeSkinColorText templateBeeSkinColorText1">{{{skincolor1|#FFF}}}</p>
+<p class="templateBeeSkinColorText templateBeeSkinColorText2">{{{skincolor2|#000}}}</p>
+<p class="templateBeeSkinColorText templateBeeSkinColorText3">{{{skincolor3|#FFF}}}</p></div>
+</tr>
+</table>
+|}<includeonly>{{#ifeq:{{NAMESPACE}}|{{ns:0}}|[[Category:Bees]]<!--
+	-->{{#switch:{{{Color}}}<!--
+	-->|Red=[[Category:Red]]<!--
+	-->|Blue=[[Category:Blue]]<!--
+	-->|Colorless=[[Category:Colorless]]<!--
+	-->|#Default=}}<!--
+	
+	-->{{#switch:{{{Rarity}}}<!--
+	-->|Event=[[Category:Event]]<!--
+	-->|Mythic=[[Category:Mythic]]<!--
+	-->|Legendary=[[Category:Legendary]]<!--
+	-->|Epic=[[Category:Epic]]<!--
+	-->|Rare=[[Category:Rare]]<!--
+	-->|Common=[[Category:Common]]<!--
+	-->|#Default=}}<!--
+-->}}</includeonly><noinclude>
+Example usage:<pre>
+{{Bee
+|image= place image of a bee. (syntax: pagename.png)
+|description= place description of the bee.
+|rarity= place rarity of the bee
+|color= color group of the bee
+|energy= input energy value of the bee. Also accepts "Unlimited" string as value
+|speed= input speed value of the bee.
+|attack= input attack value of the bee.
+}}
+
+Retired variables (only kept for backward compatibility, add the styling to [[Template:Bee/styles.css]] instead): 
+skincolor1= color of the bee's head as hexadecimal (ex: #1b2a35), takes priority over the class version
+skincolor2= color of the bee's torso, takes priority over the class version
+skincolor3= color of the bee's rear, takes priority over the class version
+</pre>
+[[Category:Templates]]
+[[Category:Templates_used_on_any_main_page]]
+</noinclude>

@@ -1,0 +1,27 @@
+{{Tool
+|price = 40,000
+|shop = Pro Shop
+|pollen = 5
+|pattern = Line
+|time = 0.5
+|collectbase = 4
+|image =Super_Scooper.png
+|range = 5
+}}
+The '''Super-Scooper''' is a [[Tools|tool]] that can be purchased in the [[Pro Shop]].
+
+{| class="article-table"
+!Crafting Ingredients
+|-
+|{{Cost|Honey|40,000}}
+|}
+
+It collects 4 [[pollen]] from 5 [[flowers]] in a line every 0.5 seconds, which comes out to a base pollen collection rate of 40 pollen per second.
+
+==Gallery==
+<gallery>
+Hivesticker super-scooper.png|The Super-Scooper's associated [[Sticker#Stickers|sticker]].
+</gallery>
+{{Items}}
+[[Category:Items]]
+[[Category:Tools]]

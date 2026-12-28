@@ -1,0 +1,4 @@
+/* if anyone figures out a way to make this work without templatestyles please feel free */
+.redirect-template-default{
+	padding-left: 20px;
+}

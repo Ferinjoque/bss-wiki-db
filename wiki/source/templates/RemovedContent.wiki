@@ -1,0 +1,7 @@
+{{MessageBox
+|class = removedcontent small
+|image = Hivesticker eviction.png
+|header = This piece of content goes bye bye.
+|text = {{{1|The following content has been removed from the game. The contents below may be archival, but feel free to edit below.}}}
+|id = {{{id|removedcontent}}}
+}}<noinclude>{{Documentation}}[[Category:Notice Templates]]</noinclude><includeonly>{{#ifeq:{{NAMESPACE}}|{{ns:0}}|[[Category:Removed Content]]}}</includeonly>

@@ -1,0 +1,62 @@
+local tagCreator = require('Module:StatParser/Tag')
+local beeParser = require('Module:StatParser/Bee')
+local hiveParser = require('Module:StatParser/Player')
+local abilityParser = require('Module:StatParser/Ability')
+
+function getParser(stat)
+	if (stat.Type == 'Ability' or stat.Type == 'AbilityPool') then return abilityParser
+	elseif (stat.Type == 'Bee') then return beeParser
+	elseif (stat.Type == 'Hive') then return hiveParser
+	end
+end
+
+function getOp(stat)
+	if (stat.Type == 'Ability' or stat.Type == 'AbilityPool') then return ''
+	elseif (stat.Type == 'Hive') then return stat.Op
+	else return beeParser.getOp(stat)
+	end
+end
+
+function getDefaultResolution(stat)
+	return getParser(stat).getDefaultResolution(stat)
+end
+
+function getBaseResolution(stat)
+	return getParser(stat).getBaseResolution(stat)
+end
+
+function getUpgradeResolution(stat)
+	return getParser(stat).getUpgradeResolution(stat)
+end
+
+function getTag(stat)
+	return tagCreator.getTag(stat)
+end
+
+function getTagFromRaw(raw, statType)
+	return tagCreator.getTagFromRaw(raw, statType)
+end
+
+function getName(stat, link)
+	return getParser(stat).getName(stat, link)
+end
+
+function getDesc(stat, link)
+	return getParser(stat).getDesc(stat, link)
+end
+
+function getSignedValue(stat, value, isUpgrade, isInterval)
+	return getParser(stat).getSignedValue(stat, value, isUpgrade, isInterval)
+end
+
+return {
+	getOp = getOp,
+	getDefaultResolution = getDefaultResolution,
+	getBaseResolution = getBaseResolution,
+	getUpgradeResolution = getUpgradeResolution,
+	getTag = getTag,
+	getTagFromRaw = getTagFromRaw,
+	getName = getName,
+	getDesc = getDesc,
+	getSignedValue = getSignedValue,
+}

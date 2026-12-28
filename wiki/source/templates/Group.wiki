@@ -1,0 +1,37 @@
+<infobox layout="stacked">
+  <title source="title1">
+    <default>{{PAGENAME}}</default>
+  </title>
+  <image source="image1">
+  </image>
+  <data source="owner">
+    <label>Group Owner</label>
+    <format>{{{owner}}}</format>
+  </data>
+  <group layout="stacked">
+    <data source="roles">
+    <label>Roles</label>
+    <format>{{{roles}}}</format>
+  </data>
+    <data source="members">
+    <label>Members</label>
+    <format>{{{members}}}</format>
+  </data>
+    <data source="games">
+    <label>Games</label>
+    <format>{{{games}}}</format>
+  </data>
+</group>
+</infobox>
+<noinclude>
+Example usage:<pre>
+{{Group
+|title1=Example
+|image1=Example
+|owner=Example
+|roles=Example
+|members=Example
+|games=Example
+}}
+</pre>
+</noinclude>

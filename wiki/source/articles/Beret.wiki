@@ -1,0 +1,29 @@
+{{Beequip}}
+__TOC__
+A {{Color|Beret}} is a [[Bond|level]] 11 [[Beequip]]. It has an equip limit of two. And can only be equipped by blue bees.
+{{clear}}
+== Possible Stats ==
+{{BeequipStatsTable}}
+== Probabilities ==
+The tables below give the probability of a stat of Beret falling within a given range, and being upgraded within a given range by a wax point. Note that only stats that have a range of base/upgrade stats are shown. 
+
+For smaller ranges, see [[/Probability|the linked subpage]].
+
+{{#invoke:Beequip Stats|main|GetProbabilityTables|Beret|true}}
+== Ways to obtain ==
+*Small chance of dropping from {{Cost|Blue Clay Planter|4=0}} and {{Cost|The Planter Of Plenty|4=0}}.
+*Can be purchased from [[Dapper Bear's Shop]].
+*Completing [[Gifted Bucko Bee]]'s 2025 Beesmas quest.
+*Giving Dapper Bear a {{Cost|Present|4=0}} during Beesmas 2025.
+
+== Gallery ==
+<gallery>
+File:Beret1.png|A Beret in Dapper Bear's Shop not able to be crafted.
+File:Beret2.png|A Beret with no Waxes used on it.
+</gallery>
+{{Items}}
+[[Category:Beequips]]
+[[Category:Items]]
+[[Category:Inventory]]
+[[Category:Blue]]
+[[zh-tw:貝雷帽]]

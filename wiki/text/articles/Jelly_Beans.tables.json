@@ -1,0 +1,109 @@
+[
+[
+"Types and Effects",
+[
+[
+"Name",
+"Image",
+"Effect(s)",
+"Rarity"
+],
+[
+"Red Jelly Bean",
+"[RedJellyBean]",
+"+25% Red Pollen / Increases by 12.5% per stack",
+"~23.2%"
+],
+[
+"Blue Jelly Bean",
+"[BlueJellyBean]",
+"+25% Blue Pollen / Increases by 12.5% per stack",
+"~23.2%"
+],
+[
+"White Jelly Bean",
+"[WhiteJellyBean]",
+"+25% White Pollen / Increases by 12.5% per stack",
+"~23.2%"
+],
+[
+"Green Jelly Bean",
+"[GreenJellyBean]",
+"+3% Critical Chance / Increases by 1% per stack",
+"~6.96%"
+],
+[
+"Yellow Jelly Bean",
+"[YellowJellyBean]",
+"x1.1 Conversion Rate / Increases by 0.05 per stack",
+"~6.96%"
+],
+[
+"Black Jelly Bean",
+"[BlackJellyBean]",
+"+25% Bomb Pollen / Increases by 12.5% per stack",
+"~3.48%"
+],
+[
+"Brown Jelly Bean",
+"[BrownJellyBean]",
+"+25% Instant Bomb Conversion / Increases by 5% per stack",
+"~3.48%"
+],
+[
+"Pink Jelly Bean",
+"[PinkJellyBean]",
+"+25% Instant Bee Gather Conversion / Increases by 5% per stack",
+"~3.48%"
+],
+[
+"Teal Jelly Bean",
+"[TealJellyBean]",
+"+25% Instant Tool Conversion / Increases by 5% per stack",
+"~3.48%"
+],
+[
+"Maroon Jelly Bean",
+"[MaroonJellyBean]",
+"+10% Instant Red Conversion / Increases by 2.5% per stack",
+"~0.7%"
+],
+[
+"Navy Jelly Bean",
+"[NavyJellyBean]",
+"+10% Instant Blue Conversion / Increases by 2.5% per stack",
+"~0.7%"
+],
+[
+"Slate Jelly Bean",
+"[SlateJellyBean]",
+"+10% Instant White Conversion / Increases by 2.5% per stack",
+"~0.7%"
+],
+[
+"Periwinkle Jelly Bean",
+"[PeriwinkleJellyBean]",
+"+25% Pollen / Increases by 12.5% per stack",
+"~0.23%"
+],
+[
+"Merigold Jelly Bean",
+"[MerigoldJellyBean]",
+"+10% Instant Conversion / Increases by 2.5% per stack",
+"~0.23%"
+],
+[
+"Spoiled Jelly Bean",
+"[SpoiledJellyBean]",
+"-30% Bee Movespeed",
+"~0.02%"
+],
+[
+"Jelly Bean Sharing Bonus",
+"[JBshare]",
+"+100% Convert Rate, +10% White Pollen, +10% Red Pollen and +10% Blue Pollen",
+"N/A (To get this bonus, the player must let another player take a dropped Jelly Bean that the player used) / The length of this boost depends on the amount of jelly beans another player has picked up, eventually capping out at 30 minutes."
+]
+]
+]
+]

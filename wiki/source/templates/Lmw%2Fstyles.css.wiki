@@ -1,0 +1,15 @@
+.pi-theme-letmewrite {
+	all: revert;
+	display: block;
+	border: 0 !important;
+}
+
+.pi-theme-letmewrite .pi-item-spacing {
+	padding: 0;
+}
+
+.pi-theme-letmewrite .pi-navigation {
+	font-size: revert;
+	font-weight: revert;
+	line-height: revert;
+}

@@ -1,0 +1,1479 @@
+{{Stub}}
+
+Milestone rewards include:
+* {{Cost|Glue|||0}} upon the 5th capture.
+* {{Cost|Gold Egg|||0}} upon the 10th capture.
+* {{Cost|Star Jelly|||0}} upon the 15th capture.
+* {{Cost|Blue Extract|3}} upon the 20th capture.
+* {{Cost|Ticket|100}} upon the 25th capture.
+* {{Cost|Stinger|10}} upon the 30th capture.
+* {{Cost|Ant Pass|10}} and {{Cost|Stinger|10}} upon the 40th capture.
+* {{Cost|Mythic Egg|||0}} upon the 50th capture.
+* {{Cost|Star Treat|||0}} upon the 100th capture.
+* {{Cost|Commander Bee Egg|||0}} upon the 200th capture.
+
+== Captures 1-50 ==
+{| class="article-table mw-collapsible mw-collapsed"
+! style="width:20%;" |Number of Captures and Level
+!Reward
+|-
+|
+* '''Capture 1'''
+* Level 3
+|{{Cost|Honey|2,400}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|2}}<br>
+{{Cost|Pineapple|2}}<br>
+{{Cost|Bitterberry|2}}
+|-
+|
+* '''Capture 2'''
+* Level 3
+|{{Cost|Honey|1,500}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|2}}<br>
+{{Cost|Pineapple|2}}<br>
+{{Cost|Bitterberry|2}}<br>
+{{Cost|Treat|2}}
+|-
+| 
+* '''Capture 3'''
+* Level 4
+|{{Cost|Honey|6,500}}<br>
+{{Cost|Stinger|1}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|2}}<br>
+{{Cost|Pineapple|2}}<br>
+{{Cost|Bitterberry|2}}<br>
+{{Cost|Treat|5}}
+|-
+|
+* '''Capture 4'''
+* Level 5
+|{{Cost|Honey|10,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|3}}<br>
+{{Cost|Pineapple|3}}<br>
+{{Cost|Bitterberry|2}}
+|-
+|
+* '''Capture 5'''
+* Level 5
+|{{Cost|Honey|13,000}}<br>
+{{Cost|Glue|1}}<br>
+{{Cost|Sunflower Seed|3}}<br>
+{{Cost|Pineapple|3}}<br>
+{{Cost|Bitterberry|2}}
+|-
+|
+* '''Capture 6'''
+* Level 5
+|{{Cost|Honey|25,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|3}}<br>
+{{Cost|Pineapple|3}}<br>
+{{Cost|Bitterberry|3}}
+|-
+|
+* '''Capture 7'''
+* Level 6
+|{{Cost|Honey|35,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|4}}<br>
+{{Cost|Pineapple|4}}<br>
+{{Cost|Bitterberry|3}}
+|-
+| 
+* '''Capture 8'''
+* Level 6
+|{{Cost|Honey|28,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|4}}<br>
+{{Cost|Pineapple|4}}<br>
+{{Cost|Bitterberry|3}}
+|-
+|
+* '''Capture 9'''
+* Level 6
+|{{Cost|Honey|42,000}}<br>
+{{Cost|Red Extract|2}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|4}}<br>
+{{Cost|Pineapple|4}}<br>
+{{Cost|Bitterberry|3}}
+|-
+|
+* '''Capture 10'''
+* Level 7
+|{{Cost|Honey|300,000}}<br>
+{{Cost|Gold Egg|1}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|4}}<br>
+{{Cost|Pineapple|4}}<br>
+{{Cost|Bitterberry|3}}
+
+|-
+| 
+* '''Capture 11'''
+* Level 7
+|{{Cost|Honey|100,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|5}}<br>
+{{Cost|Pineapple|5}}<br>
+{{Cost|Bitterberry|3}}
+|-
+|
+* '''Capture 12'''
+* Level 7
+|{{Cost|Honey|120,000}}<br>
+{{Cost|Stinger|3}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|5}}<br>
+{{Cost|Pineapple|5}}<br>
+{{Cost|Bitterberry|3}}
+|-
+| 
+* '''Capture 13'''
+* Level 7
+|{{Cost|Honey|135,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|5}}<br>
+{{Cost|Pineapple|5}}<br>
+{{Cost|Bitterberry|3}}
+|-
+| 
+* '''Capture 14'''
+* Level 8
+|{{Cost|Honey|170,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|5}}<br>
+{{Cost|Pineapple|5}}<br>
+{{Cost|Bitterberry|3}}
+|-
+|
+* '''Capture 15'''
+* Level 8
+|{{Cost|Honey|100,000}}<br>
+{{Cost|Star Jelly|1}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|6}}<br>
+{{Cost|Pineapple|6}}<br>
+{{Cost|Bitterberry|3}}
+|-
+| 
+* '''Capture 16'''
+* Level 8
+|{{Cost|Honey|130,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|6}}<br>
+{{Cost|Pineapple|6}}<br>
+{{Cost|Bitterberry|3}}
+|-
+|
+* '''Capture 17'''
+* Level 8
+|{{Cost|Honey|150,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|6}}<br>
+{{Cost|Pineapple|6}}<br>
+{{Cost|Bitterberry|3}}
+|-
+| 
+* '''Capture 18'''
+* Level 8
+|{{Cost|Honey|200,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|6}}<br>
+{{Cost|Pineapple|6}}<br>
+{{Cost|Bitterberry|3}}
+|-
+| 
+* '''Capture 19'''
+* Level 9
+|{{Cost|Honey|250,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|6}}<br>
+{{Cost|Pineapple|6}}<br>
+{{Cost|Bitterberry|3}}
+|-
+|
+* '''Capture 20'''
+* Level 9
+|{{Cost|Honey|1,000,000}}<br>
+{{Cost|Blue Extract|3}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|7}}<br>
+{{Cost|Pineapple|7}}<br>
+{{Cost|Bitterberry|3}}
+|-
+| 
+* '''Capture 21'''
+* Level 9
+|{{Cost|Honey|1,100,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|7}}<br>
+{{Cost|Pineapple|7}}<br>
+{{Cost|Bitterberry|3}}
+|-
+| 
+* '''Capture 22'''
+* Level 9
+|{{Cost|Honey|900,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|7}}<br>
+{{Cost|Pineapple|7}}<br>
+{{Cost|Bitterberry|3}} 
+|-
+| 
+* '''Capture 23'''
+* Level 9
+|{{Cost|Honey|1,800,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|7}}<br>
+{{Cost|Pineapple|7}}<br>
+{{Cost|Bitterberry|3}}
+|-
+| 
+* '''Capture 24'''
+* Level 10
+|{{Cost|Honey|2,000,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|7}}<br>
+{{Cost|Pineapple|7}}<br>
+{{Cost|Bitterberry|3}}
+|-
+|
+* '''Capture 25'''
+* Level 10
+|{{Cost|Honey|2,300,000}}<br>
+{{Cost|Ticket|100}}<br>
+{{Cost|Sunflower Seed|7}}<br>
+{{Cost|Pineapple|7}}<br>
+{{Cost|Bitterberry|3}}
+|-
+| 
+* '''Capture 26'''
+* Level 10
+|{{Cost|Honey|2,700,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Pineapple|8}}<br>
+{{Cost|Sunflower Seed|8}}<br>
+{{Cost|Bitterberry|3}}
+|-
+| 
+* '''Capture 27'''
+* Level 10
+|{{Cost|Honey|3,000,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Ant Pass|1}}<br>
+{{Cost|Sunflower Seed|8}}<br>
+{{Cost|Pineapple|8}}<br>
+{{Cost|Bitterberry|3}}
+|-
+|
+* '''Capture 28'''
+* Level 10
+|{{Cost|Honey|4,000,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|8}}<br>
+{{Cost|Pineapple|8}}<br>
+{{Cost|Bitterberry|3}}
+|-
+| 
+* '''Capture 29'''
+* Level 10
+|{{Cost|Honey|4,500,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|8}}<br>
+{{Cost|Pineapple|8}}<br>
+{{Cost|Bitterberry|3}}
+|-
+|
+* '''Capture 30'''
+* Level 11
+|{{Cost|Honey|5,000,000}}<br>
+{{Cost|Stinger|10}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|8}}<br>
+{{Cost|Pineapple|8}}<br>
+{{Cost|Bitterberry|3}}
+|-
+| 
+* '''Capture 31'''
+* Level 11
+|{{Cost|Honey|5,750,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|8}}<br>
+{{Cost|Pineapple|8}}<br>
+{{Cost|Bitterberry|3}}
+|-
+|
+* '''Capture 32'''
+* Level 11
+|{{Cost|Honey|7,400,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|8}}<br>
+{{Cost|Pineapple|8}}<br>
+{{Cost|Bitterberry|3}}
+|-
+| 
+* '''Capture 33'''
+* Level 11
+|{{Cost|Honey|7,400,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|8}}<br>
+{{Cost|Pineapple|8}}<br>
+{{Cost|Bitterberry|3}}
+|-
+| 
+* '''Capture 34'''
+* Level 11
+|{{Cost|Honey|9,000,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|9}}<br>
+{{Cost|Pineapple|9}}<br>
+{{Cost|Bitterberry|3}}
+|-
+|
+* '''Capture 35'''
+* Level 11
+|{{Cost|Honey|10,500,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Ant Pass|1}}<br>
+{{Cost|Sunflower Seed|9}}<br>
+{{Cost|Pineapple|9}}<br>
+{{Cost|Bitterberry|3}}
+|-
+| 
+* '''Capture 36'''
+* Level 11
+|{{Cost|Honey|10,200,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Ant Pass|1}}<br>
+{{Cost|Sunflower Seed|9}}<br>
+{{Cost|Pineapple|9}}<br>
+{{Cost|Bitterberry|3}}
+|-
+|
+* '''Capture 37'''
+* Level 12
+|{{Cost|Honey|11,000,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|9}}<br>
+{{Cost|Pineapple|9}}<br>
+{{Cost|Bitterberry|3}}
+|-
+| 
+* '''Capture 38'''
+* Level 12
+|{{Cost|Honey|14,500,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|9}}<br>
+{{Cost|Pineapple|9}}<br>
+{{Cost|Bitterberry|3}}
+
+|-
+| 
+* '''Capture 39'''
+* Level 12
+|{{Cost|Honey|13,500,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|10}}<br>
+{{Cost|Pineapple|10}}<br>
+{{Cost|Bitterberry|3}}
+|-
+|
+* '''Capture 40'''
+* Level 12
+|{{Cost|Honey|55,000,000}}<br>
+{{Cost|Stinger|10}}<br>
+{{Cost|Ant Pass|10}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|10}}<br>
+{{Cost|Pineapple|10}}<br>
+{{Cost|Bitterberry|4}}
+|-
+| 
+* '''Capture 41'''
+* Level 12
+|{{Cost|Honey|12,500,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|10}}<br>
+{{Cost|Pineapple|10}}<br>
+{{Cost|Bitterberry|4}}
+|-
+| 
+* '''Capture 42'''
+* Level 12
+|{{Cost|Honey|19,000,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|10}}<br>
+{{Cost|Pineapple|10}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 43'''
+* Level 12
+|{{Cost|Honey|21,000,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|10}}<br>
+{{Cost|Pineapple|10}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 44'''
+* Level 12
+|{{Cost|Honey|22,000,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|10}}<br>
+{{Cost|Pineapple|10}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 45'''
+* Level 13
+|{{Cost|Honey|25,000,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|10}}<br>
+{{Cost|Pineapple|10}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 46'''
+* Level 13
+|{{Cost|Honey|28,750,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Ant Pass|1}}<br>
+{{Cost|Sunflower Seed|10}}<br>
+{{Cost|Pineapple|10}}<br>
+{{Cost|Bitterberry|4}}
+|-
+| 
+* '''Capture 47'''
+* Level 13
+|{{Cost|Honey|38,000,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|11}}<br>
+{{Cost|Pineapple|11}}<br>
+{{Cost|Bitterberry|4}}
+|-
+| 
+* '''Capture 48'''
+* Level 13
+|{{Cost|Honey|25,000,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|11}}<br>
+{{Cost|Pineapple|11}}<br>
+{{Cost|Bitterberry|4}}
+|-
+| 
+* '''Capture 49'''
+* Level 13
+|{{Cost|Honey|25,000,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|11}}<br>
+{{Cost|Pineapple|11}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 50'''
+* Level 13
+|{{Cost|Honey|25,000,000}}<br>
+{{Cost|Mythic Egg|1}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|11}}<br>
+{{Cost|Pineapple|11}}<br>
+{{Cost|Bitterberry|4}}
+|}
+== Drops 51-100 ==
+{| class="article-table mw-collapsible mw-collapsed"
+! style="width:20%;" |Number of Captures and Level
+!Reward
+|-
+|
+* '''Capture 51'''
+* Level 13
+|{{Cost|Honey|39,000,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|11}}<br>
+{{Cost|Pineapple|11}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 52'''
+* Level 13
+|{{Cost|Honey|40,000,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|11}}<br>
+{{Cost|Pineapple|11}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 53'''
+* Level 13
+|{{Cost|Honey|40,000,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|11}}<br>
+{{Cost|Pineapple|11}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 54'''
+* Level 14
+|{{Cost|Honey|44,000,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|11}}<br>
+{{Cost|Pineapple|11}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 55'''
+* Level 14
+|{{Cost|Honey|45,000,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|12}}<br>
+{{Cost|Pineapple|12}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 56'''
+* Level 14
+|{{Cost|Honey|50,000,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|12}}<br>
+{{Cost|Pineapple|12}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 57'''
+* Level 14
+|{{Cost|Honey|51,000,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|12}}<br>
+{{Cost|Pineapple|12}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 58'''
+* Level 14
+|{{Cost|Honey|55,000,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|12}}<br>
+{{Cost|Pineapple|12}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 59'''
+* Level 14
+|{{Cost|Honey|60,000,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|12}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 60'''
+* Level 14
+|{{Cost|Honey|60,000,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|12}}<br>
+{{Cost|Pineapple|12}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 61'''
+* Level 14
+|{{Cost|Honey|60,000,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|12}}<br>
+{{Cost|Pineapple|12}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 62'''
+* Level 14
+|{{Cost|Honey|65,000,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|12}}<br>
+{{Cost|Pineapple|12}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 63'''
+* Level 15
+|{{Cost|Honey|77,000,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|13}}<br>
+{{Cost|Pineapple|13}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 64'''
+* Level 15
+|{{Cost|Honey|80,000,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|13}}<br>
+{{Cost|Pineapple|13}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 65'''
+* Level 15
+|{{Cost|Honey|80,000,000}}<br>
+{{Cost|Ant Pass|1}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|13}}<br>
+{{Cost|Pineapple|13}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 66'''
+* Level 15
+|{{Cost|Honey|85,000,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|13}}<br>
+{{Cost|Pineapple|13}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 67'''
+* Level 15
+|{{Cost|Honey|100,000,000}}<br>
+{{Cost|Ant Pass|1}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|13}}<br>
+{{Cost|Pineapple|13}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 68'''
+* Level 15
+|{{Cost|Honey|100,000,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|13}}<br>
+{{Cost|Pineapple|13}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 69'''
+* Level 15
+|{{Cost|Honey|100,000,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|13}}<br>
+{{Cost|Pineapple|13}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 70'''
+* Level 15
+|{{Cost|Honey|125,000,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|13}}<br>
+{{Cost|Pineapple|13}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 71'''
+* Level 15
+|{{Cost|Honey|200,000,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|13}}<br>
+{{Cost|Pineapple|13}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 72'''
+* Level 15
+|{{Cost|Honey|200,000,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|14}}<br>
+{{Cost|Pineapple|14}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 73'''
+* Level 16
+|{{Cost|Honey|200,000,000}}<br>
+{{Cost|Ant Pass|1}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|14}}<br>
+{{Cost|Pineapple|14}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 74'''
+* Level 16
+|{{Cost|Honey|200,000,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|14}}<br>
+{{Cost|Pineapple|14}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 75'''
+* Level 16
+|{{Cost|Honey|173,500,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|14}}<br>
+{{Cost|Pineapple|14}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 76'''
+* Level 16
+|{{Cost|Honey|175,000,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|14}}<br>
+{{Cost|Pineapple|14}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 77'''
+* Level 16
+|{{Cost|Honey|225,000,000}}<br>
+{{Cost|Ant Pass|1}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|14}}<br>
+{{Cost|Pineapple|14}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 78'''
+* Level 16
+|{{Cost|Honey|225,000,000}}<br>
+{{Cost|Ant Pass|1}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|14}}<br>
+{{Cost|Pineapple|14}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 79'''
+* Level 16
+|{{Cost|Honey|250,000,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|14}}<br>
+{{Cost|Pineapple|14}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 80'''
+* Level 16
+|{{Cost|Honey|300,000,000}}<br>
+{{Cost|Sunflower Seed|14}}<br>
+{{Cost|Pineapple|14}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 81'''
+* Level 16
+|{{Cost|Honey|400,000,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|14}}<br>
+{{Cost|Pineapple|14}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 82'''
+* Level 16
+|{{Cost|Honey|400,000,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|15}}<br>
+{{Cost|Pineapple|15}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 83'''
+* Level 16
+|{{Cost|Honey|400,000,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|15}}<br>
+{{Cost|Pineapple|15}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 84'''
+* Level 17
+|{{Cost|Honey|400,000,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|15}}<br>
+{{Cost|Pineapple|15}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 85'''
+* Level 17
+|{{Cost|Honey|400,000,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|15}}<br>
+{{Cost|Pineapple|15}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 86'''
+* Level 17
+|{{Cost|Honey|400,000,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|15}}<br>
+{{Cost|Pineapple|15}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 87'''
+* Level 17
+|{{Cost|Honey|500,000,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|15}}<br>
+{{Cost|Pineapple|15}}<br>
+{{Cost|Bitterberry|4}}<br>
+{{Cost|Ant Pass|1}}
+|-
+|
+* '''Capture 88'''
+* Level 17
+|{{Cost|Honey|500,000,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|15}}<br>
+{{Cost|Pineapple|15}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 89'''
+* Level 17
+|{{Cost|Honey|500,000,000}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|15}}<br>
+{{Cost|Pineapple|15}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 90'''
+* Level 17
+|{{Cost|Honey|{{Hover|1B|1,750,000,000}}}}<br>
+{{Cost|Ant Pass|1}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|15}}<br>
+{{Cost|Pineapple|15}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 91'''
+* Level 17
+|{{Cost|Honey|560,000,000}}<br>
+{{Cost|Sunflower Seed|15}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Pineapple|15}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 92'''
+* Level 17
+|{{Cost|Honey|520,000,000}}<br>
+{{Cost|Sunflower Seed|16}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Pineapple|16}}<br>
+{{Cost|Bitterberry|4}}<br>
+{{Cost|Ant Pass|1}}
+|-
+|
+* '''Capture 93'''
+* Level 17
+|{{Cost|Honey|502,000,000}}<br>
+{{Cost|Sunflower Seed|16}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Pineapple|16}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 94'''
+* Level 17
+|{{Cost|Honey|586,000,000}}<br>
+{{Cost|Sunflower Seed|16}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Pineapple|16}}<br>
+{{Cost|Bitterberry|4}}<br>
+{{Cost|Ant Pass|1}}
+|-
+|
+* '''Capture 95'''
+* Level 18
+|{{Cost|Honey|662,000,000}}<br>
+{{Cost|Sunflower Seed|16}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Pineapple|16}}<br>
+{{Cost|Bitterberry|4}}<br>
+{{Cost|Ant Pass|1}}
+|-
+|
+* '''Capture 96'''
+* Level 18
+|{{Cost|Honey|437,000,000}}<br>
+{{Cost|Sunflower Seed|16}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Pineapple|16}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 97'''
+* Level 18
+|{{Cost|Honey|482,000,000}}<br>
+{{Cost|Sunflower Seed|16}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Pineapple|16}}<br>
+{{Cost|Bitterberry|4}}<br>
+{{Cost|Ant Pass|1}}
+|-
+|
+* '''Capture 98'''
+* Level 18
+|{{Cost|Honey|449,500,000}}<br>
+{{Cost|Sunflower Seed|16}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Pineapple|16}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 99'''
+* Level 18
+|{{Cost|Honey|431,000,000}}<br>
+{{Cost|Sunflower Seed|16}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Pineapple|16}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 100'''
+* Level 18
+|{{Cost|Honey|{{Hover|12.5B|12,474,246,636}}}}<br>
+{{Cost|Star Treat|1}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Sunflower Seed|16}}<br>
+{{Cost|Pineapple|16}}<br>
+{{Cost|Bitterberry|4}}
+|}
+
+== Captures 101-151 ==
+{{Stub}}
+{| class="article-table mw-collapsible mw-collapsed"
+! style="width:20%;" |Number of Captures and Level
+!Reward
+|-
+|
+* '''Capture 101'''
+* Level 18
+|Rewards TBA
+|-
+|
+* '''Capture 102'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 103'''
+* Level 18
+|{{Cost|Honey|1.05B}}<br>
+{{Cost|Sunflower Seed|17}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Pineapple|17}}<br>
+{{Cost|Bitterberry|4}}
+|-
+|
+* '''Capture 104'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 105'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 106'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 107'''
+* Level TBA
+|Rewards TBA
+|-
+| 
+* '''Capture 108'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 109'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 110'''
+* Level TBA
+|Rewards TBA
+|-
+| 
+* '''Capture 111'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 112'''
+* Level TBA
+|Rewards TBA
+|-
+| 
+* '''Capture 113'''
+* Level TBA
+|Rewards TBA
+|-
+| 
+* '''Capture 114'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 115'''
+* Level 19
+* Health 7.5 Million
+|{{Cost|Honey|695,166,437}} (with honey mask)<br>
+{{Cost|Sunflower Seed|18}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Pineapple|18}}<br>
+{{Cost|Bitterberry|4}}
+|-
+| 
+* '''Capture 116'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 117'''
+* Level TBA
+|Rewards TBA
+|-
+| 
+* '''Capture 118'''
+* Level TBA
+|Rewards TBA
+|-
+| 
+* '''Capture 119'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 120'''
+* Level TBA
+|Rewards TBA
+|-
+| 
+* '''Capture 121'''
+* Level TBA
+|Rewards TBA
+|-
+| 
+* '''Capture 122'''
+* Level TBA
+|Rewards TBA
+|-
+| 
+* '''Capture 123'''
+* Level TBA
+|Rewards TBA
+|-
+| 
+* '''Capture 124'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 125'''
+* Level TBA
+|Rewards TBA
+|-
+| 
+* '''Capture 126'''
+* Level TBA
+|Rewards TBA
+|-
+| 
+* '''Capture 127'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 128'''
+* Level TBA
+|Rewards TBA
+|-
+| 
+* '''Capture 129'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 130'''
+* Level TBA
+|Rewards TBA
+|-
+| 
+* '''Capture 131'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 132'''
+* Level TBA
+|Rewards TBA
+|-
+| 
+* '''Capture 133'''
+* Level TBA
+|Rewards TBA
+|-
+| 
+* '''Capture 134'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 135'''
+* Level TBA
+|Rewards TBA
+|-
+| 
+* '''Capture 136'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 137'''
+* Level TBA
+|Rewards TBA
+|-
+| 
+* '''Capture 138'''
+* Level TBA
+|Rewards TBA
+|-
+| 
+* '''Capture 139'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 140'''
+* Level TBA
+|Rewards TBA
+|-
+| 
+* '''Capture 141'''
+* Level TBA
+|Rewards TBA
+|-
+| 
+* '''Capture 142'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 143'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 144'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 145'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 146'''
+* Level TBA
+|Rewards TBA
+|-
+| 
+* '''Capture 147'''
+* Level TBA
+|Rewards TBA
+|-
+| 
+* '''Capture 148'''
+* Level TBA
+|Rewards TBA
+|-
+| 
+* '''Capture 149'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 150'''
+* Level TBA
+|Rewards TBA
+|}
+== Captures 151-200 ==
+{{Stub}}
+{| class="article-table mw-collapsible mw-collapsed"
+! style="width:20%;" |Number of Captures and Level
+!Reward
+|-
+|
+* '''Capture 151'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 152'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 153'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 154'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 155'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 156'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 157'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 158'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 159'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 160'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 161'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 162'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 163'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 164'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 165'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 166'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 167'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 168'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 169'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 170'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 171'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 172'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 173'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 174'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 175'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 176'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 177'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 178'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 179'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 180'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 181'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 182'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 183'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 184'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 185'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 186'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 187'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 188'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 189'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 190'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 191'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 192'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 193'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 194'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 195'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 196'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 197'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 198'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 199'''
+* Level TBA
+|Rewards TBA
+|-
+|
+* '''Capture 200'''
+* Level TBA
+|Rewards TBA
+|}
+
+[[Category:Mobs]]
+[[Category:Mini Bosses]]
+[[Category:Multiplayer Bosses]]

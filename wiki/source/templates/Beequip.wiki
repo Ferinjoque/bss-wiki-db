@@ -1,0 +1,27 @@
+<includeonly><templatestyles src="Template:Beequip/styles.css"/>{{#invoke:Beequip Stats|main|GetGeneralTemplate|{{{1|{{PAGENAME}}}}}}}<!--
+-->{{#ifeq:{{NAMESPACE}}|{{ns:0}}|[[Category:Inventory]][[Category:Items]][[Category:Beequips]]}}</includeonly><noinclude>
+This template creates an infobox for beequips, using data taken from a Lua table. It works on [[Module:Beequip Stats|Lua module]].
+
+== Usage ==
+<code><nowiki>{{</nowiki> Beequip | ''&lt;beequip name&gt;'' <nowiki>}}</nowiki></code>
+
+; First parameter
+Name of the beequip. If no name is provided, it takes the name of the page.
+
+== Examples ==
+{| class="wikitable" style="border:1px solid black"
+! Code !! Result
+|-
+| <code><nowiki>{{Beequip|This Item Does Not Exist}}</nowiki></code> || {{Beequip|This Item Does Not Exist}}
+|-
+| <code><nowiki>{{Beequip|Bang Snap}}</nowiki></code> || {{Beequip|Bang Snap}}
+|}
+
+== Editing ==
+Refer to [[Module:Beequip Stats/data]] for more details.
+
+== List of possible items ==
+{{#invoke:Beequip Stats|main|GetAllGeneralTemplates}}
+[[Category:Templates]]
+[[Category:Templates_used_on_any_main_page]]
+</noinclude>

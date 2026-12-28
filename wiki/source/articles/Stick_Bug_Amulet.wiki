@@ -1,0 +1,77 @@
+{{Datamined|Stick Bug Amulet's possible stats and relevant information.|December 19th, 2024}}
+{{Assumption|
+* The quality of the amulet increases linearly. The formula for calculating the quality of the amulet is unknown, so this can't be confirmed.
+* All tiers of the amulet have the same quality scaling, even if it is impossible to obtain the tier with said quality.}}
+{{tocright}}
+
+The '''Stick Bug Amulet''' is an [[amulet]] that can be obtained from the [[Stick Bug Challenge]]. In order to obtain these amulets, the player will need to get [[Stick Bug]] to a certain level as well as reach a certain score during the Stick Bug Challenge. 
+
+The amulets grant buffs to the owner and always increase [[capacity]], [[System Page#Convert Rate|convert rate]] and [[System Page#Tool Pollen|Tool Pollen]] as they go up a tier. Higher tier amulets grant more and better buffs. 
+
+The quality of the amulet increases linearly with the player's score, up to 200 million score,<ref>[https://discord.com/channels/427553293862961153/427573109600550919/541169619654934528] Discord message from Onett.</ref> where its quality is maxed.
+
+== Requirement(s) ==
+The requirements are based on your score and Stick Bug's level on a challenge.
+
+{| class="sortable fandom-table"
+!Requirement(s)
+!Amulet
+|-
+|At least {{Hover|1M|1,000,000}} score, must be at least a level 5 [[Stick Bug]]
+|[[File:BronzeStick.png|40px]] Bronze Stick Amulet
+|-
+|At least {{Hover|8M|8,000,000}} score, must be at least a level 8 [[Stick Bug]]
+|[[File:SilverStick.png|40px]] Silver Stick Amulet
+|-
+|At least {{Hover|20M|20,000,000}} score, must be at least a level 11 [[Stick Bug]]
+|[[File:GoldStick.png|40px]] Gold Stick Amulet
+|-
+|At least {{Hover|50M|50,000,000}} score, must be at least a level 13 [[Stick Bug]]
+|[[File:DiamondStick.png|40px]] Diamond Stick Amulet
+|}
+
+== Possible Buffs ==
+{{Redirect|For more information on how amulets generate, see [[Amulet#Generation]].}}
+
+{{Tabber
+|Bronze Stick Bug Amulet|
+[[File:BronzeStick.png|thumb|right|The icon for the Bronze Stick Bug Amulet.]]
+{{#invoke:Amulet Stats|main|GetAmuletGeneralTable|Bronze Stick Bug Amulet}}
+
+The tables below give the percentage of a certain stat on the amulet having strength within a specific range, at a few quality milestones. To see the percentage of a certain stat having a specific strength value, see [[Stick Bug Amulet/Probability#Bronze Stick Bug Amulet|the designated subpage]].
+
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Bronze Stick Bug Amulet|true}}
+|Silver Stick Bug Amulet|
+[[File:SilverStick.png|thumb|right|The icon for the Silver Stick Bug Amulet.]]
+{{#invoke:Amulet Stats|main|GetAmuletGeneralTable|Silver Stick Bug Amulet}}
+
+The tables below give the percentage of a certain stat on the amulet having strength within a specific range, at a few quality milestones. To see the percentage of a certain stat having a specific strength value, see [[Stick Bug Amulet/Probability#Silver Stick Bug Amulet|the designated subpage]].
+
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Silver Stick Bug Amulet|true}}
+|Gold Stick Bug Amulet|
+[[File:GoldStick.png|thumb|right|The icon for the Gold Stick Bug Amulet.]]
+{{#invoke:Amulet Stats|main|GetAmuletGeneralTable|Gold Stick Bug Amulet}}
+
+The tables below give the percentage of a certain stat on the amulet having strength within a specific range, at a few quality milestones. To see the percentage of a certain stat having a specific strength value, see [[Stick Bug Amulet/Probability#Gold Stick Bug Amulet|the designated subpage]].
+
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Gold Stick Bug Amulet|true}}
+|Diamond Stick Bug Amulet|
+[[File:DiamondStick.png|thumb|right|The icon for the Diamond Stick Bug Amulet.]]
+{{#invoke:Amulet Stats|main|GetAmuletGeneralTable|Diamond Stick Bug Amulet}}
+
+The tables below give the percentage of a certain stat on the amulet having strength within a specific range, at a few quality milestones. To see the percentage of a certain stat having a specific strength value, see [[Stick Bug Amulet/Probability#Diamond Stick Bug Amulet|the designated subpage]].
+
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Diamond Stick Bug Amulet|true}}
+}}
+
+==Trivia==
+* This is the only amulet that can give monster respawn time as a stat.
+** This, the [[Vicious Bee]]'s gifted bonus, and the [[Icicles]] Beequip and the are the only sources of the -% Mob Respawn Time stats.
+* This is currently the only amulet that has diamond as its highest tier. However, the [[Star Amulet]] used to not have a supreme variant until the [[Updates#2020-06-06|2020-06-06 update]].
+
+== References ==
+<references/>
+{{Items}}
+[[Category:Amulet]]
+[[Category:Stick Bug Challenge]]
+[[Category:Accessories]]

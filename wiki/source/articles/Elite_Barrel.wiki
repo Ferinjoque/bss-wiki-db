@@ -1,0 +1,29 @@
+{{Bag
+|image1 = Elite Barrel.png
+|description = "The worlds ''[sic]'' most advanced barrel. Increases pollen from certain fields."
+|cost = 650,000 Honey
+|capacity = 125,000 Pollen
+|stats = +70% Convert Rate
+}}
+{{Quote|The worlds ''[sic]'' most advanced barrel. Increases pollen from certain [[fields]].}}
+The '''Elite Barrel''' is a [[Bags|Bag]] that can be purchased in the [[Pro Shop]].
+
+{| class="article-table"
+!Crafting Ingredients
+|-
+|{{Cost|Honey|650,000}}
+|}
+
+== Stats ==
+* +125,000 Capacity.
+* +70% [[System Page#Convert Rate|Convert Rate]].
+
+== Trivia ==
+* Despite its description, the Elite Barrel does not increase Pollen collected from a Field.
+* This is the second most expensive bag in the Pro Shop, only behind the [[Port-O-Hive]].
+* This is the fifth most expensive item in the Pro Shop, behind the Port-O-Hive, [[Honey Dipper]], [[Hiking Boots]], and the [[Propeller Hat]] respectively.
+
+{{Items}}
+[[Category:Bags]]
+[[Category:Items]]
+[[zh-tw:精英桶子]]

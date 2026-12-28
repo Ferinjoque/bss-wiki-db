@@ -1,0 +1,55 @@
+<templatestyles src="Template:Infobox/styles.css" />
+<includeonly>
+<div class="infobox-template-container infobox-consumables-template-bg-2 infobox-consumables-template-border">
+<div class="infobox-template-title infobox-consumables-template-bg-1 text-stroke">
+{{{title|{{PAGENAME}}}}}</div>
+<div class="infobox-template-img"><center>[[File:{{{image|}}}|200px]]
+</center></div>
+<div class="infobox-template-row">
+<i>"{{{description|Insert description here}}}"{{{extratext|}}}</i></div>
+{{#if:{{{cooldown|}}}|<div class="infobox-template-header infobox-consumables-template-bg-1">COOLDOWN</div>
+<div class="infobox-template-row">
+{{{cooldown|}}}</div>|}}
+{{#if:{{{cap|}}}|<div class="infobox-template-header infobox-consumables-template-bg-1">CAP</div>
+<div class="infobox-template-row">
+{{{cap|}}}</div>|}}</div>
+{{#ifeq:{{NAMESPACE}}|{{ns:0}}|[[Category:Items]][[Category:Inventory]]}}</includeonly>
+<noinclude>
+
+{{Consumables
+|title = Jelly Beans
+|image = Jelly Beans.png
+|description = Scatters various buff-granting beans on nearby flowers. Works best when shared.
+|cooldown = 30 seconds
+|cap = 100
+}}
+Example usage:<pre>
+{{Consumables
+|image = Jelly Beans.png
+|description = Scatters various buff-granting beans on nearby flowers. Works best when shared.
+|cooldown = 30 seconds
+|cap = 100
+}}
+</pre>
+<templatedata>
+{
+	"params": {
+		"title": {
+			"description": "Not needed in mainspace pages"
+		},
+		"image": {
+			"required": true
+		},
+		"description": {
+			"required": true
+		},
+		"extratext": {
+			"description": "(Optionally) for text outside of the quotes<!--this template is so poorly designed!!!!!!!!-->"
+		},
+		"cap": {},
+		"cooldown": {}
+	}
+}
+</templatedata>
+[[Category:Templates]]
+[[Category:Templates_used_on_any_main_page]]</noinclude>

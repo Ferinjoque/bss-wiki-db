@@ -1,0 +1,2 @@
+This page houses all topics about '''accessories'''. Accessories are in-game [[items]] that the player can wear on their avatar. They give the player various boosts to help progress through the game. Almost all accessories require [[honey]] to craft them, and some also need additional item(s). Non-[[Bags|bag]] accessories have their stats, listed in an icon, to the right of the hotbar (or with the [[Buffs & Debuffs]] on certain devices).
+[[Category:Items]]

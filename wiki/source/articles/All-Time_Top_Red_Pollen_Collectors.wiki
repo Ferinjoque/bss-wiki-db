@@ -1,0 +1,34 @@
+{{DailyCheck}}
+''(Leaderboard as of 2026-07-25)''
+
+{{LB
+|name1=ruiream|amount1=803.48 qd
+|name2=HavingFun2228|amount2=548.09 qd
+|name3=leotaranXMaqqty|amount3=461.08 qd
+|name4=TokenLinkPaperClip|amount4=348.45 qd
+|name5=Gifted_PAT|amount5=340.29 qd
+|name6=RebornBxcon|amount6=307.28 qd
+|name7=Karto6ka2228|amount7=288.87 qd
+|name8=MaqqtyXleotaran|amount8=285.03 qd
+|name9=mynameisbob9765|amount9=265.48 qd
+|name10=AkariiHD|amount10=256.69 qd}}
+The '''All-Time Top Red Pollen Collectors''' is one of {{WikiVariables|LeaderboardCount}} [[leaderboards]] in the game. This leaderboard shows how much [[:Category:Red|red]] [[pollen]] players have collected over time. It shows 10 leaderboard positions at a time. The player can scroll down the leaderboard to see more leaderboard positions, all the way to 100th place. Only legitimate players appear on the leaderboards for lengths of time (hackers/exploiters will be removed).
+
+If the player steps on the white pad in front of it, the message <span style="background-color:#0090BF; color:white;">"You've collected "x" Red Pollen"</span> will appear, "x" being the total amount of red pollen you have collected in total.
+
+==Location==
+It is located inside the [[Red HQ]], between the ladder and the [[Dark Scythe]].
+
+==Achievements==
+
+* McProsephYoutube was the first user to reach 10 trillion total red pollen collected.
+* mineplex6314 was the first user to reach 100 trillion total red pollen collected.
+* e_lol was the first user to reach 1 quadrillion total red pollen collected.
+* DarnS0cks was the first user to reach 10 quadrillion total red pollen collected.
+* HavingFun2228 was the first user to reach 100 quadrillion total red pollen collected.
+
+{{MapNav}}
+[[Category:Leaderboards]]
+[[Category:Locations]]
+[[Category:Red]]
+[[Category:15 Bee Zone]]

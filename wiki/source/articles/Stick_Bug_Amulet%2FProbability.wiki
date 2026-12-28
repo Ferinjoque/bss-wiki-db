@@ -1,0 +1,13 @@
+The tables below give the percentage of a certain stat having a specific strength value, at as many quality milestones as possible. Due to the size of the tables affecting readability, it has been moved to a separate subpage.
+
+== Bronze Stick Bug Amulet ==
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Bronze Stick Bug Amulet|false}}
+
+== Silver Stick Bug Amulet ==
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Silver Stick Bug Amulet|false}}
+
+== Gold Stick Bug Amulet ==
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Gold Stick Bug Amulet|false}}
+
+== Diamond Stick Bug Amulet ==
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Diamond Stick Bug Amulet|false}}

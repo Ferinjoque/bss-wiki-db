@@ -1,0 +1,57 @@
+tr.SunflowerRow {
+	text-align: center; 
+	background-color: #D9D9D9; 
+	color: #434343;
+	min-height: 100px;
+}
+
+tr.SunflowerRow a {
+	color: #434343;
+}
+
+tr.StrawberryRow {
+	text-align: center; 
+	background-color: #F4CCCC; 
+	color: #FF0000;
+	min-height: 100px;
+}
+
+tr.StrawberryRow a {
+	color: #FF0000;
+}
+
+tr.PineappleRow {
+	text-align: center; 
+	background-color: #FFF2CC; 
+	color: #7F6000;
+	min-height: 100px;
+}
+
+tr.PineappleRow a {
+	color: #7F6000;
+}
+
+tr.BlueberryRow {
+	text-align: center; 
+	background-color: #CFE2F3; 
+	color: #0000FF;
+	min-height: 100px;
+}
+
+tr.BlueberryRow a {
+	color: #0000FF;
+}
+
+tr.NoneRow {
+	text-align: center; 
+	min-height: 100px;
+}
+
+tr td.FlexLinks {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-evenly;
+	align-items: center;
+	gap: 10px;
+	min-height: 100px;
+}

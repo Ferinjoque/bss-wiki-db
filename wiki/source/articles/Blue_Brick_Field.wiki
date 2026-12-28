@@ -1,0 +1,36 @@
+{{Field
+|fieldcolor = Blue
+|bees = 10
+|width = 19
+|height = 19
+|image = Blue Brick Field.png
+}}The '''Blue Brick Field''' is one of the four [[fields]] located in the [[Retro Swarm Challenge]].
+
+This is a 19x19 field, containing 361 [[flowers]]. The flowers are white and blue, in sizes of single, double, and triple.
+
+This field can produce [[brick]] tokens while collecting [[pollen]].
+
+There are no bees with any preference towards this field.
+
+Since [[planter]]s cannot be used in the Retro Swarm Challenge, there is no confirmed nectar type for this field.
+
+{{FieldTable| flowers = 361 | white = 0.15 | red = 0 | blue = 0.85 | single = 0.25 | double = 0.5 | triple = 0.25}}
+
+== Obtaining Boosts ==
+
+* Using {{Cost|Glitter}} in the Blue Brick Field will grant a 100% Blue Brick Field pollen boost for 15 minutes.
+
+== Gallery ==
+<gallery>
+File:Sunflower Field Icon.png|Blue Brick Field's associated [[Field Boost|boost icon]].
+</gallery>
+
+== Trivia ==
+* This field and three other fields present in the Retro Swarm Challenge are the only fields without an associated field stamp.
+** All of these fields also borrow the [[Sunflower Field]]'s boost icon.
+{{MapNav}}
+
+[[Category:Fields]]
+[[Category:Locations]]
+[[Category:Retro Swarm Challenge]]
+[[Category:Blue]]

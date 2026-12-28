@@ -1,0 +1,59 @@
+{{Bee
+|image-orig = Looker Bee.png
+|image-gifted=LookerBee Gifted.png
+|description = This silent bee is always watching and gaining valuable insights.
+|rarity = Rare
+|color = Colorless
+|energy = 20
+|speed = 14
+|attack = 1
+|skincolor1 = #32be4e
+|skincolor2 = #1b2a35
+|skincolor3 = #32be4e
+}}'''Looker Bee''' is a [[:Category:Colorless|Colorless]] [[Bees/Rare|Rare bee]].
+
+Looker Bee's favorite treat is {{Cost|Sunflower Seed}}.
+
+Looker Bee likes the [[Clover Field]] and the [[Mountain Top Field]]. It dislikes the [[Sunflower Field]] and the [[Pepper Patch]].
+
+== Stats ==
+* Collects 13 [[pollen]] in 4 seconds.
+* Makes 160 [[honey]] in 4 seconds.
+* +80 [[System Page#Convert Amount|convert amount]], +3 [[Stats#Gather Amount|gather amount]], +5% [[Critical Hits|Critical Chance]].
+* 🌟 [[Gifted Bee|Gifted Hive Bonus]]: +25% [[System Page#Critical Power|Critical Power]].
+
+=== Abilities ===
+* '''[[Ability Tokens#Focus|[Focus]]]''' Grants +3% [[System Page#Critical Chance|Critical Chance]] for 20 seconds. Stacks up to 10 times. [[Critical Hits]] increase pollen and damage by 100%.
+
+{{Stat|pollen = 13|pollentime = 4|honey = 160|honeytime = 4|rarity = rare}}
+
+== Gallery ==
+<gallery>
+File:LookerBee Hive.png|Looker Bee's old hive slot design.
+File:GiftedLookerBeehive.PNG|A Gifted Looker Bee hive slot.
+File:LookerIcon.png|Looker Bee's icon.
+File:Png (4).png|Looker Bee's face.
+File:Hivesticker wobbly looker bee.png|The Wobbly Looker Bee [[sticker]].
+Mystery Bees cropped.png|Removed models of Looker Bee with a different color.
+</gallery>
+
+== Trivia ==
+* Looker Bee was the "oldest designed character",<ref>[https://discord.com/channels/427553293862961153/427553293862961155/481505875253526552] Discord message from Onett</ref> not necessarily in the form of a bee. It had the signature eyes, was green, and had two little legs.<ref>[https://discord.com/channels/427553293862961153/427553293862961155/481505908023885846] Discord message from Onett</ref>
+* Looker Bee was the first [[Bees|bee]] to have a [[Royal Jelly#Royal Jelly Variant|royal jelly]] only turning a bee into it. The jelly was obtainable by using the [[Codes|code]], 'ThoseEyes' (expired).
+* The [[Looker Guard]], which can be bought in the [[Pro Shop]], has a special design, name, and stats dedicated to Looker Bee.
+*Looker Bee used to have the same gifted hive bonus as [[Tabby Bee]] before the nerf on 2021-12-26 update
+* Looker Bee was one of the first bees that were added to the game in an [[Updates|update]], along with [[Commander Bee]], [[Music Bee]], and [[Photon Bee]].
+* Looker Bee and [[Stubborn Bee]] are the only Rare bees that were added after the game's launch.
+* Looker Bee's skin is the same as Commander Bee's skin.
+* Looker Bee is the only bee that dislikes Sunflower Field.
+*Looker Bee's field preferences are based on liking good vantage points.<ref>[https://youtu.be/NqHgAhGfRns?si=uk9KVdYp5v5uIfv6&t=130] Episode 2 of "Now Playing on Roblox" series on YouTube.</ref>
+**The reason Looker Bee likes the Mountain Top Field might be because high places have very good views from above, and possibly for a similar reason as the Clover Field.
+**The reason Looker Bee dislikes the Sunflower Field is because the sunflowers obstruct its view.
+
+==References==
+<references></references>
+{{BeeNav}}
+[[Category:Bees]]
+[[Category:Rare]]
+[[Category:Colorless]]
+[[zh-tw:勘察蜂]]

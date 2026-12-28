@@ -1,0 +1,8 @@
+{{MessageBox
+|class = bot
+|image = Digital_Bee.png
+|header = This piece of content contains information obtained through datamining.
+|text = Due to the nature of the information, details may be inaccurate or outdated.
+|comment = {{#if:{{{1|}}}|Datamined information: {{{1|}}}|}} {{#if:{{{2|}}}|— {{{2|}}}|}}
+|id = {{{id|datamined}}}
+}}<noinclude>{{Documentation}}[[Category:Notice Templates]]</noinclude>

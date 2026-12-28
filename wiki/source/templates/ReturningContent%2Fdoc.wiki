@@ -1,0 +1,28 @@
+<noinclude>{{Documentation/notice}}</noinclude>
+
+
+; Usage
+: Type {{T|ReturningContent}} onto a page to add the notice.
+
+
+{{T|ReturningContent}} results in 
+{{ReturningContent}}
+<includeonly><templatedata>
+{
+	"params": {
+		"ID": {
+			"label": "MessageBox collapse ID",
+			"description": "Usually this doesn't need to be changed unless the template is used twice in the same page",
+			"default": "returningcontent",
+			"type": "string"
+		}
+	},
+	"paramOrder": [
+		"ID"
+	],
+	"format": "inline"
+}
+</templatedata></includeonly>
+
+<!-- Insert any TemplateData, categories, interlanguage links, or other data here -->
+<noinclude>[[Category:Template documentation]]</noinclude>

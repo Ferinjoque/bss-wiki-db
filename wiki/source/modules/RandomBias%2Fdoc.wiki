@@ -1,0 +1,21 @@
+The function ''randomBias'' deals with some of the major RNG interactions in the game. The currently known ones are:
+* Choosing the strength of the stats on an Amulet or mutation
+* Used in the RQValue function, which deals with Beequip wax upgrades
+It is suspected that there may be other usages with other RNG interactions involving quality.
+
+The function takes in 5 variables, and returns a single generated value.
+* ''min'' gives the lower bound of the generated value
+* ''max'' gives the upper bound of the generated value
+* ''bias'' makes the function generate values closer to ''bias'' more often
+* ''influence'' dictates how much ''bias'' affect the generation
+* ''rng'' is used to give a RNG function to generate randomized values. In most cases, one single ''math.random'' function is created and passed between every instance of the call, in order to keep the generated values random.
+
+This module has 5 functions:
+* ''randomBias'': the original function
+* ''probabilityOfLessOrEqualX'': the probability that the function ''randomBias'' with given parameters will give a value less than or equal to ''X''
+* ''probabilityOfBetweenXAndY'': the probability that the function ''randomBias'' with given parameters will give a value between ''X'' and ''Y''
+* ''probabilityOfExactlyX'': the probability that the function ''randomBias'' with given parameters, when rounded to the nearest ''interval'', gives exactly ''X'' (assuming ''X'' is divisible by ''interval'')
+* ''averageValue'': the average value of the function ''randomBias'' with given parameters and rounded to the nearest ''interval''.
+** Note that as ''interval'' gets closer to 0, the average value gets close to the area under the function ''randomBias'', which means this is a calculus problem. However, this should realistically never happen, so I'm not going to solve another calculus problem for this. Remind me when I'm free.
+
+The proof for the correctness of the given functions will be provided once it is completed.

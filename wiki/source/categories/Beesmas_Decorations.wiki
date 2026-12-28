@@ -1,0 +1,4 @@
+'''[[Beesmas]] decorations''' are functional [[:Category:Machines|machines]] exclusive to the Beesmas season. They are unlocked by completing unique quests given by certain [[Quest Givers]].
+
+[[Category:Beesmas]]
+[[Category:Machines]]

@@ -1,0 +1,186 @@
+<infobox>
+  <title source="title1"/>
+  <group collapse="open">
+    <header>Common/Rare</header>
+    <data source="basic_bee:">
+      <label>Basic Bee:</label>
+    </data>
+    <data source="bomber_bee:">
+      <label>Bomber Bee:</label>
+    </data>
+    <data source="brave_bee:">
+      <label>Brave Bee:</label>
+    </data>
+    <data source="cool_bee:">
+      <label>Cool Bee:</label>
+    </data>
+    <data source="hasty_bee:">
+      <label>Hasty Bee:</label>
+    </data>
+    <data source="looker_bee:">
+      <label>Looker Bee:</label>
+    </data>
+    <data source="rad_bee:">
+      <label>Rad Bee:</label>
+    </data>
+    <data source="rascal_bee:">
+      <label>Rascal Bee:</label>
+    </data>
+    <data source="stubborn_bee:">
+      <label>Stubborn Bee:</label>
+    </data>
+  </group>
+  <group collapse="open">
+    <header>Epic</header>
+    <data source="bubble_bee:">
+      <label>Bubble Bee:</label>
+    </data>
+    <data source="bucko_bee">
+      <label>Bucko Bee</label>
+    </data>
+    <data source="commander_bee:">
+      <label>Commander Bee:</label>
+    </data>
+    <data source="demo_bee:">
+      <label>Demo Bee:</label>
+    </data>
+    <data source="exhausted_bee:">
+      <label>Exhausted Bee:</label>
+    </data>
+    <data source="fire_bee:">
+      <label>Fire Bee:</label>
+    </data>
+    <data source="frosty_bee:">
+      <label>Frosty Bee:</label>
+    </data>
+    <data source="honey_bee">
+      <label>Honey Bee</label>
+    </data>
+    <data source="rage_bee:">
+      <label>Rage Bee:</label>
+    </data>
+    <data source="riley_bee:">
+      <label>Riley Bee:</label>
+    </data>
+    <data source="shocked_bee:">
+      <label>Shocked Bee:</label>
+    </data>
+  </group>
+  <group collapse="open">
+    <header>Legendary/Mythic</header>
+    <data source="baby_bee:">
+      <label>Baby Bee:</label>
+    </data>
+    <data source="carpenter_bee:">
+      <label>Carpenter Bee:</label>
+    </data>
+    <data source="demon_bee:">
+      <label>Demon Bee:</label>
+    </data>
+    <data source="diamond_bee:">
+      <label>Diamond Bee:</label>
+    </data>
+    <data source="lion_bee:">
+      <label>Lion Bee:</label>
+    </data>
+    <data source="music_bee:">
+      <label>Music Bee:</label>
+    </data>
+    <data source="ninja_bee:">
+      <label>Ninja Bee:</label>
+    </data>
+    <data source="shy_bee:">
+      <label>Shy Bee:</label>
+    </data>
+    <data source="spice_bee:">
+      <label>Spice Bee:</label>
+    </data>
+    <data source="tadpole_bee:">
+      <label>Tadpole Bee:</label>
+    </data>
+    <data source="vector_bee:">
+      <label>Vector Bee:</label>
+    </data>
+  </group>
+  <group collapse="open">
+    <header>Event</header>
+    <data source="bear_bee:">
+      <label>Bear Bee:</label>
+    </data>
+    <data source="cobalt_bee:">
+      <label>Cobalt Bee:</label>
+    </data>
+    <data source="crimson_bee:">
+      <label>Crimson Bee:</label>
+    </data>
+    <data source="festive_bee:">
+      <label>Festive Bee:</label>
+    </data>
+    <data source="gummy_bee:">
+      <label>Gummy Bee:</label>
+    </data>
+    <data source="photon_bee:">
+      <label>Photon Bee:</label>
+    </data>
+    <data source="puppy_bee:">
+      <label>Puppy Bee:</label>
+    </data>
+    <data source="tabby_bee:">
+      <label>Tabby Bee:</label>
+    </data>
+    <data source="vicious_bee:">
+      <label>Vicious Bee:</label>
+    </data>
+    <data source="windy_bee:">
+      <label>Windy Bee:</label>
+    </data>
+  </group>
+</infobox>
+<noinclude>
+Example usage:<pre>
+{{Bee Table
+|title1=Example
+|basic_bee:=Example
+|bomber_bee:=Example
+|brave_bee:=Example
+|cool_bee:=Example
+|hasty_bee:=Example
+|looker_bee:=Example
+|rad_bee:=Example
+|rascal_bee:=Example
+|stubborn_bee:=Example
+|bubble_bee:=Example
+|bucko_bee=Example
+|commander_bee:=Example
+|demo_bee:=Example
+|exhausted_bee:=Example
+|fire_bee:=Example
+|frosty_bee:=Example
+|honey_bee=Example
+|rage_bee:=Example
+|riley_bee:=Example
+|shocked_bee:=Example
+|baby_bee:=Example
+|carpenter_bee:=Example
+|demon_bee:=Example
+|diamond_bee:=Example
+|lion_bee:=Example
+|music_bee:=Example
+|ninja_bee:=Example
+|shy_bee:=Example
+|spice_bee:=Example
+|tadpole_bee:=Example
+|vector_bee:=Example
+|bear_bee:=Example
+|cobalt_bee:=Example
+|crimson_bee:=Example
+|festive_bee:=Example
+|gummy_bee:=Example
+|photon_bee:=Example
+|puppy_bee:=Example
+|tabby_bee:=Example
+|vicious_bee:=Example
+|windy_bee:=Example
+}}
+</pre>
+</noinclude>

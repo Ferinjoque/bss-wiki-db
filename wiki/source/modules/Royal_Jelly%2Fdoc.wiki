@@ -1,0 +1,8 @@
+This Lua module outputs a number that corresponding to the chance of obtaining a specific bee.
+
+The parameters are as follows:<br>
+<code>{<nowiki />{ #invoke:Royal Jelly | <percent?> | <rarity> | <gifted> | <radioactive status> | <mutation> }}</code>
+
+Example usage & output:<br>
+<code>{<nowiki />{ #invoke:Field Preferences | true | epic | true/false | true/false | true/false }}</code><br>
+{{ #invoke:Field Preferences|fieldicons|Baby Bee|dislike}}

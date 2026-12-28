@@ -1,0 +1,198 @@
+local p = {}
+
+local lang = mw.language.new("en") 
+local formatNum = function (num)
+	return lang:formatNum(tonumber(num), {noCommafy=false}) 
+end
+
+local commonTagSolver = function (stat, name)
+	if (not stat.Params) then
+		return name
+	end
+	local params = stat.Params
+	if (params.Color) then
+		if (type(params.Color) == "string") then
+			return params.Color .. " " .. name
+		else
+			return table.concat(params.Color, "/") .. " " .. name
+		end
+	elseif (params.Tag) then
+		return params.Tag .. " " .. name
+	elseif (params.Zone) then 
+		return params.Zone .. " " .. name
+	end
+	return name
+end
+local possibleStats = {
+	--A
+	["AbilityTokenLifespan"] = {
+		Name = "Ability Token Lifespan",
+		Link = "Ability Tokens#Ability Token Lifespan"
+	},
+	--B
+	["BaseConversionRate"] = {
+		Name = "Convert Amount"
+	},
+	["BaseProductionRate"] = {
+		Name = "Convert Rate"
+	},
+	["BeeAbilityRate"] = {
+		Name = "Bee Ability Rate"
+	},
+	["BattleBondMultiplier"] = {
+		Name = "Bond From Battle"
+	},
+	["BeeAttack"] = {
+		Name = function (stat)
+			return commonTagSolver(stat, "Bee Attack")
+		end,
+		Link = function (stat)
+			if (not stat.Params or type(stat.Params.Color) == "table") then
+				return "System Page#Bee Attack"
+			else return "System Page#" .. commonTagSolver(stat, "Attack")
+			end
+		end,
+	},
+	["BeeAttackMultiplier"] = {
+		Name = function (stat)
+			return commonTagSolver(stat, "Bee Attack")
+		end,
+		Link = "System Page#Attack Multiplier"
+	},
+	--C
+	["ContainerSpace"] = {
+		Name = "Capacity",
+		Link = "System Page#Capacity Multiplier"
+	},
+	["ContainerSpaceMultiplier"] = {
+		Name = "Capacity",
+		Link = "System Page#Capacity Multiplier"
+	},
+	["CriticalChance"] = {
+		Name = "Critical Chance",
+	},
+	["CriticalPower"] = {
+		Name = "Critical Power",
+	},
+	["CollectorPollenMultiplier"] = {
+		Name = "Pollen From Tools",
+		Link = "System Page#Tool Pollen"
+	},
+	--D
+	["DamageReduction"] = {
+		Name = "Defense",
+	},
+	--G
+	["GooAmount"] = {
+		Name = "Goo",
+	},
+	["GooConversion"] = {
+		Name = "Goo Conversion",
+	},
+	--H
+	["HoneyFromTokens"] = {
+		Name = "Honey From Tokens",
+	},
+	--M
+	["MovementCollection"] = {
+		Name = "Movement Collection",
+	},
+	["MonsterCooldownReduction"] = {
+		Name = "Monster Respawn Time",
+		Link = ""
+	},
+	--N
+	["NectarMultiplier"] = {
+		Name = "Nectar",
+		Link = "Nectar"
+	},
+	--P
+	["PollenConversion"] = {
+		Name = function (stat)
+			local tags = commonTagSolver(stat, "")
+			return "Instant " .. tags .. "Conversion"
+		end,
+	},
+	["PollenValue"] = {
+		Name = "Honey Per Pollen",
+	},
+	["PlayerMovespeed"] = {
+		Name = "Player Movespeed",
+		Link = "System Page#Movespeed"
+	},
+	["PollenBonus"] = {
+		Name = function (stat)
+			return commonTagSolver(stat, "Pollen")
+		end,
+		Link = function (stat)
+			return "System Page#" .. commonTagSolver(stat, "Pollen")
+		end, 
+	},
+	--S
+	["SuperCritPower"] = {
+		Name = "Super-Crit Power",
+	},
+	--T
+	["TicketChance"] = {
+		Name = "Ticket Chance",
+	},
+	["TreatBondMultiplier"] = {
+		Name = "Bond From Treats",
+	}
+}
+
+local function getStatName(stat)
+	if (stat.Type == 'PlayerAbility') then
+		return "[[Passive Abilities#" .. stat.Params.Ability .. "|" .. stat.Params.Ability .. "]]"
+	else
+		local statType = possibleStats[stat.Type]
+		if (not statType) then
+			return error("Stat type " .. (stat.Type or ("type " .. type(stat.Type))) .. " not found")
+		end
+		local statName = statType.Name
+		local statLink = statType.Link
+		if (type(statName) == "function") then statName = statName(stat) end
+		if (type(statLink) == "function") then statLink = statLink(stat) end
+		if (not statLink) then
+			return "[[System Page#" .. statName .. "|" .. statName .. "]]"
+		elseif (statLink == "") then
+			return statName
+		else
+			return "[[" .. statLink .. "|" .. statName .. "]]"
+		end
+	end
+end
+
+local function getFormattedStatName(stat)
+	if (stat.Op == "Mul") then
+		return "x" .. getStatName(stat)
+	elseif (stat.Op == "Add") then 
+		if (stat.Resolution and stat.Resolution >= 1) then
+			return "+" .. getStatName(stat)
+		end
+		return "+" .. getStatName(stat) .. "%"
+	else
+		return getStatName(stat)
+	end
+end
+
+local function getStatValue(stat, value)
+	if (stat.Type == "PlayerAbility") then
+		return "-"
+	elseif (stat.Op == "Mul") then
+		return "x" .. value
+	elseif (stat.Op == "Add") then 
+		if (stat.Resolution and stat.Resolution >= 1) then
+			return "+" .. formatNum(value)
+		end
+		return "+" .. (value * 100) .. "%"
+	else
+		return value
+	end
+end
+
+p.getStatName = getStatName
+p.getStatValue = getStatValue
+p.getFormattedStatName = getFormattedStatName
+
+return p

@@ -1,0 +1,46 @@
+{{Unobtainable}}
+{{Beequip}}
+A {{Color|Snow Tiara}} is a [[Bond|level]] 12 [[:Category:Beesmas|Beesmas]] [[beequip]]. It has an equip limit of one. There is no color requirement. It can only be equipped to [[Cool Bee|Cool]], [[Stubborn Bee|Stubborn]], [[Shocked Bee|Shocked]], [[Frosty Bee|Frosty]], [[Diamond Bee|Diamond]], and [[Windy Bee|Windy]] [[Bees]]. The bee must be [[Gifted Bee|gifted]] for it to be equipped. 
+__TOC__
+{{clear}}
+== Possible Stats ==
+{{BeequipStatsTable}}
+== Probabilities ==
+The tables below give the probability of a stat of Snow Tiara falling within a given range, and being upgraded within a given range by a wax point. Note that only stats that have a range of base/upgrade stats are shown. 
+
+For smaller ranges, see [[/Probability|the linked subpage]].
+
+{{#invoke:Beequip Stats|main|GetProbabilityTables|Snow Tiara|true}}
+== Ways to Obtain ==
+'''There are currently no ways to obtain a {{Cost|Snow Tiara|||0}} without trading.'''
+===Outdated Ways===
+{| class="mw-collapsible mw-collapsed article-table"
+|+
+|-
+|
+*Purchasing the Merry Mondo Bundle from [[Bee Bear’s Catalog]] granted a Snow Tiara + other items.
+*Purchasing the Snowqueen Bundle from [[Bee Bear’s Catalog]] granted a Snow Tiara + other items.
+*Purchasing the Royal Winter Bundle from [[Bee Bear’s Catalog]] granted a Snow Tiara + other items.
+*By opening the Soothing [[Gift Boxes|Gift Box]].
+*As a drop from the [[Tacky Planter]].
+* Purchasing the Royal Blue Bundle from [[Bee Bear's Catalog]] grants a Snow Tiara + other items.
+* An Extremely rare chance to drop from [[Spider|Spiders.]]
+* By defeating a level 20 [[Snowbear]].
+* Purchasing the Snow Queen Bundle from [[Bee Bear’s Catalog]] grants {{Cost|Snow Tiara|1}} and other items.
+* An extremely rare chance to drop from a [[spider]].
+|}
+== Gallery ==
+<gallery>
+File:SnowTiara1.png|A Snow Tiara equipped to a Windy Bee.
+File:SnowTiara2.png|A Snow Tiara in the Beequip Case.
+File:Royalwinte.png|Royal Winter Bundle in Bee Bears Catalog.
+File:Snowtiaraok.jpg|Royal Blue Bundle in Bee Bears catalog.
+File:SnowQueenBundle.png|Snow Queen Bundle in Bee Bears Catalog.
+File:Winter Princess Pack.png|Snow Tiara inside of the Beesmas Winter Princess Pack.
+</gallery>
+{{Items}}
+[[Category:Beequips]]
+[[Category:Beesmas]]
+[[Category:Items]]
+[[Category:Inventory]]
+[[zh-tw:冰雪皇冠]]

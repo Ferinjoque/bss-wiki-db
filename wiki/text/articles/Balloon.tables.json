@@ -1,0 +1,61 @@
+[
+[
+"Balloon Stats",
+[
+[
+"",
+"Pink Balloon",
+"Red Balloon",
+"White Balloon",
+"Black Balloon",
+"Blue Balloon",
+"Gold Balloon"
+],
+[
+"Count / (How many can be on the field at once)",
+"1 per player",
+"1 per player",
+"1 per player",
+"1 per player",
+"Unlimited",
+"Unlimited"
+],
+[
+"Capacity / (How much pollen the balloon can hold)",
+"Player's Capacity x1",
+"Player's Capacity x5",
+"Player's Capacity x10",
+"Player's Capacity x25",
+"Player's Capacity / x0.1666...",
+"x1.25 Blue Balloon (From own bee) / Player's Capacity x0.05 (1/20) (From another player)"
+],
+[
+"Time Limit / (How long before the balloon returns to the hive)",
+"3 minutes",
+"3 minutes",
+"5 minutes",
+"5 minutes",
+"20 seconds (+2 per level)",
+"20 seconds (+2 per level) / 20 seconds (From another player)"
+],
+[
+"Boost / (How much pollen is boosted when going into the balloon)",
+"x2",
+"+10% (+20% if red) (assumed)",
+"+10% (+20% if white) (assumed)",
+"x4",
+"+10% (+20% if blue)",
+"Unknown (increases with level)"
+],
+[
+"Obtainment (How each balloon is obtained)",
+"Drop from Mobs",
+"Drop from Mobs",
+"Drop from Mobs",
+"Drop from Mobs",
+"Summoned by Buoyant Bee's Inflate Balloons",
+"Summoned by Gifted Buoyant Bee's Inflate Balloons or Surprise Party"
+]
+]
+]
+]

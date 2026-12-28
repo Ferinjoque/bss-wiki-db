@@ -1,0 +1,515 @@
+local p = {}
+
+local lang = mw.language.new("en") 
+local formatNum = function (num)
+	return lang:formatNum(tonumber(num), {noCommafy=false}) 
+end
+
+local getArgs = require('Dev:Arguments').getArgs
+local utility = require('Module:Utility')
+local statParser = require('Module:AmuletStatParser')
+local randomBias = require('Module:RandomBias')
+local RQValue = require('Module:RQValue')
+local data = mw.loadData('Module:Amulet Stats/data')
+-- local colorTemplate = require('Module:Color template').span
+local tabber = require('Module:Tabber')._main
+
+local spairs = utility.spairs
+
+local defaultPrecision = -4
+local round = function (num)
+	return utility.roundToDigit(num, defaultPrecision)
+end
+local roundWithInterval = utility.roundWithInterval
+local roundPrecise = function (num, override)
+	return utility.roundToNonZeroDecimal(num, 2, -override or defaultPrecision)
+end
+
+local getStatName = function(stat)
+	local statName = statParser.getStatName(stat)
+	if (stat["RandomizedParams"]) then
+		-- literally only appears in color for cog
+		-- temp fix since im in military rn
+		-- oh it's the table parsing issue thing
+		-- remind me to just.write a fix atp
+		local i = 1
+		local text = ""
+		while stat.Params.Color[i] do
+			text = text .. stat.Params.Color[i] 
+			if (stat.Params.Color[i+1]) then
+				text = text .. "/"
+			end
+			i = i + 1
+		end
+		statName = text .. " " .. statName
+	end
+	mw.log(statName)
+	return statName
+end
+      
+local getStatValue = statParser.getStatValue
+local getFormattedStatName = statParser.getFormattedStatName
+
+local function truthy(value)
+	if (type(value) == "boolean") then return value
+	elseif (value == "true" or value == 1) then return true
+	elseif (value == "false" or value == 0) then return false
+	else return nil
+	end
+end
+
+local function calculateProbability(statGroup, cntStats, stat, overrideSelect)
+	if (statGroup == nil) then
+		return round((stat.Chance or 1) * 100) .. "%"
+	elseif (statGroup.Select) then
+		local ret = 1
+		local selectVal = overrideSelect or statGroup.Select
+		local pickProbability = selectVal / cntStats
+		local successProbability = pickProbability * (statGroup.Chance or 1) * (stat.Chance or 1)
+		return round(successProbability * 100) .. "%" 
+	else
+		local successProbability = (statGroup.Chance or 1) * (stat.Chance or 1)
+		return round(successProbability * 100) .. "%"
+	end
+end
+
+local function GenerateAmuletGeneralTable(amulet)
+	local ret = {[[{| class="article-table"
+!Number of stats taken
+!Stat
+!Range
+!Probability of being selected]]} 
+    
+    local mods = amulet.Mods
+    local i = 1
+    local getStatInterval = function(stat)
+    	local interval = stat.Resolution or 0.01
+    	if (stat.Type == "PlayerAbility") then
+			return nil
+		elseif (stat.Op == "Mul") then
+			return interval
+		elseif (stat.Op == "Add") then 
+			if (interval >= 1) then -- i HATE rounding errors
+				return formatNum(interval)
+			end
+			return (interval * 100) .. "%"
+		else
+			return interval
+		end
+    end
+    local generateCells = function(statGroup, cntStats, stat)
+    	ret[#ret + 1] = "| " .. getStatName(stat)
+		if (stat.Type == "PlayerAbility") then
+			ret[#ret + 1] = "| -"
+		elseif (type(stat.Value) == "number") then
+			ret[#ret + 1] = "| " .. getStatValue(stat, stat.Value)
+		elseif (stat.Value[2] and stat.Value[1] ~= stat.Value[2]) then
+		   	ret[#ret + 1] = "| " .. getStatValue(stat, stat.Value[1]) .. " - " .. getStatValue(stat, stat.Value[2]) .. '<br>Intervals of ' .. getStatInterval(stat)
+		else	
+		   	ret[#ret + 1] = "| " .. getStatValue(stat, stat.Value[1])
+		end
+		
+		if (statGroup ~= nil and statGroup.overrideSelect) then
+			ret[#ret + 1] = "| " .. calculateProbability(statGroup, cntStats, stat) .. " (select " .. statGroup.Select .. ")<br>" .. calculateProbability(statGroup, cntStats, stat, statGroup.overrideSelect) .. " (select " .. statGroup.overrideSelect .. ")<br>"
+		else
+			ret[#ret + 1] = "| " .. calculateProbability(statGroup, cntStats, stat)
+		end
+    end
+	while mods[i] do
+		local statGroup = mods[i]
+		i = i + 1
+		
+		if (statGroup.Select == nil) then
+			ret[#ret + 1] = "|-"
+		    if (statGroup.Chance and statGroup.Chance ~= 1) then
+		    	ret[#ret + 1] = '| Potentially'
+		    else
+		    	ret[#ret + 1] = '| Guaranteed'
+		    end
+		    generateCells(nil,1,statGroup)
+		else
+		    local cntStats = 1
+		    local guaranteedSelect = true
+		    local pool = statGroup.Pool
+		    while pool[cntStats] do
+		    	local stat = pool[cntStats]
+	    		cntStats = cntStats + 1
+	    		if (stat.Chance and stat.Chance ~= 1) then guaranteedSelect = false end
+	    	end
+	    	cntStats = cntStats - 1
+	    	
+	    	if (statGroup.overrideSelect) then
+	    		-- for the record i do not like this solution
+	    		ret[#ret + 1] = "|-"
+				ret[#ret + 1] = '| rowspan="' .. cntStats .. '" | Select ' .. statGroup.Select .. ' or ' .. statGroup.overrideSelect
+		
+		    	for j = 1, cntStats, 1 do
+					local stat = pool[j]
+			    	generateCells(statGroup, cntStats, stat)
+			    	if (j ~= cntStats) then ret[#ret + 1] = "|-" end
+		    	end
+	    	else
+				ret[#ret + 1] = "|-"
+				ret[#ret + 1] = '| rowspan="' .. cntStats .. '" | Select ' .. ((guaranteedSelect and '') or 'at most ') .. statGroup.Select
+		
+		    	for j = 1, cntStats, 1 do
+					local stat = pool[j]
+			    	generateCells(statGroup, cntStats, stat)
+			    	if (j ~= cntStats) then ret[#ret + 1] = "|-" end
+		    	end
+		    end
+		end
+    end
+	
+	ret[#ret + 1] = "|}"
+	return table.concat(ret, '\n')
+end
+
+local function GetAmuletGeneralTable(args)
+	local amuletName = args[2] or args["amuletName"]
+	return GenerateAmuletGeneralTable(data[amuletName])
+end
+
+local function GetAllAmuletsGeneralTable(args)
+	local ret = {}
+	local __sortFunc = function(t, a, b) 
+		if (t[a].Group ~= t[b].Group) then
+			return t[a].Group < t[b].Group 
+		else
+			local sortOrder = {
+				Bronze = 1,
+				Silver = 2,
+				Gold = 3,
+				Diamond = 4,
+				Supreme = 5,
+			}
+			local getRarity = function(a)
+				return sortOrder[string.match(t[a].Model,"%S+")]
+			end
+			return getRarity(a) < getRarity(b)
+		end	
+	end
+	for amuletName, amulet in spairs(data, __sortFunc) do
+		ret[#ret + 1] = "==" .. amuletName .. "=="
+		ret[#ret + 1] = GenerateAmuletGeneralTable(amulet)
+	end
+	
+	return table.concat(ret, '\n')
+end
+
+local tableIntervalMin = 3
+local tableIntervalMax = 7
+local function getTableInterval(stat, useTableInterval)
+	local interval = stat.Resolution or 0.01
+	if (useTableInterval == true and stat.TableInterval) then
+		return stat.TableInterval, true
+	elseif (useTableInterval == false) then
+		return interval, true
+	else 
+		local L, R = roundWithInterval(stat.Value[1] / interval, 1), roundWithInterval(stat.Value[2] / interval, 1)
+		local dist = R - L
+		if (dist <= tableIntervalMin) then return interval, true end
+		local minDist, bestI = dist, dist
+		for i = tableIntervalMin, tableIntervalMax, 1 do
+			if ((dist % i) == 0) then
+				return (dist / i) * interval, true
+			end
+			local length = dist / i
+			local last = dist % length
+			if (minDist > length - last) then
+				minDist = length - last
+				bestI = i
+			end
+		end
+		if (bestI ~= dist) then return (dist / bestI) * interval, false
+		else return interval, true
+		end
+	end
+end
+
+local function generateCells(stat, quality, useTableInterval)
+	local ret = {}
+	local interval = stat.Resolution or 0.01
+	local statTableInterval, extraCol = getTableInterval(stat, useTableInterval)
+	local minVal, maxVal = stat.Value[1], stat.Value[2]
+	local numStatCols = math.floor((maxVal - minVal) / statTableInterval + 0.5)
+	local getProbability = function (L, R)
+		local bias = stat.Bias or {1, 1}
+		local biasValue = minVal + (maxVal - minVal) * (bias[2] * quality / math.max(1, bias[1] * (1 - quality)))
+		return randomBias.probabilityOfBetweenXAndY(minVal, maxVal, biasValue, 1, L - 0.5 * interval, R + 0.5 * interval)
+	end
+	local insertCell = function (L, R)
+		local odds = getProbability(L, R) * 100
+		mw.log(odds)
+		local oddsString = "-"
+		if (odds > 0) then oddsString = roundPrecise(odds, -4) .. "%" end
+		ret[#ret + 1] = "|" .. oddsString
+	end
+	
+	for i = 1, numStatCols, 1 do
+		local L = roundWithInterval(minVal + (i-1) * statTableInterval, interval)
+		local R = roundWithInterval(minVal + i * statTableInterval - interval, interval)
+		R = math.min(R, maxVal - interval)
+		
+		insertCell(L, R)
+	end
+	if (extraCol) then
+		insertCell(maxVal, maxVal)
+	end
+	
+	local bias = stat.Bias or {1, 1}
+	local biasValue = minVal + (maxVal - minVal) * (bias[2] * quality / math.max(1, bias[1] * (1 - quality)))
+	local averageValue = randomBias.averageValue(minVal, maxVal, biasValue, 1, interval)
+	ret[#ret + 1] = "| " .. getStatValue(stat, roundPrecise(averageValue, -6))
+	
+	return table.concat(ret, '\n')
+end
+
+local function GenerateStatProbabilityTable(amulet, stat, useTableInterval)
+	local interval = stat.Resolution or 0.01
+	local statTableInterval, extraCol = getTableInterval(stat, useTableInterval)
+	local minVal, maxVal = stat.Value[1], stat.Value[2]
+	local numStatCols = math.floor((maxVal - minVal) / statTableInterval + 0.5)
+	local ret = {[[{| class="wikitable" style="border:2px solid"
+|-
+! rowspan="2" | Quality
+! colspan="]] .. tostring(numStatCols + ((extraCol and 1) or 0)) .. [[ | Stat ranges
+! rowspan="2" | Average
+|-
+]]}
+	for i = 1, numStatCols, 1 do
+		local L = roundWithInterval(minVal + (i-1) * statTableInterval, interval)
+		local R = roundWithInterval(minVal + i * statTableInterval - interval, interval)
+		R = math.min(R, maxVal)
+		if (statTableInterval ~= interval) then
+			ret[#ret + 1] = "!" .. getStatValue(stat, L) .. "-" .. getStatValue(stat, R)
+		else
+			ret[#ret + 1] = "!" .. getStatValue(stat, L)
+		end
+	end
+	if (extraCol) then
+		ret[#ret + 1] = "!" .. getStatValue(stat, maxVal)
+	end
+	
+	local quality = amulet.Quality
+	local qualityTableInterval = (useTableInterval and quality.TableInterval) or quality.Interval or 1
+	local qualityMax = quality.Max
+	local qualityL, qualityR = 0, qualityMax
+	if (quality.Range) then
+		qualityL, qualityR = quality.Range[1], quality.Range[2]
+		qualityL = math.max(0, qualityL)
+		qualityR = math.min(qualityR, qualityMax)
+	end
+	if (type(qualityMax) ~= "number") then
+		local interval = (useTableInterval and 0.1) or 0.01
+		for i = 0,1,interval do
+			ret[#ret + 1] = "|-"
+			ret[#ret + 1] = "|'''" .. i .. "''' (? " .. quality.Type .. ")" 
+			ret[#ret + 1] = generateCells(stat, i, useTableInterval)
+		end
+	else
+		for i = qualityL, qualityR, qualityTableInterval do
+			local qualityValue = round(i / qualityMax)
+			ret[#ret + 1] = "|-"
+			ret[#ret + 1] = "|'''" .. qualityValue .. "''' (" .. i .. ((qualityValue == 1 and "+ ") or " ") .. quality.Type .. ")" 
+			ret[#ret + 1] = generateCells(stat, qualityValue, useTableInterval)
+		end
+	end
+	
+	ret[#ret + 1] = "|}"
+	return table.concat(ret, '\n')
+end
+
+local function GenerateAmuletProbabilityTabber(amulet, useTableInterval)
+	local mods = amulet.Mods
+	local tabberTable = {}
+	
+	local i = 1
+	while (mods[i]) do
+		local statGroup = mods[i]
+		i = i + 1
+		local createTabber = function (stat)
+			if (stat.Type == "PlayerAbility" or not stat.Value 
+				or not stat.Value[2] or stat.Value[1] == stat.Value[2]
+				or stat.LinearWithQuality) -- deal with this later 
+			then return end
+			
+			tabberTable[#tabberTable+1] = getFormattedStatName(stat)
+			tabberTable[#tabberTable+1] = GenerateStatProbabilityTable(amulet, stat, useTableInterval)
+		end
+		
+		if (statGroup.Pool) then
+			local j = 1
+			local pool = statGroup.Pool
+			while (pool[j]) do
+				createTabber(pool[j])
+				j = j + 1
+			end
+		else
+			createTabber(statGroup)
+		end
+	end
+	return [[''Note that the precise percentages may be off due to floating point errors.''<br/>
+<span class="mw-customtoggle-Amulet-]] .. string.gsub(amulet.Model,"%s+","") .. [[-ProbabilityTables wds-button wds-issecondary">Show/hide tables</span><br>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-Amulet-]] .. string.gsub(amulet.Model,"%s+","") .. [[-ProbabilityTables">
+]] .. tabber(tabberTable) ..[[
+</div>]]
+end
+
+local function GetAmuletProbabilityTabber(args)
+	local amuletName = args[2] or args["amuletName"]
+	local amulet = data[amuletName]
+	local useTableInterval = truthy(args[3] or args["useTableInterval"])
+	
+	return GenerateAmuletProbabilityTabber(amulet, useTableInterval)
+end
+
+local function GetAllProbabilityTabbers(args)
+	local useTableInterval = truthy(args[2] or args["useTableInterval"])
+	
+	local ret = {}
+	local __sortFunc = function(t, a, b) 
+		if (t[a].Group ~= t[b].Group) then
+			return t[a].Group < t[b].Group 
+		else
+			local sortOrder = {
+				Bronze = 1,
+				Silver = 2,
+				Gold = 3,
+				Diamond = 4,
+				Supreme = 5,
+			}
+			local getRarity = function(a)
+				return sortOrder[string.match(t[a].Model,"%S+")]
+			end
+			return getRarity(a) < getRarity(b)
+		end	
+	end
+	for amuletName, amulet in spairs(data, __sortFunc) do
+		ret[#ret + 1] = "==" .. amuletName .. "=="
+		ret[#ret + 1] = GenerateAmuletProbabilityTabber(amulet, useTableInterval)
+	end
+	
+	return table.concat(ret, '\n')
+end
+
+local function GenerateStatProbabilityTableWithQuality(stat, quality, useTableInterval)
+	local interval = stat.Resolution or 0.01
+	local statTableInterval, extraCol = getTableInterval(stat, useTableInterval)
+	local minVal, maxVal = stat.Value[1], stat.Value[2]
+	local numStatCols = math.floor((maxVal - minVal) / statTableInterval + 0.5)
+	local ret = {[[{| class="wikitable" style="border:2px solid"
+|-
+! colspan="]] .. tostring(numStatCols + ((extraCol and 1) or 0)) .. [[ | Stat ranges
+! rowspan="2" | Average
+|-
+]]}
+	for i = 1, numStatCols, 1 do
+		local L = roundWithInterval(minVal + (i-1) * statTableInterval, interval)
+		local R = roundWithInterval(minVal + i * statTableInterval - interval, interval)
+		R = math.min(R, maxVal)
+		if (statTableInterval ~= interval) then
+			ret[#ret + 1] = "!" .. getStatValue(stat, L) .. "-" .. getStatValue(stat, R)
+		else
+			ret[#ret + 1] = "!" .. getStatValue(stat, L)
+		end
+	end
+	if (extraCol) then
+		ret[#ret + 1] = "!" .. getStatValue(stat, maxVal)
+	end
+	
+	ret[#ret + 1] = "|-"
+	ret[#ret + 1] = generateCells(stat, quality, useTableInterval)
+	ret[#ret + 1] = "|}"
+	return table.concat(ret, '\n')
+end
+
+local function GenerateAmuletProbabilityTabberWithQuality(amulet, quality, useTableInterval)
+	local mods = amulet.Mods
+	local tabberTable = {}
+	
+	local i = 1
+	while (mods[i]) do
+		local statGroup = mods[i]
+		i = i + 1
+		local createTabber = function (stat)
+			if (stat.Type == "PlayerAbility" or not stat.Value 
+				or not stat.Value[2] or stat.Value[1] == stat.Value[2]
+				or stat.LinearWithQuality) -- deal with this later 
+			then return end
+			
+			tabberTable[#tabberTable+1] = getFormattedStatName(stat)
+			tabberTable[#tabberTable+1] = GenerateStatProbabilityTableWithQuality(stat, quality, useTableInterval)
+		end
+		
+		if (statGroup.Pool) then
+			local j = 1
+			local pool = statGroup.Pool
+			while (pool[j]) do
+				createTabber(pool[j])
+				j = j + 1
+			end
+		else
+			createTabber(statGroup)
+		end
+	end
+	return [[''Note that the precise percentages may be off due to floating point errors.''<br/>
+<span class="mw-customtoggle-Amulet-]] .. string.gsub(amulet.Model,"%s+","") .. [[-ProbabilityTablesWithQuality wds-button wds-issecondary">Show/hide tables</span><br>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-Amulet-]] .. string.gsub(amulet.Model,"%s+","") .. [[-ProbabilityTablesWithQuality">
+]] .. tabber(tabberTable) ..[[
+</div>]]
+end
+
+local function GetAmuletProbabilityTabberWithQuality(args)
+	local amuletName = args[2] or args["amuletName"]
+	local amulet = data[amuletName]
+	local quality = tonumber(args[3] or args["quality"])
+	local useTableInterval = truthy(args[4] or args["useTableInterval"])
+	
+	return GenerateAmuletProbabilityTabberWithQuality(amulet, quality, useTableInterval)
+end
+
+local noVar = {
+	GetAllAmuletsGeneralTable = GetAllAmuletsGeneralTable,
+	GetAllProbabilityTabbers = GetAllProbabilityTabbers, 
+}
+
+local withVar = {
+	GetAmuletGeneralTable = GetAmuletGeneralTable,
+	GetAmuletProbabilityTabber = GetAmuletProbabilityTabber,
+	GetAmuletProbabilityTabberWithQuality = GetAmuletProbabilityTabberWithQuality,
+}
+
+function p.main(frame)
+	local args = getArgs(frame, {
+		removeBlanks = true, 
+	})
+	return p._main(args)
+end
+
+function p._main(args)
+	-- requests that don't take a variable
+	local request = args[1] or args["request"]
+	if (request == nil) then return error("request invalid") end
+	if (noVar[request]) then
+		return noVar[request](args)
+	end
+	
+	-- requests that do take a variable
+	local amuletName = args[2] or args["amuletName"]
+	if (amuletName == nil) then return error("missing variables") end
+	if (data[amuletName] == nil) then
+		return error("amulet name not found")
+	end
+	if (withVar[request]) then
+		return withVar[request](args)
+	end
+	
+	return error("request invalid")
+end
+
+function p.sandbox()
+	return GenerateAmuletGeneralTable(data["Supreme Cog Amulet"])
+end
+
+return p

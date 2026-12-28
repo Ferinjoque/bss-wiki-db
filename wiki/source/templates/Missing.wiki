@@ -1,0 +1,8 @@
+{{MessageBox
+|class = missing
+|image = hackstatus.png
+|header = Some content in this page is missing.
+|text = This content in this page '''was documented late'''. You can help the {{SITENAME}} by proofreading the information or '''[{{fullurl:{{FULLPAGENAME}}|action=edit}} adding missing pieces of information]'''.
+|comment = {{#if:{{{Missing Content|{{{1|}}}}}}|Missing content: {{{Missing Content|{{{1}}}}}}|}}
+|id = {{{id|missing}}}
+}}<noinclude>{{Documentation}}[[Category:Notice Templates]]</noinclude><includeonly>{{#ifeq:{{{nocat}}}|1||[[Category:Pages with missing information]]}}</includeonly>

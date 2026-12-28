@@ -1,0 +1,46 @@
+.staff-template-container {
+	border-radius: 12px;
+	border: 4px solid var(--theme-accent-color);
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	height: 800px;
+	overflow-y: scroll;
+	padding: 4px;
+}
+
+.staff-template-header {
+	border: 0;
+	font-weight: bold;
+	margin: 0;
+	text-align: center;
+    min-height: 40px;
+    overflow-y: hidden !important;
+}
+
+.staff-template-container p {
+	margin: 0 0 0 20px;
+}
+
+.staff-template-border {
+	align-items: center;
+	border-radius: 5px;
+	border: 2px solid var(--theme-accent-color);
+	display: flex;
+	gap: 10px;
+	overflow: hidden;
+	min-height: 60px;
+}
+
+.staff-template-user-avi {
+	border-right: 2px solid var(--theme-accent-color);
+}
+.staff-template-user-info {
+	flex-direction: column;
+	font-weight: bold;
+	text-align: center;
+	width: 100%; font-size: 0.5em
+}
+.staff-template-discord-text {
+	color: #5865f2;
+}

@@ -1,0 +1,56 @@
+[
+[
+"",
+[
+[
+"Type",
+"Flower",
+"Flower",
+"Flower",
+"Locations"
+],
+[
+"Type",
+"White",
+"Red",
+"Blue",
+"Locations"
+],
+[
+"Single",
+"[FlrsW1b]",
+"[FlrsR1b]",
+"[FlrsB1b]",
+"Sunflower Field, Dandelion Field, Mushroom Field, Clover Field, Blue Flower Field, Spider Field, Strawberry Field, Bamboo Field, Pineapple Patch, Pine Tree Forest, Rose Field, Ant Field, Hub Field."
+],
+[
+"Double",
+"[FlrsW2b]",
+"[FlrsR2b]",
+"[FlrsB2b]",
+"Sunflower Field, Dandelion Field, Mushroom Field, Clover Field, Blue Flower Field, Spider Field, Strawberry Field, Bamboo Field, Pineapple Patch, Cactus Field, Pumpkin Patch, Pine Tree Forest, Rose Field, Hub Field."
+],
+[
+"Triple",
+"[FlrsW3b]",
+"[FlrsR3b]",
+"[FlrsB3b]",
+"Spider Field, Strawberry Field, Bamboo Field, Pineapple Patch, Stump Field, Cactus Field, Pumpkin Patch, Pine Tree Forest, Rose Field, Mountain Top Field, Coconut Field, Pepper Patch, Hub Field."
+],
+[
+"Large",
+"[FlrsW4b]",
+"[FlrsR4b]",
+"[FlrsB4b]",
+"Can only be created by pollination."
+],
+[
+"Star",
+"[FlrsW5b]",
+"[FlrsR5b]",
+"[FlrsB5b]",
+"Can only be created by pollination."
+]
+]
+]
+]

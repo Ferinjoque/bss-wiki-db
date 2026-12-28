@@ -1,0 +1,135 @@
+{{Datamined|
+* Some of the planter's stats are corrected from the in-game description.
+* The probability of the planter spawning a puffshroom, and the probability of that puffshroom being a certain rarity.
+* How the planter generates its loot.
+|December 19th, 2024}}
+{{Assumption|How the planter generates its loot is unclear with only the datamined information. Some information has been verified (the number of tokens it spawns and the guaranteed items), but the rest are assumptions.}}
+{{Planter
+|image1=Pesticide Planter.png
+|description=Alone, grows in about 10 hours (Playtime). Stores around 200m Pollen. Grants bonus Bitterberries and Neonberries.
+|reusable=Yes
+|cost=750,000,000 [[Honey]], 25 [[Magic Bean]]s, 25 [[Neonberry|Neonberries]], 15 [[Glue]]s, 3 [[Caustic Wax]]es, 10 [[Hard Wax]]es.
+|grow=~10 hours
+|growbonus=+30% Or 7 Hours in the [[Basic Bee Gate|5 Bee Zone]].
+|pollen=200,000,000 Pollen
+|pollenbonus=+50% Pollen in the [[Basic Bee Gate|5 Bee Zone]].
+|nectar=+30% Satisfying<br>
++30% Motivating
+|item=[[Bitterberry]]<br><!--
+-->Neonberry
+}}
+The {{Color|Pesticide Planter}} is a reusable [[planter]] added in [[Updates#2021-12-26|2021-12-26 update]]. It grows in about 10 in-game hours and stores around 200,000,000 [[Pollen]]. The planter can be purchased from [[Dapper Bear's Shop]].
+
+{| class="article-table"
+!Crafting Ingredients
+|-
+|{{Cost|Honey|750,000,000}}<br>
+{{Cost|Magic Bean|25}}<br>
+{{Cost|Neonberry|25}}<br>
+{{Cost|Glue|15}}<br>
+{{Cost|Caustic Wax|3}}<br>
+{{Cost|Hard Wax|10}}
+|}
+
+It grows 30% faster (7 Hours) and grants 50% more pollen on harvest in the [[Basic Bee Gate|5 Bee Zone]] ([[Strawberry Field|Strawberry]], [[Spider Field|Spider]] and [[Bamboo Field|Bamboo]] [[Fields]]). [[Bees]] with [[mutation]]s are 25% more likely to sip [[Nectar]] from this planter, and it grants 30% more Satisfying and Motivating Nectar. 
+
+Harvesting a fully grown Pesticide Planter has a {{Hover|1/5|20%}} chance to spawn a [[Puffshroom]]. The spawned puffshroom is between levels 5–6, and has a: 
+* ~{{#expr: (100 * 1 / 1.3776) round 2}}% chance of being a Common Puffshroom, 
+* ~{{#expr: (100 * 0.3 / 1.3776) round 2}}% chance of being a Rare Puffshroom, 
+* ~{{#expr: (100 * 0.075 / 1.3776) round 2}}% chance of being an Epic Puffshroom, 
+* ~{{#expr: (100 * 0.0025 / 1.3776) round 2}}% chance of being a Legendary Puffshroom, 
+* ~{{#expr: (100 * 0.0001 / 1.3776) round 2}}% chance of being a Mythic Puffshroom. 
+
+== Drops ==
+When claimed, the planter gives up to 28 tokens worth of items. If the planter was fully grown when claimed, 2 of the tokens are guaranteed to be {{Cost|Neonberry|1}} and {{Cost|Ticket|2}}. The others are picked randomly from the following, non-exhaustive list (note that the list does not include rewards based on the [[Fields|field]] the planter is in):
+<!--Likely still missing drops-->
+{{Tabber
+|Bonus
+|
+{{{!}} class{{=}}"article-table"
+{{!}}-
+{{!}}{{Cost|Bitterberry}} (Increments of 1, 3, 5 or 10)<br>
+{{Cost|Neonberry}} (Increments of 1 or 10)<br>
+{{Cost|Caustic Wax|||0}} (Uncommon)
+{{!}}}
+
+|Other
+|
+{{{!}} class{{=}}"article-table"
+{{!}}-
+{{!}}{{Cost|Stinger}}<br>
+{{Cost|Blueberry}}<br>
+{{Cost|Strawberry}}<br>
+{{Cost|Sunflower Seed}}<br>
+{{Cost|Pineapple}}<br>
+{{Cost|Honeysuckle}}<br>
+{{Cost|Ticket}}<br>
+{{Cost|Royal Jelly}}<br>
+{{Cost|Gumdrops}}<br>
+{{Cost|Enzymes}}<br>
+{{Cost|Moon Charm}}<br>
+{{Cost|Smooth Dice}}<br>
+{{Cost|Micro-Converter}}<br>
+{{Cost|Jelly Beans}}<br>
+{{Cost|Soft Wax}}<br>
+{{Cost|Hard Wax}}<br>
+{{Cost|Field Dice}}<br>
+{{Cost|Red Extract}}<br>
+{{Cost|Blue Extract}}<br>
+{{Cost|Glitter}}<br>
+{{Cost|Glue}}<br>
+{{Cost|Whirligig}}<br>
+{{Cost|Coconut}} (Only drops in the [[Coconut Field]])<br>
+{{Cost|Tropical Drink}} (Only drops in the [[Coconut Field]])<br>
+{{Cost|Star Jelly|||0}} (Uncommon)<br>
+{{Cost|Super Smoothie|||0}} (Very Rare)<br>
+{{Cost|Gold Egg|||0}} (Rare)<br>
+{{Cost|Purple Potion|||0}} (Increments of 1 or 2, Very Rare)<br>
+{{Cost|Swirled Wax|||0}} (Very Rare)<br>
+{{Cost|Turpentine|||0}} (Extremely Rare)<br>
+{{Cost|Whistle|||0}} (Very Rare)<br>
+{{Cost|Bang Snap|||0}} (Very Rare)<br>
+{{Cost|Bead Lizard|||0}} (Very Rare)<br>
+{{Cost|Demon Talisman|||0}} (Extremely Rare)
+{{!}}}
+
+|Special
+|
+{{{!}} class{{=}}"article-table"
+{{!}}-
+{{!}}{{Cost|Bitterberry|100}} (Requires harvesting the planter from [[Strawberry Field]], 1 month cooldown)<br>
+{{Cost|Bitterberry|100}} (Requires harvesting the planter from either [[Pepper Patch]], [[Spider Field]] or [[Mountain Top Field]], unknown cooldowns)<br>
+{{Cost|Neonberry|25+}} (Requires harvesting the planter from [[Stump Field]], [[Mountain Top Field]], and [[Coconut Field]] in stated order, 1 week cooldown)<br>
+{{Cost|Swirled Wax|1}} (Requires harvesting from [[Strawberry Field]], 1 month cooldown)<br>
+{{Cost|Caustic Wax|1}} (Has a higher chance when harvested from any of the fields in the 5 Bee Zone)
+{{!}}}
+}}
+== Gallery ==
+<gallery hideaddbutton="">
+File:Pesticide Planter Model.png|The Pesticide Planter.
+File:PesticidePlanterMaxIguess..jpg|A fully grown pesticide planter.
+File:PesticidePlantPuff.png|A Pesticide Planter hosting a [[Puffshroom]].
+File:Dapper Bear Pesticide Planter.png|The Pesticide Planter in [[Dapper Bear's Shop]].
+File:Pesticide Planter in the spider field.png|A newly placed Pesticide Planter.
+File:Pesticide planter in inventory.jpeg|Pesticide Planter in a player's inventory.
+File:Turpentine..PNG|A {{Cost|Turpentine|4=1}} from the Pesticide Planter.
+</gallery>
+
+== Trivia == 
+* The Pesticide Planter's icon and model both have the [[Wikipedia:Hazard symbol#Ionizing radiation symbol|ionizing radiation symbol]], but the orientation of the symbol between the model and the icon is off by 60 degrees.
+* The Pesticide Planter's raw ingredients cost:
+** {{Cost|Honey|{{Hover|750M|750,000,000}}}}
+** {{Cost|Blueberry|2,250}}
+** {{Cost|Strawberry|2,250}}
+** {{Cost|Sunflower Seed|3,400}}
+** {{Cost|Pineapple|6,250}}
+** {{Cost|Bitterberry|2,250}}
+** {{Cost|Neonberry|100}}
+** {{Cost|Honeysuckle|2,250}}
+** {{Cost|Royal Jelly|18,486}} or {{Cost|Honey|{{Hover|18.5B|18,486,000,000}}}}
+** {{Cost|Magic Bean|25}} or {{Cost|Ticket|500}}
+{{Items}}
+[[Category:Inventory]]
+[[Category:Items]]
+[[Category:Colorless]]
+[[Category:Crafted]]

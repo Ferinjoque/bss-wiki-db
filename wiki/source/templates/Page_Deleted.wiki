@@ -1,0 +1,18 @@
+<includeonly><div id="mw-content-text" class="mw-body-content">
+<div class="cdx-message cdx-message--block cdx-message--warning mw-warning-with-logexcerpt"><span class="cdx-message__icon"></span><div class="cdx-message__content"><div class="mw-content-ltr" dir="ltr" lang="en"><p>This page does not exist. The deletion, protection, and move log for the page are provided below for reference.
+</p><ul class="mw-logevent-loglines">
+<li data-mw-logid="169196" data-mw-logaction="delete/delete" class="mw-logline-delete"> <span title="Special:Log">[[Special:Log|{{{date|22:44, 7 August 2025}}}]]</span> <span class="mw-userlink userlink" title="User:{{{user}}}"><bdi>[[User:{{{user}}}|{{{user}}}]]</bdi></span> (<span class="mw-usertoollinks mw-changeslist-links"><span><span class="mw-usertoollinks-wall userlink" title="Message Wall:{{{user}}}">[[Message Wall:{{{user}}}|Message Wall]]</span></span> | <span><span class="mw-usertoollinks-contribs userlink" title="Special:Contributions/{{{user}}}">[[Special:Contributions/{{{user}}}|contribs]]</span></span></span>) deleted page <span class="new" title="{{FULLPAGENAME}} (page does not exist)" data-uncrawlable-url="L3dpa2kvR3VtZHJvcFRoZUd1bW15QmVlP2FjdGlvbj1lZGl0JnJlZGxpbms9MQ==">{{FULLPAGENAME}}</span> <span class="comment">({{{reason}}})</span><!-- <span class="mw-logevent-actionlink">(<a href="/wiki/Special:Undelete?target=GumdropTheGummyBee" title="Special:Undelete">view/undelete</a>)</span>-->  (<span class="mw-thanks-thank-link" title="Send a thank you notification to this user" role="button" data-log-id="169196" data-recipient-gender="male">[[Special:Thanks/{{{thankid|437518}}}|thank]]</span>)</li>
+</ul>
+</div></div></div><div class="noarticletext mw-content-ltr" dir="ltr" lang="en">
+<p>There is currently no text in this page.
+You can <span title="Special:Search/{{FULLPAGENAME}}">[[Special:Search/{{FULLPAGENAME}}|search for this page title]]</span> in other pages,
+<span class="plainlinks"><span target="_blank" rel="noreferrer noopener" class="text">[[Special:Log|search the related logs]]</span>,
+or <span target="_blank" rel="noreferrer noopener" class="text">[[Special:EditPage/{{FULLPAGENAME}}|create this page]]</span></span>.
+</p>
+</div></div></includeonly><noinclude>
+{{:{{FULLPAGENAME}}|user=TsunamiTheWindyBee|reason=The greatest reason of all time}}
+
+'''DISCLAIMER:''' This page is not deleted. This is not [[Template:Delete]].
+
+<code><nowiki>{{ Page Deleted | user = <user> | reason = <reason> | date = <date (refer to formatting above)> | thankid = <thank id> }}</nowiki></code>
+</noinclude>

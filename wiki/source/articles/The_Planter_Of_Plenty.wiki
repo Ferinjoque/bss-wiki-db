@@ -1,0 +1,140 @@
+{{Datamined|
+* Some of the planter's stats are corrected from the in-game description.
+* The probability of the planter spawning a puffshroom, and the probability of that puffshroom being a certain rarity.
+* How the planter generates its loot.
+|December 19th, 2024}}
+{{Assumption|How the planter generates its loot is unclear with only the datamined information. Some information has been verified (the number of tokens it spawns and the guaranteed items), but the rest are assumptions.}}
+{{Planter
+|image1=The Planter of Plenty.png
+|description=Alone, grows in about 16 hours. Stores around 1 Trillion [[Pollen]]. Grants many bonus items, including Neonberries, Waxes, and Turpentine.
+|reusable=Yes
+|cost={{Hover|100T|100,000,000,000,000}} [[Honey]], 500 [[Magic Bean]]s, 100 [[Super Smoothie]]s, 100 [[Swirled Wax]]es, 100 [[Caustic Wax]]es, 25 [[Turpentine]].
+|grow=16 hours
+|growbonus=+50% in the [[Pepper Patch]], [[Stump Field]], [[Coconut Field]] and [[Mountain Top Field]].
+|pollen={{Hover|1 Trillion|1,000,000,000,000}} Pollen
+|pollenbonus=+33% Pollen in the [[Mountain Top Field]].
+|nectar=+50% Refreshing<br>
++50% Comforting<br>
++50% Satisfying<br>
++50% Motivating<br>
++50% Invigorating
+|item=
+[[Neonberry|Neonberries]]<br><!--
+-->[[Waxes]]<br><!--
+-->[[Turpentine]]
+}}
+
+{{Color|The Planter Of Plenty}} is a reusable planter added in the [[Updates#2021-12-26|2021-12-26 update]]. Alone, it grows in about 16 hours and stores 1 trillion [[pollen]]. When harvested, it grants many bonus items, including Neonberries, Waxes and Turpentine. It can be purchased at the [[Dapper Bear's Shop]].
+
+{| class="article-table"
+!Crafting Ingredients
+|-
+|{{Cost|Honey|{{Hover|100T|100,000,000,000,000}}}}<br>
+{{Cost|Magic Bean|500}}<br>
+{{Cost|Super Smoothie|100}}<br>
+{{Cost|Swirled Wax|100}}<br>
+{{Cost|Caustic Wax|100}}<br>
+{{Cost|Turpentine|25}}
+|}
+
+It grows 50% faster in the [[Pepper Patch]], [[Stump Field]], [[Coconut Field]], and the [[Mountain Top Field]], and grants 50% more pollen in the [[Mountain Top Field]]. [[Gifted Bee]]s are 50% more likely to sip [[nectar]] from this planter, and it grants +50% of all Nectar Types. 
+
+Harvesting a fully grown Planter Of Plenty has a {{Hover|1/3|33.33%}} chance to spawn a [[Puffshroom]]. The spawned puffshroom is between levels 9–10, and has a: 
+* ~{{#expr: (100 * 1 / 1.371) round 2}}% chance of being a Rare Puffshroom, 
+* ~{{#expr: (100 * 0.33 / 1.371) round 2}}% chance of being an Epic Puffshroom, 
+* ~{{#expr: (100 * 0.04 / 1.371) round 2}}% chance of being a Legendary Puffshroom, 
+* ~{{#expr: (100 * 0.001 / 1.371) round 2}}% chance of being a Mythic Puffshroom. 
+
+==Drops==
+When claimed, the planter gives up to 60 tokens worth of items. If the planter was fully grown when claimed, 2 of the tokens are guaranteed to be {{Cost|Neonberry|5}} and {{Cost|Ticket|10}}. The others are picked randomly from the following, non-exhaustive list (note that the list does not include rewards based on the [[Fields|field]] the planter is in):
+<!--Likely still missing drops-->
+{{Tabber
+|Bonus
+|
+{{{!}} class{{=}}"article-table"
+{{!}}-
+{{!}}{{Cost|Neonberry}}<br>
+{{Cost|Soft Wax}}<br>
+{{Cost|Hard Wax}}<br>
+{{Cost|Swirled Wax}} <br>
+{{Cost|Caustic Wax}} <br>
+{{Cost|Turpentine}} <br>
+{{Cost|Micro-Converter}}<br>
+{{Cost|Star Jelly}}
+{{!}}}
+
+|Other
+|
+{{{!}} class{{=}}"article-table"
+{{!}}-
+{{!}}{{Cost|Bitterberry}}<br>
+{{Cost|Blueberry}}<br>
+{{Cost|Strawberry}}<br>
+{{Cost|Sunflower Seed}}<br>
+{{Cost|Pineapple}}<br>
+{{Cost|Coconut}}<br>
+{{Cost|Gumdrops}}<br>
+{{Cost|Ticket}}<br>
+{{Cost|Micro-Converter}}<br>
+{{Cost|Enzymes}}<br>
+{{Cost|Oil}}<br>
+{{Cost|Red Extract}}<br>
+{{Cost|Blue Extract}}<br>
+{{Cost|Stinger}}<br>
+{{Cost|Super Smoothie}}<br>
+{{Cost|Purple Potion}}<br>
+{{Cost|Field Dice}}<br>
+{{Cost|Smooth Dice}}<br>
+{{Cost|Loaded Dice}}<br>
+{{Cost|Bottle Cap|||0}} (Rare)<br>
+{{Cost|Beret|||0}} (Very rare)<br>
+{{Cost|Whistle|||0}} (Very rare)<br>
+{{Cost|Camphor Lip Balm|||0}} (Very rare)<br>
+{{Cost|Pink Shades}} (Exceptionally rare)
+{{!}}}
+
+|Special
+|
+{{{!}} class{{=}}"article-table"
+{{!}}-
+{{!}} {{Cost|Super Smoothie|10}} (When harvested from [[Bamboo Field]], 1 month cooldown)<br>
+{{Cost|Swirled Wax|5}} (Uncommon, 1 month cooldown) <br>
+{{Cost|Neonberry|100}} (Unknown)<br>
+{{Cost|Hourglass Sticker|4=0}} (Very rare from [[Clover Field]])
+{{!}}}
+}}
+
+==Gallery==
+<gallery>
+File:The Planter Of Plenty Model.png|The Planter Of Plenty.
+File:PlantersShop.jpg|The Planter Of Plenty in [[Dapper Bear's Shop]], along with the [[Plastic Planter]], [[Candy Planter]], [[Tacky Planter]] and [[Pesticide Planter]].
+File:2A2B2FC9-AF54-4C9B-948F-160A0177679B.jpeg|A fully grown Planter Of Plenty.
+File:ThePlanterOfPlentyGrowing.png|A glittered Planter Of Plenty growing in the Coconut Field.
+File:53692E47-4822-4D56-ACE6-9372E3432636.jpg|A newly placed Planter Of Plenty.
+File:PlanterOfPlentyPuffshroom.jpg|A Planter Of Plenty hosting a Puffshroom.
+File:TPOPInventory.jpg|The Planter Of Plenty in a player's inventory.
+File:Some guy gets shades from PoP.webp|The [[Pink Shades]] beequip, obtained from The Planter of Plenty.
+</gallery>
+
+==Trivia==  
+* This is the most expensive item in the game in terms of honey, surpassing the [[Gummyballer]]. It also requires the most ingredients to be crafted in the game.
+* The Planter Of Plenty's raw ingredients cost:
+** {{Cost|Honey|{{Hover|100T|100,000,000,000,000}}}}
+** {{Cost|Honeysuckle|60250}}
+** {{Cost|Sunflower Seed|562500}}
+** {{Cost|Pineapple|7025000}}
+** {{Cost|Strawberry|4983750}}
+** {{Cost|Blueberry|4983750}}
+** {{Cost|Coconut|21000}}
+** {{Cost|Bitterberry|67650}}
+** {{Cost|Neonberry|14750}}
+** {{Cost|Magic Bean|11150}} or {{Cost|Ticket|223000}}
+** {{Cost|Royal Jelly|3383400}} or {{Cost|Honey|{{Hover|3.38T|3,383,400,000,000}}}}
+*While the in-game description states that it gives +50% pollen from the planter's boosted fields, it only gives +33% more pollen, and only on Mountain Top Field.
+*The popup that appears when harvesting The Planter of Plenty has a grammatical error: "Harvest the The [sic] Planter of Plenty". 
+
+{{Items}}
+[[Category:Inventory]]
+[[Category:Items]]
+[[Category:Crafted]]
+[[Category:Planter]]

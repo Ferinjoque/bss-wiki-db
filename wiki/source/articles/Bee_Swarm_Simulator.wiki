@@ -1,0 +1,167 @@
+[[File:Basic Bee OriginalIcon.png|thumb|The most used icon for Bee Swarm Simulator.]]
+[[File:Site-logo.png|thumb|Bee Swarm Simulator's logo.]]
+'''[https://www.roblox.com/games/1537690962/ Bee Swarm Simulator]''' is an online multiplayer game made in '''[[w:c:roblox:Roblox|Roblox]]''' by '''[[Onett (Developer)|Onett]]'''. The purpose of the game is to hatch [[bees]] to make a swarm, collect [[pollen]], and make it into [[honey]]. The game was in development for about three months<ref>[https://discord.com/channels/427553293862961153/427553293862961155/457220567825645590] Discord message from Onett in the Bee Swarm Simulator Discord server.</ref><ref>[https://roblox.fandom.com/wiki/User_blog:RBLXDeveloperInterviews/Onett:_Bee_Swarm_Simulator] Roblox Wiki [[community:c:Roblox:Project:Developer Connections Project|Developer Connections Project]] interview with Onett.</ref> until it was created on March 21, 2018, and was released to the public on March 23, 2018.
+
+'''''Please note that this page does not need much expansion or information as this wiki is dedicated to the game. Please check out the other pages for more info.'''''
+
+==Gameplay==
+[[File:Loading...gif|thumb|right|The game's loading screen.]]
+The player starts off with the [[Tutorial]], an optional 36-page slideshow which can be accessed again at any time from the “?” button on the top right corner of the screen. After that, they can claim any of the 6 unclaimed [[hive]]s by pressing 'E' or clicking on the large blue button on the top of the screen when you are near your hive. New players will automatically receive a {{Cost|Basic Egg|4=0}}, a [[Pouch]], and a [[Scooper]]. The player can use their tool to collect pollen from any [[Fields]] available. Their bag will store the pollen collected, and their bee(s) can convert the pollen into honey while the player is at their hive. The honey can be used to purchase new [[tools]], [[:Category:Accessories|Accessories]], [[Egg]]s, and various other [[Items]] to progress further into the game.
+
+The player can also receive [[quests]] from [[:Category:NPC|NPCs]], which mainly focus on collecting pollen and defeating [[Mobs]], but can also have other, more advanced objectives, like collecting [[Ability Tokens|Ability tokens]] and [[Goo]].
+
+==Private Servers==
+Private servers cost  {{Cost|Robux|150}} per month. Owners of private servers have access to the following commands:
+*"/kick PlayerName" - Kicks the given player. PlayerName must be their true Roblox username, the one that displays over their hive (not their Display Name).
+*"/ban PlayerName" - Kicks the named player and automatically kicks them if they attempt to rejoin the server. This ban will remain until the server is closed or "/unban" is used.
+*"/unban PlayerName" - Removes the named player from the ban list. 
+If a private server becomes inactive by not paying for it, banned players will be unbanned when the server becomes active again. 
+
+== Contributors==
+* [[Onett (Developer)|Onett]] is the owner, main composer, builder, and sole programmer for the game.
+* [https://www.roblox.com/users/540648336/profile IcedTeaLatte] voiced the [[Honeystorm]] & [[Mythic Meteor Shower]] voicelines, composed [[Music|StarHall]], and helped with many of the sound effects in-game.<ref>[https://discord.com/channels/427553293862961153/427553293862961155/718991319086661772] Discord message from IcedTeaLatte.</ref><ref>[https://discord.com/channels/427553293862961153/427553293862961155/474440093369630730] Discord message from IcedTeaLatte.</ref>
+* [https://www.roblox.com/users/87520897/profile Not_Nert] created all [[planter]] models.<ref>[https://discord.com/channels/427553293862961153/676148494276362260/922664959027077130] Discord message from Onett.</ref>
+<!--* [https://www.roblox.com/users/18403061/profile Number1Riker] created the game [https://roblox.com/games/1550401493/Custom-Bee-Swarm-Showcase Custom Bee Swarm Showcase], which directly inspired the creation of [[Carpenter Bee]].<ref>[https://discord.com/channels/427553293862961153/427553293862961155/454044689931173888] Discord message from Onett.</ref><ref>[https://discord.com/channels/427553293862961153/427553293862961155/515824793442844672] Discord message from Onett.</ref> It is currently private.-->
+
+==Game Milestones==
+{| class="article-table" style="width: 500px;" cellspacing="2" cellpadding="1" border="1"
+|-
+! scope="col" |Milestone
+! scope="col" |Date Achieved
+! scope="col" |Reward given
+|-
+|4 Billion Visits
+|2026-02-06
+|Code: FOURtunate
+|-
+|BSS Discord hit 1 million members
+|2026-01-18
+|Code: DiscordMillion
+|-
+|3 Billion Visits
+|2024-12-01
+|Expired Code: ThreeBeeVee
+|-
+|[[Bee Swarm Simulator Club|BSS Club]] hit 15 million members
+|2024-03-10
+|Code: 15mMembers
+|-
+|2 million likes
+|2023-11-24
+|Expired Code: 2MLikes
+|-
+|2 billion visits
+|2022-09-04
+|Expired Code: 2Billion
+|-
+|BSS Club hit 10 million members
+|2021-11-28
+|Expired Code: 10mMembers
+|-
+|1 million likes
+|2020-12-13
+|Expired Code: 1MLikes
+|-
+|1 billion visits
+|2020-08-13
+|Expired Code: BillionVisits
+|-
+|BSS Club hit 5 million members
+|2020-04-16
+|Expired Code: 5MMembers
+|-
+|BSS Club hit 4 million members
+|2019-10-19
+|Expired Code: 4MilMembers
+|-
+|500 million visits
+|2019-05-03
+|Expired Code: 500mil
+|-
+|Won Gameplay, Best Group, and Game of the Year
+|2019-02-23
+|Expired Code: BloxyCelebration
+|-
+|Nominated in 4 Bloxy categories
+|2018-11-17
+|Expired Code: BloxyBoost
+|-
+|2 million favorites
+|2019-01-09
+|Expired Code: 2MFavorites
+|-
+|300 million visits
+|2018-11-05
+|Expired Code: 300MVisits
+|-
+|1 million favorites
+|2018-07-04
+|Expired Code: 1Mfavorites
+|-
+|BSS Club hit 1 million members
+|2018-06-05
+|Expired Code: MillionMembers
+|-
+|100 million visits
+|2018-06-04
+|Expired Code: 100mvisits
+|}
+
+== Game Statistics ==
+Bee Swarm Simulator currently has 4.8B+ visits, 6.6M+ favorites, 3.1M+ likes, 140K dislikes and a 95% rating.
+
+Bee Swarm Simulator is the nineteenth game on Roblox to reach 1 billion visits.
+
+Bee Swarm Simulator is the third most visited simulator on Roblox.
+
+==Thumbnails==
+<gallery>
+File:BSSThumb1.png
+File:BSSThumb2.png|(Removed)
+File:BSSThumb3.png|(Removed)
+File:BSSThumb4.png
+File:BSSThumb42x.png|(Removed)
+File:BSSThumb5.png|(Removed)
+File:BSSThumb6.png|(Removed)
+File:BSSThumb62x.png|(Removed)
+File:BSSThumb7.png
+File:BSSThumb8.png
+</gallery>
+
+==Icons==
+<gallery>
+File:BeeSwarmActualFirstIcon.png
+File:Basic Bee OriginalIcon.png
+File:Basic Bee FocusThumbnail.png
+File:TabbyUpdateIcon.png
+File:BSSGummyInvasionUpdate.png
+File:CrimsonCobaltIcon.png
+File:BSSMotherBearUpdate.png
+File:NighttimeUpdateIcon.png
+File:Basix updore.PNG|
+File:Beesmas2018.jpeg
+File:2x event.PNG
+File:BSSEggHunt2019Update.png
+File:Windycover.png
+File:Bssbeesmas2019cover.png
+File:Beeswarmegghuntlogo.png
+File:BeesmasThumbnail2020.png
+File:Beesmas 2021 Thumbnail.png
+File:BSSRoboBearUpdateThumb.png
+File:BSSRoboBearUpdate2xThumb.png
+File:BSSClassicIcon.png
+File:BSSStickerUpdateIcon.png
+File:BSSStickerUpdate2xIcon.png
+File:BSSGamesIcon.png
+File:BSSWinterSpotlightIcon.png
+File:BSSWinterSpotlight2xIcon.png
+File:BSSBeesmas20252xEvent.png
+File:BSSIconJan19.png
+File:BSSHeMadeAStatementSoGoo-d.png
+File:BSSBeesmas2026Icon.png|(Current icon)
+</gallery>
+
+==References==
+<references />
+[[Category:Community]]
+[[Category:Bee Swarm Simulator]]

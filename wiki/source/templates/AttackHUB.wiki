@@ -1,0 +1,57 @@
+<div class="mw-collapsible {{#ifeq:{{{Base}}}|1||mw-collapsed}}" id="mw-customcollapsible-HP-MOB-{{{HP}}}">
+<div class="mw-collapsible" id="mw-customcollapsible-IMPALE_CD-0-BLUEBOMB_CD-0">
+<span class="mw-customtoggle-CONTINUE-STING mw-customtoggle-ATTACK mw-customtoggle-HP-MOB-{{{HP}}} mw-customtoggle-HP-MOB-{{#expr:{{{HP}}}-1}}" style="cursor:pointer;border:1px solid; color:white">Sting.</span>
+<span class="mw-customtoggle-IMPALE_CD-0-BLUEBOMB_CD-0 mw-customtoggle-IMPALE_CD-0-BLUEBOMB_CD-2 mw-customtoggle-CONTINUE-BOMB mw-customtoggle-ATTACK mw-customtoggle-HP-MOB-{{{HP}}} mw-customtoggle-HP-MOB-{{#expr:{{{HP}}}-3}}" style="cursor:pointer;border:1px solid; color:white">Bomb.</span>
+<span class="mw-customtoggle-IMPALE_CD-0-BLUEBOMB_CD-0 mw-customtoggle-IMPALE_CD-4-BLUEBOMB_CD-0 mw-customtoggle-CONTINUE-IMPALE mw-customtoggle-ATTACK mw-customtoggle-HP-MOB-{{{HP}}} mw-customtoggle-HP-MOB-{{#expr:{{{HP}}}-5}}" style="cursor:pointer;border:1px solid; color:white">Impale.</span>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-IMPALE_CD-4-BLUEBOMB_CD-0">
+<span class="mw-customtoggle-IMPALE_CD-4-BLUEBOMB_CD-0 mw-customtoggle-IMPALE_CD-3-BLUEBOMB_CD-0 mw-customtoggle-CONTINUE-STING mw-customtoggle-ATTACK mw-customtoggle-HP-MOB-{{{HP}}} mw-customtoggle-HP-MOB-{{#expr:{{{HP}}}-1}}" style="cursor:pointer;border:1px solid; color:white">Sting.</span>
+<span class="mw-customtoggle-IMPALE_CD-4-BLUEBOMB_CD-0 mw-customtoggle-IMPALE_CD-3-BLUEBOMB_CD-2 mw-customtoggle-CONTINUE-BOMB mw-customtoggle-ATTACK mw-customtoggle-HP-MOB-{{{HP}}} mw-customtoggle-HP-MOB-{{#expr:{{{HP}}}-3}}" style="cursor:pointer;border:1px solid; color:white">Bomb.</span>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-IMPALE_CD-3-BLUEBOMB_CD-0">
+<span class="mw-customtoggle-IMPALE_CD-3-BLUEBOMB_CD-0 mw-customtoggle-IMPALE_CD-2-BLUEBOMB_CD-0 mw-customtoggle-CONTINUE-STING mw-customtoggle-ATTACK mw-customtoggle-HP-MOB-{{{HP}}} mw-customtoggle-HP-MOB-{{#expr:{{{HP}}}-1}}" style="cursor:pointer;border:1px solid; color:white">Sting.</span>
+<span class="mw-customtoggle-IMPALE_CD-3-BLUEBOMB_CD-0 mw-customtoggle-IMPALE_CD-2-BLUEBOMB_CD-2 mw-customtoggle-CONTINUE-BOMB mw-customtoggle-ATTACK mw-customtoggle-HP-MOB-{{{HP}}} mw-customtoggle-HP-MOB-{{#expr:{{{HP}}}-3}}" style="cursor:pointer;border:1px solid; color:white">Bomb.</span>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-IMPALE_CD-2-BLUEBOMB_CD-0">
+<span class="mw-customtoggle-IMPALE_CD-2-BLUEBOMB_CD-0 mw-customtoggle-IMPALE_CD-1-BLUEBOMB_CD-0 mw-customtoggle-CONTINUE-STING mw-customtoggle-ATTACK mw-customtoggle-HP-MOB-{{{HP}}} mw-customtoggle-HP-MOB-{{#expr:{{{HP}}}-1}}" style="cursor:pointer;border:1px solid; color:white">Sting.</span>
+<span class="mw-customtoggle-IMPALE_CD-2-BLUEBOMB_CD-0 mw-customtoggle-IMPALE_CD-1-BLUEBOMB_CD-2 mw-customtoggle-CONTINUE-BOMB mw-customtoggle-ATTACK mw-customtoggle-HP-MOB-{{{HP}}} mw-customtoggle-HP-MOB-{{#expr:{{{HP}}}-3}}" style="cursor:pointer;border:1px solid; color:white">Bomb.</span>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-IMPALE_CD-1-BLUEBOMB_CD-0">
+<span class="mw-customtoggle-IMPALE_CD-1-BLUEBOMB_CD-0 mw-customtoggle-IMPALE_CD-0-BLUEBOMB_CD-0 mw-customtoggle-CONTINUE-STING mw-customtoggle-ATTACK mw-customtoggle-HP-MOB-{{{HP}}} mw-customtoggle-HP-MOB-{{#expr:{{{HP}}}-1}}" style="cursor:pointer;border:1px solid; color:white">Sting.</span>
+<span class="mw-customtoggle-IMPALE_CD-1-BLUEBOMB_CD-0 mw-customtoggle-IMPALE_CD-0-BLUEBOMB_CD-2 mw-customtoggle-CONTINUE-BOMB mw-customtoggle-ATTACK mw-customtoggle-HP-MOB-{{{HP}}} mw-customtoggle-HP-MOB-{{#expr:{{{HP}}}-3}}" style="cursor:pointer;border:1px solid; color:white">Bomb.</span>
+</div>
+
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-IMPALE_CD-0-BLUEBOMB_CD-1">
+<span class="mw-customtoggle-IMPALE_CD-0-BLUEBOMB_CD-1 mw-customtoggle-IMPALE_CD-0-BLUEBOMB_CD-0 mw-customtoggle-CONTINUE-STING mw-customtoggle-ATTACK mw-customtoggle-HP-MOB-{{{HP}}} mw-customtoggle-HP-MOB-{{#expr:{{{HP}}}-1}}" style="cursor:pointer;border:1px solid; color:white">Sting.</span>
+<span class="mw-customtoggle-IMPALE_CD-0-BLUEBOMB_CD-1 mw-customtoggle-IMPALE_CD-4-BLUEBOMB_CD-0 mw-customtoggle-CONTINUE-IMPALE mw-customtoggle-ATTACK mw-customtoggle-HP-MOB-{{{HP}}} mw-customtoggle-HP-MOB-{{#expr:{{{HP}}}-5}}" style="cursor:pointer;border:1px solid; color:white">Impale.</span>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-IMPALE_CD-4-BLUEBOMB_CD-1">
+<span class="mw-customtoggle-IMPALE_CD-4-BLUEBOMB_CD-1 mw-customtoggle-IMPALE_CD-3-BLUEBOMB_CD-0 mw-customtoggle-CONTINUE-STING mw-customtoggle-ATTACK mw-customtoggle-HP-MOB-{{{HP}}} mw-customtoggle-HP-MOB-{{#expr:{{{HP}}}-1}}" style="cursor:pointer;border:1px solid; color:white">Sting.</span>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-IMPALE_CD-3-BLUEBOMB_CD-1">
+<span class="mw-customtoggle-IMPALE_CD-3-BLUEBOMB_CD-1 mw-customtoggle-IMPALE_CD-2-BLUEBOMB_CD-0 mw-customtoggle-CONTINUE-STING mw-customtoggle-ATTACK mw-customtoggle-HP-MOB-{{{HP}}} mw-customtoggle-HP-MOB-{{#expr:{{{HP}}}-1}}" style="cursor:pointer;border:1px solid; color:white">Sting.</span>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-IMPALE_CD-2-BLUEBOMB_CD-1">
+<span class="mw-customtoggle-IMPALE_CD-2-BLUEBOMB_CD-1 mw-customtoggle-IMPALE_CD-1-BLUEBOMB_CD-0 mw-customtoggle-CONTINUE-STING mw-customtoggle-ATTACK mw-customtoggle-HP-MOB-{{{HP}}} mw-customtoggle-HP-MOB-{{#expr:{{{HP}}}-1}}" style="cursor:pointer;border:1px solid; color:white">Sting.</span>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-IMPALE_CD-1-BLUEBOMB_CD-1">
+<span class="mw-customtoggle-IMPALE_CD-1-BLUEBOMB_CD-1 mw-customtoggle-IMPALE_CD-0-BLUEBOMB_CD-0 mw-customtoggle-CONTINUE-STING mw-customtoggle-ATTACK mw-customtoggle-HP-MOB-{{{HP}}} mw-customtoggle-HP-MOB-{{#expr:{{{HP}}}-1}}" style="cursor:pointer;border:1px solid; color:white">Sting.</span>
+</div>
+
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-IMPALE_CD-0-BLUEBOMB_CD-2">
+<span class="mw-customtoggle-IMPALE_CD-0-BLUEBOMB_CD-2 mw-customtoggle-IMPALE_CD-0-BLUEBOMB_CD-1 mw-customtoggle-CONTINUE-STING mw-customtoggle-ATTACK mw-customtoggle-HP-MOB-{{{HP}}} mw-customtoggle-HP-MOB-{{#expr:{{{HP}}}-1}}" style="cursor:pointer;border:1px solid; color:white">Sting.</span>
+<span class="mw-customtoggle-IMPALE_CD-0-BLUEBOMB_CD-2 mw-customtoggle-IMPALE_CD-4-BLUEBOMB_CD-1 mw-customtoggle-CONTINUE-IMPALE mw-customtoggle-ATTACK mw-customtoggle-HP-MOB-{{{HP}}} mw-customtoggle-HP-MOB-{{#expr:{{{HP}}}-5}}" style="cursor:pointer;border:1px solid; color:white">Impale.</span>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-IMPALE_CD-4-BLUEBOMB_CD-2">
+<span class="mw-customtoggle-IMPALE_CD-4-BLUEBOMB_CD-2 mw-customtoggle-IMPALE_CD-3-BLUEBOMB_CD-1 mw-customtoggle-CONTINUE-STING mw-customtoggle-ATTACK mw-customtoggle-HP-MOB-{{{HP}}} mw-customtoggle-HP-MOB-{{#expr:{{{HP}}}-1}}" style="cursor:pointer;border:1px solid; color:white">Sting.</span>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-IMPALE_CD-3-BLUEBOMB_CD-2">
+<span class="mw-customtoggle-IMPALE_CD-3-BLUEBOMB_CD-2 mw-customtoggle-IMPALE_CD-2-BLUEBOMB_CD-1 mw-customtoggle-CONTINUE-STING mw-customtoggle-ATTACK mw-customtoggle-HP-MOB-{{{HP}}} mw-customtoggle-HP-MOB-{{#expr:{{{HP}}}-1}}" style="cursor:pointer;border:1px solid; color:white">Sting.</span>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-IMPALE_CD-2-BLUEBOMB_CD-2">
+<span class="mw-customtoggle-IMPALE_CD-2-BLUEBOMB_CD-2 mw-customtoggle-IMPALE_CD-1-BLUEBOMB_CD-1 mw-customtoggle-CONTINUE-STING mw-customtoggle-ATTACK mw-customtoggle-HP-MOB-{{{HP}}} mw-customtoggle-HP-MOB-{{#expr:{{{HP}}}-1}}" style="cursor:pointer;border:1px solid; color:white">Sting.</span>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-IMPALE_CD-1-BLUEBOMB_CD-2">
+<span class="mw-customtoggle-IMPALE_CD-1-BLUEBOMB_CD-2 mw-customtoggle-IMPALE_CD-0-BLUEBOMB_CD-1 mw-customtoggle-CONTINUE-STING mw-customtoggle-ATTACK mw-customtoggle-HP-MOB-{{{HP}}} mw-customtoggle-HP-MOB-{{#expr:{{{HP}}}-1}}" style="cursor:pointer;border:1px solid; color:white">Sting.</span>
+</div>
+</div>

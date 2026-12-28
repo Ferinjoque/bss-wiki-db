@@ -1,0 +1,32 @@
+{{DailyCheck}}
+''(Leaderboard as of 2026-07-25)''
+
+{{LB
+|name1=wilalwil2|amount1=56.255 qd
+|name2=OfficerAC|amount2=45.363 qd
+|name3=roblox_user_2491670002|amount3=37.657 qd
+|name4=Onett|amount4=36.723 qd
+|name5=kortneyelmcity|amount5=36.123 qd
+|name6=Trystar001|amount6=35.189 qd
+|name7=riaz1987|amount7=34.710 qd
+|name8=ciderkatniss|amount8=31.089 qd
+|name9=oStol3n|amount9=29.735 qd
+|name10=MimiH_1955|amount10=28.690 qd}}
+
+The '''All-Time Top Blue Pollen Collectors''' is one of {{WikiVariables|LeaderboardCount}} [[leaderboards]] in the game. This leaderboard shows how much blue [[pollen]] players have collected over time. It shows 10 leaderboard positions at a time. The player can scroll down the leaderboard to see more players, all the way to 100th place. Only legitimate players appear on the leaderboards for lengths of time (hackers/exploiters will be removed).
+
+If the player steps on the white pad in front of it, the message <span style="background-color:#0090BF;color:white">"You've collected "x" Blue Pollen"</span> will appear, "x" being the amount of blue pollen the player has collected.
+
+== Location  ==
+It is located on the first floor of the [[Blue HQ]], next to the ramp to the second floor.
+
+== Achievements ==
+* McProsephYouTube was the first user to reach 10 trillion total blue pollen collected.
+* Lipsisas was the first user to reach 100 trillion total blue pollen collected.
+* ggbondsupreme was the first user to reach 1 quadrillion total blue pollen collected.
+* wilalwil2 was the first user to reach 10 quadrillion total blue pollen collected.
+
+{{MapNav}}
+[[Category:Leaderboards]]
+[[Category:Locations]]
+[[Category:Blue]]

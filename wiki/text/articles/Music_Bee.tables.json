@@ -1,0 +1,303 @@
+[
+[
+"Stats > Abilities",
+[
+[
+"Pollen Collection",
+"",
+"",
+"",
+""
+],
+[
+"Flower Tier",
+"Bee Pollen",
+"with Critical Hit",
+"with Critical Hit",
+""
+],
+[
+"Flower Tier",
+"Bee Pollen",
+"without Melody",
+"with Melody",
+""
+],
+[
+"Single",
+"16",
+"32",
+"48",
+""
+],
+[
+"Double",
+"32",
+"64",
+"96",
+""
+],
+[
+"Triple",
+"48",
+"96",
+"144",
+""
+],
+[
+"Large",
+"64",
+"128",
+"192",
+""
+],
+[
+"Star",
+"80",
+"160",
+"240",
+""
+]
+]
+],
+[
+"Stats > Abilities > Levels 1-8",
+[
+[
+"Science Enhancement",
+"Production Rate",
+"Number of Produced Honey"
+],
+[
+"1",
+"25%",
+"300"
+],
+[
+"2",
+"50%",
+"360"
+],
+[
+"3",
+"75%",
+"420"
+],
+[
+"4",
+"100%",
+"480"
+],
+[
+"5",
+"125%",
+"540"
+],
+[
+"6",
+"150%",
+"600"
+],
+[
+"7",
+"175%",
+"660"
+],
+[
+"8",
+"200%",
+"720"
+]
+]
+],
+[
+"Stats > Abilities > Levels 9-16",
+[
+[
+"Science Enhancement",
+"Production Rate",
+"Number of Produced Honey"
+],
+[
+"9",
+"225%",
+"780"
+],
+[
+"10",
+"250%",
+"840"
+],
+[
+"11",
+"275%",
+"900"
+],
+[
+"12",
+"300%",
+"960"
+],
+[
+"13",
+"325%",
+"1020"
+],
+[
+"14",
+"350%",
+"1080"
+],
+[
+"15",
+"375%",
+"1140"
+],
+[
+"16",
+"400%",
+"1200"
+]
+]
+],
+[
+"Stats > Abilities > Levels 17-24",
+[
+[
+"Science Enhancement",
+"Production Rate",
+"Number of Produced Honey"
+],
+[
+"17",
+"425%",
+"1260"
+],
+[
+"18",
+"450%",
+"1320"
+],
+[
+"19",
+"475%",
+"1380"
+],
+[
+"20",
+"500%",
+"1440"
+],
+[
+"21",
+"525%",
+"1500"
+],
+[
+"22",
+"550%",
+"1560"
+],
+[
+"23",
+"575%",
+"1620"
+],
+[
+"24",
+"600%",
+"1680"
+]
+]
+],
+[
+"Stats > Abilities > Levels 25-31",
+[
+[
+"Science Enhancement",
+"Production Rate",
+"Number of Produced Honey"
+],
+[
+"25",
+"625%",
+"1740"
+],
+[
+"26",
+"650%",
+"1800"
+],
+[
+"27",
+"675%",
+"1860"
+],
+[
+"28",
+"700%",
+"1920"
+],
+[
+"29",
+"725%",
+"1980"
+],
+[
+"30",
+"750%",
+"2040"
+],
+[
+"31",
+"775%",
+"2100"
+]
+]
+],
+[
+"Stats > Abilities",
+[
+[
+"[Basic Egg] Egg and Jelly Probability [Royal Jelly]",
+"",
+""
+],
+[
+"Item",
+"Base Probability",
+"Probability of getting a particular legendary bee."
+],
+[
+"Basic Egg",
+"0.5%",
+"0.0625%"
+],
+[
+"Silver Egg",
+"5%",
+"0.625%"
+],
+[
+"Gold Egg",
+"20%",
+"2.5%"
+],
+[
+"Diamond Egg",
+"95%",
+"11.875%"
+],
+[
+"Mythic Egg",
+"0%",
+"0%"
+],
+[
+"Royal Jelly",
+"3%",
+"0.375%"
+]
+]
+]
+]

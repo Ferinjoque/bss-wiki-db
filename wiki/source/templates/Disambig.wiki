@@ -1,0 +1,8 @@
+{{MessageBox
+|class = disambig
+|image = Precise Bee.png
+|header = This article is a disambiguation page.
+|text = This '''disambiguation''' page lists article with the same or similar titles.
+|comment = If an [[Special:WhatLinksHere/{{FULLPAGENAME}}|internal link]] led you here, you may wish to change the link to point directly to the intended article.
+|id = {{{id|disambig}}}
+}}<noinclude>{{Documentation}}[[Category:Notice Templates]]</noinclude><includeonly>__DISAMBIG__{{#ifeq:{{NAMESPACE}}|{{ns:0}}|[[Category:Disambiguations]]]]}}</includeonly>

@@ -1,0 +1,89 @@
+{{Datamined|Ant Amulet's possible stats and relevant information.|December 19th, 2024}}
+{{Assumption|
+* The quality of the amulet increases linearly. The formula for calculating the quality of the amulet is unknown, so this can't be confirmed.
+* All tiers of the amulet have the same quality scaling, even if it is impossible to obtain the tier with said quality.}}
+{{tocright}}
+The '''Ant Amulet''' is an [[amulet]] that is obtained from participating in the [[Ant Challenge]].
+
+The amulet gives the player buffs and will always boost [[System Page#Convert Rate|Convert Rate]]. There are five tiers of Ant Amulets, each awarded for reaching a certain point milestone in the Ant Challenge.
+
+The quality of the amulet increases linearly with the player's score until a score of 400,<ref>Information was sourced from Nabees, a former staff member for the game, though the source cannot be confirmed.</ref> where its quality is maxed.
+
+== Requirements ==
+{| class="sortable fandom-table"
+!Requirement(s)
+!Amulet
+|-
+|0-24 Points in the Ant Challenge
+|[[File:Bronze Ant Amulet.png|40px]] Bronze Ant Amulet
+|-
+|25-49 Points in the Ant Challenge
+|[[File:Silver Ant Amulet.png|40px]] Silver Ant Amulet
+|-
+|50-99 Points in the Ant Challenge
+|[[File:Gold Ant Amulet.png|40px]] Gold Ant Amulet
+|-
+|100-149 Points in the Ant Challenge
+|[[File:Diamond Ant Amulet.png|40px]] Diamond Ant Amulet
+|-
+|150+ Points in the Ant Challenge
+|[[File:Supreme Ant Amulet.png|40px]] Supreme Ant Amulet
+|}
+
+== Possible Buffs ==
+{{Redirect|For more information on how amulets generate, see [[Amulet#Generation]].}}
+
+{{Tabber
+|Bronze Ant Amulet
+|
+[[File:Bronze_Ant_Amulet.png|thumb|right|The icon for the Bronze Ant Amulet.]]
+{{#invoke:Amulet Stats|main|GetAmuletGeneralTable|Bronze Ant Amulet}}
+
+The tables below give the percentage of a certain stat on the amulet having strength within a specific range, at a few quality milestones. To see the percentage of a certain stat having a specific strength value, see [[Ant Amulet/Probability#Bronze Ant Amulet|the designated subpage]].
+
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Bronze Ant Amulet|true}}
+|Silver Ant Amulet
+|
+[[File:Silver_Ant_Amulet.png|thumb|right|The icon for the Silver Ant Amulet.]]
+{{#invoke:Amulet Stats|main|GetAmuletGeneralTable|Silver Ant Amulet}}
+
+The tables below give the percentage of a certain stat on the amulet having strength within a specific range, at a few quality milestones. To see the percentage of a certain stat having a specific strength value, see [[Ant Amulet/Probability#Silver Ant Amulet|the designated subpage]].
+
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Silver Ant Amulet|true}}
+|Gold Ant Amulet
+|
+[[File:Gold_Ant_Amulet.png|thumb|right|The icon for the Gold Ant Amulet.]]
+{{#invoke:Amulet Stats|main|GetAmuletGeneralTable|Gold Ant Amulet}}
+
+The tables below give the percentage of a certain stat on the amulet having strength within a specific range, at a few quality milestones. To see the percentage of a certain stat having a specific strength value, see [[Ant Amulet/Probability#Gold Ant Amulet|the designated subpage]].
+
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Gold Ant Amulet|true}}
+|Diamond Ant Amulet
+|
+[[File:Diamond_Ant_Amulet.png|thumb|right|The icon for the Diamond Ant Amulet.]]
+{{#invoke:Amulet Stats|main|GetAmuletGeneralTable|Diamond Ant Amulet}}
+
+The tables below give the percentage of a certain stat on the amulet having strength within a specific range, at a few quality milestones. To see the percentage of a certain stat having a specific strength value, see [[Ant Amulet/Probability#Diamond Ant Amulet|the designated subpage]].
+
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Diamond Ant Amulet|true}}
+|Supreme Ant Amulet
+|
+[[File:Supreme_Ant_Amulet.png|thumb|right|The icon for the Supreme Ant Amulet.]]
+{{#invoke:Amulet Stats|main|GetAmuletGeneralTable|Supreme Ant Amulet}}
+
+The tables below give the percentage of a certain stat on the amulet having strength within a specific range, at a few quality milestones. To see the percentage of a certain stat having a specific strength value, see [[Ant Amulet/Probability#Supreme Ant Amulet|the designated subpage]].
+
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Supreme Ant Amulet|true}}
+}}
+
+== Trivia ==
+*The Supreme Ant Amulet is the only tier of Ant Amulets that resembles a [[Flying Ant]] rather than a [[Regular Ant]].
+*The higher the tiers get, the more sparkles are emitted from the Ant Amulet.
+
+== References ==
+<references/>
+
+{{Items}}
+[[Category:Amulet]]
+[[Category:Ant Challenge]]
+[[Category:Accessories]]

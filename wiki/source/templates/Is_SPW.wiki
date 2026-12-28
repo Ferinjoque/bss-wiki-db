@@ -1,0 +1,55 @@
+{{#switch: {{ns:10}}:{{{1|{{PAGENAME}}}}}
+| Template:!
+| Template:!!
+| Template:!!/doc
+| Template:!/doc
+| Template:CC-BY-SA
+| Template:CC-BY-SA/doc
+| Template:Cc-by-sa-3.0
+| Template:Cc-by-sa-3.0/doc
+| Template:Delete
+| Template:Delete/doc
+| Template:Disambig
+| Template:Disambig/doc
+| Template:Documentation
+| Template:Documentation/doc
+| Template:Fairuse
+| Template:Fairuse/doc
+| Template:From Wikimedia
+| Template:From Wikimedia/doc
+| Template:Infobox album
+| Template:Infobox album/doc
+| Template:Infobox book
+| Template:Infobox book/doc
+| Template:Infobox character
+| Template:Infobox character/doc
+| Template:Infobox episode
+| Template:Infobox episode/doc
+| Template:Infobox event
+| Template:Infobox event/doc
+| Template:Infobox item
+| Template:Infobox item/doc
+| Template:Infobox location
+| Template:Infobox location/doc
+| Template:Infobox quest
+| Template:Infobox quest/doc
+| Template:Navbox
+| Template:Navbox/doc
+| Template:Other free
+| Template:Other free/doc
+| Template:PD
+| Template:PD/doc
+| Template:Permission
+| Template:Permission/doc
+| Template:Quote
+| Template:Quote/doc
+| Template:Self
+| Template:Self/doc
+| Template:T
+| Template:T/doc
+| Template:T/piece
+| Template:T/piece/doc = true
+| #default             = 
+}}<noinclude>
+
+{{Documentation|SPW=is not relevant}}</noinclude>

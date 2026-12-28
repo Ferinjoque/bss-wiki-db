@@ -1,0 +1,17 @@
+<center><!-- 
+--><div id="main-header"><!-- 
+--><div class="background"><!-- 
+--><div class="description"><span style="color:#66BF58;"><font color="black">''{{NUMBEROFEDITS}} edits since March 25, 2018''</font></div><!--
+--></div>
+</div>
+</center>
+
+<noinclude>
+<center>
+Mainpage Header by [[User:Ivan Clemente|Ivan Clemente]] (with subsequent modifications)
+
+Images by Onett (technically)
+</center>
+[[Category:Templates]]
+[[Category:Templates_used_on_any_main_page]]
+</noinclude>

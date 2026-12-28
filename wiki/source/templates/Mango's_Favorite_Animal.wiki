@@ -1,0 +1,35 @@
+<infobox>
+  <title source="title1">
+    <default>{{PAGENAME}}</default>
+  </title>
+  <image source="image1">
+    <caption source="caption1"/>
+  </image>
+  <data source="name:">
+    <label>Name:</label>
+  </data>
+  <data source="fav_animal:">
+    <label>Fav animal:</label>
+  </data>
+</infobox>
+<noinclude>
+Example usage:
+<pre>
+{{Mango&#039;s Favorite Animal
+
+  | title1=Example
+
+  | image1=Example
+
+  | caption1=Example
+
+  | name:=Example
+
+  | fav_animal:=Example
+
+}}
+</pre>
+<templatedata>
+{"params":{"title1":{"suggested":true},"image1":{"suggested":true},"caption1":{"suggested":true},"name:":{"suggested":true},"fav_animal:":{"suggested":true}},"sets":[],"maps":{}}
+</templatedata>
+</noinclude>

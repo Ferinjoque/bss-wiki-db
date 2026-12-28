@@ -1,0 +1,19 @@
+{{DailyCheck}}
+''(Leaderboard as of 2026-07-31)''
+
+{{LB
+|name1=e_lol|amount1=3,276,158
+|name2=black_golub|amount2=3,221,046
+|name3=ssk1tlee|amount3=3,197,089
+|name4=upwwwwww|amount4=3,182,347
+|name5=MaqqtyXleotaran|amount5=3,161,419
+|name6=Voezux|amount6=3,158,237
+|name7=Chun_7i|amount7=3,154,399
+|name8=ILIKETAIWANYAYA|amount8=3,139,984
+|name9=JIGGER_one|amount9=3,136,788
+|name10=Marko97_IT|amount10=3,134,988}}
+
+The '''All-Time Top Retro Swarm Hive Defenders''' is one of the {{WikiVariables|LeaderboardCount}} [[leaderboards]] in the game. This leaderboard shows the top 100 people who've earned the highest scores in the [[Retro Swarm Challenge]], showing ten ranks at a time. The player can scroll down the leaderboard to see more players, all the way to the 100th place.
+
+{{MapNav}}
+[[Category:Leaderboards]]

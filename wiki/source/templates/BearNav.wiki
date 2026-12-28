@@ -1,0 +1,21 @@
+{{clear}}
+<templatestyles src="Template:Items/styles.css" />
+{| class="mw-collapsible NavTable" 
+! colspan="3" class="NavTitle" | Bears
+|-
+! class="NavCategory" | Quest Bears
+| class="NavLinks NavLinksBasicOdd" | [[File:Blackcloseup.png|35px|link=Black Bear]] [[Black Bear]] • [[File:Mothercloseup.png|35px|link=Mother Bear]] [[Mother Bear]] • [[File:Browncloseup.png|35px|link=Brown Bear]] [[Brown Bear]] • [[File:Pandacloseup.png|35px|link=Panda Bear]] [[Panda Bear]] • [[File:Sciencecloseup.png|35px|link=Science Bear]] [[Science Bear]]
+[[File:Dapperbearface.png|35px|link=Dapper Bear]] [[Dapper Bear]] • [[File:Polarcloseup.png|35px|link=Polar Bear]] [[Polar Bear]] • [[File:RoboBearFace.png|35px|link=Robo Bear]] [[Robo Bear]] • [[File:Spiritcloseup.png|35px|link=Spirit Bear]] [[Spirit Bear]]
+|-
+! class="NavCategory" | Traveling Bears
+| class="NavLinks NavLinksBasicOdd" | [[File:Suncloseup.png|35px|link=Sun Bear]] [[Sun Bear]] • [[File:Gummycloseup.png|35px|link=Gummy Bear]] [[Gummy Bear]] • [[File:Beecloseup.png|35px|link=Bee Bear]] [[Bee Bear]]
+|-
+! class="NavCategory" | Shop Bears
+| class="NavLinks NavLinksBasicEven" | [[File:Smilecloseup.png|35px|link=Noob Bear]] [[Noob Bear]] • [[File:Smilecloseup.png|35px|link=Pro Bear]] [[Pro Bear]]• [[File:Smilecloseup.png|35px|link=Top Bear]] [[Top Bear]]
+|-
+! class="NavCategory" |Mobs
+| class="NavLinks NavLinksBasicOdd" | [[File:Nonfacecloseup.png|35px|link=Tunnel Bear]] [[Tunnel Bear]] • [[File:Unnamedbruh.jpg|35px|link=Snowbear]] [[Snowbear]]
+|-
+! class="NavCategory" | Miscellaneous
+| class="NavLinks NavLinksBasicEven" | [[File:Nonfacecloseup.png|35px|link=Shadow Bear]] [[Shadow Bear]]
+|}

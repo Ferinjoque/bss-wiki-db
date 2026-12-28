@@ -1,0 +1,44 @@
+{{clear}}
+<templatestyles src="Template:Items/styles.css" />
+{| class="mw-collapsible mw-collapsed NavTable" 
+! colspan="2" class="NavTitle" | Accessories
+|-
+
+<!--BAGS-->
+
+! class="NavCategory" | Bags
+| class="NavLinks NavLinksBasicOdd" | '''{{ILink|Pouch}} • {{ILink|Jar}} • {{ILink|Backpack}} • {{ILink|Canister}} • {{ILink|Mega-Jug}} • {{ILink|Compressor}} • {{ILink|Elite Barrel}} • {{ILink|Port-O-Hive}} • {{ILink|Red Port-O-Hive}} • {{ILink|Blue Port-O-Hive}} • {{ILink|Porcelain Port-O-Hive}} • {{ILink|Coconut Canister}}'''
+|-
+
+<!--GUARDS-->
+
+! class="NavCategory" | Guards
+| class="NavLinks NavLinksBasicEven" | '''[[File:Braveguardicon.png|35px|link=Brave Guard]] [[Brave Guard]] • [[File:Hastyguardicon.png|35px|link=Hasty Guard]] [[Hasty Guard]] • [[File:Bomberguardicon.png|35px|link=Bomber Guard]] [[Bomber Guard]] • [[File:Lookerguardicon.png|35px|link=Looker Guard]] [[Looker Guard]] • [[File:Blueguardicon.png|35px|link=Blue Guard]] [[Blue Guard]] • [[File:Eliteblueguardicon.png|35px|link=Elite Blue Guard]] [[Elite Blue Guard]] • [[File:Buckoguardicon.png|35px|link=Bucko Guard]] [[Bucko Guard]] • [[File:Cobaltguardicon.png|35px|link= Cobalt Guard]] [[Cobalt Guard]] • [[File:Redguardicon.png|35px|link=Red Guard]] [[Red Guard]] • [[File:Eliteredguardicon.png|35px|link=Elite Red Guard]] [[Elite Red Guard]] • [[File:Rileyguardicon.png|35px|link=Riley Guard]] [[Riley Guard]] • [[File:Crimsonguardicon.png|35px|link=Crimson Guard]] [[Crimson Guard]]'''
+|-
+
+<!--HATS-->
+
+! class="NavCategory" | Hats
+| class="NavLinks NavLinksBasicOdd" | '''[[File:Helmeticon.png|35px|link=Helmet]] [[Helmet]] • [[File:Strange Goggles.png|35px|link=Strange Goggles]] [[Strange Goggles]] • [[File:Propellerhaticon.png|35px|link=Propeller Hat]] [[Propeller Hat]] • [[File:Beekeepermaskicon.png|35px|link=Beekeeper's Mask]] [[Beekeeper's Mask]] • [[File:Honeymaskicon.png|35px|link=Honey Mask]] [[Honey Mask]] • [[File:Firemaskicon.png|35px|link=Fire Mask]] [[Fire Mask]] • [[File:Bubblemaskicon.png|35px|link=Bubble Mask]] [[Bubble Mask]] • [[File:Demonmaskicon.png|35px|link= Demon Mask]] [[Demon Mask]] • [[File:Diamondmaskicon.png|35px|link=Diamond Mask]] [[Diamond Mask]] • [[File:Gummymaskicon.png|35px|link=Gummy Mask]] [[Gummy Mask]] • [[File:B.B.M. Mask Token.png|35px|link=B.B.M. Mask]] [[B.B.M. Mask]] • [[File:MondoBBMMask.png|35px|link=Mondo B.B.M. Mask]] [[Mondo B.B.M. Mask]]'''
+|-
+
+<!--BELTS-->
+
+! class="NavCategory" | Belts
+| class="NavLinks NavLinksBasicEven" | '''[[File:Bbicon.png|35px|link=Belt Pocket]] [[Belt Pocket]] • [[File:Beltbagicon.png|35px|link=Belt Bag]] [[Belt Bag]] • [[File:Mondobeltbagicon.png|35px|link=Mondo Belt Bag]] [[Mondo Belt Bag]] • [[File:Honeycombbelticon.png|35px|link= Honeycomb Belt]] [[Honeycomb Belt]] • [[File:PetalBeltIcon.png|35px|link= Petal Belt]] [[Petal Belt]] • [[File:CoconutBeltIcon.png|35px|link= Coconut Belt]] [[Coconut Belt]]'''
+|-
+
+<!--BOOTS-->
+
+! class="NavCategory" | Boots
+| class="NavLinks NavLinksBasicOdd" | '''[[File:BasicBoots.png|35px|link=Basic Boots]] [[Basic Boots]] • [[File:Hikingbootsicon.png|35px|link=Hiking Boots]] [[Hiking Boots]] • [[File:Beekeeper's Boots Buffs.png|35px|link=Beekeeper's Boots]] [[Beekeeper's Boots]]  • [[File:Coconutclogequip.png|35px|link= Coconut Clogs]] [[Coconut Clogs]] • [[File:GummyBootIcon.png|35px|link=Gummy Boots]] [[Gummy Boots]]'''
+|-
+
+<!--AMULETS-->
+
+! class="NavCategory" | Amulets
+| class="NavLinks NavLinksBasicEven" | '''[[File:King Beetle Amulet.png|35px|link=King Beetle Amulet]] [[King Beetle Amulet]] • [[File:Moon Amulet.png|35px|link=Moon Amulet]] [[Moon Amulet]] • [[File:Supreme Ant Amulet.png|35px|link=Ant Amulet]] [[Ant Amulet]] • [[File:Supremeicon.png|35px|link=Star Amulet]] [[Star Amulet]] • [[File:SupremeShell.png|35px|link=Shell Amulet]] [[Shell Amulet]] • [[File:DiamondStick.png|35px|link=Stick Bug Amulet]] [[Stick Bug Amulet]] • [[File:SupremeCogAmulet.png|35px|link=Cog Amulet]] [[Cog Amulet]]'''
+|}<noinclude>
+[[Category:Templates]]
+[[Category:Templates_used_on_any_main_page]]
+</noinclude>

@@ -1,0 +1,2 @@
+This is a "master category" for all content related to '''[[Bee Swarm Simulator]]'''.
+[[Category:{{SITENAME}}]]

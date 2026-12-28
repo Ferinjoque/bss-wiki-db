@@ -1,0 +1,5 @@
+<includeonly>{{Lmw|1=<div style="display:flex;justify-content:space-evenly;align-items:center;width:99%;max-height:{{{MaxHeight|300px}}};margin-left:auto;margin-right:auto;border:2px solid {{{BorderColor|black}}};">
+{{#ifeq:{{{ImageDirection|left}}}|right|<div class="res-img" style="max-width:50%;max-height:300px;">{{#if:{{{Image|}}}|[[File:{{{Image}}}]]|}}</div>}}
+<div style="padding:5px 10px;flex-grow:100">{{{Description}}}</div>
+{{#ifeq:{{{ImageDirection|left}}}|left|<div class="res-img" style="max-width:50%;max-height:300px;">{{#if:{{{Image|}}}|[[File:{{{Image}}}]]|}}</div>}}
+</div>}}</includeonly>

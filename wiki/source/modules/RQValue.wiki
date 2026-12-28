@@ -1,0 +1,382 @@
+local p = {}
+
+local randomBias = require("Module:RandomBias").randomBias;
+
+local clamp = function (num, min, max)
+	return ((num > max) and max)
+		or ((num < min) and min)
+		or num
+end
+	
+
+local function Resolve(stat, quality, rng, oldRNG)
+	-- use old resolve to keep consistency
+	if oldRNG then
+		return p.OldResolve(stat, quality, rng);
+	end;
+	
+	-- edge case checks
+	rng = rng or math.random;
+	if type(stat) == "number" then
+		-- if value is constant then return value
+		return stat;
+	end;
+	
+	-- if chance then throw the chance value into the resolve to get a value, then roll for that value
+	-- this is one of the contributors of the "randomizer being randomized" problem
+	local chance = stat.Chance;
+	if chance then
+		local roll = Resolve(chance, quality, rng);
+		-- kill if roll doesn't succeed or no roll exists
+		if not roll then
+			return nil;
+		end;
+		if roll <= rng() then
+			return nil;
+		end;
+	end;
+	
+	-- get value range
+	local statValue = stat.Value or stat;
+	if type(statValue) == "number" then
+		-- if value is constant then return value
+		return statValue;
+	end;
+	if statValue.Value then
+		-- if the statValue has a value range then return the result of resolving that value range
+		local ret = Resolve(statValue, quality, rng, oldRNG);
+	else
+		-- actually resolving the value range
+		-- edge case checks
+		local minValue = statValue[1];
+		local maxValue = statValue[2];
+		if not minValue or not maxValue then
+			return error("invalid value params");
+		end;
+		
+		-- clamp quality just in case
+		quality = clamp(quality, 0, 1);
+		if stat.ScalingPower then
+			-- if scalingpower exists, scale quality so the function becomes a curve
+			quality = math.pow(quality, stat.ScalingPower);
+		end;
+		if stat.Linear or (stat.ScalingPower and not stat.Bias) then
+			-- if stat is linear or has scaling power but no bias
+			-- then apply linear scaling
+			if stat.Linear then
+				scaling = (type(stat.Linear) == "boolean" and 1) or stat.Linear
+			else
+				scaling = 1;
+			end;
+			ret = minValue + (maxValue - minValue) * math.min(1, quality / scaling);
+		else
+			-- do the funny randombias
+			-- note that if chance doesn't have linear nor scaling power
+			if quality >= 1 then
+				-- if quality is perfect then randombias is biased at max value
+				local biasValue = maxValue;
+			else
+				-- otherwise find the point of bias for randombias
+				local bias = stat.Bias;
+				if not bias then
+					biasValue = minValue + (maxValue - minValue) * quality;
+				else
+					local biasRight = bias[2];
+					local biasLeft = bias[1];
+					if biasRight ~= 1 then
+						biasLeft = biasLeft / biasRight;
+					end;
+					local influence = math.pow(quality, 1 + (biasLeft - 1) * 0.5);
+					biasValue = minValue * (1 - influence) + maxValue * influence;
+				end;
+			end;
+			ret = randomBias(minValue, maxValue, biasValue, 1, rng);
+		end;
+	end;
+	-- round result to resolution
+	local resolution = stat.Resolution;
+	if resolution then
+		ret = math.floor(ret / resolution + 0.5) * resolution;
+	end;
+	return ret;
+end;
+
+local function OldResolve(stat, quality, rng)
+	-- edge case checks
+	rng = rng or math.random
+	if type(stat) == "number" then
+		-- if stat value is constant then return constant
+		return stat;
+	end;
+	
+	-- if chance then throw the chance value into the resolve to get a value, then roll for that value
+	local chance = stat.Chance;
+	if chance then
+		local roll = OldResolve(chance, quality, rng);
+		-- kill if roll doesn't succeed or no roll exists
+		if not roll then
+			return nil;
+		end;
+		if roll <= rng() then
+			return nil;
+		end;
+	end;
+	
+	-- get value range
+	local statValue = stat.Value or stat;
+	if type(statValue) == "number" then
+		-- if value is constant then return
+		return statValue;
+	end;
+	
+	-- no edge case checks?
+	local minValue = statValue[1];
+	local maxValue = statValue[2];
+	if stat.Linear then
+		-- if stat is linear apply linear scaling
+		local scaling = (type(stat.Linear) == "boolean" and 1) or stat.Linear;
+		local ret = minValue + (maxValue - minValue) * math.min(1, quality / scaling);
+	else
+		-- the funny randombias
+		-- bias value is calculated direclty
+		local bias = stat.Bias or { 1, 1 };
+		ret = randomBias(minValue, maxValue, minValue + (maxValue - minValue) * (bias[2] * quality / math.max(1, bias[1] * (1 - quality))), 1, rng);
+	end;
+	
+	-- round result to resolution
+	local resolution = stat.Resolution;
+	if resolution then
+		ret = math.floor(ret / resolution + 0.5) * resolution;
+	end;
+	return ret;
+end;
+
+local errorMargin = 1E-6
+local function equal(x1, x2)
+	return math.abs(x1 - x2) < errorMargin
+end
+
+local function ModifiedOldResolve(stat, quality, rng)
+	-- edge case checks
+	rng = rng or math.random
+	if type(stat) == "number" then
+		-- if stat value is constant then return constant
+		return {
+			chance = {
+				randomBias = false,
+				value = 1,
+			},
+			value = {
+				randomBias = false,
+				value = stat,
+			}
+		};
+	end;
+	
+	--if chance then throw the chance value into the resolve to get a value, then roll for that value
+	local ret = {}
+	local chance = stat.Chance;
+	if chance then
+		local roll = ModifiedOldResolve(chance, quality, rng).value;
+		ret.chance = roll
+	end;
+
+	-- get value range
+	local statValue = stat.Value or stat;
+	if type(statValue) == "number" then
+		-- if value is constant then return
+		ret.value = {
+			randomBias = false,
+			value = statValue,
+		};
+		return ret
+	end;
+	
+	-- no edge case checks?
+	local minValue = statValue[1];
+	local maxValue = statValue[2];
+	if stat.Linear then
+		-- if stat is linear apply linear scaling
+		local scaling = (type(stat.Linear) == "boolean" and 1) or stat.Linear;
+		ret.value = {
+			randomBias = false,
+			linear = scaling,
+			minValue = minValue,
+			maxValue = maxValue,
+			value = minValue + (maxValue - minValue) * math.min(1, quality / scaling),
+		};
+	else
+		-- the funny randombias
+		-- bias value is calculated direclty
+		local bias = stat.Bias or { 1, 1 };
+		local biasValue = minValue + (maxValue - minValue) * (bias[2] * quality / math.max(1, bias[1] * (1 - quality)));
+		ret.value = {
+			randomBias = true,
+			bias = bias,
+			minValue = minValue,
+			maxValue = maxValue,
+			biasValue = biasValue,
+			influence = 1,
+			value = randomBias(minValue, maxValue, biasValue, 1, rng),
+		};
+	end;
+	
+	-- round result to resolution
+	local resolution = stat.Resolution
+	if resolution then
+		local val = ret.value
+		local roundedValue = math.floor(val.value / resolution + 0.5) * resolution
+		if (not equal(val.value, roundedValue)) then
+			val.roundedValue = roundedValue
+		end
+		if (val.minValue) then 
+			local roundedMin = math.floor(val.minValue / resolution + 0.5) * resolution 
+			local roundedMax = math.floor(val.maxValue / resolution + 0.5) * resolution 
+			if (not equal(roundedMin, val.minValue) or not equal(roundedMax, val.maxValue)) then
+				val.roundedMin = roundedMin
+				val.roundedMax = roundedMax
+			end
+		end
+		val.resolution = resolution
+	end
+	return ret
+end;
+
+local function ModifiedResolve(stat, quality, rng, oldRNG)
+	-- use old resolve to keep consistency
+	if oldRNG then
+		return ModifiedOldResolve(stat, quality, rng);
+	end;
+	
+	-- edge case checks
+	rng = rng or math.random;
+	if type(stat) == "number" then
+		-- if value is constant then return value
+		return {
+			chance = {
+				randomBias = false,
+				value = 1,
+			},
+			value = {
+				randomBias = false,
+				value = stat,
+			}
+		};
+	end;
+	
+	-- if chance then throw the chance value into the resolve to get a value, then roll for that value
+	-- this is one of the contributors of the "randomizer being randomized" problem
+	local ret = {}
+	local chance = stat.Chance;
+	if chance then
+		local roll = ModifiedResolve(chance, quality, rng).value;
+		ret.chance = roll
+	end;
+
+	-- get value range
+	local statValue = stat.Value or stat;
+	if type(statValue) == "number" then
+		-- if value is constant then return value
+		ret.value = {
+			randomBias = false,
+			value = statValue,
+		};
+		return ret
+	end;
+	
+	if statValue.Value then
+		-- if the statValue has a value range then return the result of resolving that value range
+		ret.value = ModifiedResolve(statValue.Value, quality, rng, oldRNG).value
+	else
+		-- actually resolving the value range
+		-- edge case checks
+		local minValue = statValue[1];
+		local maxValue = statValue[2];
+		if not minValue or not maxValue then
+			return error("invalid value params");
+		end;
+		
+		-- clamp quality just in case
+		quality = clamp(quality, 0, 1);
+		if stat.ScalingPower then
+			-- if scalingpower exists, scale quality so the function becomes a curve
+			quality = math.pow(quality, stat.ScalingPower);
+		end;
+		if stat.Linear or (stat.ScalingPower and not stat.Bias) then
+			-- if stat is linear or has scaling power but no bias
+			-- then apply linear scaling
+			if stat.Linear then
+				scaling = (type(stat.Linear) == "boolean" and 1) or stat.Linear
+			else
+				scaling = 1;
+			end;
+			ret.value = {
+				randomBias = false,
+				linear = scaling,
+				scalingPower = stat.ScalingPower,
+				minValue = minValue,
+				maxValue = maxValue,
+				value = minValue + (maxValue - minValue) * math.min(1, quality / scaling),
+			};
+		else
+			-- do the funny randombias
+			-- note that if chance doesn't have linear nor scaling power
+			local bias = stat.Bias
+			local biasValue
+			if quality >= 1 then
+				-- if quality is perfect then randombias is biased at max value
+				biasValue = maxValue;
+			else
+				-- otherwise find the point of bias for randombias
+				if not bias then
+					biasValue = minValue + (maxValue - minValue) * quality;
+				else
+					local biasRight = bias[2];
+					local biasLeft = bias[1];
+					if biasRight ~= 1 then
+						biasLeft = biasLeft / biasRight;
+					end;
+					local influence = math.pow(quality, 1 + (biasLeft - 1) * 0.5);
+					biasValue = minValue * (1 - influence) + maxValue * influence;
+				end;
+			end;
+			ret.value = {
+				randomBias = true,
+				bias = bias,
+				scalingPower = stat.ScalingPower,
+				minValue = minValue,
+				maxValue = maxValue,
+				biasValue = biasValue,
+				influence = 1,
+				value = randomBias(minValue, maxValue, biasValue, 1, rng),
+			};
+		end;
+	end;
+
+	-- round result to resolution
+	local resolution = stat.Resolution
+	if resolution then
+		local val = ret.value
+		local roundedValue = math.floor(val.value / resolution + 0.5) * resolution
+		if (not equal(val.value, roundedValue)) then
+			val.roundedValue = roundedValue
+		end
+		if (val.minValue) then 
+			local roundedMin = math.floor(val.minValue / resolution + 0.5) * resolution 
+			local roundedMax = math.floor(val.maxValue / resolution + 0.5) * resolution 
+			if (not equal(roundedMin, val.minValue) or not equal(roundedMax, val.maxValue)) then
+				val.roundedMin = roundedMin
+				val.roundedMax = roundedMax
+			end
+		end
+		val.resolution = resolution
+	end
+	return ret
+end;
+
+p.Resolve = Resolve;
+p.OldResolve = OldResolve;
+p.ModifiedResolve = ModifiedResolve;
+p.ModifiedOldResolve = ModifiedOldResolve;
+
+return p

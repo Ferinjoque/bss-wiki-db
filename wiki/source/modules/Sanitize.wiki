@@ -1,0 +1,33 @@
+local p = {}
+
+local getArgs = require('Dev:Arguments').getArgs -- easy way to get args
+
+local str_gsub = string.gsub
+
+function p.escapeHTML(str)
+	if (type(str)~='string') then
+		return ''
+	end
+
+	str = string.gsub( str, '<', '&lt;' )
+	str = string.gsub( str, '>', '&gt;' )
+	str = string.gsub( str, '"', '&quot;' )
+	str = string.gsub( str, "'", '&apos;' )
+	str = string.gsub( str, '&', '&amp;' ) -- Be sure to do this after all others
+	return str
+end
+
+function p.sanitizeHTML(str)
+	-- someone write this for me pls i'm too dumb for this
+end
+
+function p.main(frame)
+	local args = getArgs(frame, {
+		frameOnly = true,
+		removeBlanks = true,
+	})
+
+	return p.escapeHTML(args[1])
+end
+
+return p

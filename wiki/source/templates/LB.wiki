@@ -1,0 +1,71 @@
+{| align="right" cellpadding="3" cellspacing="0" style="{{roundy|2px}}; margin-left:5px; margin-bottom:5px; width: 300px; font-size: 65%; border:8px solid {{{outlinecolor|#5d391a}}};"
+! colspan="3" style="{{roundy|1px}}; text-align:center; font-size:18px; color:#242e2d; background:#deb81d" |{{{title|{{PAGENAME}}}}}
+|- class="mobile-hidden"
+| colspan="3" style="padding:0; height:2.5px; background-color:#1d1d1d" |
+|- style="color:#0e0e0e; background:#68ccc6;"
+| style="width:10%; " |'''1:'''
+| style="font-size:{{{name1size|15px}}}; width:50%;" |'''{{{name1}}}'''
+| style="font-size:{{{amount1size|15px}}}; width:50%;" |'''{{{amount1}}}'''
+|- class="mobile-hidden"
+| colspan="3" style="padding:0; height:2.5px; background-color:#1d1d1d " |
+|- style="color:#0e0e0e; background:#b59005;"
+| style="width:10%;" |'''2:'''
+| style="font-size:{{{name2size|15px}}}; width:50%;" |'''{{{name2}}}'''
+| style="font-size:{{{amount2size|15px}}}; width:50%;" |'''{{{amount2}}}'''
+|- class="mobile-hidden"
+| colspan="3" style="padding:0; height:2.5px; background-color:#1d1d1d " |
+|- style="color:#0e0e0e; background:#a4a7bb;"
+| style="width:10%;" |'''3:'''
+| style="font-size:{{{name3size|15px}}}; width:50%;" |'''{{{name3}}}'''
+| style="font-size:{{{amount3size|15px}}}; width:50%;" |'''{{{amount3}}}'''
+|- class="mobile-hidden"
+| colspan="3" style="padding:0; height:2.5px; background-color:#1d1d1d " |
+|- style="color:#cfd4d6; background:#473c06;"
+| style="width:10%;" |'''4:'''
+| style="font-size:{{{name4size|15px}}}; width:50%;" |'''{{{name4}}}'''
+| style="font-size:{{{amount4size|15px}}}; width:50%;" |'''{{{amount4}}}'''
+|- class="mobile-hidden"
+| colspan="3" style="padding:0; height:2.5px; background-color:#1d1d1d " |
+|- style="color:#cfd4d6; background:#473c06;"
+| style="width:10%;" |'''5:'''
+| style="font-size:{{{name5size|15px}}}; width:50%;" |'''{{{name5}}}'''
+| style="font-size:{{{amount5size|15px}}}; width:50%;" |'''{{{amount5}}}'''
+|- class="mobile-hidden"
+| colspan="3" style="padding:0; height:2.5px; background-color:#1d1d1d " |
+|- style="color:#cfd4d6; background:#473c06;"
+| style="width:10%;" |'''6:'''
+| style="font-size:{{{name6size|15px}}}; width:50%;" |'''{{{name6}}}'''
+| style="font-size:{{{amount6size|15px}}}; width:50%;" |'''{{{amount6}}}'''
+|- class="mobile-hidden"
+| colspan="3" style="padding:0; height:2.5px; background-color:#1d1d1d " |
+|- style="color:#cfd4d6; background:#473c06;"
+| style="width:10%;" |'''7:'''
+| style="font-size:{{{name7size|15px}}}; width:50%;" |'''{{{name7}}}'''
+| style="font-size:{{{amount7size|15px}}}; width:50%;" |'''{{{amount7}}}'''
+|- class="mobile-hidden"
+| colspan="3" style="padding:0; height:2.5px; background-color:#1d1d1d " |
+|- style="color:#cfd4d6; background:#473c06;"
+| style="width:10%;" |'''8:'''
+| style="font-size:{{{name8size|15px}}}; width:50%;" |'''{{{name8}}}'''
+| style="font-size:{{{amount8size|15px}}}; width:50%;" |'''{{{amount8}}}'''
+|- class="mobile-hidden"
+| colspan="3" style="padding:0; height:2.5px; background-color:#1d1d1d " |
+|- style="color:#cfd4d6; background:#473c06;"
+| style="width:10%;" |'''9:'''
+| style="font-size:{{{name9size|15px}}}; width:50%;" |'''{{{name9}}}'''
+| style="font-size:{{{amount9size|15px}}}; width:50%;" |'''{{{amount9}}}'''
+|- class="mobile-hidden"
+| colspan="3" style="padding:0; height:2.5px; background-color:#1d1d1d " |
+|- style="color:#cfd4d6; background:#473c06;"
+| style="width:10%;" |'''10:'''
+| style="font-size:{{{name10size|15px}}}; width:50%;" |'''{{{name10}}}'''
+| style="font-size:{{{amount10size|15px}}}; width:50%;" |'''{{{amount10}}}'''
+|- class="mobile-hidden"
+| colspan="3" style="padding:0; height:2.5px; background-color:#1d1d1d " |
+|- style="color:#cfd4d6; background:#473c06;"
+| colspan="3" |'''Page last updated on {{RevisionDate}}'''
+|}
+<noinclude>
+[[Category:Templates]]
+[[Category:Templates_used_on_any_main_page]]
+</noinclude>

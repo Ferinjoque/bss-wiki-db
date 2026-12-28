@@ -1,0 +1,23 @@
+<infobox>
+	<data source="1"><label>1</label><default>bot's owner</default></data>
+</infobox>
+<noinclude>
+== Usage & preview ==
+Type in this:
+
+<pre>
+{{Bot/Draft
+|1=
+}}
+
+</pre>
+
+to see this:
+
+{{Bot/Draft
+|1=This is a test
+}}
+
+
+[{{fullurl:{{ns:Template}}:{{PAGENAME}}}}?action=purge Click here to refresh the preview above]
+</noinclude>

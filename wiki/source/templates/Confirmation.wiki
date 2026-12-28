@@ -1,0 +1,16 @@
+<templatestyles src="Template:Confirmation/styles.css"/>
+<div class="confirmation-box">
+    <div class="confirmation-text">{{{1|Confirmation Message}}}</div>
+    <div class="confirmation-buttons">
+        <div class="confirmation-button yes-button">Yes</div>
+        <div class="confirmation-button no-button">No</div>
+    </div>
+</div>
+
+<noinclude>
+How it works: 
+<br>
+Using <nowiki>{{Confirmation|Confirmation Message}}</nowiki> will give:
+{{Confirmation|Confirmation Message}}
+CSS code can be found here: [[Template:Confirmation/styles.css]]
+</noinclude>

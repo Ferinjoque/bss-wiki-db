@@ -1,0 +1,26 @@
+{{Beequip}}
+__TOC__
+A '''Bandage''' is a [[Bond|level]] 3 [[Beequip]]. It has an equip limit of three. There is no color requirement.
+{{clear}}
+== Possible Stats ==
+{{BeequipStatsTable}}
+== Probabilities ==
+The tables below give the probability of a stat of Bandage falling within a given range, and being upgraded within a given range by a wax point. Note that only stats that have a range of base/upgrade stats are shown. 
+
+For smaller ranges, see [[/Probability|the linked subpage]].
+
+{{#invoke:Beequip Stats|main|GetProbabilityTables|Bandage|true}}
+==Ways to Obtain==
+* Can be purchased in [[Dapper Bear's Shop]].
+*As a reward from the [[Ant Challenge]].
+==Gallery==
+<gallery>
+File:Bandage1.png|A Bandage in Dapper Bear's Shop able to be crafted.
+File:Bandage2.png|A Bandage in the Beequip Case.
+File:Bandage3.png|A Bandage equipped to a Lion Bee.
+</gallery>
+{{Items}}
+[[Category:Beequips]]
+[[Category:Items]]
+[[zh-tw:OK繃]]
+[[Category:Inventory]]

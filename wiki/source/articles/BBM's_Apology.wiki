@@ -1,0 +1,34 @@
+{{Consumables
+| image        = BBM's Apology.png
+| description = "Grants Honeyday and buffs because BBM is SORRY."
+| cooldown = ?
+}}
+{{Color|BBM's Apology}} is a consumable item that was added in [[Updates#2026-06-08|2026-06-08 update]] as a compensation reward after the [[Updates#2025-12-25|Beesmas 2025]] event due to [[Bubble Bee Man]]'s quest not being released.
+
+When used, it grants a large combination of temporary buffs and materials, including 2 days of [[Buffs & Debuffs#From other sources|Honeyday Event]], 4 hours of Unlimited Gumdrops, 24 hours of all types of [[nectar]]s, as well as the following items:
+* {{Cost|Stinger|455}}
+* {{Cost|Micro-Converter|67}} 
+* {{Cost|Bloom Shaker|6}} 
+* {{Cost|Loaded Dice|4}} 
+* {{Cost|Black Balloon|1}}
+
+== Ways to Obtain ==
+*Talking to BBM after Beesmas 2025 if the player had completed [[Bee Bear#2025|Bee Bear's questline]].
+
+== Audio ==
+The following audio plays when used or obtained:<br>[[File:BbmSorry.mp3]]
+
+== Gallery ==
+<gallery>
+File:BBM's Apology Inventory.webp|BBM's Apology in a player's inventory
+</gallery>
+== Trivia ==
+[[File:10DayHoneyday.png|thumb|195x195px|A player with 10 Days of Honeyday Event from BBM's Apology.]]
+* There was a bug where if the player had a lot of lag and spammed this item in their hotbar, they could extend their Honeyday Event buff multiple times.
+* This is the first consumable item to grant other consumable items upon use.
+* Unlike the images for other items, the [https://create.roblox.com/store/asset/98910790/cat decal used for this item] was not created by Onett, rather being uploaded by Roblox user COOLAWESOMEPIE during November 2012.
+{{Items}}
+
+[[Category:Items]]
+[[Category:Consumables]]
+[[Category:Inventory]]

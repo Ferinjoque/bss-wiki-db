@@ -1,0 +1,68 @@
+{{Update}}[[File:Bee Bear's Catalog.png|thumb|Bee Bear's Catalog.]]
+__notoc__
+'''Bee Bear's Catalog''' is a limited-time shop that players can use to purchase various products during [[Updates#2020-12-25|Beesmas 2020]], 2021, 2022, Summer 2024, Winter 2024, and 2025.  It can be accessed through a side tab on the right side of the screen. Its description is: "Beesmas event shop! Purchase items for Gingerbread Bears and Snowflakes."
+
+There is a countdown below the icon of the shop, which counts down the time until [[Beesmas]] ends.
+
+The shop sells items and bundles of many varieties. The player cannot purchase an item or bundle more than once.
+
+Buying items from the Catalog is sometimes required in NPC quests like [[Bee Bear|Bee Bear's.]]
+
+You can only buy items in this shop with {{Cost|Snowflake}} and {{Cost|Gingerbread Bear}}.
+
+Successfully purchasing items from the catalog gives a message:<br>
+{{Notification|Honey|Purchased {Item/Bundle}!}}<br>
+
+Attempting to purchase items from the catalog without sufficient items gives a message:<br>
+{{Notification|Red|Can't afford {Item/Bundle} }}<br>
+
+==Shop Items==
+{{Tabber
+|2026|{{:Bee Bear's Catalog/2026}}
+|2025|{{:Bee Bear's Catalog/2025}}
+|2024 (Winter)|{{:Bee Bear's Catalog/2024 (Winter)}}
+|2024 (Summer)|{{:Bee Bear's Catalog/2024 (Summer)}}
+|2022|{{:Bee Bear's Catalog/2022}}
+|2021|{{:Bee Bear's Catalog/2021}}
+|2020|{{:Bee Bear's Catalog/2020}}
+}}
+
+==Gallery==
+<gallery>
+BeeBearCatalog.png|The countdown timer.
+whimsical guy.gif|The image of Bee Bear circling the player's cursor.
+</gallery>
+
+==Trivia== 
+*Items from the Bee Bear's Catalog are all one-time purchases, meaning that the player can only buy them once and can't buy them again.
+* In order to buy all the items from the catalog, the player would have needed: 
+**{{Cost|Snowflake|29,460}} and {{Cost|Gingerbread Bear|1,118}} during Beesmas 2020.
+**{{Cost|Snowflake|55,571}} and {{Cost|Gingerbread Bear|1,195}} during Beesmas 2021.
+**{{Cost|Snowflake|107,635}} and {{Cost|Gingerbread Bear|1,379}} during Beesmas 2022.
+**{{Cost|Snowflake|111,729}} and {{Cost|Gingerbread Bear|1,546}} during Beesmas Summer 2024.
+**{{Cost|Snowflake|153,857}} and {{Cost|Gingerbread Bear|1,619}} during Beesmas Winter 2024.
+**{{Cost|Snowflake|188,224}} and {{Cost|Gingerbread Bear|1,738}} during Beesmas 2025.
+**{{Cost|Snowflake|135,783}} and {{Cost|Gingerbread Bear|1,987}} during Beesmas 2026.
+*Shortly after Beesmas Summer 2024 released, Onett reduced sticker requirements for some quests and made a few stickers purchasable in the catalog as well as making a few of them more common.  
+**Since Onett didn't update every single server, some servers didn't have the new sticker offers in the catalog.
+**The next day, Onett updated the Hive Hubs to fix Bee Bear's 15th quest. Because all of these servers were updated to the latest version, you could easily go to the Hive Hubs if you didn't want to keep looking for a server with the updated catalog.
+*If the player bought something from the catalog, the system would say +[Item Name] (From [Item Name]). This was changed in Beesmas 2022 to simply say +[Item Name].
+*This was the very first limited time shop or catalog in the game to exist.
+*The 2020 Beesmas Pinecone Bundle used to have a scripting error, where it gave {{Cost|Glue|30}} instead of {{Cost|Enzymes|30}}.
+*This was the only non-robux shop to have bundles sold in it.
+*During Beesmas 2021, The Catalog's timer was extended with the release of Beesmas Part 2 to give the players more time to complete the new quests, since the Beesmas Part 2 update came late.
+*Items bought in the Bee Bear's Catalog can exceed the items cap.
+*{{Cost|Gingerbread Bear}} from last year's Beesmas turn into {{Cost|Aged Gingerbread Bear}} when the next Beesmas event starts. 
+**These {{Cost|Aged Gingerbread Bear}} can not be used to buy items from Bee Bear's Catalog — only {{Cost|Gingerbread Bear}} obtained in the same Beesmas event can.
+**{{Cost|Aged Gingerbread Bear}} do not age further than they have, so there will be no difference between {{Cost|Aged Gingerbread Bear}} that came from 2020 versus those that came from 2022.
+*This, the [[Gift Boxes|Mondo Gift Box]], [[Sticker-Seeker Quest Machine]] and the [[leaderboards]] are the only non-robux ways to obtain a Gifted Mythic Egg.
+*Its description changed from "Winter" to "Beesmas" during [[Updates|Beesmas 2024]], most likely due to it releasing in the summer.
+*During the summer of Beesmas 2024, the price on the Percussive Bundle of {{Cost|Snowflake|808}} (and {{Cost|Gingerbread Bear|8}}) is a reference to the Roland TR-808 drum machine, commonly referred to simply as an "808". 
+**The 808 is the most popular drum machine in the history of music, being initially used in '80s new wave music, and since then, in nearly every rap or hip hop song ever made. Similarly, the {{Cost|Gingerbread Bear|8}} are likely a reference to the Roland TR-08 Rhythm Composer, which is a digital re-release of the original drum machine, and/or it may refer to the Roland TR-8S, which also uses the same percussive sound.
+*The format for the timer is DD:HH:SS (D for Days, H for Hours, and S for Seconds).
+*The button is placed on the same place the Bear Bee Offer was placed during its release, and has a similar appearance.
+*During Beesmas 2026, an image of Bee Bear was added to the top left corner of the catalog that, after briefly resting there, starts circling the player's cursor.
+{{MapNav}}
+[[Category:Beesmas]]
+[[Category:Shops]]
+[[zh-tw:蜜蜂熊的商品目錄]]

@@ -1,0 +1,74 @@
+{| class=wikitable style="text-align:center; width:75%" align="center"
+!colspan=6|Honey Collection with ''{{texttip|In-game Clothing|The following data applies individually (one clothing). Science Enhancement is also not counted.}}''
+|-
+|rowspan=2 |Clothing Category
+|rowspan=2|Name
+|rowspan=2|{{texttip|Instant Conversion|Rate% of honey that is instantly converted (while on the field)}}
+|rowspan=2|{{texttip|Convert Rate|Rate% of honey that is produced from the hive.}}
+|colspan=2|{{texttip|Produced Honey (Basic Bee)|value still varies on other bees}}
+|-
+|{{texttip|Instant|Honey output where it is instantly produced (while on the field)}}
+|{{texttip|Hive|Honey output where it is produced from the hive.}}
+|-
+|rowspan=8 colspan=1|Bags
+|Canister
+|
+|25%
+|{{#expr:{{{pollen|10}}}*(0)}}
+|{{#expr:{{{honey|80}}} + {{{honey|80}}}*(.25)}}
+|-
+|Mega-Jug
+|
+|40%
+|{{#expr:{{{pollen|10}}}*(0)}}
+|{{#expr:{{{honey|80}}} + {{{honey|80}}}*(.4)}}
+|-
+|Compressor
+|
+|55%
+|{{#expr:{{{pollen|10}}}*(0)}}
+|{{#expr:{{{honey|80}}} + {{{honey|80}}}*(.55)}}
+|-
+|Elite Barrel
+|
+|70%
+|{{#expr:{{{pollen|10}}}*(0)}}
+|{{#expr:{{{honey|80}}} + {{{honey|80}}}*(.7)}}
+|-
+|Port-O-Hive
+|5%
+|100%
+|{{#expr:{{{pollen|10}}}*(.05)}}
+|{{#expr:{{{honey|80}}} + {{{honey|80}}}*(1)}}
+|-
+|Blue/Red Port-O-Hive
+|10% (Blue/Red)
+|150%
+|{{#expr:{{{pollen|10}}}*(.1)}} (Blue/Red)
+|{{#expr:{{{honey|80}}} + {{{honey|80}}}*(1.5)}}
+|-
+|Porcelain Port-O-Hive
+|10%
+|250%
+|{{#expr:{{{pollen|10}}}*(.1)}}
+|{{#expr:{{{honey|80}}} + {{{honey|80}}}*(2.5)}}
+|-
+|Coconut Canister
+|10%
+|400%
+|{{#expr:{{{pollen|10}}}*(.1)}}
+|{{#expr:{{{honey|80}}} + {{{honey|80}}}*(4)}}
+|-
+|rowspan=3 colspan=1|Hats
+|Gummy Mask
+|10% (Goo)
+|
+|{{#expr:{{{pollen|10}}}*(.1)}} (Goo)
+|{{{honey|80}}}
+|-
+|Bubble/Fire/Diamond/Demon Mask
+|15% (Blue/Red)
+|
+|{{#expr:{{{pollen|10}}}*(.15)}} (Blue/Red)
+|{{{honey|80}}}
+|}

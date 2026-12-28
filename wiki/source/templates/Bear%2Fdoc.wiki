@@ -1,0 +1,116 @@
+==Purpose==
+Bear Template gives a simple overview information of the bear. That includes the proximate location, bees required and their color schemes. Remember, the parameters are '''case sensitive'''. 
+
+==List of Terms==
+{|class=wikitable align-center width=100%
+!Terms
+!Definition
+|-
+|Game Assets 
+|Things that are in the game. Such as fields, cannons, shops, etc.
+|-
+|Color Code
+|A system that makes computer display color. The coding can be hex [#000000], red-green-blue [rgb(000,000,000)], or hue-saturation-luminosity [hsl(000,000,000)]
+|-
+|Boolean
+|identifies by yes or no. It can be their initials (y or n)
+|}
+==Usage==
+{|class=wikitable align=center width=100%
+!Parameter
+!Accepted Inputs
+!Description
+|-
+|style="font-family:monospace; text-align:center"|image
+|style="font-family:monospace; text-align:center"|image file
+|shows image profile of a bear.
+|-
+|style="font-family:monospace; text-align:center"|type
+|style="font-family:monospace; text-align:center"|Quest Bear, Traveling Bear, Shop Bear
+|shows what type of bear is on the game.
+|-
+|style="font-family:monospace; text-align:center"|location
+|style="font-family:monospace; text-align:center"|game asset
+|shows the nearest place where the bear is located.
+|-
+|style="font-family:monospace; text-align:center"|bees
+|style="font-family:monospace; text-align:center"|number, None
+|Due to some gates, it shows how many bees are required to go to the bear.
+|-
+|style="font-family:monospace; text-align:center"|basecoloramount
+|style="font-family:monospace; text-align:center"|1 or 2
+|counts the colors of the fur color.
+|-
+|style="font-family:monospace; text-align:center"|basecolor1
+|style="font-family:monospace; text-align:center"|color code
+|first base fur color of the bear.
+|-
+|style="font-family:monospace; text-align:center"|basecolor2
+|style="font-family:monospace; text-align:center"|color code
+|second base fur color of the bear. Inputting code is not required if the bear has one base color.
+|-
+|style="font-family:monospace; text-align:center"|shadecoloramount
+|style="font-family:monospace; text-align:center"|1 or 2
+|counts the colors of the fur color.
+|-
+|style="font-family:monospace; text-align:center"|shadecolor1
+|style="font-family:monospace; text-align:center"|color code
+|first fur shade color of the bear.
+|-
+|style="font-family:monospace; text-align:center"|shadecolor2
+|style="font-family:monospace; text-align:center"|color code
+|second fur shade color of the bear. Inputting code is not required if the bear has one shade color.
+|-
+|style="font-family:monospace; text-align:center"|snoutcoloramount
+|style="font-family:monospace; text-align:center"|1 or 2
+|counts the colors of the stout color (the nose bridge part of the bear).
+|-
+|style="font-family:monospace; text-align:center"|snoutcolor1
+|style="font-family:monospace; text-align:center"|color code
+|first snout color of the bear.
+|-
+|style="font-family:monospace; text-align:center"|snoutcolor2
+|style="font-family:monospace; text-align:center"|color code
+|second snout color of the bear. Inputting code is not required if the bear has one snout color.
+|-
+|style="font-family:monospace; text-align:center"|torsocoloramount
+|style="font-family:monospace; text-align:center"|1 or 2
+|counts the colors of the torso color.
+|-
+|style="font-family:monospace; text-align:center"|torsocolor1
+|style="font-family:monospace; text-align:center"|color code
+|first torso color of the bear.
+|-
+|style="font-family:monospace; text-align:center"|torsocolor2
+|style="font-family:monospace; text-align:center"|color code
+|second torso color of the bear. Inputting code is not required if the bear has one torso color.
+|-
+|style="font-family:monospace; text-align:center"|armscolor
+|style="font-family:monospace; text-align:center"|color code
+|arms color of the bear.
+|-
+|style="font-family:monospace; text-align:center"|legscolor
+|style="font-family:monospace; text-align:center"|color code
+|legs color of the bear.
+|-
+|style="font-family:monospace; text-align:center"|enableother
+|style="font-family:monospace; text-align:center"|boolean
+|enables or disables additional color box. This is for bears that are wearing any item. Like hats or glasses.
+|-
+|style="font-family:monospace; text-align:center"|othername
+|style="font-family:monospace; text-align:center"|text
+|displays the name for additional color box.
+|-
+|style="font-family:monospace; text-align:center"|othercoloramount
+|style="font-family:monospace; text-align:center"|1 or 2
+|counts the "other" colors of the bear.
+|-
+|style="font-family:monospace; text-align:center"|othercolor1
+|style="font-family:monospace; text-align:center"|color code
+|first torso color of the bear.
+|-
+|style="font-family:monospace; text-align:center"|othercolor2
+|style="font-family:monospace; text-align:center"|color code
+|second torso color of the bear. Inputting code is not required if the bear has one torso color.
+|-
+|}

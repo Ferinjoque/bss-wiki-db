@@ -1,0 +1,5 @@
+{{MessageBox
+|bgcolor = {{{Color|}}}
+|image   = {{{Icon|}}}
+|header  = ''<includeonly>{{PAGENAME}}</includeonly><noinclude>This user</noinclude> is a fan of {{{Character|Unknown}}}''
+}}<noinclude>{{Documentation}}</noinclude>

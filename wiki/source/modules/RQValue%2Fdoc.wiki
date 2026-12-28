@@ -1,0 +1,24 @@
+'''The RQValue function''' (more specifically, '''Resolve''' and '''OldResolve''') is the driving force behind the game's generation of Beequips, and is used to generate nearly all of a beequip's stats. It takes in a table describing one stat of a beequip, and gives how much of that stat the beequip will have.
+
+The function takes 4 arguments:
+* The variable named ''stat'' in the code below that can be 3 things:
+** A '''single number value'''.
+** An '''array''' of at least '''2 number values'''. '''Only the first 2 are important''' to the function.
+** A '''table''' describing '''the stat''' the function is giving the value of.
+* The '''quality of the beequip''' (named ''quality'' in the code below).
+* A '''random number generator function''' (named ''rng'' in the code below). If one isn't provided, Lua's ''math.random'' is used.
+* A boolean value determining '''whether or not to use Resolve or OldResolve'''. (named ''oldRNG'' in the code below).
+
+The following keys in the table that describes the stat are important to the function:
+* ''Linear'': A number or boolean value, determining whether or not to use linear scaling to find the value.
+* ''ScalingPower'': How much the beequip's quality should be scaled by when applied to the stat. Can also determine whether or not to use linear scaling to find the value. This value is only important if Resolve is used instead of OldResolve.
+* ''Bias'': To determine the bias value used to call [[Module:RandomBias|the RandomBias function]].
+* ''Resolution'': Rounds the resulting value to the nearest multiple of this variable before returning.
+* ''Chance'' and ''Value'': Gives the probability of having the stat, and the potential values of the stat. '''These 2 variables can store valid RQValue table inputs.'''
+
+The result of the function is a single number value. This value can either be:
+* '''An exact value''', if the function uses linear scaling, or if the stat's value is always a single number. The higher the provided ''quality'', the closer this value goes from its left bound to its right bound.
+* '''A random value between 2 given limits''', if the function uses the RandomBias function. This value will be biased toward values near a certain value. The higher the provided ''quality'', the closer the biased value goes from its left bound to its right bound.
+* Note that the left bound does not necessarily have to be smaller than the right bound.
+
+The script below gives the 2 functions, along with a modified version of the 2 functions to faciliate much of the wiki's Lua modules.

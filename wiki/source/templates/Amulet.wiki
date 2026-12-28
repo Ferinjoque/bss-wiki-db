@@ -1,0 +1,44 @@
+<templatestyles src="Template:Amulet/styles.css" />
+
+<div class="amulet-container">
+  <!-- Green top bar -->
+  <div class="amulet-top">{{{1|}}}</div>
+
+  <!-- Yellow bar with amulet image -->
+  <div class="amulet-image">
+    {{{2|}}}
+  </div>
+
+  <!-- Amulet type text -->
+  <div class="amulet-type">{{{3|}}}</div>
+
+  <!-- Old vs New -->
+  <div class="amulet-comparison">
+    <div class="amulet-old">
+      <div class="amulet-header old">Old:</div>
+      <div class="amulet-text">{{{4|}}}</div>
+    </div>
+    <div class="amulet-new">
+      <div class="amulet-header new">New:</div>
+      <div class="amulet-text">{{{5|}}}</div>
+    </div>
+  </div>
+
+  <!-- Buttons -->
+  <div class="amulet-buttons">
+    <div class="amulet-button old-btn">Keep Old</div>
+    <div class="amulet-button new-btn">Replace</div>
+  </div>
+</div>
+
+
+
+<noinclude>
+{{Amulet
+|You received a
+|[[File:King_Beetle_Amulet.png|50px]]
+|King Beetle Amulet
+|None
+|None
+}}
+</noinclude>

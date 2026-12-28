@@ -1,0 +1,20 @@
+'''{{[[Template:Align|align]]}}''' is a generic template for handling the horizontal alignment of elements on a page. Use the template like this:
+
+{{tlx|align|''position''|''content''}}
+
+== Examples ==
+
+{| class="wikitable" width="500px"
+|-
+|{{tlx|align|left|<nowiki>'''Hello world!'''</nowiki>}}  <br /> '''<nowiki><div align="left">'''Hello world!'''</div></nowiki>'''  produces this: <br/>
+----
+{{align|left|'''Hello world!'''}}
+|-
+|{{tlx|align|right|<nowiki>'''Hello world!'''</nowiki>}} <br /> '''<nowiki><div align="right">'''Hello world!'''</div></nowiki>'''  produces this:<br/>
+----
+{{align|right|'''Hello world!'''}}
+|-
+|{{tlx|align|center|<nowiki>'''Hello world!'''</nowiki>}} <br /> '''<nowiki><div align="center">'''Hello world!'''</div></nowiki>''' produces this:<br/>
+----
+{{align|center|'''Hello world!'''}}
+|}

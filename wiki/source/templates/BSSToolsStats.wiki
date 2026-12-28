@@ -1,0 +1,106 @@
+<infobox>
+  <title source="title1">
+    <default>{{PAGENAME}}</default>
+  </title>
+  <image source="image1">
+    <caption source="caption1"/>
+  </image>
+  <group>
+    <header>Overview</header>
+    <data source="price">
+      <label>Price</label>
+    </data>
+    <data source="shop">
+      <label>Shop</label>
+    </data>
+    <data source="workbench_crafting_time">
+      <label>[[Workbench]] Crafting Time</label>
+    </data>
+  </group>
+  <group>
+    <header>Weapon Stats</header>
+    <data source="base_attack">
+      <label>Base Attack</label>
+    </data>
+    <data source="attack_speed">
+      <label>Attack Speed</label>
+    </data>
+    <data source="attack_range">
+      <label>Attack Range</label>
+    </data>
+    <data source="ranged_accuracy">
+      <label>Ranged Accuracy</label>
+    </data>
+    <data source="ammo_capacity">
+      <label>Ammo Capacity</label>
+    </data>
+    <data source="ammunition_type">
+      <label>Ammunition Type</label>
+    </data>
+  </group>
+  <group>
+    <header>Pollen Collection</header>
+    <data source="range">
+      <label>Collection Range</label>
+    </data>
+    <data source="collecting_pattern">
+      <label>Collecting Pattern</label>
+    </data>
+    <image source="image2">
+      <caption source="caption2"/>
+    </image>
+    <data source="collecting_time">
+      <label>Collecting Time</label>
+    </data>
+    <data source="base_collection">
+      <label>Base Collection</label>
+    </data>
+  </group>
+</infobox>
+<noinclude>
+Example usage:
+<pre>
+{{BSSToolsStats
+
+  | title1=Example
+
+  | image1=Example
+
+  | caption1=Example
+
+  | price=Example
+
+  | shop=Example
+
+  | workbench_crafting_time=Example
+
+  | base_attack=Example
+
+  | attack_speed=Example
+
+  | attack_range=Example
+
+  | ranged_accuracy=Example
+
+  | ammo_capacity=Example
+
+  | ammunition_type=Example
+
+  | range=Example
+
+  | collecting_pattern=Example
+
+  | image2=Example
+
+  | caption2=Example
+
+  | collecting_time=Example
+
+  | base_collection=Example
+
+}}
+</pre>
+<templatedata>
+{"params":{"title1":{"suggested":true},"image1":{"suggested":true},"caption1":{"suggested":true},"price":{"suggested":true},"shop":{"suggested":true},"workbench_crafting_time":{"suggested":true},"base_attack":{"suggested":true},"attack_speed":{"suggested":true},"attack_range":{"suggested":true},"ranged_accuracy":{"suggested":true},"ammo_capacity":{"suggested":true},"ammunition_type":{"suggested":true},"range":{"suggested":true},"collecting_pattern":{"suggested":true},"image2":{"suggested":true},"caption2":{"suggested":true},"collecting_time":{"suggested":true},"base_collection":{"suggested":true}},"sets":[],"maps":{}}
+</templatedata>
+</noinclude>

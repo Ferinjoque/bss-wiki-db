@@ -1,0 +1,29 @@
+<templatestyles src="Template:EventInfobox/styles.css"/>
+{| class="infobox templateEventInfoboxDefault {{#switch:{{{type}}}|Beesmas=templateEventInfoboxBeesmasBorder|#default=}}"
+|-
+| colspan="2" class="templateEventInfoboxTitle {{#switch:{{{type}}}|Beesmas=templateEventInfoboxBeesmasTitle|#default=}}" |'''{{{name|{{PAGENAME}}}}}'''
+|-
+| colspan="2" class="templateEventInfoboxImageBox {{#switch:{{{type}}}|Beesmas=templateEventInfoboxBeesmasImageBox|#default=}}" |<center><span class="templateEventInfoboxImg">[[File:{{{image}}}|{{{px|300}}}px]]</span></center>''{{{description| }}}''
+|-
+| colspan="2" class="templateEventInfoboxHeader {{#switch:{{{type}}}|Beesmas=templateEventInfoboxBeesmasHeader|#default=}}" |'''Overview'''
+|-
+| class="templateEventInfoboxDefaultRow"|'''Duration'''
+|{{{duration}}}
+|-
+| class="templateEventInfoboxDefaultRow"|'''Special Quest Givers'''
+|{{{NPC}}}
+|-
+{{#if: {{{additions|}}} |
+{{!}} class="templateEventInfoboxDefaultRow"{{!}}'''Special Additions'''
+{{!}} {{{additions}}}
+| }}
+|-
+|}
+<includeonly>{{#ifeq:{{NAMESPACE}}|{{ns:0}}|[[Category:Events]]<!--
+-->{{#ifeq:{{{type}}}|Beesmas|[[Category:Beesmas]]}}<!--
+-->}}</includeonly>
+<noinclude>
+{{Documentation}}
+[[Category:Templates]]
+[[Category:Templates_used_on_any_main_page]]
+</noinclude>

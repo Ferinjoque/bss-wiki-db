@@ -1,0 +1,39 @@
+<infobox>
+  <title source="title1">
+    <default>{{PAGENAME}}</default>
+  </title>
+  <image source="image1">
+    <caption source="caption1"/>
+  </image>
+  <group>
+    <header>Obtaining</header>
+    <data source="row1">
+      <label>Price</label>
+    </data>
+    <data source="row2">
+      <label>Shop</label>
+    </data>
+  </group>
+  <group>
+    <header>Collection</header>
+    <data source="range">
+      <label>Range</label>
+    </data>
+    <image source="image2">
+      <caption source="caption2"/>
+    </image>
+  </group>
+</infobox>
+<noinclude>
+Example usage:<pre>
+{{Fan made template
+|title1=Example
+|image1=Example
+|caption1=Example
+|row1=Example
+|row2=Example
+|image2=Example
+|caption2=Example
+}}
+</pre>
+</noinclude>

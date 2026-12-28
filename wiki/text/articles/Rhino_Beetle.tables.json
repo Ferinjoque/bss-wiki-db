@@ -1,0 +1,76 @@
+[
+[
+"",
+[
+[
+"Health",
+"Damage"
+],
+[
+"10 (Lvl 1) / 16 (Lvl 2) / 22 (Lvl 3) / 34 (Lvl 5)",
+"18"
+]
+]
+],
+[
+"",
+[
+[
+"Battle Points",
+"Bond"
+],
+[
+"1",
+"5"
+]
+]
+],
+[
+"",
+[
+[
+"Honey",
+"Level"
+],
+[
+"75",
+"1-3, 5"
+]
+]
+],
+[
+"Locations",
+[
+[
+"Field",
+"Quantity",
+"Level",
+"Health"
+],
+[
+"Blue Flower Field",
+"1",
+"1",
+"10"
+],
+[
+"Clover Field",
+"1 (with 1 Ladybug)",
+"2",
+"16"
+],
+[
+"Bamboo Field",
+"2",
+"2 (on left) / 3 (on right)",
+"16 (on left) / 22 (on right)"
+],
+[
+"Pineapple Patch",
+"1 (with 1 Mantis)",
+"5",
+"34"
+]
+]
+]
+]

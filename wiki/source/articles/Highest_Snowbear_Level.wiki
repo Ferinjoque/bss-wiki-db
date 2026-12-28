@@ -1,0 +1,27 @@
+{{RemovedContent}}
+{{LB
+|name1=mikajfg|amount1=35|
+|name2=CptnMix|amount2=33|
+|name3=CptnGaddar|amount3=32|
+|name4=TTburnpy2|amount4=31|
+|name5=zxcbeast666|amount5=30|
+|name6=48inco|amount6=29|
+|name7=hamlet2802|amount7=29|
+|name8=krutoi_chel127|amount8=29|
+|name9=kirpichik14_88|amount9=29|
+|name10=lies365|amount10=29}}
+''(Leaderboard as of 2026-01-22)'' 
+
+The '''Highest Snowbear Level''' is one of the {{WikiVariables|LeaderboardCount}} [[leaderboards]] in the game. It was added in the [[Updates#2020-12-25|2020-12-25 update]] and returned in every [[:Category:Beesmas|Beesmas]] thereafter. It is next to the [[Spider Field]], [[Bamboo Field]], [[Gumdrop Shop]], [[Snowbear Summoner]], [[Basic Bee Gate]], and [[Panda Bear]]. The leaderboard displays the players who have the highest top 100 Snowbear levels. The leaderboard also does not have a white pad to stand on. 
+
+To summon a [[Snowbear]], the player must complete [[Panda Bear|Panda Bear's]] Beesmas quest to gain access to the Snowbear Summoner. Each time the player defeats the Snowbear, its level increases by one.
+
+== Trivia ==
+* This is the second leaderboard to be removed, the first being the [[Most Commando Captures]] leaderboard.
+** This is one of two leaderboards that were temporarily removed, the other being the [[Highest Robo Party Cake Rank]] leaderboard.
+*** Both of these leaderboards reappear and reset each Beesmas.
+
+{{MapNav}}
+[[Category:Locations]]
+[[Category:Leaderboards]]
+[[Category:Beesmas]]

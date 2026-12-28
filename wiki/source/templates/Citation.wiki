@@ -1,0 +1,7 @@
+{{MessageBox
+|class = citation 
+|image = Spicy Bee.png
+|header = This article is missing citations.
+|text = Additional citations should be added to verify some information in this section of the article.
+|id = {{{id|citation}}}
+}}<noinclude>{{Documentation}}[[Category:Notice Templates]]</noinclude>

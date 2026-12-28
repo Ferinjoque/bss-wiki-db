@@ -1,0 +1,33 @@
+<includeonly>{{Tabber
+|General|{{#invoke:Beequip Stats|main|GetGeneralInfotable|{{{1|{{PAGENAME}}}}}}}
+|With Potential|{{#invoke:Beequip Stats|main|GetPotentialInfotables|{{{1|{{PAGENAME}}}}}}}
+|ActiveTab=2
+}}</includeonly><noinclude>
+This template creates an infobox for Beequips, using data taken from a Lua table. It works on [[Module:Beequip Stats|Lua module]].
+
+== Usage ==
+<code><nowiki>{{</nowiki> BeequipStatsTable | ''&lt;beequip name&gt;'' <nowiki>}}</nowiki></code>
+
+; First parameter
+Name of the Beequip. If no name is provided, it takes the name of the page.
+
+== Examples ==
+{| class="wikitable"
+! Code !! Result
+|-
+| <code><nowiki>{{BeequipStatsTable|This Item Does Not Exist}}</nowiki></code> || {{BeequipStatsTable|This Item Does Not Exist}}
+|-
+| <code><nowiki>{{BeequipStatsTable|Bang Snap}}</nowiki></code> || {{BeequipStatsTable|Bang Snap}}
+|}
+
+== Editing ==
+Refer to [[Module:Beequip Stats/data]] for more details.
+
+== List of possible items ==
+Due to the size of the generated page, please see the linked subpages for the templates:
+* [[/General|General infotable]]
+* [[/Potential|Infotable with potential]]
+
+[[Category:Templates]]
+[[Category:Templates_used_on_any_main_page]]
+</noinclude>

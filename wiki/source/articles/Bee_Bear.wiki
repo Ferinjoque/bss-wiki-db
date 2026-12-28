@@ -1,0 +1,149 @@
+__NOTOC__
+{{Bear
+|thumb
+|image = Bee Bear.png
+|type = Traveling Bear
+|location = In front of the Dandelion Field
+|bees = None
+|basecolor1 = #ffffff
+|basecoloramount = 1
+|shadecoloramount = 1
+|shadecolor1 =#a09c8c
+|snoutcoloramount = 2
+|snoutcolor1 =#401c1c
+|snoutcolor2 =#180c0c
+|torsocolor1 =#181c24
+|torsocoloramount = 2
+|armscolor = #ffffff
+|legscolor = #ffffff
+|enableother = n
+|torsocolor2=#98841c}}
+{{Redirect|Not to be confused with [[Bear Bee]], an Event bee with a similar name.}}
+
+'''Bee Bear''' is a [[:Category:Traveling Bears|traveling bear]] who appears during [[:Category:Beesmas|Beesmas]]. He is one of the four temporary [[Quest Givers|quest givers]], the others being [[Sun Bear]], [[Gummy Bear]] and [[Bubble Bee Man]].
+
+His first visit was from December 19, 2018, to January 31, 2019. Like the previous traveling bears, he stood in front of the [[Ant Gate]] during his first visit. His [[quests]] were focused on creating [[Present]]s, which could be later given to [[:Category:NPC|NPCs]]. After completing all of his quests, he rewarded the player a new event bee, [[Festive Bee]]. Alternatively, if the player already had one by buying the [[Robux Shop|Festive Bee Pack]] or from the [[Ticket Tent]], he gave {{Cost|Ticket|500}} instead.
+
+His second visit was from December 22, 2019, to February 10, 2020. He stood in front of the [[Dandelion Field]], next to the [[Ornament Presents|Festive Present]], the first time that a traveling bear was not located in front of the Ant Gate. Bee Bear rewarded the player a {{Cost|Cub Buddy|||0}} after the player completed his first 10 quests, and the {{Cost|Bee Cub|||0}} after completing his last 5 quests. His quests consisted of a variety of different requirements. Some included collecting [[Pollen]], [[Ability Tokens|Tokens]], [[Goo]], defeating [[mobs]], putting [[Ornaments]] on the [[Beesmas Tree]], and more.
+
+His third visit was from December 25, 2020, to March 1, 2021. His quests were used to help introduce [[Beequip]]s. His quests also required completing and using Beesmas Decorations from multiple NPCs, collecting {{Cost|Snowflake}}, purchasing items from his [[Bee Bear's Catalog|Catalog]], and delivering {{Cost|Present}}. He rewarded players with a Festive Bee (or {{Cost|Ticket|500}} if already owned) when his first 15 quests were completed, and rewarded a {{Cost|Festive Wreath|||0}} [[Beequip]] for the Festive Bee when all his quests were completed.
+
+His fourth visit was from December 26, 2021, to April 1, 2022. His quests were used to help introduce the new [[planter]]s. Completing his first 15 quests rewarded a {{Cost|Cub Buddy|4=0}} (or a {{Cost|Star Treat|4=0}} if already owned). In the second part of Beesmas, his last 5 quests were released; completing all of them rewarded players a {{Cost|Snow Cub|||0}}.
+
+His fifth visit was from December 26, 2022, to May 7, 2023. His quests were used to help introduce the [[Robo Bear Challenge]] and [[drives]]. He rewarded players with a {{Cost|Cub Buddy|4=0}} (or a {{Cost|Star Treat|||0}} if already owned) when his first 15 quests were completed. In the second part of Beesmas, his last 5 quests were released; completing all of them rewarded the player a {{Cost|Peppermint Robo Cub|||0}}.
+
+His sixth visit was from July 17, 2024, to October 29, 2024.  His quests were used to help introduce [[sticker]]s. After 5 of his quests were completed, he rewarded players a {{Cost|Sticker Planter|4=0}} and a {{Cost|Star Jelly|4=0}}. After 10 of his quests were completed, he rewarded players a {{Cost|Wavy Festive Hive Skin|4=0}}. Upon completing a further 5 quests, he rewarded players a {{Cost|Cub Buddy|4=0}} (or a {{Cost|Cub Buddy Voucher|4=0}} if the player already owned a Cub Buddy). After completing his last 5 quests, he rewarded players with a {{Cost|Doodle Cub|4=0}}. 
+
+His seventh visit was originally for a Roblox event, the Winter Spotlight; however, he remained in the game for a few more months even though the event had ended. His visit lasted from December 17, 2024 to May 1, 2025. Unlike most previous years, his quests focused on almost everything in the game, not just one specific mechanic. The rewards included a {{Cost|Festive Planter|4=0}}, a {{Cost|Cub Buddy|4=0}}, and a {{Cost|Gloomy Cub|4=0}} as his final quest's reward.
+
+His eighth visit started on December 25, 2025 and lasted until June 8, 2026. His first 10 quests were released two days later, where completing them gave the player some rewards, including a {{Cost|Festive Planter|4=0}}. On January 16, 2026, 5 more quests were introduced; completing them rewarded a {{Cost|Cub Buddy||4=0}} (or a {{Cost|Cub Buddy Voucher|4=0}} if the player already owned a Cub Buddy). On April 23, 2026, his last 5 quests were released; completing all of them rewarded the player with the {{Cost|Petal Cub|4=0}}. The main focus on his quests were [[Bloom]]s.
+
+{{Tabber
+|2025|{{:Bee Bear/2025}}
+|2024 (Winter)|{{:Bee Bear/2024 (Winter)}}
+|2024 (Summer)|{{:Bee Bear/2024 (Summer)}}
+|2022|{{:Bee Bear/2022}}
+|2021|{{:Bee Bear/2021}}
+|2020|{{:Bee Bear/2020}}
+|2019|{{:Bee Bear/2019}}
+|2018|{{:Bee Bear/2018}}
+}}
+
+==Tips==
+
+*'''Use [[Field Boost|field boosters]] whenever possible'''. They help with collecting pollen, these can also be stacked using present rewards or codes. If necessary, using [[crafting|crafting material]] boosts can also help.
+*'''Collect honey tokens from [[sprout]]s, [[honeystorm]]s, and the [[Stick Bug Challenge]]'''. Players can summon a honey storm using the [[Honeystorm|Honey Storm Summoner]] near Brown Bear every 4 hours or use the [[Special Sprout Summoner]] every 16 hours near the [[Red HQ]]. [[Stick Bug]], [[Stick Nymph]]s, and Stick Bug's Defense Totems also drop honey tokens so collect those too. This applies to A Pinch Of Magic and Honeyday Harvest. Many of Bee Bear's quests (All I want for Beesmas is Goo, Unsilent Night, and A Beesmas Miracle) also require special tokens ([[Gumdrops]]/[[Moon Charm]]s) that require active [[Fireflies|firefly]] hunting or sprout planting.
+*'''Use the [[Glue Dispenser]]'''. If the player doesn't have a [[Gummy Bee]] but has a Goo Hotshot badge, use a Field Booster and then the Glue Dispenser in [[Gummy Bear's Lair]]. Using it gives the player the [[Buffs & Debuffs#From Areas|Unlimited Gumdrops buff]] that, when coupled with a field booster, would help the player with goo requirements in some quests.
+*'''Give [[present]]s to NPCs.''' If an NPC gives a [[Field Boost]] that the player needs for a quest, they should give them a present if they haven't yet. In 2018, players could only give a present to [[Onett]] after completing all of his Star Journey quests. [[Gifted Bucko Bee]], [[Gifted Riley Bee]], and Stick Bug require a [[Translator]] before a present can be given to them.
+*'''Use [[Magic Bean]]s to summon Sprouts'''. In some of Bee Bear's quests, it is required to collect special treats such as strawberries. Sprouts are the best way to collect special treats. Sprout drops are varied towards the [[fields|field]] it is in. For example, a sprout found in the [[Strawberry Field]] will drop more strawberry tokens than any other treat. Sprouts are especially useful for Festive Bee Workshop 3. Some of Bee Bear's 2019 quests also required tokens from sprouts.
+*'''Avoid defeating any mobs that take a long time to respawn''' if one of Bee Bear's upcoming quests requires completing [[Polar Bear]] quests. This includes [[mantis]]es, [[scorpion]]s, [[spider]]s, and [[werewolf|werewolves]]. Otherwise, the player may have to wait longer to complete these quests due to their cooldowns.
+*'''Server-hop''' for [[Rogue Vicious Bee]]s, [[Wild Windy Bee]]s,  and [[Bean Bug]]s. This is as many of Bee Bear's Cub Buddy quests require tokens from Wild Windy Bee or the defeat of Wild Windy Bee.
+*'''Place [[planter|planters]]''' in specific fields ahead of time if you know you will need to harvest hours' worth of nectar in an upcoming quest.
+*During Beesmas Summer 2024, trade in the [[Hive Hub]] as much as possible to get all the [[sticker]]s required for Bee Bear's quests.
+
+==Gallery==
+<gallery>
+File:BeeBear2.png|Bee Bear during Beesmas 2018.
+File:Festive but with bear.png|Bee Bear during Beesmas 2020.
+File:Beesmas2018.jpeg|Bee Bear in game's icon for the [[Updates#2018-12-19|2018-12-19 update]].
+File:Bee Cub.png|A {{Color|Bee Cub}}.
+File:Hivesticker flying bee bear.png|The Flying Bee Bear [[Sticker]].
+File:Screenshot 2026-04-30 165524.png|Bee Bear's arms glitching due to a bug related to Roblox loading animations wrong in the [[Updates#2026-04-23|2026-04-23 update]].
+</gallery>
+
+==Trivia==
+
+*Bee Bear is by far the longest staying traveling bear, staying for a total of 793 days (or 2 years and 63 days) across all of his visits.
+**His longest continuous visit was his eight visit during Beesmas 2025, staying for 165 days straight.
+*Bee Bear has the most quests out of all quest givers, having a total of 161 quests across all of his visits.
+*Bee Bear is the third traveling bear to be introduced to the game.
+*Bee Bear is the first bear to require completion of another bear's quests, requiring the completion of 3 Polar Bear quests in his quest 'Presents for Polar Bear'.
+* Bee Bear uses the Cartoony Animation Pack.
+*Bee Bear is Polar Bear's older cousin and is just a polar bear in a bee costume.
+*Bee Bear, [[Mother Bear]], [[Science Bear]], and [[Dapper Bear]] are the only quest-giving bears in the game that are not directly based on real-life bears.
+* Just like [[Panda Bear]], Mother Bear, Science Bear, [[Black Bear]], [[Bubble Bee Man]], and Spirit Bear, he is aware that he is in a game. For example, he sings: "🎵 He knows if you've used external programs to exploit in this game or not... 🎵 🎵 So don't hack for Bubble Bee Man's sake!!".
+*The dialogue while the player is completing "The Beesmas Rush" states that Bee Bear hasn't missed a Beesmas deadline in over 250 years, suggesting that he is over 250 years old.   
+**He also directly states that he is over 250 years old while comparing his age to Polar Bear, who is around 30.
+**He says this again in his Beesmas 2020 dialogue when referencing past Beesmas events.
+**Bee Bear could also be over a thousand years old as mentioned in his 2021 quest dialogue "Quality Cousin Time".
+*Some of his quests have contradictory descriptions. 
+**In 'Bee-liz Honey-dad,' the initial dialogue as well as the quest menu mention defeating 10 mantises, but the "during" dialogue does not.
+**In the quest 'BEElieve,' Bee Bear says collect 2,000 [[:Category:Blue|Blue]] pollen but the quest menu says to collect 2,500 Blue [[Pollen]].
+**In the quest 'Naughty Or Nice,' in the quest menu, it tells the player to collect 400,000 pollen from the [[Clover Field]], but in the during dialogue, it tells them to collect 400,000 pollen from the Strawberry Field instead. Players didn't need to collect 400,000 pollen from the Strawberry Field to complete the quest.
+**In the quest 'Beesmas Blitz,' Bee Bear tells players to collect 25 tokens from sprouts, even though they only needed 10.
+**In the quest 'Bee Cub Workshop 4,' Bee Bear tells players to collect 500 {{Cost|Strawberry|||0}}, {{Cost|Blueberry|||0}}, and {{Cost|Sunflower Seed|||0}} tokens, although players only needed to collect 250 of each.
+**In the quest 'Snowbear Showdown', in the quest menu, it tells the player to summon and defeat a level 5 [[Snowbear]], but the player needs to summon and defeat 5 [[Snowbear]]s instead.
+*The quest "The Beesmas Rush" initially required using the [[Treat Dispenser]] 3 times. This was taken out of the quest soon after since it required players to be in the Bee Swarm Simulator Club to use it.
+*During Beesmas 2018, in his conclusion dialogue, he says in the final sentence, "Anyhow, I'm here to tell you to seek out Bubble Bee Man once more... In your darkest hour, he'll be your light!", telling players to talk to Bubble Bee Man in the 30 Bee Gate to get the final event quest: 'B.B.M. Mission'.
+* The {{Cost|Flying Bee Bear Sticker|||0}}'s description implies that he can fly at speeds at least 25,000 miles per hour.
+*Bee Bear is the first and only seasonal traveling Bear in the game.
+*Bee Bear has his own [[Cub Buddy]] skin.   
+**This makes him the only traveling bear to have his own Cub Buddy skin.
+*Bee Bear stated that he is so fast that he can look like he's at two different places at the same time.
+* When starting the quest "A Beesmas Miracle," the quest name was misspelled in the chat as "A Beemas Miracle".
+* During Beesmas 2020, Bee Bear gave 69 gingerbread bears in total.
+*The quest "Festive Wreath Workshop 2" originally require the player to gander at [[Onett's Lid Art]] 2 times. This later was nerfed to 1 time.
+*2018 is the only year when there was not a second quest line from Bee Bear.
+*There was a bug in one of his quests that said the player had to inspect Mother Bear's Gingerbread House 1 time but in reality, the player had to do it twice. This has since been fixed.
+*Bee Bear said that the {{Cost|Paper Planter|}} costs 10,000 Honey, but it actually costs 25,000 Honey.
+*Bee Bear is the only quest giver to require the player to defeat a [[Coconut Crab]]. The quests that requires it are "Snow Cub Reformation 5/5" and "Cheering Up Gloomy Cub (5/5): Anything???".
+*Bee Bear mentions a Festive Puffshroom on "Puffshroom For Presents" that isn't in the game, revealing that he gained his powers from one.
+*Bee Bear used the alternative spelling for 'catalog', saying 'catalogue', in his 2021 dialogue. This is the only time it is spelled as such.
+* During Beesmas 2022, in the quest "Decorating For Drives", Bee Bear asked for the player to purchase 4 items from Bee Bear's Catalog. However, later on in the quest "Shiverin' In The Snow", Bee Bear asked the player to purchase 3 items from the catalog, essentially making the requirement free.
+*During Beesmas 2022, in the quest "Merry Mechsquitos", Bee Bear asked to "Collect 1,000 tokens from bomb". The dialogue was fixed later on, the objective being renamed to "Collect 1,000 Bomb Tokens."
+*Bee Bear's "Decorating For Drives" quest was originally named "Drive".
+*Bee Bear is likely the only quest giver capable of telepathic communication.
+*The rewards for beating some of the Peppermint Preparation quests before they were nerfed were:
+**{{Cost|Enzymes|5}}
+**{{Cost|Ticket|5}}
+**{{Cost|Red Extract|5}}
+**{{Cost|Blue Extract|5}}
+**{{Cost|Ticket Planter|2}}
+**{{Cost|Black Balloon|1}}
+**{{Cost|Purple Potion|3}}
+**{{Cost|Gumdrops|150}}
+*The quest "Twinkling Tinsel Token Treck" initially required the player to catch 100 [[Beesmas Lights]]. This was nerfed to 75 to accommodate the second questline.
+*There was a bug in Bee Bear's 14th quest of Beesmas Winter 2024 where the "Open 5 Gift Boxes around the map" requirement could not be completed, even if all gift boxes had been opened. This has since been fixed.
+*There were a couple of bugs in Bee Bear's 20th quest for Beesmas Winter 2024:
+**Although you need to collect 250 stacks of Puffshroom Blessing, it said to collect only 25 stacks in-game.
+**The requirement "Pop 10 Gold Bubbles" was not counting, which meant the quest was impossible. This got fixed on April 2.
+* In his quest 'Beesmas Starts', Bee Bear asked to collect 10 snowflakes, but the quest requirement only needed 5.
+* Bee Bear's quest 'Festive Fetching Frolic' had a requirement to "Catch 50 Marigold Bloom Petals"; as "Merigold" was spelt as "Marigold", the quest was impossible on old servers. In newer servers the requirement was automatically collected.
+
+===References===
+* The quest title, 'Bee-liz Honey-dad,' refers to 'Feliz Navidad,' ('Merry Christmas' in Spanish) a popular Christmas song. Similarly, 'White Beesmas', 'Black Beesmas' and 'Blue Beesmas' are all an allusion to the classic Christmas song (and movie), 'White Christmas,' and 'All I Want For Beesmas Is Goo' references the song, 'All I Want For Christmas Is You'. Also, the quest titles, "Walking In A Windy Wonderland" and "Shopping In A Winter Wonderland" are references to the song 'Walking In A Winter Wonderland'.  
+*Bee Bear could be bilingual, as he knows enough Spanish to rewrite the "Prospero año y felicidad" ("prosperous year and happiness"), a line of 'Feliz Navidad' to "Osos felices, esa es la verdad" ("happy bears, that's the truth").
+*The dialogue in 'All I Want For Beesmas Is Goo' referenced hidden tokens in the Beesmas Tree.
+*In Festive Wreath Workshop 8, Bee Bear makes a direct reference to the movie "Monsters, Inc.", mentioning the movie title and saying that the monsters producing energy through scaring children is like Bee Bear and the player charging up festive powers to spread joy.
+*The completion dialogue for the quest Merry Mechsquitos is a reference to the song “Jingle Bell Rock” by Bobby Helms.
+
+
+
+{{QuestNav}}
+[[Category:Traveling Bears]]
+[[Category:Bears]]
+[[Category:Quest Giver]]
+[[Category:NPC]]
+[[Category:Beesmas]]
+[[Category:Events]]
+[[Category:Pages that uses original tabber]]

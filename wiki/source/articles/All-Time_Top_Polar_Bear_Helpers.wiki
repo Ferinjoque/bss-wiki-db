@@ -1,0 +1,19 @@
+{{DailyCheck}}
+''(Leaderboard as of 2026-07-31)''         
+
+{{LB
+|name1=afoby|amount1=50,129
+|name2=7Elevenss|amount2=46,662
+|name3=etarakro|amount3=42,404
+|name4=rybozor|amount4=38,475
+|name5=NicolaiJee|amount5=37,659
+|name6=Penangwen|amount6=37,400
+|name7=Fragments3|amount7=35,694
+|name8=VoidOfDemons|amount8=32,103
+|name9=StephManSoccerMaster|amount9=32,035
+|name10=mygameaccount2019|amount10=31,166}}
+
+The '''All-Time Top Polar Bear Helpers''' is one of the {{WikiVariables|LeaderboardCount}} [[leaderboards]] in the game, and one of the 41 leaderboards without an in-game model. This leaderboard shows how much [[Polar Bear]] [[Quests]] players have completed over time. It shows 10 leaderboard positions at a time. The player can scroll down the leaderboard to see more players, all the way to the 100th place.
+
+{{MapNav}}
+[[Category:Leaderboards]]

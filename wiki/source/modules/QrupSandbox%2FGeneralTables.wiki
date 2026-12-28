@@ -1,0 +1,13 @@
+local p = {}
+
+local GeneralInfotable = require('Module:QrupSandbox/GeneralTables/GeneralInfotable')
+for name, func in pairs(GeneralInfotable) do
+	p[name] = func
+end
+
+local PotentialInfotable = require('Module:QrupSandbox/GeneralTables/PotentialInfotable')
+for name, func in pairs(PotentialInfotable) do
+	p[name] = func
+end
+
+return p

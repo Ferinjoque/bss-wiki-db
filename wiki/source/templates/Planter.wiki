@@ -1,0 +1,91 @@
+<templatestyles src="Template:Infobox/styles.css" />
+<includeonly>
+<div class="infobox-template-container">
+<div class="infobox-template-title text-stroke">
+{{PAGENAME}}</div>
+<div class="infobox-template-img"><center>
+[[File:{{{image1}}}|200px]]</center></div>
+<div class="infobox-template-row">
+<i>"{{{description|-}}}</i>"</div>
+<div class="infobox-template-header">REUSABLE?</div>
+<div class="infobox-template-row">{{{reusable|-}}}</div>
+{{#if:{{{cap| }}}|
+<div class="infobox-template-header">CAP</div>
+<div class="infobox-template-row">
+{{{cap}}}</div>|}}
+{{#if:{{{cost| }}}|<div class="infobox-template-header">COST</div>
+<div class="infobox-template-row">
+{{{cost|-}}}</div>|}}
+<div class="infobox-template-cell-container">
+<div class="infobox-template-half-cell">
+<div class="infobox-template-header">GROW TIME</div>
+<div class="infobox-template-row">
+{{{grow|-}}}</div>
+</div>
+<div class="infobox-template-half-cell">
+<div class="infobox-template-header">GROW TIME BONUS</div>
+<div class="infobox-template-row">
+{{{growbonus|-}}}</div>
+</div>
+</div>
+<div class="infobox-template-cell-container">
+<div class="infobox-template-half-cell">
+<div class="infobox-template-header">POLLEN CAPACITY</div>
+<div class="infobox-template-row">
+{{{pollen|-}}}</div>
+</div>
+<div class="infobox-template-half-cell">
+<div class="infobox-template-header">POLLEN MULTIPLIER</div>
+<div class="infobox-template-row">{{{pollenbonus|-}}}
+</div>
+</div>
+</div>
+<div class="infobox-template-cell-container">
+<div class="infobox-template-half-cell">
+<div class="infobox-template-header">NECTAR MULTIPLIER</div>
+<div class="infobox-template-row">{{{nectar|-}}}
+</div>
+</div>
+<div class="infobox-template-half-cell">
+<div class="infobox-template-header">BONUS ITEMS</div>
+<div class="infobox-template-row">
+{{{item|-}}}</div>
+</div>
+</div>
+</div>
+{{#ifeq:{{NAMESPACE}}|{{ns:0}}|[[Category:Inventory]][[Category:Items]][[Category:Planter]]}}<!--
+-->{{#ifeq:{{{Cap|1}}}|1|<!-- no cap -->|[[Category:Consumables]]}}</includeonly>
+<noinclude>
+{{{{FULLPAGENAME}}
+|title1=Example
+|image1=Candy Planter.png
+|description=Example
+|reusable=Example
+|cost=Example
+|cap=
+|grow=Example
+|growbonus = 
+* Example
+|pollen=Example
+|pollenbonus=Example
+|nectar=Example
+|item=Example
+}}
+Example usage:<pre>
+{{Planter
+|title1=Example
+|image1=Example
+|description=Example
+|reusable=Example
+|cost=Example
+|cap=Example
+|grow=Example
+|growbonus=Example
+|pollen=Example
+|pollenbonus=Example
+|nectar=Example
+|item=Example
+}}</pre>
+[[Category:Templates]]
+[[Category:Templates used on any main page]]
+</noinclude>

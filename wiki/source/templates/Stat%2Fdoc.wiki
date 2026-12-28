@@ -1,0 +1,65 @@
+The Stat Template is an information template that gives detailed yet simple statistics/numbers that the game has not mentioned.
+==Usage==
+The following syntax shows how to properly add a stat template. 
+
+Be aware that the template is '''character-sensitive'''. "color" is not same as "Color", and "pollentime" is not same as "pollen-time" nor "pollen time".
+<pre>{{Stat|pollen = |pollentime = |honey = |honeytime = |rarity = |color = }}</pre>
+{|class=wikitable style="text-align:center; width:100%"
+!Parameter
+!Accepted Inputs
+!Purpose
+|-
+!style="font-family:monospace;"|pollen
+|style="font-family:monospace;"|number
+|shows amount of pollen collected by a bee (shown in the game). Data is essentially useful on pollen data. Such as amount collected with gamepass, flower size, critical hits, ability tokens, etc.
+|-
+!style="font-family:monospace;"|pollentime
+|style="font-family:monospace;"|time (seconds)
+|shows time (in seconds) to collect quantity of pollen. It is basically used on equivalence of pollen per second. Time formats such as "seconds" are not required.
+|-
+!style="font-family:monospace;"|honey
+|style="font-family:monospace;"|number
+|shows amount of honey converted by a bee (shown in the game). Data is essentially useful on honey data. Such as amount collected with ''Science Enhancement''  or any in-game clothing.
+|-
+!style="font-family:monospace;"|honeytime
+|style="font-family:monospace;"|time (seconds)
+|shows time (in seconds) to convert honey into pollen. It is basically used on equivalence of honey per second and halve time production using gamepass.
+|-
+!style="font-family:monospace;"|rarity
+|style="font-family:monospace;"|common, rare, epic, legendary, mythic, event
+|Rarity of the bee. It is used on classifying egg and jelly probability. If the user type "event" as input, the table will not show up.
+|-
+!style="font-family:monospace;"|color
+|style="font-family:monospace;"|blue, red
+|Shows the color group of the bee. It is used on color schemes and verification for color-based pollens (boost tokens, +50% pollen).
+|}
+
+There is a separate template for bags. It is called Stat/Bag. It shows the increasing pollen storage with badges and its theoretical highest value of a bag without any additional pollen storage like guards and belt bags.
+
+<pre>{{Stat/Bag|cap= }}</pre>
+
+{|class=wikitable style="text-align:center; width:100%"
+!Parameter
+!Accepted Input
+!Purpose
+|-
+!style="font-family:monospace;"|cap
+|style="font-family:monospace;"|number
+|Pollen Capacity of the bag. It's used as multiplicand; number that is being multiplied.
+|-
+|}
+
+The following formula shows how the theoretical highest value is calculated:
+
+<pre>([cap]+200,000+250,000)*1.5</pre>
+*200,000 is the reward value for achieving Master Ability and Goo Badges.
+*250,000 is the additional value for Riley, Bucko Guards and Mondo Belt Bag.
+*1.5 is the bonus multiplier for achieving Master Quest Badge.
+==Subtemplates==
+For simplicity on choosing info, the whole template will be divided on various parts:
+*[[Template:Stat/Clothing]]
+*[[Template:Stat/Egg]]
+*[[Template:Stat/Honey]]
+*[[Template:Stat/Pollen]]
+*[[Template:Stat/Pollen/table]]
+*[[Template:Stat/Science]]

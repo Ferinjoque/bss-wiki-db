@@ -1,0 +1,19 @@
+<infobox>
+  <title source="title"/>
+  <image source="image">
+    <caption source="caption"/>
+  </image>
+  <data source="cool">
+    <label>Cooldown</label>
+  </data>
+</infobox>
+<noinclude>
+Example usage:<pre>
+{{Petals
+|title=Example
+|image=Example
+|caption=Example
+|row=Example
+}}
+</pre>
+</noinclude>

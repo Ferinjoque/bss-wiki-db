@@ -1,0 +1,34 @@
+{{Beequip}}
+__TOC__
+The {{Color|Charm Bracelet}} is a [[Bond|level]] 12 [[Beequip]]. It has an equip limit of one. There is no color requirement. It can only be equipped to [[Bees/Legendary|legendary]] [[bees]].
+{{clear}}
+== Possible Stats ==
+{{BeequipStatsTable}}
+== Probabilities ==
+The tables below give the probability of a stat of Charm Bracelet falling within a given range, and being upgraded within a given range by a wax point. Note that only stats that have a range of base/upgrade stats are shown. 
+
+For smaller ranges, see [[/Probability|the linked subpage]].
+
+{{#invoke:Beequip Stats|main|GetProbabilityTables|Charm Bracelet|true}}
+== Ways to obtain ==
+*As a very rare drop from the {{Cost|Petal Planter|4=0}}.
+*Can be an available product in [[Dapper Bear's Shop|Dapper Bear's Beequip Shop.]]
+===Outdated Ways===
+{| class="mw-collapsible mw-collapsed article-table"
+|+
+|-
+| 
+* Buying the Charming Bundle from [[Bee Bear's Catalog]].
+|}
+== Gallery ==
+<gallery>
+File:CharmBracelet1.png|A Charm Bracelet in the Beequip Storage.
+File:CharmingUnpurchasable.jpg|A Charm Bracelet that is unable to be purchased.
+</gallery>
+== Trivia ==
+* The Charm Bracelet, tied with the {{Cost|Lump Of Coal}}, has the most possible hive bonuses out of any Beequip, at eight.
+{{Items}}
+[[Category:Beequips]]
+[[Category:Items]]
+[[Category:Inventory]]
+[[zh-tw:手鍊]]

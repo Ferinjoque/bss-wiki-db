@@ -1,0 +1,75 @@
+<infobox>
+  <title source="title1">
+    <default>{{PAGENAME}}</default>
+  </title>
+  <image source="image1">
+    <caption source="caption1"/>
+  </image>
+  <data source="bees">
+    <label>Bees</label>
+  </data>
+  <data source="gifted_bees">
+    <label>Gifted Bees</label>
+  </data>
+  <data source="star_amulet">
+    <label>Star Amulet</label>
+  </data>
+  <data source="stick_bug_amulet">
+    <label>Stick Bug Amulet</label>
+  </data>
+  <data source="ant_amulet">
+    <label>Ant Amulet</label>
+  </data>
+  <data source="coconut_crab_record">
+    <label>Coconut Crab Record</label>
+  </data>
+  <data source="stump_snail_kills">
+    <label>Stump Snail Kills</label>
+  </data>
+  <data source="commando_chick_captures">
+    <label>Commando Chick Captures</label>
+  </data>
+  <data source="polar_power">
+    <label>Polar Power</label>
+  </data>
+  <data source="brown_bear_quests">
+    <label>Brown Bear Quests</label>
+  </data>
+</infobox>
+<noinclude>
+Example usage:
+<pre>
+{{My Progress
+
+  | title1=Example
+
+  | image1=Example
+
+  | caption1=Example
+
+  | bees=Example
+
+  | gifted_bees=Example
+
+  | star_amulet=Example
+
+  | stick_bug_amulet=Example
+
+  | ant_amulet=Example
+
+  | coconut_crab_record=Example
+
+  | stump_snail_kills=Example
+
+  | commando_chick_captures=Example
+
+  | polar_power=Example
+
+  | brown_bear_quests=Example
+
+}}
+</pre>
+<templatedata>
+{"params":{"title1":{"suggested":true},"image1":{"suggested":true},"caption1":{"suggested":true},"bees":{"suggested":true},"gifted_bees":{"suggested":true},"star_amulet":{"suggested":true},"stick_bug_amulet":{"suggested":true},"ant_amulet":{"suggested":true},"coconut_crab_record":{"suggested":true},"stump_snail_kills":{"suggested":true},"commando_chick_captures":{"suggested":true},"polar_power":{"suggested":true},"brown_bear_quests":{"suggested":true}},"sets":[],"maps":{}}
+</templatedata>
+</noinclude>

@@ -1,0 +1,118 @@
+{{Documentation/notice}}
+This template creates example usage syntax for a template, and links the name to the template page. The name is derived from "'''T'''emplate '''l'''ist e'''x'''panded". 
+
+Up to 7 pass parameters (numbered) for the specified template are displayed as 'placeholders', and more parameters are shown as "<tt>|</tt>''...''". An optional <tt>SISTER</tt> parameter can specify an interwiki prefix to link to another wiki. Examples:
+
+{| border="1" cellpadding="4" class="wikitable"
+! Code
+! Result
+! Remark
+|-
+|{{Tlx|SISTER=m:|Tlx|x0}}
+|{{Tlx|SISTER=m:|x0}}
+||&#160;
+|-
+|{{Tlx|SISTER=m:|Tlx|x1|one}}
+|{{Tlx|SISTER=m:|x1|one}}
+||&#160;
+|-
+|{{Tlx|SISTER=m:|Tlx|x2|one|two}}
+|{{Tlx|SISTER=m:|x2|one|two}}
+||&#160;
+|-
+|{{Tlx|SISTER=m:|Tlx|x3|1<tt>&#124;</tt>2<tt>&#124;</tt>3}}
+|{{Tlx|SISTER=m:|x3|1|2|3}}
+||&#160;
+|-
+|{{Tlx|SISTER=m:|Tlx|x4|1<tt>&#124;</tt>2<tt>&#124;</tt>3|4}}
+|{{Tlx|SISTER=m:|x4|1|2|3|4}}
+|up to 7 parameters, then ...
+|-
+|{{Tlx|SISTER=m:|Tlx|x4|1<tt>&#124;</tt>2<tt>&#124;</tt>3&amp;#124;4}}
+|{{Tlx|SISTER=m:|x4|1|2|3&#124;4}}
+|align="right"|<tt>&amp;#124;</tt> for more
+|-
+|{{Tlx|SISTER=m:|Tlx|x1|x&#61;u}}
+|{{Tlx|SISTER=m:|x1|x=u}}
+|'''=''' won't work
+|-
+|{{Tlx|SISTER=m:|Tlx|x1|x&amp;#61;u}}
+|{{Tlx|SISTER=m:|x1|x&#61;u}}
+|align="right"|<tt>&amp;#61;</tt> is okay
+|-
+|{{Tlx|SISTER=m:|Tlx|x1|&lt;nowiki&gt;x&#61;u&lt;/nowiki&gt;}}
+|{{Tlx|SISTER=m:|x1|<nowiki>x=u</nowiki>}}
+|align="right"|sticky nowiki is okay
+|-
+|{{Tlx|SISTER=m:|Tlx|x2|&#160;|two}}
+|{{Tlx|SISTER=m:|x2| |two}}
+|empty won't work
+|-
+|{{Tlx|SISTER=m:|Tlx|x2|&amp;#32;|two}}
+|{{Tlx|SISTER=m:|x2|&#32;|two}}
+|align="right"|<tt>&amp;#32;</tt> is okay
+|-
+|{{Tlx|SISTER=m:|Tlx|x2|&amp;nbsp;|two}}
+|{{Tlx|SISTER=m:|x2|&nbsp;|two}}
+|align="right"|<tt>&amp;nbsp;</tt> is okay
+|-
+|{{Tlx|SISTER=m:|Tlx|x2| &amp;#124; two}}
+|{{Tlx|SISTER=m:|x2| &#124; two}}
+|align="right"|<tt>&amp;#124;</tt> is okay
+|-
+|| {{Tlx|SISTER=m:|Tlx|x2| {&#123;!&#125;} two}}
+|| {{Tlx|SISTER=m:|x2| {{!}} two}}
+|align="right"|{{Tlx|SISTER=W:|!}} is dubious
+|-
+|| {{Tlx|SISTER=m:|Tlx|x2|<nowiki>2=</nowiki>|<nowiki>3=two</nowiki>}}
+|| {{Tlx|SISTER=m:|x2|2=|3=two}}
+|empty really doesn't work
+|-
+|| {{Tlx|SISTER=m:|Tlx|x2|<nowiki>3=two</nowiki>|<nowiki>2=one</nowiki>}}
+|| {{Tlx|SISTER=m:|x2|3=two|2=one}}
+|align="right"|right to left okay
+|}<includeonly>[[Category:Templates|Tlx]]
+----
+<!-- templatedata>
+{	"description": "Template list expanded",
+	"params": {
+		"1": {
+			"label": "Template",
+			"description": "Linked template name",
+			"type": "string/wiki-page-name"
+		},
+		"2": {
+			"label": "Parameter",
+			"description": "Optional parameter",
+			"type": "string"
+		},
+		"3": {
+			"description": "For 2 parameters",
+			"type": "string"
+		},
+		"4": {
+			"description": "For 3 parameters",
+			"type": "string"
+		},
+		"5": {
+			"description": "For 4 parameters",
+			"type": "string"
+		},
+		"6": {
+			"description": "For 5 parameters",
+			"type": "string"
+		},
+		"7": {
+			"description": "For 6 parameters",
+			"type": "string"
+		},
+		"8": {
+			"label": "Overflow",
+			"description": "Overflow shown as ...",
+			"type": "string"
+		},
+		"SISTER": {
+			"label": "Interwiki",
+			"description": "Optional InterWiki link prefix",
+			"type": "string"
+}	}	}</templatedata --></includeonly>

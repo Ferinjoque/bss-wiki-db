@@ -1,0 +1,45 @@
+<table class=wikitable style="text-align:center; width:80%;" align="center">
+<tr>
+<th colspan=5> {{texttip|Pollen Collection|without in-game clothing}}
+</tr>
+<tr>
+<td rowspan=2>Flower Size
+<td colspan={{#switch:{{{color}}}|blue|red=2|#Default=1}} {{#switch:{{{color}}}|blue|red= |#Default=rowspan=2}}>Bee Pollen
+<td colspan=2>with Critical Hit
+</tr>
+<tr>
+{{#switch:{{{color}}}|blue|red=
+<td>Base Value
+|#Default= }}
+{{#switch:{{{color}}}|blue|red=<td>{{#switch:{{{color|blue}}}|blue=Blue|red=Red}} Flower|#Default= }}
+<td>without Melody
+<td>with Melody
+</tr>
+<tr>
+<td>Small
+<td>{{{pollen|16}}}
+{{#switch:{{{color}}}|blue|red=
+<td>{{#expr:{{{pollen|16}}}+({{{pollen|16}}}*.5)}}
+|#Default= }}
+<td>{{#expr:{{{pollen|16}}}*2}}
+<td>{{#expr:{{{pollen|16}}}*4}}
+</tr>
+<tr>
+<td>Medium
+<td>{{#expr:{{{pollen|16}}}*2}}
+{{#switch:{{{color}}}|blue|red=
+<td>{{#expr:({{{pollen|16}}}*2)+({{{pollen|16}}}*.5*2)}}
+|#Default= }}
+<td>{{#expr:{{{pollen|16}}}*4}}
+<td>{{#expr:{{{pollen|16}}}*8}}
+</tr>
+<tr>
+<td>Large
+<td>{{#expr:{{{pollen|16}}}*3}}
+{{#switch:{{{color}}}|blue|red=
+<td>{{#expr:({{{pollen|16}}}*3)+({{{pollen|16}}}*.5*3)}}
+|#Default= }}
+<td>{{#expr:{{{pollen|16}}}*6}}
+<td>{{#expr:{{{pollen|16}}}*12}}
+</tr>
+</table>

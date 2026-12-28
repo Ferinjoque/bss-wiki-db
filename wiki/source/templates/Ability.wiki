@@ -1,0 +1,27 @@
+<infobox>
+  <header>Ability</header>
+  <data source="specialability">
+    <label>Special Ability</label>
+  </data>
+    <title source="abilityname1">
+  </title>
+  <data source="ability1">
+    <label>Ability</label>
+  </data>
+  <title source="abilityname2">
+  </title>
+  <data source="ability2">
+    <label>Ability</label>
+  </data>
+</infobox>
+<noinclude>
+Example usage:<pre>
+{{Ability
+|title1=Example
+|image1=Example
+|caption1=Example
+|row1=Example
+|row2=Example
+}}
+</pre>
+</noinclude>

@@ -1,0 +1,44 @@
+<includeonly>{{#invoke:Item image|main}}</includeonly><noinclude>
+This template subs in a small image for the item given. It works on [[Module:Item image|Lua module]].
+
+Note that if said item does not exist, it will return the image with the same name as the given item name.
+
+== Usage ==
+<code><nowiki>{{</nowiki> I | ''&lt;item name&gt;'' | ''&lt;item type (optional)&gt;'' <nowiki>}}</nowiki></code>
+
+; First parameter
+Item name. See [[#List of possible items]] for the list of items.
+
+; Second parameter
+Item type. Can be either:
+* '''''Hive''''': Hive Skin Stickers
+* '''''Cub''''': Cub Skin Stickers
+* '''''Sticker''''': Hive Stickers
+* '''''Default''''': Any item not listed above.
+If left blank, the type is taken from [[Module:Item data|a Lua list]]. 
+
+The template returns an error if the type is not declared in the list.
+
+== Examples ==
+{| class="wikitable"
+! Code !! Result
+|-
+| <code><nowiki>{{I}}</nowiki></code> || {{I}}
+|-
+| <code><nowiki>{{I|This Item Does Not Exist}}</nowiki></code> || {{I|This Item Does Not Exist}}
+|-
+| <code><nowiki>{{I|Robux}}</nowiki></code> || {{I|Robux}}
+|-
+| <code><nowiki>{{I|Red Drive}}</nowiki></code> || {{I|Red Drive}}
+|-
+| <code><nowiki>{{I|Blue And Green Marble Sticker|Sticker}}</nowiki></code> || {{I|Blue And Green Marble Sticker|Sticker}}
+|}
+
+== Editing ==
+Refer to [[Module:Item data]] for more details.
+
+== List of possible items ==
+{{#invoke:Item image|docsTable}}
+[[Category:Templates]]
+[[Category:Templates_used_on_any_main_page]]
+</noinclude>

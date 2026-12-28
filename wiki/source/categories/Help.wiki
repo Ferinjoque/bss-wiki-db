@@ -1,0 +1,2 @@
+'''For a full list of help pages, see [[w:c:community:Help:Contents|Help:Contents]],''' which includes help pages shared across Fandom.
+[[Category:{{SITENAME}}]]

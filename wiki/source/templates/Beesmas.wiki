@@ -1,0 +1,7 @@
+{{MessageBox
+|class = removedcontent small
+|image = Hivesticker flying festive bee.png
+|header = This piece of content is exclusive to Beesmas.
+|text = {{{1|The following content is currently removed from the game; although, it tends to come back during the Beesmas event.}}}
+|id = {{{id|removedcontent}}}
+}}<noinclude>{{Documentation}}[[Category:Notice Templates]]</noinclude><includeonly>{{#ifeq:{{NAMESPACE}}|{{ns:0}}|[[Category:Removed Content]]}}</includeonly>

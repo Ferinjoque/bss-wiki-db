@@ -1,0 +1,8 @@
+{{MessageBox
+|class = inaccurate
+|image = Hivesticker 4-pronged vector bee.png
+|header = This information might be inaccurate.
+|text = The information provided can often change and may become inaccurate.
+|comment = You can help {{SITENAME}} by [{{fullurl:{{FULLPAGENAME}}|action=edit}} updating] or improving existing text.
+|id = {{{id|inaccurate}}}
+}}<noinclude>{{Documentation}}[[Category:Notice Templates]]</noinclude>

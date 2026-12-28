@@ -1,0 +1,39 @@
+Used on machine pages to add an infobox to the right hand side of the article containing useful information about the machine.
+{{Machine
+| title=Ant Pass Dispenser
+| image=Ant Pass Dispenser.png
+| caption=The Ant Pass Dispenser
+| cost={{Cost|Ticket|10}}
+| cooldown=None
+| requirement=20 [[Bees]], less than {{Cost|Ant Pass|10}}
+| location=Behind the [[Ant Gate]], next to the [[Free Ant Pass Dispenser]]
+| usage=Obtaining [[Ant Pass]]es with {{Cost|Ticket}}
+}}
+<pre>
+{{Machine
+| title=Ant Pass Dispenser
+| image=Ant Pass Dispenser.png
+| caption=The Ant Pass Dispenser
+| cost={{Cost|Ticket|10}}
+| cooldown=None
+| requirement=20 [[Bees]], less than {{Cost|Ant Pass|10}}
+| location=Behind the [[Ant Gate]], next to the [[Free Ant Pass Dispenser]]
+| usage=Obtaining [[Ant Pass|Ant Passes]] with {{Cost|Ticket}}
+}}
+</pre>
+<templatedata>
+{"params":
+{
+"title":{"suggested":false,"description":"Displayed at the top of the infobox. default is page name."},
+"image":{"suggested":true},
+"caption":{"suggested":true},
+"cost":{"suggested":false,"description":"Cost of the machine, if applicable"},
+"cooldown":{"suggested":true,"description":"Cooldown of the machine, if applicable"},
+"requirement":{"suggested":true,"description":"Requirement(s) to use the machine"},
+"location":{"suggested":true,"description":"Location of the machine"},
+"usage":{"suggested":true,"description":"Usage of the machine"}
+},
+"sets":[],
+"maps":{}
+}
+</templatedata>

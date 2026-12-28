@@ -1,0 +1,146 @@
+local p = {}
+
+local getArgs = require('Dev:Arguments').getArgs
+local utility = require('Module:Utility')
+
+local data = mw.loadData('Module:Robo Bear Challenge/data')
+local dataFuncs = {}
+dataFuncs.RoundPercent = function(p1)
+	return (p1 - 1) / (data.MAX_ROUND - 1);
+end
+dataFuncs.GetBeeRerollCost = function(p2, p3)
+	local v1 = 4 + 8 * dataFuncs.RoundPercent(p3);
+	return math.floor(v1 + v1 * 0.5 * p2 + 0.5);
+end
+dataFuncs.GetUpgradeRerollCost = function(p4, p5)
+	local v2 = 4 + 8 * dataFuncs.RoundPercent(p5);
+	return math.floor(v2 + v2 * 0.5 * p4 + 0.5);
+end
+
+local sortedOrder = {
+		Common = 1,
+		Rare = 2,
+		Epic = 3,
+		Legendary = 4
+	}
+local cntRarity = 4
+local cmp = function(t, a, b)
+	return sortedOrder[a] < sortedOrder[b]
+end
+local spairs = function(t)
+	return utility.spairs(t, cmp)
+end
+local defaultPrecision = -2
+local round = function(num, digit)
+	if (not digit) then digit = defaultPrecision end
+	return utility.roundToDigit(num, digit)
+end
+
+local function GetRarityPercentageTable(args)
+	local ret = {[[{| class="article-table mw-collapsible mw-collapsed"
+!rowspan="2" | Round
+!colspan="]] .. tostring(cntRarity) .. [[" | <center> Rarity </center>
+|-]]}
+	for rarity, _ in spairs(sortedOrder) do
+		ret[#ret + 1] = "!" .. rarity
+	end
+	
+	for rnd = 1, 25, 1 do
+		ret[#ret + 1] = "|-"
+		ret[#ret + 1] = "|" .. rnd
+		local weightSum = 0
+		local weights = {}
+		for rarity, _ in spairs(sortedOrder) do
+			local minWeight = data.RARITY_CHANCES_MIN[rarity]
+			local maxWeight = data.RARITY_CHANCES_MAX[rarity]
+			local weight = minWeight + (maxWeight - minWeight) * dataFuncs.RoundPercent(rnd)
+			weightSum = weightSum + weight
+			weights[rarity] = weight
+		end
+		for rarity, _ in spairs(sortedOrder) do
+			local probability = (weights[rarity] / weightSum) * 100
+			ret[#ret + 1] = "|" .. round(probability) .."%"
+		end
+	end
+	
+	ret[#ret + 1] = "|}"
+	return table.concat(ret, '\n')
+end
+
+local function GetRarityCostTable(args)
+	local ret = {[[{| class="article-table mw-collapsible mw-collapsed"
+!rowspan="2" | Round
+!colspan="]] .. tostring(cntRarity) .. [[" | <center> Rarity </center>
+|-]]}
+	for rarity, _ in spairs(sortedOrder) do
+		ret[#ret + 1] = "!" .. rarity
+	end
+	
+	for rnd = 1, 25, 1 do
+		ret[#ret + 1] = "|-"
+		ret[#ret + 1] = "|" .. rnd
+		for rarity, range in spairs(data.RARITY_TO_COST) do
+			local minCost, maxCost = range[1], range[2]
+			local multi = 1 + data.MAX_INFLATION * dataFuncs.RoundPercent(rnd)
+			minCost, maxCost = minCost * multi, maxCost * multi
+			ret[#ret + 1] = "|" .. tostring(round(minCost, 0)) .. "-" .. tostring(round(maxCost, 0))
+		end
+	end
+	
+	ret[#ret + 1] = "|}"
+	return table.concat(ret, '\n')
+end
+
+local function GetRarityCostRangeTable(args)
+	local ret = {[[{| class="article-table mw-collapsible mw-collapsed"
+!Rarity
+!Cost lower bound
+!Cost upper bound]]} 
+	for rarity, range in spairs(data.RARITY_TO_COST) do
+		ret[#ret + 1] = "|-"
+		ret[#ret + 1] = "|" .. rarity
+		ret[#ret + 1] = "|" .. tostring(range[1])
+		ret[#ret + 1] = "|" .. tostring(range[2])
+	end
+	ret[#ret + 1] = "|}"
+	return table.concat(ret, '\n')
+end
+
+local function GetRarityWeightTable(args)
+	local ret = {[[{| class="article-table mw-collapsible mw-collapsed"
+!Rarity
+!Weight lower bound
+!Weight upper bound]]} 
+	for rarity, _ in spairs(sortedOrder) do
+		ret[#ret + 1] = "|-"
+		ret[#ret + 1] = "|" .. rarity
+		ret[#ret + 1] = "|" .. tostring(data.RARITY_CHANCES_MIN[rarity])
+		ret[#ret + 1] = "|" .. tostring(data.RARITY_CHANCES_MAX[rarity])
+	end
+	ret[#ret + 1] = "|}"
+	return table.concat(ret, '\n')
+end
+
+function p.main(frame)
+	local args = getArgs(frame, {
+		removeBlanks = true, 
+	})
+	return p._main(args)
+end
+
+local funcs = {
+	GetRarityWeightTable = GetRarityWeightTable,
+	GetRarityCostRangeTable = GetRarityCostRangeTable,
+	GetRarityCostTable = GetRarityCostTable,
+	GetRarityPercentageTable = GetRarityPercentageTable
+}
+
+function p._main(args)
+	local request = args[1] or args["request"]
+	if (request and funcs[request]) then
+		return funcs[request](args)
+	end
+	return error("invalid request")
+end
+
+return p

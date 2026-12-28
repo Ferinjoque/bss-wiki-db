@@ -1,0 +1,10 @@
+<includeonly><templatestyles src="Template:Critical/styles.css"/><div class="CritWrapper"><div class="CritPower">{{{1}}}</div></div></includeonly><noinclude>
+= Usage =
+<code><nowiki>{{ Critical | <text> | <font size> }}</nowiki></code>
+<br>
+Example Code: <code><nowiki>{{ Critical | -2334 Health! | 32px }}</nowiki></code>
+<br>
+Output: {{Critical|-2334 Health!|32px}}
+[[Category:Templates]]
+[[Category:Templates_used_on_any_main_page]]
+</noinclude>

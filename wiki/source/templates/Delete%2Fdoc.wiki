@@ -1,0 +1,46 @@
+<noinclude>{{Documentation/notice}}</noinclude>
+
+
+; Usage
+: Type {{T|Delete|reason}} onto a page to add the notice.
+
+
+{{T|Delete|Fanon content}} results in 
+{{Delete|Fanon content|nocat=1}}
+
+<includeonly><templatedata>
+{
+	"params": {
+		"1": {
+			"label": "delete reason",
+			"description": "Why this template is being added",
+			"example": "aganist rules",
+			"type": "string",
+			"suggested": true,
+			"aliases": [
+				"reason"
+			]
+		},
+		"ID": {
+			"label": "MessageBox collapse ID",
+			"description": "Usually this doesn't need to be changed unless the template is used twice in the same page",
+			"default": "delete",
+			"type": "string"
+		},
+		"nocat": {
+			"label": "strip category",
+			"description": "set to 1 to omit adding Category:Candidates for deletion",
+			"type": "boolean"
+		}
+	},
+	"paramOrder": [
+		"1",
+		"ID",
+		"nocat"
+	],
+	"format": "inline"
+}
+</templatedata></includeonly>
+
+<!-- Insert any TemplateData, categories, interlanguage links, or other data here -->
+<noinclude>[[Category:Template documentation]]</noinclude>

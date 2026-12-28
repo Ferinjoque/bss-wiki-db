@@ -1,0 +1,52 @@
+<infobox>
+  <title source="title1">
+    <default>{{PAGENAME}}</default>
+  </title>
+  <image source="image2">
+    <caption source="caption2"/>
+  </image>
+  <image source="image1">
+    <caption source="caption1"/>
+  </image>
+  <data source="join_date">
+    <label>Join Date</label>
+  </data>
+  <data source="friend_count">
+    <label>Friend Count</label>
+  </data>
+  <data source="favorite_games">
+    <label>Favorite Games</label>
+  </data>
+  <data source="device_he/she_plays_on">
+    <label>Device He/She Plays On</label>
+  </data>
+</infobox>
+<noinclude>
+Example usage:
+<pre>
+{{(Profile) Roblox User
+
+  | title1=Example
+
+  | image2=Example
+
+  | caption2=Example
+
+  | image1=Example
+
+  | caption1=Example
+
+  | join_date=Example
+
+  | friend_count=Example
+
+  | favorite_games=Example
+
+  | device_he/she_plays_on=Example
+
+}}
+</pre>
+<templatedata>
+{"params":{"title1":{"suggested":true},"image2":{"suggested":true},"caption2":{"suggested":true},"image1":{"suggested":true},"caption1":{"suggested":true},"join_date":{"suggested":true},"friend_count":{"suggested":true},"favorite_games":{"suggested":true},"device_he\/she_plays_on":{"suggested":true}},"sets":[],"maps":{}}
+</templatedata>
+</noinclude>

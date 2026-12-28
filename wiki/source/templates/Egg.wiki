@@ -1,0 +1,80 @@
+<includeonly><infobox layout="stacked">
+	<title source="title1">
+		<default>{{PAGENAME}}</default>
+	 </title>
+	 
+	<image source="image1" />
+  
+	<data source="price">
+    	<label>Price</label>
+    	<format>{{{price}}} Robux</format>
+	</data>
+	<header>Chances</header>
+	<group layout="horizontal" show="incomplete">
+		<data source="common">
+	    	<label>Common</label>
+			<format>{{{common}}}%</format>
+			<default>0%</default>
+		</data>
+	    <data source="rare">
+	    	<label>Rare</label>
+			<format>{{{rare}}}%</format>
+			<default>0%</default>
+		</data>
+	    <data source="epic">
+	    	<label>Epic</label>
+	    	<format>{{{epic}}}%</format>
+	    	<default>0%</default>
+		</data>
+	</group>
+	<group layout="horizontal" show="incomplete">
+	    <data source="legendary">
+	    	<label>Legendary</label>
+	    	<format>{{{legendary}}}%</format>
+	    	<default>0%</default>
+		</data>
+		<data source="mythic">
+	    	<label>Mythic</label>
+	    	<format>{{{mythic}}}%</format>
+	    	<default>0%</default>
+		</data>
+	</group>
+	<group layout="horizontal" show="incomplete">
+		<data source="gifted">
+	    	<label>Gifted</label>
+	    	<format>{{{gifted}}}%</format>
+	    	<default>0%</default>
+		</data>
+		<data source="mutated">
+	    	<label>Mutated</label>
+	    	<format>{{{mutated}}}%</format>
+	    	<default>0%</default>
+		</data>
+	</group>
+</infobox></includeonly><noinclude>
+{{Egg
+|title1=Jelly
+|image1=
+<gallery>
+RJ.png|Royal Jelly
+StarJelly.png|Star Jelly
+</gallery>
+|price=1 Royal Jelly: 250,000-1,000,000 Honey, 6 Tickets, or 45 Robux<br />
+10 Royal Jellies: 2,275,000-10,000,000 Honey, 60 Tickets, or 300
+|rare=~70|epic=27|legendary=3|mythic=0.004|gifted=0.4|mutated=0.02}}
+Example usage:
+<pre>
+{{Egg
+|title1=Jelly
+|image1=
+<gallery>
+RJ.png|Royal Jelly
+StarJelly.png|Star Jelly
+</gallery>
+|price=1 Royal Jelly: 250,000-1,000,000 Honey, 6 Tickets, or 45 Robux<br />
+10 Royal Jellies: 2,275,000-10,000,000 Honey, 60 Tickets, or 300
+|rare=~70|epic=27|legendary=3|mythic=0.004|gifted=0.4|mutated=0.02}}
+</pre>
+[[Category:Templates]]
+[[Category:Templates_used_on_any_main_page]]
+</noinclude>

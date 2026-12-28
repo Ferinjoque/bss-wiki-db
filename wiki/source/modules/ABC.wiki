@@ -1,0 +1,18 @@
+p = {}
+
+userList = {
+	"TsunamiTheWindyBee",
+	"Qrupafjzvm"
+}
+
+function p.main(frame)
+	pageName = frame.args[1]
+	for i, v in ipairs(userList) do
+		if pageName == v then
+			return "flex"
+		end
+	end
+	return "none"
+end
+
+return p

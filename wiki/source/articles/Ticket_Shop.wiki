@@ -1,0 +1,33 @@
+{{Datamined|The formula for calculating the cost of buying a ticket.|March 18th, 2026}}
+
+{{Stores|title1=Ticket Shop|image1=TicketShop-0.png|row1=Outside the [[Mountain Top Shop]]}}
+
+{{Redirect|This page is for the shop that sells tickets. For the shop that sells items for tickets, see the [[Ticket Tent]] page.}}
+
+The '''Ticket Shop''' is a [[Shops|shop]] located outside the [[Mountain Top Shop]] to the right of the [[Field Booster]]. It sells {{Cost|Ticket}} for {{Cost|Honey}} in increments of 1, 10, 100, and 500 tickets. It has a similar appearance to other shops like the [[Basic Egg Shop]], [[Royal Jelly Shop]], [[Stinger Shop]] and the [[Treat Shop]], but has a ticket on top, along with its icon on the front and sides. The shop also contains a black semicircle with a grey separator as the vending mechanism, which seems to make it a rotary dispenser. 
+
+The price to buy a ticket goes up with the number of tickets the player has bought. The player can buy at most 100,000 tickets from the shop.
+
+To calculate the price of the next ticket, the below formula can be used, where: 
+* <math>P(n) =</math> the price of the nth ticket the player has bought from the shop;
+* <math>n =</math> the number of tickets the player has already bought
+
+<math>
+P(n) =
+\begin{cases}
+100{,}000 + 1000n^{1.2}, & \text{for } 0 \le n < 500 \\
+100{,}000 + 1000n^{1.7}, & \text{for } 500 \le n \le 50{,}000 \\
+100{,}000{,}000{,}000 + 10{,}000{,}000(n - 50{,}000)^{1.85}, & \text{for } n > 50{,}000
+\end{cases}
+</math>
+
+Alternatively, if less than 50,000 tickets have been bought, [https://docs.google.com/spreadsheets/d/1_5JP_9uZUv7PUqjL76T5orEA3MIHe4R8gLu27L8KJ-A/edit?usp=sharing this linked spreadsheet] can be used to calculate the cost of a number of increments of tickets.
+
+== Trivia ==
+* Before the [[Updates#2018-11-25|2018-11-25 update]], the cost formula was <math>S=n[5000(n-1)+X]</math>, where <math>n</math> is the amount being bought and <math>X</math> is the current ticket price. 
+* The maximum number of tickets a player can buy from the shop was increased from 50,000 to the current 100,000 in an unknown update.
+{{MapNav}}
+[[Category:Shops]]
+[[Category:Locations]]
+[[Category:Machines]]
+[[Category:25 Bee Zone]]

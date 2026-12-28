@@ -1,0 +1,344 @@
+[
+[
+"Regular Mobs > List of Mobs",
+[
+[
+"Mob",
+"Level Range",
+"Fields Defending",
+"Respawn Time"
+],
+[
+"Ladybug",
+"1-3",
+"Mushroom Field / Clover Field / Strawberry Field",
+"5 minutes"
+],
+[
+"Rhino Beetle",
+"1-3, 5",
+"Blue Flower Field / Clover Field / Bamboo Field / Pineapple Patch",
+"5 minutes"
+],
+[
+"Spider",
+"4",
+"Spider Field",
+"30 minutes"
+],
+[
+"Mantis",
+"4-6",
+"Pineapple Patch / Pine Tree Forest",
+"20 minutes"
+],
+[
+"Scorpion",
+"5-6",
+"Rose Field",
+"20 minutes"
+],
+[
+"Werewolf",
+"7",
+"Cactus Field / Pumpkin Patch / Pine Tree Forest",
+"1 hour"
+]
+]
+],
+[
+"Mini-Bosses > List of Mini-Bosses",
+[
+[
+"Mob",
+"Level Range",
+"Location",
+"Main Feature(s)",
+"Respawn Time"
+],
+[
+"Stump Snail",
+"6",
+"Stump Field",
+"Enormous health (30,000,000) / Doesn't damage the player unless the player goes to Stump Snail's head. HP saves.",
+"4 days"
+],
+[
+"Rogue Vicious Bee",
+"1-12",
+"Clover Field / Spider Field / Cactus Field / Rose Field / Mountain Top Field / Pepper Patch",
+"Two different spike attacks. (Targeted, Random.) / Has a stronger gifted version.",
+"Every 10–30 minutes. / Has a higher chance of spawning during Night. / Guaranteed to be spawned if a Night Bell is used."
+],
+[
+"Wild Windy Bee",
+"1-20+",
+"All fields in the main area except Stump Field (although Onett can summon one here) and Ant Field.",
+"Two wind attacks. (Tornado, Wind Gust.)",
+"Can spawn naturally every two in-game Day/Night Cycles or from an offering to the Wind Shrine."
+],
+[
+"Commando Chick",
+"3-25+",
+"Commando Chick's Hideout",
+"One hybrid move (Egg Block/Grenade Attack.) / Throws grenades in the beginning of the battle / Level and health scales. / HP saves.",
+"30 minutes"
+],
+[
+"Snowbear",
+"1-25+",
+"Spider Field",
+"Level and health scales / 1 minute to defeat [no saved HP.] / Limited-time.",
+"Spawns when summoned. Has a one-hour and thirty minute cooldown."
+]
+]
+],
+[
+"Bosses > List of Bosses",
+[
+[
+"Mob",
+"Level Range",
+"Location",
+"Main Feature(s)",
+"Respawn Time"
+],
+[
+"King Beetle",
+"7",
+"King Beetle's Lair",
+"Large health. (2,500.)",
+"1 day"
+],
+[
+"Tunnel Bear",
+"9",
+"White Tunnel",
+"Large health. (10,000.) / One-shot kill.",
+"2 days"
+],
+[
+"Mondo Chick",
+"8",
+"Mountain Top Field",
+"One defensive move. (Egg Block.) / Huge health. (300,000.) / Loses health over time. (333 per second.)",
+"Every hour"
+],
+[
+"Coconut Crab",
+"12",
+"Coconut Field",
+"One projectile attack. (Coconut Attack.) / One physical attack. (Claw Attack.) / Huge health. (250,000.) and defense",
+"1 day and 12 hours"
+],
+[
+"Stick Bug",
+"1-25+",
+"Sunflower Field / Clover Field / Strawberry Field / Bamboo Field / Pineapple Patch / Cactus Field / Pumpkin Patch / Mountain Top Field",
+"Two physical attacks. (Flailing Sticks, Splinter Trap.) / Two summoning attacks. (Stick Nymphs, Spinners.) / Two defensive moves. (Flower Hiding, Defense Totem Building.) / Level and health scales.",
+"Spawns when Stick Bug Challenge is started"
+]
+]
+],
+[
+"Miscellaneous Mobs > List of Miscellaneous Mobs",
+[
+[
+"Mob",
+"Location",
+"Level Range",
+"Passive",
+"Main Feature(s)"
+],
+[
+"Aphids",
+"All fields in the main area that can spawn leaves.",
+"1-20",
+"No",
+"Rage Aphid: Massive damage / Armored Aphid: Greater defense / Diamond Aphid: Greater health"
+],
+[
+"Army Ant",
+"In the Ant Field while an Ant Challenge is active.",
+"1–16",
+"No",
+"Higher defense and targets the player."
+],
+[
+"Bean Bug",
+"Randomly appears in all fields in the main area except Ant Field.",
+"N/A",
+"Yes",
+"Summons Jelly Bean tokens"
+],
+[
+"Cave Monster",
+"Werewolf's Cave",
+"11",
+"No",
+"400 HP / One-shot kill"
+],
+[
+"Cogmower",
+"Any field in the main area except the Ant Field while the Robo Bear Challenge is active.",
+"6-22",
+"No",
+"Passively roams around the field destroying flower patches it passes by although it deals 50 Damage (Increases with level) to the player upon contact with one. / Takes half as much damage from Critical Hits."
+],
+[
+"Cogturret",
+"Any field in the main area except the Ant Field while the Robo Bear Challenge is active.",
+"11–22",
+"No",
+"Shoots a giant cog that destroys flowers and deals 25 damage to the player upon hit. It also deals damage to the player upon contact. / After shooting a cog, it sinks into the ground, rendering it invulnerable as it cannot be targeted or damaged."
+],
+[
+"Escaped Ant",
+"Moves slowly and targets the player. Guards the Puffy Gift Box.",
+"5-7",
+"No",
+"Targets the player and is the only ant to not be found in the Ant Challenge and that drops loot / (Similar to an ant but targets the player) (TBF)"
+],
+[
+"Festive Nymph",
+"Sunflower Field / Clover Field / Strawberry Field / Bamboo Field / Pineapple Patch / Cactus Field / Pumpkin Patch / Mountain Top Field",
+"1-25+",
+"No",
+"A special variant of the Stick Nymph summoned by Stick Bug / Festive Nymphs are only available after finishing Stick Bug's Beesmas Quests. / The player who started the challenge must complete Stick Bug's quest first. / Other players could attack and collect rewards from Festive Nymphs. / Loses health over time."
+],
+[
+"Fire Ant",
+"In the Ant Field while an Ant Challenge is active.",
+"1-16",
+"No",
+"Doesn't target the player. / Leaves a fire trail in its path which lingers for some time."
+],
+[
+"Firefly",
+"Strawberry Field / Spider Field / Bamboo Field / Pineapple Patch / Cactus Field / Rose Field",
+"N/A",
+"Yes",
+"Nighttime only. / Individually creates sparkles on landed flowers. / Groups create various tokens. / In groups of eight."
+],
+[
+"Flying Ant",
+"In the Ant Field during an while an Ant Challenge is active.",
+"1-16",
+"No",
+"Moves fast. / Larger attack range. / Targets the player."
+],
+[
+"Frog",
+"All fields. / Can be spawned outside fields. / Spawned by Tadpole Bee or by using a Box-O-Frogs.",
+"N/A",
+"Yes",
+"Creates bubbles. / Can collect tokens. / Can attack hostile mobs. / Has a stronger gifted version."
+],
+[
+"Giant Ant",
+"In the Ant Field while an Ant Challenge is active.",
+"1-16",
+"No",
+"Large health and damage. / Targets the player."
+],
+[
+"Golden Cogmower",
+"Clover Field, Pineapple Patch, Pumpkin Patch or Mountain Top Field while the Robo Bear Challenge is active. (Has a chance to spawn on Rounds, once on 3, 4, 6; another on 12, 13, 14, 16; and lastly one on 21, 22, 23 or 24)",
+"6-22",
+"No",
+"Is a rare mob that appears in the Robo Bear Challenge. / Spawns only 3 times during a Robo Bear Challenge. / It is the only mob in the Robo Bear Challenge that can drop loot. / It passively roams around the field destroying flower patches it passes by. / It functions similarly to a normal Cogmower. / Takes half as much damage from Critical Hits."
+],
+[
+"Mechsquito",
+"Anywhere (including outside of fields) in the main area while the Robo Bear Challenge is active.",
+"1-24",
+"No",
+"Shoots a barrage of small projectiles at the player that gives Mechsquito Toxin debuff when hit. / Deals damage upon contact."
+],
+[
+"Mega Mechsquito",
+"Anywhere (including outside of fields) in the main area while the Robo Bear Challenge is active.",
+"13-23",
+"No",
+"Shoots a barrage of 6 projectiles at the player that gives Mechsquito Toxin debuff when hit. / Deals damage upon contact. / Has a long cooldown between shots."
+],
+[
+"Puffshroom",
+"All fields in the main area except the Ant Field.",
+"1-30",
+"Yes",
+"Summoned by Planters or naturally at quarter past and to, come in different rarities. / Require collecting pollen to defeat. / Rewards and pollen scale up by level and rarity."
+],
+[
+"Party Cogmower",
+"All fields in the main area except for Coconut Field and Ant Field. Summoned through initiating a Robo Party by a player or Onett.",
+"1-28",
+"No",
+"Is a version of Cogmowers exclusive to the Robo Party."
+],
+[
+"Party Cogturret",
+"All fields in the main area except for Coconut Field and Ant Field. Summoned through initiating a Robo Party by a player or Onett (Exclusive in Rank 5+).",
+"5-27",
+"No",
+"Shoots a giant cog that destroys flowers and deals damage to the player upon hit. It also deals damage to the player upon contact. / After shooting a cog, it sinks into the ground, rendering it invulnerable as it cannot be targeted or damaged."
+],
+[
+"Party Mechsquito",
+"All fields in the main area except for Coconut Field and Ant Field. Summoned through initiating a Robo Party by a player or Onett.",
+"1-28",
+"No",
+"Shoots a barrage of small projectiles at the player that gives Mechsquito Toxin debuff when hit. / Deals damage upon contact."
+],
+[
+"Party Mega Mechsquito",
+"All fields in the main area except for Coconut Field and Ant Field. Summoned through initiating a Robo Party by a player or Onett (Exclusive in Rank 15+).",
+"11-27",
+"No",
+"Shoots a barrage a barrge of 6 projectiles at the player that gives Mechsquito Toxin debuff when hit. Deals damage upon contact. / Has a long cooldown between shots."
+],
+[
+"Regular Ant",
+"In the Ant Field while an Ant Challenge is active.",
+"1-16",
+"No",
+"Doesn't target the player."
+],
+[
+"Stick Nymph",
+"Sunflower Field / Clover Field / Strawberry Field / Bamboo Field / Pineapple Patch / Cactus Field / Pumpkin Patch / Mountain Top Field",
+"1-25+",
+"No",
+"Only summoned by Stick Bug. / Health scales as Stick Bug levels up. / Loses health over time."
+],
+[
+"Zombie",
+"Retro Swarm Challenge",
+"1-25+",
+"No",
+"Targets nearby players, but does not jump at the player. / If no player is nearby, walks in a straight line to the hives."
+],
+[
+"Slime",
+"Retro Swarm Challenge",
+"1-25+",
+"No",
+"Rolls in a straight line to the hives, ignoring all players."
+],
+[
+"Brick Bloom",
+"Any field in the Retro Swarm Challenge",
+"1-25+",
+"Yes",
+"Require collecting pollen to defeat. / Rewards Bricks for all players in the server when defeated in the form of tokens. / Rewards and pollen scale up by level."
+],
+[
+"Bloom",
+"Any field in the main area and Hub Field",
+"1-25+",
+"Yes",
+"Requires collecting pollen to defeat. / Spreads petals around itself when defeated, which can be collected for buffs."
+]
+]
+]
+]

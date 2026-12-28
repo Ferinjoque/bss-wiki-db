@@ -1,0 +1,64 @@
+<includeonly>
+<infobox>
+  <title source="PlanterStuff"/>
+  <image source="image1">
+    <caption source="caption-image1"/>
+  </image>
+  <group>
+    <header source="best">Best</header>
+    <data source="best_planter:">
+      <label>Best Planter:</label>
+    </data>
+    <data source="best_field:">
+      <label>Best Field:</label>
+    </data>
+    <data source="bonuses:">
+      <label>Bonuses:</label>
+    </data>
+  </group>
+  <group collapse="open">
+    <header source="alternatives:">Alternatives:</header>
+    <data source="altenative_planter(s)">
+      <label>Altenative Planter(s)</label>
+    </data>
+    <data source="alternative_field(s)">
+      <label>Alternative Field(s)</label>
+    </data>
+    <data source="bonuses">
+      <label>Bonuses</label>
+    </data>
+  </group>
+</infobox>
+</includeonly>
+<noinclude>
+Example usage:
+{{PLANTER STUFF AAAAA
+  | PlanterStuff=Example
+  | image1=Example.jpg
+  | caption-image1=Example
+  | best=Example
+  | best_planter:=Example
+  | best_field:=Example
+  | bonuses:=Example
+  | alternatives:=Example
+  | altenative_planter(s)=Example
+  | alternative_field(s)=Example
+  | bonuses=Example}}
+<pre>
+{{PLANTER STUFF AAAAA
+  | PlanterStuff=Example
+  | image1=Example.jpg
+  | caption-image1=Example
+  | best=Example
+  | best_planter:=Example
+  | best_field:=Example
+  | bonuses:=Example
+  | alternatives:=Example
+  | altenative_planter(s)=Example
+  | alternative_field(s)=Example
+  | bonuses=Example}}
+</pre>
+<templatedata>
+{"params":{"PlanterStuff":{"suggested":true},"image1":{"suggested":true},"caption-image1":{"suggested":true},"best":{"suggested":true},"best_planter:":{"suggested":true},"best_field:":{"suggested":true},"bonuses:":{"suggested":true},"alternatives:":{"suggested":true},"altenative_planter(s)":{"suggested":true},"alternative_field(s)":{"suggested":true},"bonuses":{"suggested":true}},"sets":[],"maps":{}}
+</templatedata>
+</noinclude>

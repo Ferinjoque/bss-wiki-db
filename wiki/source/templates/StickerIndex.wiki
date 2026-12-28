@@ -1,0 +1,94 @@
+<!--==Sticker Index==--><noinclude>
+If you would like to update sticker obtainment or add sticker obtainment methods, you may edit the Lua module that hosts your sticker type's data.
+*[[Module:Sticker Index/Cub]]
+*[[Module:Sticker Index/Hive]]
+*[[Module:Sticker Index/Voucher]]
+*[[Module:Sticker Index/Sticker]]
+</noinclude>
+<div class="IndexJS mw-collapsible" id="mw-customcollapsible-IndexJS">
+<div class="IndexLoading">
+The Sticker Index is loading.
+
+If this is taking too long, please check if you have JavaScript enabled or <span class="IndexSwitchMode mw-customtoggle-IndexJS mw-customtoggle-IndexSimple">use the simple version</span>.
+</div>
+<div class="IndexBody" style="display:none;">
+''If you want to use the table version instead for any reason, you can <span class="IndexSwitchMode mw-customtoggle-IndexJS mw-customtoggle-IndexSimple">click here</span>.''
+
+<div class="IndexFilter"></div>
+<div style="position:relative;width:100%;text-align:center">
+<span class="IndexFilterButton mw-customtoggle-IndexFilterOptions">More filter options...</span><div class="IndexFilterPanel mw-collapsible mw-collapsed" id="mw-customcollapsible-IndexFilterOptions">
+<div class="IndexFilterTabs"><span class="IndexFilterButton toggleall-IndexFilterTabs" id="alltoggle-IndexFilterEvent">Event</span><span class="IndexFilterButton toggleall-IndexFilterTabs" id="alltoggle-IndexFilterType">Type</span><span class="IndexFilterButton toggleall-IndexFilterTabs" id="alltoggle-IndexFilterMethod">Method</span></div>
+<div class="IndexFilterCheckboxes">
+<div class="IndexFilterCheckboxBox IndexScrollbar" style="flex-grow:1">
+<div class="IndexFilterEvent collapseall-IndexFilterTabs" id="allcollapse-IndexFilterEvent"><div class="IndexEventCheckboxes"></div></div>
+<div class="IndexFilterType collapseall-IndexFilterTabs" id="allcollapse-IndexFilterType"><div class="IndexTypeCheckboxes"></div></div>
+<div class="IndexFilterMethod collapseall-IndexFilterTabs" id="allcollapse-IndexFilterMethod"><div class="IndexMethodCheckboxes"></div></div>
+</div>
+<div class="IndexFilterSuffixCheckboxes">
+<div style="border:2px solid black;display:flex;flex-wrap:wrap;justify-content:space-evenly"><span class="IndexFilterButton toggleall-IndexFilterSuffixes" id="alltoggle-IndexFilterRarity">Rarity</span><span class="IndexFilterButton toggleall-IndexFilterSuffixes" id="alltoggle-IndexFilterEgg">Egg</span><span class="IndexFilterButton toggleall-IndexFilterSuffixes" id="alltoggle-IndexFilterPuff">Puff</span><span class="IndexFilterButton toggleall-IndexFilterSuffixes" id="alltoggle-IndexFilterTreat">Treat</span><span class="IndexFilterButton toggleall-IndexFilterSuffixes" id="alltoggle-IndexFilterField">Field</span><span class="IndexFilterButton toggleall-IndexFilterSuffixes" id="alltoggle-IndexFilterBee">Bee</span><span class="IndexFilterButton toggleall-IndexFilterSuffixes" id="alltoggle-IndexFilterTool">Tool</span><span class="IndexFilterButton toggleall-IndexFilterSuffixes" id="alltoggle-IndexFilterPlanter">Planter</span><span class="IndexFilterButton toggleall-IndexFilterSuffixes" id="alltoggle-IndexFilterBear">Bear</span><span class="IndexFilterButton toggleall-IndexFilterSuffixes" id="alltoggle-IndexFilterMob">Mob</span><span class="IndexFilterButton toggleall-IndexFilterSuffixes" id="alltoggle-IndexFilterChallenge">Challenge</span></div>
+<div class="IndexChanceCheckboxes IndexFilterCheckboxBox IndexScrollbar collapseall-IndexFilterSuffixes collapseall-IndexFilterTabs" id="allcollapse-IndexFilterRarity"></div>
+<div class="IndexEggCheckboxes IndexFilterCheckboxBox IndexScrollbar collapseall-IndexFilterSuffixes collapseall-IndexFilterTabs" id="allcollapse-IndexFilterEgg"></div>
+<div class="IndexPuffCheckboxes IndexFilterCheckboxBox IndexScrollbar collapseall-IndexFilterSuffixes collapseall-IndexFilterTabs" id="allcollapse-IndexFilterPuff"></div>
+<div class="IndexTreatCheckboxes IndexFilterCheckboxBox IndexScrollbar collapseall-IndexFilterSuffixes collapseall-IndexFilterTabs" id="allcollapse-IndexFilterTreat"></div>
+<div class="IndexFieldCheckboxes IndexFilterCheckboxBox IndexScrollbar collapseall-IndexFilterSuffixes collapseall-IndexFilterTabs" id="allcollapse-IndexFilterField"></div>
+<div class="IndexBeeCheckboxes IndexFilterCheckboxBox IndexScrollbar collapseall-IndexFilterSuffixes collapseall-IndexFilterTabs" id="allcollapse-IndexFilterBee"></div>
+<div class="IndexToolCheckboxes IndexFilterCheckboxBox IndexScrollbar collapseall-IndexFilterSuffixes collapseall-IndexFilterTabs" id="allcollapse-IndexFilterTool"></div>
+<div class="IndexPlanterCheckboxes IndexFilterCheckboxBox IndexScrollbar collapseall-IndexFilterSuffixes collapseall-IndexFilterTabs" id="allcollapse-IndexFilterPlanter"></div>
+<div class="IndexBearCheckboxes IndexFilterCheckboxBox IndexScrollbar collapseall-IndexFilterSuffixes collapseall-IndexFilterTabs" id="allcollapse-IndexFilterBear"></div>
+<div class="IndexMobCheckboxes IndexFilterCheckboxBox IndexScrollbar collapseall-IndexFilterSuffixes collapseall-IndexFilterTabs" id="allcollapse-IndexFilterMob"></div>
+<div class="IndexChallengeCheckboxes IndexFilterCheckboxBox IndexScrollbar collapseall-IndexFilterSuffixes collapseall-IndexFilterTabs" id="allcollapse-IndexFilterChallenge"></div>
+</div>
+</div>
+</div>
+</div>
+{| class="IndexTable"
+|-
+| class="IndexTableBox" style="width:55%" |
+<div class="IndexBox IndexScrollbar">
+<div class="IndexButtonTitle"> [[File:Images-ccat_iconsmall_cub.png|link= ]]  Cub Skins  [[File:Images-ccat_iconsmall_cub.png|link= ]] </div><br>
+{{#invoke:Sticker Index|main|Cub|Buttons}}<br>
+<div class="IndexButtonTitle"> [[File:Ccat_iconsmall_hive.png|link= ]]  Hive Skins  [[File:Ccat_iconsmall_hive.png|link= ]] </div><br>
+{{#invoke:Sticker Index|main|Hive|Buttons}}<br>
+<div class="IndexButtonTitle"> [[File:Ccat iconsmall voucher.png|link= ]]  Vouchers  [[File:Ccat iconsmall voucher.png|link= ]] </div><br>
+{{#invoke:Sticker Index|main|Voucher|Buttons}}<br>
+<div class="IndexButtonTitle"> [[File:Ccat_iconsmall_sticker.png|link= ]]  Hive Stickers  [[File:Ccat_iconsmall_sticker.png|link= ]] </div><br>
+{{#invoke:Sticker Index|main|Sticker|Buttons}}<br>
+</div>
+| class="IndexTableBox" style="width:45%" |
+<div class="IndexBox IndexScrollbar">
+{{#invoke:Sticker Index|main|Cub|Info}}
+{{#invoke:Sticker Index|main|Hive|Info}}
+{{#invoke:Sticker Index|main|Voucher|Info}}
+{{#invoke:Sticker Index|main|Sticker|Info}}
+</div>
+|}
+</div>
+</div>
+<div class="IndexSimple mw-collapsible mw-collapsed" id="mw-customcollapsible-IndexSimple" style="display:none">
+''Note: The Sticker Index does not work well on mobile devices, so a table version is presented instead.'' 
+
+<div class="IndexSimple" style="display:none">''If you want to use the Sticker Index, you may need to switch to a desktop device, or if available, use the desktop view feature on your mobile device (note that this is not well-supported).''</div>
+
+<div class="IndexJS">''If you want to use the Index version instead for any reason, you can <span class="IndexSwitchMode mw-customtoggle-IndexJS mw-customtoggle-IndexSimple">click here</span>.''</div>
+{{Tabber
+|Cub Skins|{{Main|Cub Buddy}}
+'''Cub Skins''' were added on December 23, 2019, and can be obtained in many ways.
+
+{{#invoke:Sticker Index|main|Cub|Table}}
+
+|Hive Skins|'''Hive Skins''' were added on January 12, 2024, and can be obtained in many ways.
+
+{{#invoke:Sticker Index|main|Hive|Table}}
+
+|Vouchers|'''Vouchers''' were added on May 23, 2024, and can be obtained in many ways. Vouchers can be "redeemed" by clicking the green "Use" button in the Sticker Book.
+
+{{#invoke:Sticker Index|main|Voucher|Table}}
+
+|Stickers|'''Stickers''' were added on January 12, 2024, and can be obtained in many ways.
+
+They can be placed on your hive or added to the Sticker Stack.
+
+{{#invoke:Sticker Index|main|Sticker|Table}}
+}}
+</div>
+<noinclude>[[Category:Templates]] [[Category:Templates_used_on_any_main_page]]</noinclude>

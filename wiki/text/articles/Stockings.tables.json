@@ -1,0 +1,15 @@
+[
+[
+"Drops",
+[
+[
+"Beequips (1 per use)",
+"Other items (2 per use)"
+],
+[
+"The range of the quality of the beequip can be found with the below steps: / Let cnt be the number of bees the player has at the time of claiming. / m / i / d / d / l / e / = / c / n / t / 50 / {\\displaystyle middle={\\frac {cnt}{50}}} / , clamped between 0 and 1. / The quality of the beequip is between / 0.1 / × / m / i / d / d / l / e / 1.5 / {\\displaystyle 0.1\\times middle^{1.5}} / and / 0.5 / + / 0.4 / × / m / i / d / d / l / e / 1.5 / {\\displaystyle 0.5+0.4\\times middle^{1.5}} / . / 1 Beesmas Top (~29.66%) / 1 Warm Scarf (~29.66%) / 1 Single Mitten (~19.77%) / 1 Elf Cap (~19.77%) / 1 Electric Candle (~0.99%) / 1 Bubble Light (~0.1%) / 1 Toy Drum (~0.05%) / 1 Beesmas Tree Hat (~0.0005%)",
+"1 Ticket (~18.51%) / 1 Micro-Converter (~18.51%) / 1 Field Dice (~14.81%) / 1 Royal Jelly (~11.1%) / 5 Gumdrops (~11.1%) / 1 Magic Bean (~7.4%) / 1 Oil (~3.7%) / 1 Enzymes (~3.7%) / 1 Red Extract (~3.7%) / 1 Blue Extract (~3.7%) / 10 Moon Charms (~3.7%) / Critter In A Stocking Sticker (~0.07%) / 1 Silver Egg (~0.07%) / 1 Gold Egg (~0.04%) / 1 Night Bell (~0.04%) / 1 Box-O-Frogs (~0.02%) / 1 Diamond Egg (~0.004%) / 1 Festive Bean (~0.001%) / 1 Mythic Egg (~0.0004%) / 1 Star Treat (~4.0E-5%)"
+]
+]
+]
+]

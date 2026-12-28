@@ -1,0 +1,33 @@
+{{Consumables|image=Nectar Shower Vial.png|description=Grants 4 hours of all Nectar types to every player in the server!|cooldown=5 Seconds|cap=10}}
+The {{Color|Nectar Shower Vial}} is a consumable [[Nectar Vial|nectar vial]] [[Items|item]] that was added in the [[Updates#2024-12-25|2024-12-25 update]]. Once used, it grants 4 hours of [[Nectar|all nectar]] [[Buffs & Debuffs|buffs]] to every player in the server.
+
+When one is used, a message pops up saying {{Notification|Sticker|(Username) has popped open a Nectar Shower Vial!|17}} for every player in the server. 
+
+== Ways to Obtain ==
+* As a stack reward for adding certain [[sticker]]s to the [[Sticker Stack]]:
+** The {{Cost|Offline Voucher|||0}} rewards {{Cost|Nectar Shower Vial|1}}.
+* Purchasing the Season's Sharing Bundle from [[Bee Bear's Catalog]] for {{Cost|Snowflake|600}} and {{Cost|Gingerbread Bear|60}} grants {{Cost|Nectar Shower Vial|1}} and other items.
+* Purchasing the Feelin' Festive Pack for {{Cost|Robux|800}} grants {{Cost|Nectar Shower Vial|5}} and other items.
+* Completing [[Spirit Bear]]'s Galentine Shrine quest in Beesmas 2025 rewards {{Cost|Nectar Shower Vial|1}} and other items.
+* Completing [[Dapper Bear]]'s Sticker Style quest rewards {{Cost|Nectar Shower Vial|1}} and other items.
+
+===Outdated Ways===
+* Purchasing the Royal Winter Wonder Haul (Expired April 30, 2025) for {{Cost|Robux|4,500}} granted {{Cost|Nectar Shower Vial|10}} and other items.
+* Completing [[Bee Bear]]'s "Cheering Up Gloomy Cub (4/5): Material Things?" rewarded {{Cost|Nectar Shower Vial|3}}.
+* Completing [[Bubble Bee Man]]'s "BBM's Naughty List" during Winter Beesmas 2024 rewarded {{Cost|Nectar Shower Vial|7}}.
+* Purchasing the Cyber Monday Mythic Pack for {{Cost|Robux|1000}} granted {{Cost|Nectar Shower Vial|5}} and other items.
+
+== Gallery ==
+<gallery>
+File:NectarShowerVialInventory.png|{{Cost|Nectar Shower Vial|10}} in a player's inventory.
+File:Nectar Shower Vial Animation.gif|Using a {{Cost|Nectar Shower Vial||4=1}}.
+</gallery>
+
+== Trivia ==
+* This item and the {{Cost|Nectar Tester|4=0}} are the only items that grant more than one type of nectar buff.
+* This and {{Cost|Snowflake|4=0}} are the only [[:Category:Consumables|consumable items]] that '''directly''' grant buff(s) to all players in the server.
+** This is the only [[Nectar Vial]] that grants other players nectar.
+[[Category:Items]]
+[[Category:Consumables]]
+[[Category:Nectar Vials]]
+[[Category:Inventory]]

@@ -1,0 +1,86 @@
+<div style="background:{{#switch:{{{color}}}|Red=\#EF9A9A|Blue=\#90CAF9|Colorless=\#EEEEEE|#Default=\#e3dab0}}">
+<table class="infobox" style="font-size:12px; color:white; width:300px; background:{{#switch:{{{color}}}|Red=\#EF9A9A|Blue=\#90CAF9|Colorless=\#EEEEEE|Colorless=\#EEEEEE|#Default=\#e3dab0}};padding:0; border:none; color:#000;">
+<tr>
+<td colspan=3 style="background-color:{{#switch:{{{rarity}}}|Event=\#337800|Rare=\#fff|Epic=\#FFD500|Legendary=\#00ced8|Mythic=\#a0a0ec|#Default=\#ceab10}}; font-size:2vh; text-align: center; padding: 15px 0; color:{{#switch:{{{rarity}}}|Event=\#fff|#Default=\#000}}">'''{{{beename}}}'''</td>
+</tr><tr>
+<td colspan="3">
+{{#tag:tabber|
+Original= <center>
+<span style="font-size:18px;">Original</span>
+[[File:{{{image-orig}}}|150px]] </center>
+{{{!}} class="infobox" style="font-size:12px; color:white; width:300px; background:{{#switch:{{{color}}}|Red=\#EF9A9A|Blue=\#90CAF9|Colorless=\#EEEEEE|Colorless=\#EEEEEE|#Default=\#e3dab0}};padding:0; border:none; color:#000;"
+
+{{!}}-
+{{!}}colspan=3 style="text-align:center"{{!}}''"{{{description|Insert description here}}}"''
+{{!}}-
+{{!}}colspan=3 {{!}}'''Rarity''' <br /> {{{rarity|Insert rarity of the bee}}}
+{{!}}-
+{{!}}colspan=3 {{!}}'''Color''' <br /> {{{color|Color group of the bee}}}
+{{!}}-
+{{!}}style="padding:5px 0; text-align:center; background-color:{{#ifeq:{{{collect|2.5}}}|2.5| |{{#ifexpr:{{{collect|2.5}}} > 2.5|\#77e278|\#e2777d}}}}"{{!}}'''Collect''' <br/> {{{collect}}} in {{{collecttime}}} seconds
+{{!}}style="padding:5px 0; text-align:center; background-color:{{#ifeq:{{{convert|20}}}|20| |{{#ifexpr:{{{convert|20}}} > 20|\#77e278|\#e2777d}}}}"{{!}}'''Convert''' <br/> {{{convert}}} in {{{converttime}}} seconds
+{{!}}}
+{{{!}} class="infobox" style="font-size:12px; position:relative; top:-10px;color:white; width:300px; background:{{#switch:{{{color}}}|Red=\#EF9A9A|Blue=\#90CAF9|Colorless=\#EEEEEE|#Default=\#e3dab0}};padding:0; border:none; color:#000;"
+{{!}}-
+{{!}}style="padding:5px 0; text-align:center; background-color:{{#switch:{{{energylabel}}}|more=\#77e278|less=\#e2777d|#Default= }}"{{!}}'''Energy''' <br/> {{{energy}}}
+{{!}}style="padding:5px 0; text-align:center; background-color:{{#ifeq:{{{speed|14}}}|14| |{{#ifexpr:{{{speed|14}}} > 14|\#77e278|\#e2777d}}}}"{{!}}'''Speed''' <br/> {{{speed}}}
+{{!}}style="padding:5px 0; text-align:center; background-color:{{#ifeq:{{{attack|1}}}|1| |{{#ifexpr:{{{attack|1}}} > 1|\#77e278|\#e2777d}}}}"{{!}}'''Attack''' <br/> {{{attack}}}
+{{!}}-
+{{!}}colspan=3 style="text-align:center; background-color:{{#switch:{{{rarity}}}|Event=\#337800|Rare=\#fff|Epic=\#FFD500|Legendary=\#00ced8|Mythic=\#a0a0ec|#Default=\#ceab10}}; color:{{#switch:{{{rarity}}}|Event=\#fff|#Default=\#000}}"{{!}}COLOR SCHEME
+{{!}}-
+{{!}}colspan=3{{!}}<table align=center>
+    <tr>
+<td><!--1--><div style="background:{{{skincolor1|#FFF}}}; padding:42.5px 24px; color:#000; float:left; border-radius:10px 0 0 0"> </div>
+<!--2--><div style="background:{{{skincolor2|#000}}}; padding:42.5px 23px; color:#000; float:left"> </div>
+<!--3--><div style="background:{{{skincolor3|#FFF}}}; padding:42.5px 24px; color:#000; float:left;  border-radius:0 10px 0 0"> </div>
+<p style="margin:0"><br style="clear: left; padding:0" /></p>
+        <div style="background:#FFF; padding:5px 0 5px 10px; color:#000; margin:0 auto; border-radius:0 0 10px 10px">
+<p style="margin:0 auto; font-weight:700; font-size:150%; font-family:Source Sans Pro">Skin</p>
+<p style="margin:0 auto;font-size: 90%; height: 15px; line-height: 150%;">{{{skincolor1|#FFF}}}</p>
+<p style="margin:0 auto;font-size: 90%;height: 15px; line-height: 100%;">{{{skincolor2|#000}}}</p>
+<p style="margin:0 auto;font-size: 90%;height: 15px; line-height: 50%;">{{{skincolor3|#FFF}}}</p></div>
+</tr>
+</table>
+{{!}}}
+{{!}}-{{!}}
+Gifted= <center>
+<span style="font-size:18px;">Gifted</span>
+__NOEDITSECTION__
+[[File:{{{image-gifted}}}|150px]] </center>
+{{{!}} class="infobox" style="font-size:12px; color:white; width:300px; background:{{#switch:{{{color}}}|Red=\#EF9A9A|Blue=\#90CAF9|Colorless=\#EEEEEE|#Default=\#e3dab0}};padding:0; border:none; color:#000;"
+
+{{!}}-
+{{!}}colspan=3 style="text-align:center"{{!}}''"{{{description|Insert description here}}}"''
+{{!}}-
+{{!}}colspan=3 {{!}}'''Rarity''' <br /> {{{rarity|Insert rarity of the bee}}}
+{{!}}-
+{{!}}colspan=3 {{!}}'''Color''' <br /> {{{color|Color group of the bee}}}
+{{!}}-
+{{!}}style="padding:5px 0; text-align:center; background-color:{{#ifeq:{{{collect|2.5}}}|2.5| |{{#ifexpr:{{{collect|2.5}}} > 2.5|\#77e278|\#e2777d}}}}"{{!}}'''Collect''' <br/> {{#expr: ceil({{{collect|99}}}*1.5) }} in {{{collecttime}}} seconds
+{{!}}style="padding:5px 0; text-align:center; background-color:{{#ifeq:{{{convert|20}}}|20| |{{#ifexpr:{{{convert|20}}} > 20|\#77e278|\#e2777d}}}}"{{!}}'''Convert''' <br/> {{#expr: ceil({{{convert|99}}}*1.5) }} in {{{converttime}}} seconds
+{{!}}}
+{{{!}} class="infobox" style="font-size:12px; color:white; position:relative; top:-10px; width:300px; background:{{#switch:{{{color}}}|Red=\#EF9A9A|Blue=\#90CAF9|Colorless=\#EEEEEE|#Default=\#e3dab0}};padding:0; border:none; color:#000;"
+{{!}}-
+{{!}}style="padding:5px 0; text-align:center; background-color:{{#switch:{{{energylabel}}}|more=\#77e278|less=\#e2777d|#Default= }}"{{!}}'''Energy''' <br/> {{{energy}}}
+{{!}}style="padding:5px 0; text-align:center; background-color:{{#ifeq:{{{speed|14}}}|14| |{{#ifexpr:{{{speed|14}}} > 14|\#77e278|\#e2777d}}}}"{{!}}'''Speed''' <br/> {{{speed}}}
+{{!}}style="padding:5px 0; text-align:center; background-color:{{#ifeq:{{{attack|1}}}|1| |{{#ifexpr:{{{attack|1}}} > 1|\#77e278|\#e2777d}}}}"{{!}}'''Attack''' <br/> {{#expr: ceil({{{attack|5}}}*1.5) }}
+{{!}}-
+{{!}}colspan=3 style="text-align:center; background-color:{{#switch:{{{rarity}}}|Event=\#337800|Rare=\#fff|Epic=\#FFD500|Legendary=\#00ced8|Mythic=\#a0a0ec|#Default=\#ceab10}}; color:{{#switch:{{{rarity}}}|Event=\#fff|#Default=\#000}}"{{!}}COLOR SCHEME
+{{!}}-
+{{!}}style="background:{{#switch:{{{color}}}|Red=\#EF9A9A|Blue=\#90CAF9|Colorless=\#EEEEEE|#Default=\#e3dab0}}" colspan=3{{!}}<table align=center>
+    <tr>
+<td><!--1--><div style="background:{{{giftedcolor1|#000}}}; padding:42.5px 24px; color:#000; float:left; border-radius:10px 0 0 0"> </div>
+<!--2--><div style="background:{{{giftedcolor2|#FFF}}}; padding:42.5px 23px; color:#000; float:left"> </div>
+<!--3--><div style="background:{{{giftedcolor3|#000}}}; padding:42.5px 24px; color:#000; float:left;  border-radius:0 10px 0 0"> </div>
+<p style="margin:0"><br style="clear: left; padding:0" /></p>
+        <div style="background:#FFF; padding:5px 0 5px 10px; color:#000; margin:0 auto; border-radius:0 0 10px 10px">
+<p style="margin:0 auto; font-weight:700; font-size:150%; font-family:Source Sans Pro">Skin</p>
+<p style="margin:0 auto;font-size: 90%; height: 15px; line-height: 150%;">{{{giftedcolor1|#000}}}</p>
+<p style="margin:0 auto;font-size: 90%;height: 15px; line-height: 100%;">{{{giftedcolor2|#FFF}}}</p>
+<p style="margin:0 auto;font-size: 90%;height: 15px; line-height: 50%;">{{{giftedcolor3|#000}}}</p></div>
+</tr>
+</table>
+{{!}}}
+}}
+</tr></table>
+</div>

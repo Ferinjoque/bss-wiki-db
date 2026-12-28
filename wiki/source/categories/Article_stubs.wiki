@@ -1,0 +1,4 @@
+This category houses all '''article stubs''', or simply '''stubs'''. These pages usually consist of new content released recently, and therefore has limited research/information about them. All pages within this category have [[Template:Stub|this]] template at the top. You can help out the wiki by pushing out new information, either in the comments, or editing the page itself.
+
+NOTE: This category does not house existing pages that received major changes. Those pages don't have their own category, but they use [[Template:Update|this]] template instead, rather than the Stub.
+[[Category:{{SITENAME}}]]

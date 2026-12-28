@@ -1,0 +1,48 @@
+<noinclude>{{Documentation/notice}}</noinclude>
+
+
+; Usage
+: Type {{T|Datamined}} onto a page to add the notice. To add specifics, type {{T|Datamined|what was datamined|date of collection}}.
+
+
+{{T|Datamined}} results in 
+{{Datamined}}
+
+{{T|Datamined|Beequip chances|July 15th, 2025}} results in 
+{{Datamined|Beequip chances|July 15th, 2025|id=1}}
+
+<includeonly><templatedata>
+{
+	"params": {
+		"1": {
+			"label": "datamined information",
+			"description": "what was datamined",
+			"example": "beequip stat chance",
+			"type": "string",
+			"suggested": true
+		},
+		"2": {
+			"label": "file datamine date",
+			"description": "the date that the files were extracted",
+			"example": "February 26th, 2026",
+			"type": "date",
+			"suggested": true
+		},
+		"ID": {
+			"label": "MessageBox collapse ID",
+			"description": "Usually this doesn't need to be changed unless the template is used twice in the same page",
+			"default": "datamined",
+			"type": "string"
+		}
+	},
+	"paramOrder": [
+		"1",
+		"2",
+		"ID"
+	],
+	"format": "inline"
+}
+</templatedata></includeonly>
+
+<!-- Insert any TemplateData, categories, interlanguage links, or other data here -->
+<noinclude>[[Category:Template documentation]]</noinclude>

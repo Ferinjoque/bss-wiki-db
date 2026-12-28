@@ -1,0 +1,30 @@
+{{Beequip}}
+__TOC__
+A {{Color|Bead Lizard}} is a [[Bond|level]] 9 [[Beequip]]. It has an equip limit of one. There is no color requirement. It can only be equipped to [[Bees/Common|common]] or [[Bees/Rare|rare]] [[bees]].
+
+{{clear}}
+== Possible Stats ==
+{{BeequipStatsTable}}
+== Probabilities ==
+The tables below give the probability of a stat of Thimble falling within a given range, and being upgraded within a given range by a wax point. Note that only stats that have a range of base/upgrade stats are shown. 
+
+For smaller ranges, see [[/Probability|the linked subpage]].
+
+{{#invoke:Beequip Stats|main|GetProbabilityTables|Bead Lizard|true}}
+
+==Ways to Obtain== 
+*As a very rare drop from the {{Cost|Tacky Planter|4=0}}.
+*As a very rare drop from the {{Cost|Pesticide Planter|4=0}}.
+*As a very rare drop from the {{Cost|Petal Planter|4=0}}.
+*As a product available for purchase in [[Dapper Bear's Shop]].
+
+==Gallery==
+<gallery>
+File:BeadLizard2.png|Two {{Cost|Bead Lizard|}} in the Beequip Storage.
+File:BeadLizard3.png|A {{Cost|Bead Lizard|||0}} equipped to a Brave Bee.
+</gallery>
+[[Category:Beequips]]
+[[Category:Items]]
+[[zh-tw:串珠蜥蜴]]
+{{Items}}
+[[Category:Inventory]]

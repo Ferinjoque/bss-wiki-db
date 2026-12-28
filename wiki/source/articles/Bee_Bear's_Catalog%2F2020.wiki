@@ -1,0 +1,126 @@
+==2020==
+{{RemovedContent}}
+{{Tabber
+|Bundles|{{{!}} class{{=}}"article-table"
+{{!}}-
+!Bundle
+!Price
+!Gives
+{{!}}-
+{{!}}[[File:Gingerbread Cub.png|50x50px|center]]<div style{{=}}"text-align: center;">Gingerbread Cub Bundle
+{{!}}{{Cost|Gingerbread Bear|250}}
+{{!}}{{Cost|Gingerbread Cub|1}}<br>
+{{Cost|Cub Buddy|1}}<br>
+{{Cost|Star Treat|4=0}} ({{Cost|Star Treat|2}} if the player who purchased this already owned a [[Cub Buddy]])
+{{!}}-
+{{!}}[[File:Field Dice.png|50px|center]]<div style{{=}}"text-align: center;">Booster Bundle
+{{!}}{{Cost|Snowflake|50}}<br>
+{{Cost|Gingerbread Bear|3}}
+{{!}}{{Cost|Field Dice|5}}<br>
+{{Cost|Oil|3}}<br>
+{{Cost|Glue|1}}
+{{!}}-
+{{!}}[[File:Warm Scarf.png|50px|center]]<div style{{=}}"text-align: center;">Cozy Bundle
+{{!}}{{Cost|Snowflake|150}}<br>
+{{Cost|Gingerbread Bear|5}}
+{{!}}{{Cost|Warm Scarf|1}}<br>
+{{Cost|Red Extract|25}}<br>
+1 [[Royal Jelly#Specific Bee Jelly Variants|Fire Bee Jelly]]
+{{!}}-
+{{!}}[[File:Night Bell.png|50px|center]]<div style{{=}}"text-align: center;">Night Bundle 
+{{!}}{{Cost|Snowflake|1,000}}
+{{!}}{{Cost|Night Bell|1}}<br>
+{{Cost|Stinger|25}}<br>
+{{Cost|Moon Charm|25}}<br>
+1 [[Royal Jelly#Specific Bee Jelly Variants|Exhausted Bee Jelly]]
+{{!}}-
+{{!}}[[File:Pinecone.png|50px|center]]<div style{{=}}"text-align: center;">Pinecone Bundle
+{{!}}{{Cost|Gingerbread Bear|15}}
+{{!}}{{Cost|Pinecone|1}}<br>
+{{Cost|Enzymes|30}}<br>
+1 [[Royal Jelly#Specific Bee Jelly Variants|Carpenter Bee Jelly]]
+{{!}}-
+{{!}}[[File:Snowglobe.png|50px|center]]<div style{{=}}"text-align: center;">Snowglobe Bundle
+{{!}}{{Cost|Snowflake|2,000}}
+{{!}}{{Cost|Snowglobe|1}}<br>
+{{Cost|Blue Extract|40}}<br>
+1 [[Royal Jelly#Specific Bee Jelly Variants|Frosty Bee Jelly]]
+{{!}}-
+{{!}}[[File:Snow Tiara.png|50px|center]]<div style{{=}}"text-align: center;">Snowqueen Bundle 
+{{!}}{{Cost|Snowflake|5,000}}
+{{!}} {{Cost|Snow Tiara|1}}<br>
+{{Cost|Glitter|50}}<br>
+1 [[Royal Jelly#Specific Bee Jelly Variants|Diamond Bee Jelly]]
+{{!}}-
+{{!}}[[File:Beesmas Tree Hat.png|50px|center]]<div style{{=}}"text-align: center;">Beesmas Tree Bundle 
+{{!}}{{Cost|Snowflake|2,500}}<br>
+{{Cost|Gingerbread Bear|50}}
+{{!}}{{Cost|Beesmas Tree Hat|1}}<br>
+{{Cost|Festive Bean|5}}<br>
+1 [[Royal Jelly#Specific Bee Jelly Variants|Music Bee Jelly]]
+{{!}}}
+|Eggs & Jellies|{{{!}} class{{=}}"article-table"
+! colspan{{=}}"4" style{{=}}"text-align:center" {{!}}'''Eggs'''
+{{!}}-
+!Egg
+!Price
+!Description
+{{!}}-
+{{!}}[[File:Gold Egg.png|50px|center]]<div style{{=}}"text-align: center;">{{Color|Gold Egg}}
+{{!}}{{Cost|Snowflake|40}}<br>
+{{Cost|Gingerbread Bear|4}}  
+{{!}}Always hatches into an [[Bees/Epic|Epic]], [[Bees/Legendary|Legendary]], or [[Bees/Mythic|Mythic bee]]!
+{{!}}-
+{{!}}[[File:Diamond Egg.png|50px|center]]<div style{{=}}"text-align: center;">{{Color|Diamond Egg}}
+{{!}}{{Cost|Gingerbread Bear|20}}
+{{!}}Always hatches into a Legendary or Mythic bee!
+{{!}}-
+{{!}}[[File:Mythic Egg.png|50px|center]]<div style{{=}}"text-align: center;">{{Color|Mythic Egg}}
+{{!}}{{Cost|Snowflake|500}}<br>
+{{Cost|Gingerbread Bear|100}}
+{{!}}Always hatches into a random Mythic bee!
+{{!}}}
+{{{!}} class{{=}}"article-table"
+! colspan{{=}}"4" style{{=}}"text-align:center" {{!}}Jellies
+{{!}}-
+!'''Jelly'''
+!'''Price'''
+!'''Description'''
+{{!}}-
+{{!}}[[File:Royal Jelly.png|50px|center]]<div style{{=}}"text-align: center;">{{Color|Royal Jelly}}
+{{!}}{{Cost|Snowflake|10}}
+{{!}}Transforms a bee into a special bee!
+{{!}}-
+{{!}}[[File:Star Jelly.png|50px|center]]<div style{{=}}"text-align: center;">{{Color|Star Jelly}}
+{{!}}{{Cost|Snowflake|500}}
+{{!}} Tranforms a bee into a random [[Gifted Bee|gifted bee]]!
+{{!}}}
+|Other|{{{!}} class{{=}}"article-table"
+{{!}}-
+!Item
+!Price
+!Description
+{{!}}-
+{{!}}[[File:Present.png|50px|center]]<div style{{=}}"text-align: center;">{{Color|Present}}
+{{!}}{{Cost|Snowflake|250}}<br>
+{{Cost|Gingerbread Bear|10}}
+{{!}}A festively wrapped gift. Exchange it with an NPC for prizes!
+{{!}}-
+{{!}}[[File:Reindeer Antlers.png|50px|center]]<div style{{=}}"text-align: center;">{{Color|Reindeer Antlers|Puppy's Reindeer Antlers}}
+{{!}}{{Cost|Snowflake|7,500}}<br>
+{{Cost|Gingerbread Bear|150}}
+{{!}} A magical Beequip that enhances Puppy Bee's "Fetch" and teaches it "Focus"!
+{{!}}-
+{{!}}[[File:Super Smoothie.png|50px|center]]<div style{{=}}"text-align: center;">50 {{Color|Super Smoothie|Super Smoothies}}
+{{!}}{{Cost|Gingerbread Bear|500}}
+{{!}}50 Super Smoothies! Grants many boosts for 20 minutes!
+{{!}}-
+{{!}}[[File:Atomic Treat.png|50px|center]]<div style{{=}}"text-align: center;">{{Color|Atomic Treat}}
+{{!}}{{Cost|Gingerbread Bear|10}}
+{{!}}Grants a bee a random [[Mutation]]!
+{{!}}-
+{{!}}[[File:Star Treat.png|50px|center]]<div style{{=}}"text-align: center;">{{Color|Star Treat}}
+{{!}}{{Cost|Snowflake|10,000}}
+{{!}}Turns a bee into a Gifted Bee!
+{{!}}}
+}}

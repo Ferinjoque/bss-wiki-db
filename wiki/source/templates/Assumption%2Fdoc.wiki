@@ -1,0 +1,40 @@
+<noinclude>{{Documentation/notice}}</noinclude>
+
+
+; Usage
+: Type {{T|Assumption}} onto a page to add the notice. To add specifics, type {{T|Assumption|what was assumed}}.
+
+
+{{T|Assumption}} results in 
+{{Assumption}}
+
+{{T|Assumption|Honey amounts}} results in 
+{{Assumption|Honey amounts|id=1}}
+
+<includeonly><templatedata>
+{
+	"params": {
+		"1": {
+			"label": "assumptions made",
+			"description": "text of assumptions made, added to comment field of MessageBox",
+			"example": "honey amount, rewards, price",
+			"type": "string",
+			"suggested": true
+		},
+		"ID": {
+			"label": "MessageBox collapse ID",
+			"description": "Usually this doesn't need to be changed unless the template is used twice in the same page",
+			"default": "assumption",
+			"type": "string"
+		}
+	},
+	"paramOrder": [
+		"1",
+		"ID"
+	],
+	"format": "inline"
+}
+</templatedata></includeonly>
+
+<!-- Insert any TemplateData, categories, interlanguage links, or other data here -->
+<noinclude>[[Category:Template documentation]]</noinclude>

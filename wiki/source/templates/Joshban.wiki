@@ -1,0 +1,14 @@
+josh gets hit by a lightspeed ban hammer and DIES.mp4<br /><br /> 
+<div style="z-index:2;position:absolute;animation:joshbanreplay 2s linear infinite forwards;transform: rotate(20deg);">
+<span class="banhammer">BAN</span><br />
+<span style="color:black;float:left;border-radius:4px;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| | </span>
+<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| |
+<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| |
+<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| |
+<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| |
+</div>
+<div style="position:absolute;">[[File:Profilegumdrop.png|150x150px]]</div>
+<span style="left:500px;animation: joshdedreplay 2s 1.5s linear infinite; position:absolute;z-index:1;">[[File:Joshua.png|150px]]</span>
+<br /><br /><br /><br /><br /><br /><br />{{{APRILFOOLS|<br />
+<br /><br /><br /><br />
+}}}

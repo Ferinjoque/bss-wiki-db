@@ -1,0 +1,49 @@
+[
+[
+"Types",
+[
+[
+"Nectar Type",
+"Buffs",
+"Fields",
+"Planter Bonuses"
+],
+[
+"[ComfortingNectarIcon] / Comforting",
+"x1.2 - x2 Colorless Bee Convert Rate / x1.1 - x1.5 Blue Pollen / x1.1 - x2 Convert Rate At Hive",
+"Dandelion Field / Bamboo Field / Pine Tree Forest",
+"x1.2 from Blue Clay Planter / x1.25 from Tacky Planter / x1.4 from Hydroponic Planter / x1.5 from Petal Planter"
+],
+[
+"Motivating",
+"x1.1 - x1.5 Convert Rate / x1.1 - x1.5 Blue Pollen / +1% - +5% Bee Ability Rate",
+"Mushroom Field / Spider Field / Stump Field / Rose Field",
+"x1.2 from Candy Planter / x1.3 from Pesticide Planter / x1.4 from Heat-Treated Planter"
+],
+[
+"[SatisfyingNectarIcon] / Satisfying",
+"x1.2 - x2 Red Convert Rate / x1.2 - x2 White Pollen / x1.05 - x1.5 Honey at Hive",
+"Sunflower Field / Pineapple Patch / Pumpkin Patch",
+"x1.2 from Red Clay Planter / x1.25 from Tacky Planter / x1.3 from Pesticide Planter / x1.5 from Petal Planter"
+],
+[
+"Refreshing",
+"x1.2 - x2 Blue Convert Rate / x1.1 - x1.5 Red Pollen / +5% - +20% Unique Instant Conversion",
+"Blue Flower Field / Strawberry Field / Coconut Field",
+"x1.2 from Blue Clay Planter / x1.4 from Hydroponic Planter"
+],
+[
+"[InvigoratingNectarIcon] / Invigorating",
+"x1.1 - x1.5 Convert Rate / x1.1 - x1.5 Red Pollen / x1.02 - x1.10 Bee Attack",
+"Clover Field / Cactus Field / Mountain Top Field / Pepper Patch",
+"x1.2 from Red Clay Planter / x1.4 from Heat-Treated Planter"
+],
+[
+"* In addition to these buffs, each nectar grants x1.01 - x1.05 Honey Per Pollen.",
+"",
+"",
+""
+]
+]
+]
+]

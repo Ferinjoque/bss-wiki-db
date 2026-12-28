@@ -1,0 +1,296 @@
+local p = {}
+
+local getArgs = require('Dev:Arguments').getArgs
+local parser = require('Module:Sticker_Index/Parser').methodParser
+
+local str_gsub = string.gsub
+local str_lower = string.lower
+
+local legalEggs = {
+	['Basic'] = {'Basic', 1},
+	['Silver'] = {'Silver', 2},
+	['Gold'] = {'Gold', 3},
+	['Diamond'] = {'Diamond', 4},
+	['Mythic'] = {'Mythic', 5},
+	['Star'] = {'Star', 6},
+	['Gifted Silver'] = {'Gifted_Silver', 7},
+	['Gifted Gold'] = {'Gifted_Gold', 8},
+	['Gifted Diamond'] = {'Gifted_Diamond', 9},
+	['Gifted Mythic'] = {'Gifted_Mythic', 10},
+}
+
+-- help function that is similar to `pairs()`, but sorts the output
+local function spairs(t, order)
+    -- collect the keys
+    local keys = {}
+    for k in pairs(t) do keys[#keys+1] = k end
+
+    -- if order function given, sort by it by passing the table and keys a, b,
+    -- otherwise just sort the keys 
+    if order then
+        table.sort(keys, function(a,b) return order(t, a, b) end)
+    else
+        table.sort(keys)
+    end
+
+    -- return the iterator function
+    local i = 0
+    return function()
+        i = i + 1
+        if keys[i] then
+            return keys[i], t[keys[i]]
+        end
+    end
+end
+
+local function cmp(t, a, b)
+	return t[a].index < t[b].index
+end
+
+local function eggcmp(t, a, b)
+	return legalEggs[a][2] < legalEggs[b][2]
+end
+
+local function indexpairs(t)
+	return spairs(t, cmp)
+end
+
+function p.generateImage(stickerName, stickerData, extra)
+	if (stickerData.type == 'Hive') then
+		stickerName = str_lower(str_gsub(stickerName, ' Hive Skin', ''))
+		fileName = 'File:Hive model ' .. stickerName .. '.png'
+	elseif (stickerData.type == 'Sticker') then
+		stickerName = str_lower(str_gsub(stickerName, ' Sticker', ''))
+		fileName = 'File:Hivesticker ' .. stickerName .. '.png'
+	elseif (stickerData.type == 'Cub') then
+		stickerName = str_gsub(stickerName, ' Skin', '')
+		fileName = 'File:' .. stickerName .. '.png'
+	else 
+		fileName = 'File:' .. stickerName .. '.png'
+	end
+	
+	if (extra) then
+		return '[[' .. fileName .. '|centre|thumb|70px|link= ]]'
+	else
+		return '[[' .. fileName .. '|link= ]]'
+	end
+end
+
+function p.generateIcon(type, extra)
+	if (type == 'Cub') then
+		if (extra) then
+			return '[[File:Images-ccat_iconsmall_cub.png|25px|link= ]] Cub Skin'
+		else 
+			return '[[File:Images-ccat_iconsmall_cub.png|35px|link= ]]'
+		end
+	elseif (type == 'Hive') then
+		if (extra) then
+			return '[[File:Ccat_iconsmall_hive.png|25px|link= ]] Hive Skin'
+		else
+			return '[[File:Ccat_iconsmall_hive.png|35px|link= ]]'
+		end
+	elseif (type == 'Voucher') then
+		if (extra) then
+			return '[[File:Ccat iconsmall voucher.png|25px|link= ]] Voucher'
+		else
+			return '[[File:Ccat iconsmall voucher.png|35px|link= ]]'
+		end
+	else
+		if (extra) then
+			return '[[File:Ccat_iconsmall_sticker.png|25px|link= ]] Sticker'
+		else
+			return '[[File:Ccat_iconsmall_sticker.png|35px|link= ]]'
+		end
+	end
+end
+
+
+function p.generateEgg(type, title, offset)
+	if (legalEggs[type]==nil) then
+		return error('Template error! Wrong type of egg given:' .. type)
+	end
+	
+	local addTitle = ''
+	if (title~=nil) then
+		addTitle = 'title="' .. title .. '"'
+	end
+	
+	local addOffset = ''
+	if (offset~=nil) then
+		addOffset = 'style="position:relative;left:' .. offset .. 'px"'
+	end
+	
+	return '<span ' .. addTitle .. ' ' .. addOffset .. '>[[File:' .. legalEggs[type][1] .. '_Egg.png|25px|link= ]]</span>'
+end
+
+function p.generateEggs(data)
+	if (data==nil) then
+		return '&nbsp;'
+	end
+	
+	local ret = ''
+	local cnt = 0
+	for egg, chance in spairs(data, eggcmp) do
+		ret = ret .. p.generateEgg(egg, chance, -10 * cnt)
+		cnt = cnt + 1
+	end
+	
+	return ret
+end
+
+--#B5AB38 border
+--#D7D549 background
+--class="CornerTable" gave up on this, may come back one day
+function p.generateButtons(importedData)
+	local output = {'<div class="IndexButtonDisplay">'}
+	
+	for _, name in ipairs(importedData.indexOrder) do
+		local data = importedData.stickerData[name]
+		local id = str_lower(str_gsub(name, ' ', ''))
+		local searchIds = 'buff-' .. str_gsub(data.buff:match(".-%s(.+)"),' ','_') .. ' ' .. 'reward-' .. str_gsub(data.reward:match(".-%s(.+)"),' ','_')
+		if (type(data.ids) == 'string') then
+			searchIds = searchIds .. ' ' .. data.ids
+		end
+		searchIds = searchIds .. ' ' .. parser(data.methods)
+
+		output[#output + 1] = '<div class="toggleall-IndexButton IndexButtonCell res-img ' .. searchIds .. '" id="alltoggle-' .. name .. '" title="' .. name .. '">' .. p.generateImage(name, data, false) .. '</div>'
+	end
+	
+	output[#output + 1] = '</div>'
+	return table.concat(output, '\n')
+end
+
+-- literally just word salad
+function p.generateInfobox(name, data)
+	local output = {}
+	
+	output[#output + 1] = [[<div class="IndexInfoboxTitle">''']] .. name .. [['''</div>]]
+    output[#output + 1] = [[<div class="IndexInfobox">
+<div class="IndexInfoboxImageBar">
+<div class="IndexInfoboxImageBox">]]
+	output[#output + 1] = '<div class="IndexInfoboxImageCell res-img">' .. p.generateImage(name, data, false) .. '</div>'
+	output[#output + 1] = '</div>'
+	
+	output[#output + 1] = '<div class="IndexInfoboxTableBox">'
+	output[#output + 1] = '<div class="IndexInfoboxTableBar">' .. p.generateIcon(data.type,true) .. '</div>'
+	output[#output + 1] = '<div class="IndexInfoboxTableBar">&nbsp;</div>'
+	-- idea and demonstration of the idea to have eggs display sticker printer chances by [[User:CarrotW1kia]]
+	output[#output + 1] = '<div class="IndexInfoboxTableBar" style="white-space:nowrap">' .. p.generateEggs(data.eggs) .. '</div>'
+	local specboxstring = ''
+	if (type(data.ids) == 'string') then
+		-- i am once again reminded of how lua is very fond of its string search
+		-- like i'm not even using pattern matching why are you doing this to me
+		if string.find(data.ids,'event%-Limited') then
+			specboxstring = specboxstring .. '<span class="IndexLimitedBox">Limited</span>'
+		end
+		if string.find(data.ids,'event%-Beesmas') then
+			specboxstring = specboxstring .. '<span class="IndexBeesmasBox">Beesmas</span>'
+		end
+	end
+	if (specboxstring == '') then 
+		specboxstring = '&nbsp;'
+	end
+	output[#output + 1] = [[<div class="IndexInfoboxTableBar">]] .. specboxstring .. [[</div>]]
+	output[#output + 1] = [[</div>
+</div>]]
+
+	output[#output + 1] = [[<div style="text-align:center;margin:10px 0;line-height:1.5">''''']] .. data.desc .. [['''''</div>]]
+	output[#output + 1] = [[<div style="line-height:1.5;margin:10px 0 0">''Stack Boost:'' ]] .. data.buff .. [[<br/></div>]]
+	output[#output + 1] = [[<div style="line-height:1.5;margin:0 0 10px">''Stack Reward:'' ]] .. data.reward .. [[<br/></div>]]
+	output[#output + 1] = [[<div class="IndexInfoboxSourcesBox">
+<div style="margin-bottom:0">'''Where it's from:'''</div>]] 
+	output[#output + 1] = data.methods
+	output[#output + 1] = [[</div>
+</div>]]
+	
+	return table.concat(output, '\n')
+end
+
+function p.generateInfo(importedData)
+	local output = {}
+	
+	for _, name in ipairs(importedData.indexOrder) do
+		local data = importedData.stickerData[name]
+		local id = str_lower(str_gsub(name, ' ', ''))
+		output[#output + 1] = '<div class="IndexDisplay collapseall-IndexButton" id="allcollapse-' .. name .. '">'
+        
+        output[#output + 1] = p.generateInfobox(name, data)
+		
+		output[#output + 1] = "</div>"
+	end
+	
+	return table.concat(output, '\n')
+end
+
+function p.generateTable(importedData, type)
+	-- class="datatable article-table mw-collapsible striped"
+	local dataTableSettings = 'data-order:\'[[1, \'asc\']]\' ' 
+						   .. 'data-column-defs=\'[{"orderable": false, "targets": [0, 2, 5]}]\' '
+						   .. 'data-paging=false '
+						   -- .. 'data-scroll-y=1000 '
+						   -- .. 'data-scroll-collapse=true '
+	mw.log(dataTableSettings)
+	local output = {'{| class="datatable article-table mw-collapsible mw-collapsed striped" style="width: 100%"' .. dataTableSettings,
+					'! class="forceWidth unsortable" | ' .. p.generateIcon(type,false),
+					'! Name',
+					'! class="unsortable" | Description',
+					'! Stack Boost',
+					'! Stack Reward',
+					'! class="unsortable" | Where it\'s from:'}
+
+	for _, name in ipairs(importedData.indexOrder) do
+		local data = importedData.stickerData[name]
+		output[#output+1] = '|-'
+		output[#output+1] = '|' .. p.generateImage(name, data, true)
+		output[#output+1] = '|' .. name
+		output[#output+1] = '|' .. data.desc
+		output[#output+1] = '|' .. data.buff
+		output[#output+1] = '|' .. data.reward
+		output[#output+1] = '|<div style="max-height:100px;overflow-y:auto">'
+		output[#output+1] = data.methods
+	end
+	output[#output+1] = '|}'
+
+	for i, st in ipairs(output) do
+		output[i] = str_gsub(output[i], '|%+', '|​+')
+	end
+	return table.concat(output, '\n')
+end
+
+function p._main(args) -- for testing
+	local stickerType = args[1]
+	local data = nil
+	if (stickerType == 'Cub') then
+		data = mw.loadData('Module:Sticker Index/Cub')
+	elseif (stickerType == 'Hive') then
+		data = mw.loadData('Module:Sticker Index/Hive')
+	elseif (stickerType == 'Voucher') then
+		data = mw.loadData('Module:Sticker Index/Voucher')
+	elseif (stickerType == 'Sticker') then
+		data = mw.loadData('Module:Sticker Index/Sticker')
+	else
+		return error('Template error! Sticker type ' .. (stickerType or '[NIL]') ..' not found.')
+	end
+	
+	local generationType = args[2]
+	if (generationType == 'Buttons') then
+		return p.generateButtons(data)
+	elseif (generationType == 'Info') then
+		return p.generateInfo(data)
+	elseif (generationType == 'Table') then
+		return p.generateTable(data, stickerType)
+	else
+		return error('Template error! Generation type ' .. (generationType or '[NIL]') ..' not found.')
+	end
+end
+
+function p.main(frame)
+	local args = getArgs(frame, {
+		frameOnly = true, 
+		removeBlanks = true, 
+	})
+
+	return p._main(args)
+end
+
+return p

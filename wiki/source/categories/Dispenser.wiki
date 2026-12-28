@@ -1,0 +1,2 @@
+This sub-category houses all topics about the '''dispensers''' in the game. Dispensers are [[:Category:Machines|machines]] in which their main purpose is to dispense various [[items]] or boosts to the player under a cooldown.
+[[Category:Machines]]

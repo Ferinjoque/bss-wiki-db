@@ -1,0 +1,310 @@
+local RandomBias = require('Module:RandomBias')
+local averageValue = RandomBias.averageValue
+local rqAverageValue = function(rq, resolution)
+	if (rq.randomBias) then
+		local sign = (rq.minValue > rq.maxValue and -1) or 1
+		return sign * averageValue(sign * rq.minValue, sign * rq.maxValue, sign * rq.biasValue, rq.influence, rq.resolution or resolution or 0.0001)
+	else
+		return rq.roundedValue or rq.value
+	end
+end
+local probabilityOfExactlyX = RandomBias.probabilityOfExactlyX
+local rqProbabilityOfX = function(rq, X, resolution)
+	if (rq.randomBias) then
+		local sign = (rq.minValue > rq.maxValue and -1) or 1
+		return probabilityOfExactlyX(sign * rq.minValue, sign * rq.maxValue, sign * rq.biasValue, rq.influence, sign * X, rq.resolution or resolution or 0.0001)
+	else
+		local val = rq.roundedValue or rq.value
+		return ((val == X) and 1) or 0
+	end
+end
+
+local ModifiedResolve = require('Module:RQValue').ModifiedResolve
+local resolve = function(stat, quality, rng, oldRNG)
+	local errorMargin = 1E-6
+	local function equal(x1, x2)
+		return math.abs(x1 - x2) < errorMargin
+	end
+	local editRounded = function(block)
+		if (block.resolution and block.roundedMin) then
+			if (equal(block.roundedMin, block.minValue - block.resolution * 0.5)) then
+				block.roundedMin = block.roundedMin + block.resolution
+			end
+			if (equal(block.roundedMax, block.maxValue + block.resolution * 0.5)) then
+				block.roundedMax = block.roundedMax - block.resolution
+			end
+		end
+	end
+	
+	local rq = ModifiedResolve(stat, quality, rng, oldRNG)
+	if (rq.chance) then editRounded(rq.chance) end
+	if (rq.value) then editRounded(rq.value) end
+	return rq
+end
+
+local statParser = require('Module:StatParser')
+local getTag = statParser.getTag
+local getDefaultResolution = statParser.getDefaultResolution
+local getBaseResolution = statParser.getBaseResolution
+local getUpgradeResolution = statParser.getUpgradeResolution
+
+local utility = require('Module:Utility')
+local gcd = utility.gcd
+local roundInterval = utility.roundWithInterval
+
+local function solveProbabilities(stat, quality, cntCaus, causWeights, notCausWeights, oldRNG)
+	-- argument check
+	if (not stat or not quality) then return nil end
+	cntCaus = cntCaus or 0
+	
+	-- get wax points
+	local maxPoints = 20
+	local causPoints = cntCaus * 4
+	local nonCausPoints = maxPoints - causPoints
+	
+	-- get initial variables
+	local upgrade = stat.Upgrade
+	local minVal, maxVal = stat.minVal, stat.maxVal
+	local sign = ((minVal > maxVal) and -1) or 1
+	local baseResolution = getBaseResolution(stat)
+	local upgradeResolution = getUpgradeResolution(stat)
+	local noInterval = ((stat.Base and (not baseResolution)) or (stat.Upgrade and not (upgradeResolution)))
+	local resolution
+	if (not baseResolution and not upgradeResolution) then
+		-- until a clean solution exists 
+		-- i'm just going to give it a small resolution
+		-- not possible to go lower wthout making the program run too slow
+		resolution = getDefaultResolution(stat)
+	elseif (not baseResolution) then resolution = upgradeResolution
+	elseif (not upgradeResolution) then resolution = baseResolution
+	else resolution = gcd(baseResolution, upgradeResolution)
+	end
+	
+	-- preliminary checks
+	if (math.abs(maxVal - minVal) < resolution) then return nil end
+	if (causPoints < 0) then
+		mw.log("inputted caus amount is negative, setting to 0")
+		causPoints = 0
+		nonCausPoints = maxPoints
+	end
+	if (maxPoints < causPoints) then
+		mw.log("inpuuted caus amount is more than allowed, limited to normal")
+		causPoints = maxPoints
+		nonCausPoints = 0
+	end
+	
+	-- build return value
+	local ret = {}
+	ret.minVal, ret.maxVal, ret.resolution, ret.noInterval = minVal, maxVal, resolution, noInterval
+	local statToIndex = function(val)
+		return roundInterval(math.abs(val - ret.minVal) / ret.resolution, 1)
+	end
+	local indexToStat = function(index)
+		return roundInterval(sign * index * ret.resolution + ret.minVal, ret.resolution)
+	end
+	ret.statToIndex = statToIndex
+	ret.indexToStat = indexToStat
+	
+	-- reminder: if floating point errors, try changing minVal-maxVal loops to while loops
+	-- though maybe that's the least of my worries...
+	-- need the fraction class in lua soon
+	-- ===============================================================
+	-- dp state: {num of points on stat, num of total points, total stat value}
+	local dp = {}
+	-- build the array
+	for i=0, upgrade.Max, 1 do
+		dp[i] = {}
+		for j=0, maxPoints, 1 do
+			dp[i][j] = {}
+			for k=statToIndex(minVal), statToIndex(maxVal), 1 do
+				dp[i][j][k] = 0
+			end
+		end
+	end
+	
+	-- BASE
+	-- if have base
+	if (stat.Base) then
+		local baseRQ = resolve(stat.Base, quality, nil, oldRNG)
+		local baseChance = baseRQ.chance
+		local baseValue = baseRQ.value
+		
+		-- process chance
+		if (baseChance.randomBias) then baseChance = rqAverageValue(baseChance)
+		else baseChance = baseChance.roundedValue or baseChance.value
+		end
+		
+		-- if value is randomBias
+		if (baseValue.randomBias) then
+			local baseMin = baseValue.roundedMin or baseValue.minValue
+			local baseMax = baseValue.roundedMax or baseValue.maxValue
+			local baseResolution = baseValue.resolution or resolution
+		
+			if (baseChance ~= 1) then
+				dp[0][0][0] = 1 - baseChance -- 0 here = 0 stat
+				for val = baseMin, baseMax, sign * baseResolution do
+					dp[0][0][statToIndex(val)] = baseChance * rqProbabilityOfX(baseValue, val)
+				end
+			else
+				for val = baseMin, baseMax, sign * baseResolution do
+					dp[0][0][statToIndex(val)] = rqProbabilityOfX(baseValue, val)
+				end
+			end
+		-- if value is not randomBias
+		else
+			local value = baseValue.roundedValue or baseValue.value
+			if (baseChance ~= 1) then
+				dp[0][0][0] = 1 - baseChance
+				dp[0][0][statToIndex(value)] = baseChance
+			else
+				dp[0][0][statToIndex(value)] = 1
+			end
+		end
+	-- if no base, starting stat is always 0
+	else
+		dp[0][0][0] = 1
+	end
+	
+	-- UPGRADE
+	-- getting chance for wax point to target stat
+	local tag = getTag(stat)
+	local upgCausChance, upgNonCausChance
+	if (causWeights[tag]) then
+		if (causWeights.hasRandomBias) then
+			upgCausChance = causWeights[tag][3] / causWeights.averageWeight
+		else
+			upgCausChance = causWeights[tag] / causWeights.sumWeight
+		end
+	else
+		upgCausChance = 0
+	end
+	if (notCausWeights and notCausWeights[tag]) then
+		if (notCausWeights.hasRandomBias) then
+			upgNonCausChance = notCausWeights[tag][3] / notCausWeights.averageWeight
+		else
+			upgNonCausChance = notCausWeights[tag] / notCausWeights.sumWeight
+		end
+	else
+		upgNonCausChance = 0
+	end
+	
+	-- preparing upgrade values
+	local upgValue = resolve(upgrade.Value, quality, nil, oldRNG).value
+	local upgradeValue = upgValue.roundedValue or upgValue.value
+	local upgradeMin = upgValue.roundedMin or upgValue.minValue or upgradeValue
+	local upgradeMax = upgValue.roundedMax or upgValue.maxValue or upgradeValue
+	local upgradeResolution = upgValue.resolution or resolution
+	
+	if (stat.Type == "Hive" and not stat.Base) then
+		-- the start at 1 issue....
+		upgradeMin = upgradeMin - 1
+		upgradeMax = upgradeMax - 1
+	elseif (sign == -1) then
+		-- i hate unique ic. i hate unique ic.
+		-- if onett were to invent another stat that uses the same uic idea 
+		-- ...i have some choice words for onett.
+		upgradeMin = upgradeMin - 1
+		upgradeMax = upgradeMax - 1
+	end
+	
+	-- check
+	if (upgradeMin == upgradeMax and upgradeMin == 0) then
+		return nil
+	end
+	
+	-- preparing table of probability of getting a value from wax point
+	local valueP = {}
+	local function upgValToIndex(upgVal)
+		return roundInterval(math.abs(upgVal - upgradeMin) / upgradeResolution, 1)
+	end
+	for upgVal = upgradeMin, upgradeMax, sign * upgradeResolution do
+		local trueVal = upgVal
+		if (stat.Type == "Hive" and not stat.Base) then
+			-- we took 1 before, we gotta add 1 back for the probability calculation
+			trueVal = trueVal + 1
+		elseif (sign == -1) then
+			-- funny uic state
+			trueVal = trueVal + 1
+		end
+		valueP[upgValToIndex(upgVal)] = rqProbabilityOfX(upgValue, trueVal)
+	end
+
+	-- the actual dp
+	-- transitions:
+	-- with probability (1 - chance): no upgrade
+	-- => dp[cntStats][maxPoints+1][val] = dp[cntStats][maxPoints+1][val] + (1 - chance) * dp[cntStats][maxPoints][val]
+	-- with probability (chance): upgrade by upgVal amount
+	-- -> dp[cntStats+1][maxPoints+1][val + upgVal] = dp[cntStats+1][maxPoints+1][val + upgVal] + chance * (probability of getting upgVal) * dp[cntStats][maxPoints][val]
+	
+	local function updateState(i, j, val, chance)
+		if (i~=upgrade.Max) then
+			-- wax point does not buff stat
+			--mw.log(val .. ":")
+			dp[i][j+1][statToIndex(val)] = dp[i][j+1][statToIndex(val)] + dp[i][j][statToIndex(val)] * (1 - chance)
+			
+			-- wax point does buff stat
+			for upgVal = upgradeMin, upgradeMax, sign * upgradeResolution do
+				local index = statToIndex(val + upgVal)
+				--mw.log(val + upgVal)
+				--mw.log(index)
+				
+				if (not dp[i+1][j+1][index]) then 
+					--mw.log('wrongggggggggggggggg')
+					if (dp[i][j][statToIndex(val)] ~= 0) then
+						mw.log(val)
+						mw.log(upgVal)
+						mw.log("somehow sum of val and upgVal is higher than max possible value?????")
+					end
+					break 
+				end
+				--mw.log(dp[i][j][statToIndex(val)])
+				--mw.log(valueP[upgValToIndex(upgVal)])
+				dp[i+1][j+1][index] = dp[i+1][j+1][index] + dp[i][j][statToIndex(val)] * chance * valueP[upgValToIndex(upgVal)]
+			end
+		else
+			-- if we're already at maxed wax point then subsequent wax points never buff stat
+			dp[i][j+1][statToIndex(val)] = dp[i][j+1][statToIndex(val)] + dp[i][j][statToIndex(val)] 
+		end
+	end
+	for i=0, upgrade.Max, 1 do
+		if (i < causPoints) then
+			for j=i, causPoints-1, 1 do -- caus points
+				for val = minVal, maxVal, sign * resolution do
+					updateState(i, j, val, upgCausChance)
+				end
+			end
+			if (nonCausPoints ~= 0) then
+				for j=causPoints, maxPoints-1, 1 do -- non-caus points
+					for val = minVal, maxVal, sign * resolution do
+						updateState(i, j, val, upgNonCausChance)
+					end
+				end
+			end
+		elseif (nonCausPoints ~= 0) then
+			for j=i, maxPoints-1, 1 do -- non-caus points
+				for val = minVal, maxVal, sign * resolution do
+					updateState(i, j, val, upgNonCausChance)
+				end
+			end
+		end
+	end
+	
+	-- condense table
+	ret.fulldp = dp
+	ret.dp = {}
+	for points = 0, maxPoints, 1 do
+		ret.dp[points] = {}
+		for index = statToIndex(minVal), statToIndex(maxVal), 1 do
+			ret.dp[points][index] = 0
+			for i = 0, upgrade.Max, 1 do
+				ret.dp[points][index] = ret.dp[points][index] + dp[i][points][index]
+			end
+		end
+	end
+	
+	return ret
+end
+
+return {
+	solveProbabilities = solveProbabilities
+}

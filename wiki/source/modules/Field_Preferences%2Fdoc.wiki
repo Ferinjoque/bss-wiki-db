@@ -1,0 +1,10 @@
+This Lua Module outputs a set of field or bee icons corresponding with their preferences to the input.
+
+The parameters are as follows:<br>
+<code>{<nowiki />{ #invoke:Field Preferences | beeicons / fieldicons | Bee/Field Name | Liked/Disliked }}</code>
+
+Example usage & output:<br>
+<code>{<nowiki />{ #invoke:Field Preferences | fieldicons | Baby Bee | dislike }}</code><br>
+{{ #invoke:Field Preferences|fieldicons|Baby Bee|dislike}}
+
+Note that you should include the full name of the bee or field (i.e., Basic Bee or Pine Tree Forest, not Basic or Pine Tree). Variations of the word "like" and "love" output the same thing, as well as variations of "hate" and "dislike".

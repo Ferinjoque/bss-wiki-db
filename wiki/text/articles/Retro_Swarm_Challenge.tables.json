@@ -1,0 +1,126 @@
+[
+[
+"Gameplay > Shop > Weapons",
+[
+[
+"Image",
+"Item",
+"Cost",
+"Description",
+"Collection"
+],
+[
+"[Regular sword]",
+"Classic Sword",
+"10 Bricks",
+"Swing to deal damage to monsters. / Light attack deals 30 damage. Heavy attack deals 50 damage.",
+"Collects 8 pollen from 6 patches in front of the player in 0.7 seconds."
+],
+[
+"[Trowel]",
+"Trowel",
+"25 Bricks",
+"Spend a Brick to build a wall that lasts up to 5 minutes.",
+"N/A"
+],
+[
+"[SlingshotClassic]",
+"Slingshot",
+"150 Bricks",
+"Shoot to deal damage to monsters from a distance. / Deals 30 dmg.",
+"N/A"
+],
+[
+"[Firebrand]",
+"Firebrand",
+"300 Bricks",
+"Swing to deal heavy damage to monsters. / Light attack deals 150 damage. Heavy attack deals 250 damage.",
+"Collects 12 pollen from 7 patches in front of the player in 0.7 seconds, and boosts pollen collected by 100%."
+],
+[
+"[RocketLauncherClassic]",
+"Rocket Launcher",
+"750 Bricks",
+"Shoot to deal 250 damage to multiple monsters from a distance. Also breaks walls and can fling players.",
+"N/A"
+],
+[
+"[Illumina]",
+"Illumina",
+"1500 Bricks",
+"Swing to deal damage to monsters, always crits! / Light attack deals 200 damage + Critical Power. Heavy attack deals 300 damage + Critical Power.",
+"Collects 15 pollen from 7 patches in front of the player in 0.7 seconds, and boosts pollen collected by 200%."
+]
+]
+],
+[
+"Gameplay > Shop > Boost Items",
+[
+[
+"Image",
+"Item",
+"Cost",
+"Description"
+],
+[
+"[Bloxiade]",
+"Bloxiade",
+"100 Bricks",
+"+50,000 Capacity / +25% Red/Blue/White Pollen / +5% Critical Chance / +1% Super-Crit Chance / +1 Bee Attack"
+],
+[
+"[Bloxycola]",
+"Bloxy Cola",
+"200 Bricks",
+"+100,000 Capacity / x1.05 Player Movespeed / +5% Bee Movespeed / +25% Bee Gather Pollen / +25% Critical Power / +1 Bee Attack"
+],
+[
+"[Cheezburger]",
+"Cheezburger",
+"300 Bricks",
+"+200,000 Capacity / +250% Convert Rate / +5% Critical Chance / +50% White Pollen / +10% Bee Attack"
+],
+[
+"[Pizza]",
+"Pizza",
+"500 Bricks",
+"+300,000 Capacity / +50% Pollen / +50% Red Pollen / +25% Critical Power / +20% Bee Attack"
+]
+]
+],
+[
+"Gameplay > Shop > Bees/Honey",
+[
+[
+"Image",
+"Item",
+"Cost",
+"Description"
+],
+[
+"[Brick]",
+"10 Bricks",
+"Honey",
+"Price starts at 637 honey and increases exponentially."
+],
+[
+"[Basic Egg]",
+"Unlock A Bee",
+"5 Bricks (+10 after first purchase, +15 after that)",
+"Allows players to choose one of three bees from their hives. After running out of bees to unlock, players can choose rental bees. These start at level one. / Players without bees could rent one of three random bees to choose from."
+],
+[
+"[Leveluprentalbees]",
+"Level Up Rental Bees",
+"10 Bricks (+10 after first and third purchase, +20 besides that)",
+"Increases the level of all rental bees by one. / Cannot be purchased by players who don't have any active rental bees."
+],
+[
+"[Brick]",
+"100 Bricks",
+"Honey",
+"Price starts at 350,317 honey and increases exponentially."
+]
+]
+]
+]

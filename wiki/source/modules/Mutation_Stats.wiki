@@ -1,0 +1,246 @@
+local p = {}
+local highestLevel = 25
+
+local getArgs = require('Dev:Arguments').getArgs
+local randomBias = require('Module:RandomBias')
+local utility = require('Module:Utility')
+local data = mw.loadData('Module:Mutation Stats/data')
+local colorTemplate = require('Module:Color template').span
+local tabber = require('Module:Tabber')._main
+
+local SumOfBaseChance = 0
+for _, stat in pairs(data) do
+	SumOfBaseChance = SumOfBaseChance + stat.BaseChance
+end
+
+local defaultPrecision = -4
+local spairs = utility.spairs
+local round = function (num)
+	return utility.roundToDigit(num, defaultPrecision)
+end
+local roundWithInterval = utility.roundWithInterval
+local roundPrecise = function (num, override)
+	local prec = override or defaultPrecision
+	return utility.roundToNonZeroDecimal(num, 2, -prec, -prec+2)
+end
+
+local function displayStatValue(stat, value)
+	if (stat.Op == "Add") then
+		if (stat.Interval == 1) then return value
+		elseif (stat.Interval == 0.01) then return tostring(value * 100) .. "%"
+		end
+	elseif (stat.Op == "Mul") then
+		if (stat.Interval == 1) then return "x" .. value -- this should never happen
+		elseif (stat.Interval == 0.01) then 
+			if (value < 1) then return tostring(value * 100) .. "%" -- potential issue
+			else return tostring((value-1) * 100) .. "%"
+			end
+		end
+	end
+end
+
+local function GetStatVariable(args)
+	local statId = args[2] or args["statId"]
+	local statVariable = args[3] or args["statVariable"]
+	local stat = data[statId]
+	
+	if (statVariable == "MinValue" or statVariable == "MaxValue") then
+		local value = (statVariable == "MinValue" and stat.MinValue[1]) or stat.MaxValue[2]
+		return displayStatValue(stat, value)
+	end
+	
+	return '&nbsp;' .. stat[statVariable]
+end
+
+local function GetChanceOfStat(args)
+	local statId = args[2] or args["statId"]
+	local dataType = args[3] or args["dataType"]
+	local precision = args[4] or args["precision"] or -defaultPrecision
+	local stat = data[statId]
+	local chance = stat.BaseChance / SumOfBaseChance
+	mw.log(chance)
+	
+	if (dataType == "." or dataType == "Exact") then
+		return roundWithInterval(chance, math.pow(10, -precision))
+	elseif (dataType == "%" or dataType == "Percent") then
+		return tostring(round(chance * 100)) .. "%"
+	else
+		return tostring(round(chance * 100)) .. "%"
+	end
+end
+
+local function generateRow(stat, lvl, useTableInterval)
+	local ret = {"|-", 
+				"| " .. tostring(lvl)}
+	if (type(useTableInterval) ~= "boolean") then useTableInterval = true end
+	local tableInterval = (useTableInterval and stat.TableInterval) or stat.Interval
+	
+	local lvlPercentage = (lvl - 1) / (highestLevel - 1)
+	local realMinValue = stat.MinValue[1] + (stat.MinValue[2] - stat.MinValue[1]) * lvlPercentage
+	local realMaxValue = stat.MaxValue[1] + (stat.MaxValue[2] - stat.MaxValue[1]) * lvlPercentage
+	local numStatCols = math.floor((stat.MaxValue[2] - stat.MinValue[1]) / tableInterval + 0.5)
+	local getProbability = function (L, R)
+		return randomBias.probabilityOfBetweenXAndY(realMinValue, realMaxValue, realMinValue, 0.5, L - 0.5 * stat.Interval, R + 0.5 * stat.Interval)
+	end
+	local insertCell = function(L, R)
+		local odds = getProbability(L, R) * 100
+		local oddsString = "-"
+		if (odds > 0) then oddsString = tostring(roundPrecise(odds)) .. "%" end
+		ret[#ret + 1] = "| " .. oddsString
+	end
+	
+	for i = 1, numStatCols, 1 do
+		local L = roundWithInterval(stat.MinValue[1] + (i-1) * tableInterval, stat.Interval)
+		local R = roundWithInterval(stat.MinValue[1] + i * tableInterval - stat.Interval, stat.Interval)
+		insertCell(L, R)
+	end
+	insertCell(stat.MaxValue[2], stat.MaxValue[2])
+	
+	local averageValue = randomBias.averageValue(realMinValue, realMaxValue, realMinValue, 0.5, stat.Interval)
+	ret[#ret + 1] = "| " .. displayStatValue(stat, roundPrecise(averageValue))
+	
+	return table.concat(ret, '\n')
+end
+
+local function GetProbabilityTable(args, useTableInterval)
+	local statId = args[2] or args["statId"]
+	local stat = data[statId]
+	if (type(useTableInterval) ~= "boolean") then useTableInterval = true end
+	local tableInterval = (useTableInterval and stat.TableInterval) or stat.Interval
+
+	local numStatCols = math.floor((stat.MaxValue[2] - stat.MinValue[1]) / tableInterval + 0.5)
+	local ret = {[[{| class="wikitable" style="border:2px solid" |
+|-
+! rowspan="2" | Level
+! colspan="]] .. tostring(numStatCols + 1) .. [[" | Stat ranges
+! rowspan="2" | Average
+|-
+]]}
+	for i = 1, numStatCols, 1 do
+		local L = roundWithInterval(stat.MinValue[1] + (i-1) * tableInterval, stat.Interval)
+		local R = roundWithInterval(stat.MinValue[1] + i * tableInterval - stat.Interval, stat.Interval)
+		if (tableInterval ~= stat.Interval) then
+			ret[#ret + 1] = "! " .. displayStatValue(stat, L) .. "-" .. displayStatValue(stat, R)
+		else
+			ret[#ret + 1] = "! " .. displayStatValue(stat, L)
+		end
+	end
+	ret[#ret + 1] = "! " .. displayStatValue(stat, stat.MaxValue[2])
+	
+	for lvl = 1, highestLevel, 1 do
+		ret[#ret + 1] = generateRow(stat, lvl, useTableInterval)
+	end
+	
+	ret[#ret + 1] = "|}"
+	return table.concat(ret, '\n')
+end
+
+local function GenerateGeneralInfotable(args)
+	local ret = {[[{| class="article-table"
+!Stat
+!Chance
+!Range
+!Color]]} 
+	local __sortFunc = function(t, a, b) return t[a].DisplayOrder < t[b].DisplayOrder end
+	for statId, stat in spairs(data, __sortFunc) do
+		ret[#ret + 1] = "|-"
+		local statName = ((stat.Op == "Add" and "+") or (stat.Op == "Mul" and "%")) .. colorTemplate(stat.ColorName or stat.DisplayName, stat.DisplayName)
+		ret[#ret + 1] = "| " .. statName
+		ret[#ret + 1] = "|" .. GetChanceOfStat({"GetChanceOfStat",statId})
+		ret[#ret + 1] = "| " .. displayStatValue(stat, stat.MinValue[1]) .. "-" .. displayStatValue(stat, stat.MaxValue[2]) ..'\nIncrements of ' .. displayStatValue(stat, stat.Interval)
+		ret[#ret + 1] = '|<span style="color:' .. stat.Color .. '">' .. stat.Color .. "</span><br>" .. stat.ColorDesc
+	end
+	ret[#ret + 1] = "|}"
+	return table.concat(ret, '\n')
+end
+
+local function GenerateBoundsTable(args)
+	local ret = {[[<span class="mw-customtoggle-Mutation-BoundsTable wds-button wds-issecondary">Show/hide table</span><br>
+{| class="article-table mw-collapsible mw-collapsed" id="mw-customcollapsible-Mutation-BoundsTable"
+!Stat
+!Lower bound
+!Minimum upper bound
+!Maximum upper bound
+!Interval
+]]} 
+	local __sortFunc = function(t, a, b) return t[a].DisplayOrder < t[b].DisplayOrder end
+	for statId, stat in spairs(data, __sortFunc) do
+		ret[#ret + 1] = "|-"
+		local statName = ((stat.Op == "Add" and "+") or (stat.Op == "Mul" and "%")) .. colorTemplate(stat.ColorName or stat.DisplayName, stat.DisplayName)
+		ret[#ret + 1] = "| " .. statName
+		ret[#ret + 1] = "| " .. displayStatValue(stat,stat.MinValue[1])
+		ret[#ret + 1] = "| " .. displayStatValue(stat,stat.MaxValue[1])
+		ret[#ret + 1] = "| " .. displayStatValue(stat,stat.MaxValue[2])
+		ret[#ret + 1] = "| " .. displayStatValue(stat,stat.Interval)
+	end
+	
+	ret[#ret + 1] = "|}"
+	return table.concat(ret, '\n')
+end
+
+local function GenerateAllProbabilityTables(args, useTableInterval)
+	if (type(useTableInterval) ~= "boolean") then useTableInterval = true end
+	local tabberTable = {}
+	local __sortFunc = function(t, a, b) return t[a].DisplayOrder < t[b].DisplayOrder end
+	for statId, stat in spairs(data, __sortFunc) do
+		local statName = ((stat.Op == "Add" and "+") or (stat.Op == "Mul" and "%")) ..  stat.DisplayName
+		tabberTable[#tabberTable+1] = statName
+		tabberTable[#tabberTable+1] = GetProbabilityTable({'GetProbabilityTable', statId}, useTableInterval)
+	end
+	return [[''Results are rounded to the 3rd-5th decimal digits. Note that the precise percentages may be off due to floating point errors.''<br/>
+<span class="mw-customtoggle-Mutation-ProbabilityTables wds-button wds-issecondary">Show/hide tables</span><br>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-Mutation-ProbabilityTables">
+]] .. tabber(tabberTable) ..[[
+</div>]]
+end
+
+local function GenerateAllExactProbabilityTables(args)
+	return GenerateAllProbabilityTables(args, false)
+end
+
+local noVar = {
+	GenerateGeneralInfotable = GenerateGeneralInfotable,
+	GenerateBoundsTable = GenerateBoundsTable,
+	GenerateAllProbabilityTables = GenerateAllProbabilityTables,
+	GenerateAllExactProbabilityTables = GenerateAllExactProbabilityTables
+}
+
+local withVar = {
+	GetChanceOfStat = GetChanceOfStat,
+	GetStatVariable = GetStatVariable,
+	GetProbabilityTable = GetProbabilityTable
+}
+
+function p.main(frame)
+	local args = getArgs(frame, {
+		removeBlanks = true, 
+	})
+	return p._main(args)
+end
+
+function p._main(args)
+	-- requests that don't take a variable
+	local request = args[1] or args["request"]
+	if (request == nil) then return error("request invalid") end
+	if (noVar[request]) then
+		return noVar[request](args)
+	end
+	
+	-- requests that do take a variable
+	local statId = args[2] or args["statId"]
+	if (statId == nil) then return error("missing variables") end
+	if (data[statId] == nil) then
+		return error("stat ID not found")
+	end
+	if (withVar[request]) then
+		return withVar[request](args)
+	end
+	
+	return error("request invalid")
+end
+
+function p.sandbox()
+	return GenerateGeneralInfotable({})
+end
+
+return p

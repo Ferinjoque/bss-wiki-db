@@ -1,0 +1,62 @@
+<templatestyles src="Template:TreatTable/styles.css" />
+{| class="fandom-table wikitable"
+|- class="SunflowerRow"
+|[[File:Sunflower_Seed.png|center|75px|link=Sunflower Seed]]
+| class="FlexLinks" | <div>{{ILink|Basic Bee}}</div>
+<div>{{ILink|Bomber Bee}}</div>
+<div>{{ILink|Looker Bee}}</div>
+<div>{{ILink|Commander Bee}}</div>
+<div>{{ILink|Demo Bee}}</div>
+<div>{{ILink|Carpenter Bee}}</div>
+<div>{{ILink|Ninja Bee}}</div>
+<div>{{ILink|Precise Bee}}</div>
+<div>{{ILink|Vector Bee}}</div> 
+|- class="StrawberryRow"
+|[[File:Strawberry.png|center|75px|link=Strawberry]]
+| class="FlexLinks" |<div>{{ILink|Rad Bee}}</div>
+<div>{{ILink|Rascal Bee}}</div> 
+<div>{{ILink|Stubborn Bee}}</div> 
+<div>{{ILink|Rage Bee}}</div> 
+<div>{{ILink|Riley Bee}}</div> 
+<div>{{ILink|Baby Bee}}</div> 
+<div>{{ILink|Shy Bee}}</div> 
+<div>{{ILink|Spicy Bee}}</div> 
+|- class="PineappleRow"
+|[[File:Pineapple.png|center|75px|link=Pineapple]]
+| class="FlexLinks" |<div>{{ILink|Brave Bee}}</div>
+<div>{{ILink|Hasty Bee}}</div> 
+<div>{{ILink|Exhausted Bee}}</div> 
+<div>{{ILink|Fire Bee}}</div> 
+<div>{{ILink|Honey Bee}}</div> 
+<div>{{ILink|Shocked Bee}}</div> 
+<div>{{ILink|Demon Bee}}</div> 
+<div>{{ILink|Lion Bee}}</div> 
+<div>{{ILink|Fuzzy Bee}}</div> 
+|- class="BlueberryRow"
+|[[File:Blueberry.png|center|75px|link=Blueberry]]
+| class="FlexLinks" |<div>{{ILink|Bumble Bee}}</div>
+<div>{{ILink|Cool Bee}}</div> 
+<div>{{ILink|Bubble Bee}}</div> 
+<div>{{ILink|Bucko Bee}}</div> 
+<div>{{ILink|Frosty Bee}}</div> 
+<div>{{ILink|Diamond Bee}}</div> 
+<div>{{ILink|Music Bee}}</div> 
+<div>{{ILink|Buoyant Bee}}</div> 
+<div>{{ILink|Tadpole Bee}}</div> 
+|- class="NoneRow"
+|None
+| class="FlexLinks" |<div>{{ILink|Bear Bee}}</div>
+<div>{{ILink|Cobalt Bee}}</div> 
+<div>{{ILink|Crimson Bee}}</div> 
+<div>{{ILink|Digital Bee}}</div> 
+<div>{{ILink|Festive Bee}}</div> 
+<div>{{ILink|Gummy Bee}}</div> 
+<div>{{ILink|Photon Bee}}</div> 
+<div>{{ILink|Puppy Bee}}</div> 
+<div>{{ILink|Tabby Bee}}</div> 
+<div>{{ILink|Vicious Bee}}</div> 
+<div>{{ILink|Windy Bee}}</div> 
+|}<noinclude>
+[[Category:Templates]]
+[[Category:Templates used on any main page]]
+</noinclude>

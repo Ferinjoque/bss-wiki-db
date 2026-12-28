@@ -1,0 +1,30 @@
+{{DISPLAYTITLE:All-Time Top Bucko Bee Helpers}}
+{{DailyCheck}}
+''(Leaderboard as of 2026-07-24)''
+
+{{LB
+|name1=nickname9999999999|amount1=5,620|
+|name2=riaz1987|amount2=4,347|
+|name3=SofaSmirnova|amount3=4,302|
+|name4=imnotthinksfanser|amount4=4,014|
+|name5=UncleDenniss|amount5=3,995|
+|name6=Fragments3|amount6=3,556|
+|name7=azbooboo|amount7=3,277|
+|name8=Penangwen|amount8=3,180|
+|name9=FatherOfDudeup13|amount9=3,135|
+|name10=20BlackPlanter20|amount10=3,052|}}
+
+The '''All-Time Top Bucko Bee Helpers''' is one of the {{WikiVariables|LeaderboardCount}} [[leaderboards]] in the game. It displays the top 100 people who've completed the most [[quests]] for Gifted Bucko Bee. It can display 10 leaderboard positions at a time. If the player stands on the white circle, they can see how many Gifted Bucko Bee quests that they have completed.
+
+==Location==
+It is located on the second floor of the [[Blue HQ]] next to [[Gifted Bucko Bee]].
+
+==Achievements==
+
+* imnotthinksfanser was the first user to reach 1,000 Gifted Bucko Bee quests completed.
+* gfdftggv was the first user to reach 2,000 Gifted Bucko Bee quests completed.
+* nickname9999999999 was the first user to reach 3,000, 4,000 and 5,000 Gifted Bucko Bee quests completed.
+
+{{MapNav}}
+[[Category:Locations]]
+[[Category:Leaderboards]]

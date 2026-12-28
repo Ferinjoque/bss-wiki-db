@@ -1,0 +1,216 @@
+return {
+	stickerData = {
+		["Basic Red Hive Skin"] = {
+			type = 'Hive',
+			desc = [["A recolored version of your everyday hive."]],
+			buff = '+1% Honey At Hive',
+			reward = '5 Tickets',
+			methods = [[*Completing 64 Riley Bee Quests
+*Dropped by King Beetle (Unbelievably Rare)
+*Sticker-Seeker Quest Reward (Very Rare)
+*Sticker Planter in the Rose Field or Pepper Patch (Extremely Rare)
+*Sticker Printer (Basic, Silver, Gold, and Diamond Egg)]],
+			eggs = {
+				['Basic'] = 'About 1 in 5606',
+				['Silver'] = 'About 1 in 19',
+				['Gold'] = 'About 1 in 22',
+				['Diamond'] = 'About 1 in 10',
+			},
+			ids = 'type-Not_Categorized',
+		},
+		["Basic Blue Hive Skin"] = {
+			type = 'Hive',
+			desc = [["A recolored version of your everyday hive."]],
+			buff = '+1% Honey At Hive',
+			reward = '5 Tickets',
+			methods = [[*Completing 64 Bucko Bee Quests
+*Dropped by King Beetle (Unbelievably Rare)
+*Sticker-Seeker Quest Reward (Very Rare)
+*Sticker Planter in the Blue Flower Field or Bamboo Field (Extremely Rare)
+*Sticker Printer (Basic, Silver, Gold, and Diamond Egg)]],
+			eggs = {
+				['Basic'] = 'About 1 in 5606',
+				['Silver'] = 'About 1 in 19',
+				['Gold'] = 'About 1 in 22',
+				['Diamond'] = 'About 1 in 10',
+			},
+			ids = 'type-Not_Categorized',
+		},
+		["Basic Pink Hive Skin"] = {
+			type = 'Hive',
+			desc = [["A recolored version of your everyday hive."]],
+			buff = '+1% Honey At Hive',
+			reward = '5 Tickets',
+			methods = [[*Reward for finishing in the top 100 of the Daily Haste Tokens Leaderboard
+*Dropped by Mondo Chick (Extremely Rare)
+*Sticker-Seeker Quest Reward (Extremely Rare)
+*Sticker Planter in the Strawberry Field or Pineapple Patch (Extremely Rare)
+*Sticker Printer (Basic, Silver, Gold, and Diamond Egg)]],
+			eggs = {
+				['Basic'] = 'About 1 in 11212',
+				['Silver'] = 'About 1 in 97',
+				['Gold'] = 'About 1 in 66',
+				['Diamond'] = 'About 1 in 17',
+			},
+			ids = 'type-Not_Categorized',
+		},
+		["Basic Green Hive Skin"] = {
+			type = 'Hive',
+			desc = [["A recolored version of your everyday hive."]],
+			buff = '+1% Honey At Hive',
+			reward = '5 Tickets',
+			methods = [[*Reward for finishing in the top 100 of the Daily Sprout Tokens Leaderboard
+*Dropped by Stump Snail (Extremely Rare)
+*Sticker-Seeker Quest Reward (Extremely Rare)
+*Sticker Planter in the Clover Field or Cactus Field (Extremely Rare)
+*Sticker Printer (Basic, Silver, Gold, and Diamond Egg)]],
+			eggs = {
+				['Basic'] = 'About 1 in 11212',
+				['Silver'] = 'About 1 in 97',
+				['Gold'] = 'About 1 in 66',
+				['Diamond'] = 'About 1 in 17',
+			},
+			ids = 'type-Not_Categorized',
+		},
+		["Basic White Hive Skin"] = {
+			type = 'Hive',
+			desc = [["A recolored version of your everyday hive."]],
+			buff = '+1% Honey At Hive',
+			reward = '5 Tickets',
+			methods = [[*Reward for finishing in the top 25 of the Daily White Pollen Leaderboard
+*Dropped by Coconut Crab (Extremely Rare)
+*Sticker-Seeker Quest Reward (Extremely Rare)
+*Sticker Planter in the Dandelion Field or Coconut Field (Unbelievably Rare)
+*Sticker Printer (Basic, Gold, Diamond, Star, Gifted Silver, and Gifted Diamond Eggs)]],
+			eggs = {
+				['Basic'] = 'About 1 in 22242',
+				['Gold'] = 'About 1 in 133',
+				['Diamond'] = 'About 1 in 33',
+				['Star'] = 'About 1 in 8',
+				['Gifted Silver'] = 'About 1 in 11',
+				['Gifted Diamond'] = 'About 1 in 10',
+			},
+			ids = 'type-Not_Categorized',
+		},
+		["Basic Black Hive Skin"] = {
+			type = 'Hive',
+			desc = [["A recolored version of your everyday hive."]],
+			buff = '+1% Honey At Hive',
+			reward = '5 Tickets',
+			methods = [[*Reward for finishing in the top 25 of the Daily Buzz Bomb Pollen Leaderboard
+*Dropped by Tunnel Bear (Extremely Rare)
+*Sticker-Seeker Quest Reward (Extremely Rare)
+*Sticker Planter in the Sunflower Field or Stump Field (Unbelievably Rare)
+*Sticker Printer (Basic, Gold, Diamond, Mythic, Gifted Gold, Gifted Mythic)]],
+			eggs = {
+				['Basic'] = 'About 1 in 22242',
+				['Gold'] = 'About 1 in 133',
+				['Diamond'] = 'About 1 in 33',
+				['Mythic'] = 'About 1 in 8',
+				['Gifted Gold'] = 'About 1 in 7',
+				['Gifted Mythic'] = 'About 1 in 4',
+			},
+			ids = 'type-Not_Categorized',
+		},
+		["Wavy Yellow Hive Skin"] = { 
+			type = 'Hive',
+			desc = [["A hive with curvy, undulating edges."]],
+			buff = '+1% Honey At Hive',
+			reward = '5 Tickets',
+			methods = [[*Dropped by Golden Cogmower (Unbelievably Rare)
+*Epic Puffshrooms+ in the Sunflower Field or Pineapple Path (Unfathomably Rare)
+*Sticker Printer (Gold Egg, Gifted Gold Egg)]],
+			eggs = {
+				['Gold'] = 'About 1 in 264',
+				['Gifted Gold'] = 'About 1 in 18',
+			},
+			ids ='type-Not_Categorized',
+		},
+		["Wavy Cyan Hive Skin"] = {
+			type = 'Hive',
+			desc = [["A hive with curvy, undulating edges."]],
+			buff = '+1% Honey At Hive',
+			reward = '5 Tickets',
+			methods = [[*Dropped by Diamond Aphid (Unbelievably Rare)
+*Reward for finishing in the top 5 of the Daily Aphid Exterminators Leaderboard
+*Legendary+ Puffshrooms in Blue fields (Unfathomably Rare)
+*Sticker Printer (Diamond Egg, Gifted Diamond Egg)]],
+			eggs = {
+				['Diamond'] = 'About 1 in 100',
+				['Gifted Diamond'] = 'About 1 in 32',
+			},
+			ids = 'type-Not_Categorized',
+		},
+		["Wavy Purple Hive Skin"] = {
+			type = 'Hive',
+			desc = [["A hive with curvy, undulating edges."]],
+			buff = '+1% Honey At Hive',
+			reward = '5 Tickets',
+			methods = [[*Mythic Puffshrooms (Unfathomably Rare)
+*Sticker Printer (Mythic Egg, Gifted Mythic Egg)]],
+			eggs = {
+				['Mythic'] = 'About 1 in 113',
+				['Gifted Mythic'] = 'About 1 in 77',
+			},
+			ids = 'type-Not_Categorized',
+		},
+		["Wavy Festive Hive Skin"] = {
+			type = 'Hive',
+			desc = [["A hive with undulating edges in the color scheme of Festive Bee."]],
+			buff = '+1% Honey At Hive',
+			reward = '5 Tickets',
+			methods = [[*Purchased in Bee Bear's Catalog
+*Was a reward for completing Bee Bear's 10th quest of Summer 2024]],
+			ids = 'type-Not_Categorized event-Beesmas',
+		},
+		["Wavy Doodle Hive Skin"] = {
+			type = 'Hive',
+			desc = [["A hive with undulating edges that's been drawn on in crayon."]],
+			buff = '+10,000 Capacity',
+			reward = '5 Tickets',
+			methods = [[*Exclusive to the Wavy Doodle Hive Bundle of Summer 2024]],
+			ids = 'type-Not_Categorized event-Limited',
+		},
+	["Icy Crowned Hive Skin"] = {
+			type = 'Hive',
+			desc = [["A hive adorned with curved ascending peaks carved from ice."]],
+			buff = '+10,000 Capacity',
+			reward = '5 Tickets',
+			methods = [[*Exclusive to the Royal Winter Wonder Haul of Winter 2024/25]],
+			ids = 'type-Not_Categorized event-Limited',
+		},
+	["Black Crowned Hive Skin"] = {
+			type = 'Hive',
+			desc = [["A hive adorned with curved ascending peaks."]],
+			buff = '+1% Honey At Hive',
+			reward = '5 Tickets',
+			methods = [[*???]],
+			ids = 'type-Not_Categorized',
+		},
+	["Hex Trim Hive Skin"] = {
+			type = 'Hive',
+			desc = [["A hexagonal edged hive skin with a pulsing rainbow trim."]],
+			buff = '+10,000 Capacity',
+			reward = '5 Tickets',
+			methods = [[*Exclusively obtained from receiving all 4 of the Special Offers of Beesmas 2026]],
+			ids = 'type-Not_Categorized event-Limited',
+		},
+	},
+
+	indexOrder = {
+		"Basic Red Hive Skin",
+		"Basic Blue Hive Skin",
+		"Basic Pink Hive Skin",
+		"Basic Green Hive Skin",
+		"Basic White Hive Skin",
+		"Basic Black Hive Skin",
+		"Wavy Yellow Hive Skin",
+		"Wavy Cyan Hive Skin",
+		"Wavy Purple Hive Skin",
+		"Wavy Festive Hive Skin",
+		"Wavy Doodle Hive Skin",
+		"Icy Crowned Hive Skin",
+		"Black Crowned Hive Skin",
+		"Hex Trim Hive Skin",
+	}
+}

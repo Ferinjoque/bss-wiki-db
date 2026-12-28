@@ -1,0 +1,97 @@
+local p = {}
+
+
+local getArgs = require('Dev:Arguments').getArgs
+local utility = require('Module:Utility')
+local data = mw.loadData('Module:Ability Tokens/data')
+
+local defaultPrecision = -2
+local round = function (num, digit)
+	digit = digit or defaultPrecision
+	return utility.roundToDigit(num, digit)
+end
+
+local function listEntriesInArray(arr)
+	mw.log(#arr)
+	if (#arr == 1) then return arr[1]
+	elseif (#arr == 2) then return arr[1] .. " and " .. arr[2]
+	else
+		local ret = arr[1]
+		for i, str in ipairs(arr) do
+			if (i ~= 1) then -- wait lua doesn't have continue what, and fandom doesn't have goto
+				ret = ret .. ", "
+				-- for some weird reason #arr returns 0 here
+				-- so i have to do this weird thing
+				if (arr[i+1] == nil) then ret = ret .. "and " end
+				ret = ret .. str
+			end
+		end
+		return ret
+	end
+end
+
+local categoryStrings = {
+	Gather = "while gathering from flowers",
+	Battle = "while attacking mobs",
+	Idle = "while idling"
+}
+
+local specialNames = {
+	Bomb = "Red Bomb",
+	Boost = "Red Boost",
+	Mark = "Pollen Mark",
+	Pulse = "Red Pulse",
+	["Bomb Sync"] = "Red Bomb Sync"
+}
+
+local function GetStatString(args)
+	local tokenName = args[2] or args["tokenName"]
+	local token = (specialNames[tokenName] and data[specialNames[tokenName]]) or data[tokenName]
+	local collectible = token.Collectible
+	local averageSpawnTime = token.UseCooldown + token.TryCooldown * math.max(0, (1 / token.Success - 1))
+	
+	local contexts = {}
+	local contextStrings = {}
+	
+	local tempI = 1 -- needs to copy over cus loaddata is funny
+	while (token.Contexts[tempI]) do
+		contexts[tempI] = token.Contexts[tempI]
+		tempI = tempI + 1
+	end
+	
+	for i, type in ipairs(contexts) do
+		contextStrings[i] = categoryStrings[type]
+	end
+	local categoryLine = tokenName .. " falls into the " .. listEntriesInArray(contexts) .. ((#contexts == 1 and " category") or " categories") .. ", meaning it spawns " .. listEntriesInArray(contextStrings) .. "."
+	local spawnRateLine = "Without any Bee Ability Rate modifiers, " .. tokenName .. " has a use cooldown of " .. tostring(token.UseCooldown) .. " seconds, an attempt cooldown of " .. tostring(token.TryCooldown) .. " seconds, and an attempt success rate of " .. tostring(round(token.Success * 100)) .. "%. This give an average spawn rate of 1 token every " .. round(averageSpawnTime) .. " seconds."
+	local lifespanLine = "The token lasts for " .. tostring(collectible.Dur) .. " seconds before despawning, without any Ability Token Lifespan modifiers."
+	
+	return categoryLine .. "\n\n" .. spawnRateLine .. "\n\n" .. lifespanLine
+end
+
+function p.main(frame)
+	local args = getArgs(frame, {
+		removeBlanks = true, 
+	})
+	return p._main(args)
+end
+
+local withVar = {
+	GetStatString = GetStatString
+}
+
+function p._main(args)
+	local request = args[1] or args["request"]
+	
+	local tokenName = args[2] or args["tokenName"]
+	if (not tokenName or (not data[tokenName] and not specialNames[tokenName])) then
+		return error("invalid token name")
+	end
+	if (withVar[request]) then
+		return withVar[request](args)
+	end
+	
+	return error("invalid request")
+end
+
+return p

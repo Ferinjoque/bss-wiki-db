@@ -1,0 +1,56 @@
+[
+[
+"",
+[
+[
+"Items Sold at Robo Bear's Shop",
+"",
+"",
+"",
+""
+],
+[
+"Picture",
+"Name",
+"Initial Cost",
+"Description",
+"Cog Amulet Prerequisite"
+],
+[
+"[Red Drive]",
+"Red Drive",
+"250,000 Honey / 50 Cogs",
+"Grants the following boosts during a single round of Robo Bear's Challenge: / x1.25 Red Pollen / x1.25 Red Field Capacity / +1 Red Bee Attack",
+"None"
+],
+[
+"[White Drive]",
+"White Drive",
+"250,000 Honey / 50 Cogs",
+"Grants the following boosts during a single round of Robo Bear's Challenge: / x1.25 White Pollen / x1.25 White Field Capacity / +1 White Bee Attack",
+"None"
+],
+[
+"[Blue Drive]",
+"Blue Drive",
+"250,000 Honey / 50 Cogs",
+"Grants the following boosts during a single round of Robo Bear's Challenge: / x1.25 Blue Pollen / x1.25 Blue Field Capacity / +1 Blue Bee Attack",
+"None"
+],
+[
+"[Glitched Drive]",
+"Glitched Drive",
+"1,000,000 Honey / 100 Cogs / 5 Red Drives / 5 White Drives / 5 Blue Drives",
+"Grants the following boosts during a single round of Robo Bear's Challenge: / x1.25 Pollen / x1.25 Capacity / +1 Bee Attack",
+"Gold Cog Amulet"
+],
+[
+"[Digital Bee]",
+"Digital Bee",
+"7,777,777 Honey / 5 Red Drives / 5 Blue Drives / 5 White Drives / 5 Glitched Drives",
+"A virtual bee with a malfunctioning AI. Corrupts fields, hacks enemies, and duplicates the abilities of your hive!",
+"Diamond Cog Amulet"
+]
+]
+]
+]

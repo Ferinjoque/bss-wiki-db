@@ -1,0 +1,94 @@
+return {
+	["Sunflower Field"] = {
+		["liked"] = {"Basic Bee", "Hasty Bee", "Exhausted Bee", "Baby Bee"},
+		["disliked"] = {"Looker Bee"}
+	},
+	["Dandelion Field"] = {
+		["liked"] = {"Bomber Bee", "Stubborn Bee", "Demo Bee", "Exhausted Bee", "Baby Bee", "Music Bee", "Fuzzy Bee", "Digital Bee", "Windy Bee"},
+		["disliked"] = {"Brave Bee", "Commander Bee", "Vicious Bee"}
+	},
+	["Mushroom Field"] = {
+		["liked"] = {"Rad Bee", "Rascal Bee", "Fire Bee", "Riley Bee", "Baby Bee", "Demon Bee", "Festive Bee", "Digital Bee", "Windy Bee"},
+		["disliked"] = {"Bumble Bee", "Frosty Bee", "Shocked Bee", "Ninja Bee"}
+	},
+	["Blue Flower Field"] = {
+		["liked"] = {"Bumble Bee", "Bubble Bee", "Bucko Bee", "Frosty Bee", "Baby Bee", "Diamond Bee", "Ninja Bee", "Buoyant Bee", "Windy Bee"},
+		["disliked"] = {"Rage Bee", "Bear Bee", "Festive Bee"}
+	},
+	["Clover Field"] = {
+		["liked"] = {"Basic Bee", "Brave Bee", "Looker Bee", "Stubborn Bee", "Music Bee", "Cobalt Bee", "Crimson Bee", "Puppy Bee", "Tabby Bee"},
+		["disliked"] = {"Lion Bee", "Photon Bee"}
+	},
+	["Spider Field"] = {
+		["liked"] = {"Brave Bee", "Commander Bee", "Rage Bee", "Shocked Bee", "Demon Bee", "Vector Bee"},
+		["disliked"] = {"Basic Bee", "Honey Bee", "Baby Bee"}
+	},
+	["Bamboo Field"] = {
+		["liked"] = {"Cool Bee", "Bucko Bee", "Carpenter Bee", "Ninja Bee", "Buoyant Bee"},
+		["disliked"] = {"Riley Bee", "Precise Bee", "Windy Bee"}
+	},
+	["Strawberry Field"] = {
+		["liked"] = {"Fire Bee", "Riley Bee", "Shy Bee"},
+		["disliked"] = {"Cool Bee", "Bubble Bee", "Bucko Bee", "Windy Bee"}
+	},
+	["Pineapple Patch"] = {
+		["liked"] = {"Shocked Bee", "Diamond Bee", "Lion Bee", "Gummy Bee", "Photon Bee"},
+		["disliked"] = {"Vector Bee", "Cobalt Bee", "Crimson Bee"}
+	},
+	["Stump Field"] = {
+		["liked"] = {"Bumble Bee", "Exhausted Bee", "Gummy Bee", "Tadpole Bee"},
+		["disliked"] = {"Hasty Bee", "Baby Bee", "Spicy Bee"}
+	},
+	["Mixed Brick Field"] = {
+		["liked"] = {},
+		["disliked"] = {}
+	},
+	["Blue Brick Field"] = {
+		["liked"] = {},
+		["disliked"] = {}
+	},
+	["Red Brick Field"] = {
+		["liked"] = {},
+		["disliked"] = {}
+	},
+	["White Brick Field"] = {
+		["liked"] = {},
+		["disliked"] = {}
+	},
+	["Cactus Field"] = {
+		["liked"] = {"Bomber Bee", "Hasty Bee", "Commander Bee", "Demo Bee", "Vicious Bee"},
+		["disliked"] = {"Exhausted Bee", "Baby Bee", "Music Bee", "Tadpole Bee", "Tabby Bee"}
+	},
+	["Pumpkin Patch"] = {
+		["liked"] = {"Honey Bee", "Shy Bee", "Bear Bee", "Photon Bee", "Puppy Bee"},
+		["disliked"] = {"Bomber Bee", "Hasty Bee", "Gummy Bee"}
+	},
+	["Pine Tree Forest"] = {
+		["liked"] = {"Cool Bee", "Bubble Bee", "Bucko Bee", "Carpenter Bee", "Fuzzy Bee", "Tadpole Bee", "Bear Bee", "Cobalt Bee", "Festive Bee"},
+		["disliked"] = {"Rad Bee", "Rascal Bee", "Fire Bee", "Riley Bee", "Baby Bee", "Shy Bee", "Precise Bee", "Digital Bee"}
+	},
+	["Rose Field"] = {
+		["liked"] = {"Rad Bee", "Rascal Bee", "Rage Bee", "Riley Bee", "Precise Bee", "Crimson Bee", "Vicious Bee"},
+		["disliked"] = {"Stubborn Bee", "Bucko Bee", "Demo Bee", "Baby Bee", "Diamond Bee", "Puppy Bee"}
+	},
+	["Ant Field"] = {
+		["liked"] = {"Lion Bee"},
+		["disliked"] = {}
+	},
+	["Hub Field"] = {
+		["liked"] = {},
+		["disliked"] = {}
+	},
+	["Mountain Top Field"] = {
+		["liked"] = {"Basic Bee", "Looker Bee", "Frosty Bee", "Honey Bee", "Buoyant Bee", "Precise Bee", "Digital Bee", "Festive Bee", "Gummy Bee"},
+		["disliked"] = {"Carpenter Bee", "Demon Bee"}
+	},
+	["Coconut Field"] = {
+		["liked"] = {"Buoyant Bee", "Vector Bee", "Digital Bee", "Windy Bee"},
+		["disliked"] = {}
+	},
+	["Pepper Patch"] = {
+		["liked"] = {"Spicy Bee"},
+		["disliked"] = {"Looker Bee", "Frosty Bee", "Baby Bee", "Fuzzy Bee"}
+	}
+}

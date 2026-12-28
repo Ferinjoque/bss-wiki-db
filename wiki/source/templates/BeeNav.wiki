@@ -1,0 +1,37 @@
+{{clear}}
+<templatestyles src="Template:Items/styles.css" />
+{| class="mw-collapsible mw-collapsed NavTable"
+! colspan="2" class="NavTitle" | Bees
+|-
+
+<!--COMMON & RARE-->
+
+! class="NavCategory" | Common & Rare
+| class="NavLinks NavLinksRare" | '''{{ILink|Basic Bee}} • {{ILink|Bomber Bee}}  • {{ILink|Brave Bee}} • {{ILink|Bumble Bee}} • {{ILink|Cool Bee}} • {{ILink|Hasty Bee}} • {{ILink|Looker Bee}} • {{ILink|Rad Bee}} • {{ILink|Rascal Bee}} • {{ILink|Stubborn Bee}}'''
+|-
+
+<!--EPIC-->
+
+! class="NavCategory" | Epic
+| class="NavLinks NavLinksEpic" | '''{{ILink|Bubble Bee}} • {{ILink|Bucko Bee}} • {{ILink|Commander Bee}} • {{ILink|Demo Bee}} • {{ILink|Exhausted Bee}} • {{ILink|Fire Bee}} • {{ILink|Frosty Bee}} • {{ILink|Honey Bee}} • {{ILink|Rage Bee}} • {{ILink|Riley Bee}} • {{ILink|Shocked Bee}}'''
+|-
+
+<!--LEGENDARY-->
+
+! class="NavCategory" | Legendary
+| class="NavLinks NavLinksLegend" | '''{{ILink|Baby Bee}} • {{ILink|Carpenter Bee}} • {{ILink|Demon Bee}} • {{ILink|Diamond Bee}} • {{ILink|Lion Bee}} • {{ILink|Music Bee}} • {{ILink|Ninja Bee}} • {{ILink|Shy Bee}}'''
+|-
+
+<!--MYTHIC-->
+
+! class="NavCategory" | Mythic
+| class="NavLinks NavLinksMythic" |'''{{ILink|Buoyant Bee}} • {{ILink|Fuzzy Bee}} • {{ILink|Precise Bee}} • {{ILink|Spicy Bee}} • {{ILink|Tadpole Bee}} • {{ILink|Vector Bee}}''' 
+|-
+
+<!--EVENT-->
+
+! class="NavCategory" | Event
+| class="NavLinks NavLinksEvent" | '''{{ILink|Bear Bee}} • {{ILink|Cobalt Bee}} • {{ILink|Crimson Bee}} • {{ILink|Digital Bee}} • {{ILink|Festive Bee}} • {{ILink|Gummy Bee}} • {{ILink|Photon Bee}} • {{ILink|Puppy Bee}} • {{ILink|Tabby Bee}} • {{ILink|Vicious Bee}} • {{ILink|Windy Bee}}'''
+|}<noinclude>[[Category:Templates]]
+[[Category:Templates_used_on_any_main_page]]
+</noinclude>

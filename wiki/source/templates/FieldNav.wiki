@@ -1,0 +1,6 @@
+{| style="width:100%; margin-top:2em; border:2px solid #000000; font-size:94%; text-align:center;"
+|-
+! style="background-color:#e6b800; color:#FFFFFF; border-radius:2em 2em 2em 2em; padding:0.2em 0.5em;" nowrap="nowrap" |'''[[Fields]]'''
+|-
+| '''[[Mountain Top Field]]''' • '''[[Bamboo Field]]''' • '''[[Blue Flower Field]]''' • '''[[Cactus Field]]''' • '''[[Clover Field]]''' • '''[[Dandelion Field]]''' • '''[[Mushroom Field]]''' • '''[[Pine Tree Forest]]''' • '''[[Pineapple Patch]]''' • '''[[Pumpkin Patch]]''' • '''[[Rose Field]]''' • '''[[Spider Field]]''' • '''[[Strawberry Field]]''' • '''[[Sunflower Field]]'''
+|}

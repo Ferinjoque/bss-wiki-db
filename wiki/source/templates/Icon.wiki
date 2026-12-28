@@ -1,0 +1,18 @@
+[[File:{{{1|Basic}}}Icon{{#if:{{{2|}}}|Gifted}}.png|{{#if:{{{2|}}}|Gifted}} {{{1|Basic}}} Bee|link={{{1|Basic}}} Bee|32px]]<noinclude>
+<templatedata>
+{
+	"params": {
+		"1": {
+			"label": "Bee",
+			"type": "string"
+		},
+		"2": {
+			"label": "Gifted",
+			"type": "string"
+		}
+	}
+}
+</templatedata>
+[[Category:Templates]]
+[[Category:Templates_used_on_any_main_page]]
+</noinclude>

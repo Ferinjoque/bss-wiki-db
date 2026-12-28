@@ -1,0 +1,91 @@
+/* big blue box thingy */
+.confirmation-box { 
+    width: 400px !important;
+    height: 190px !important;
+    background-color: #3183ff; 
+    border-radius: 10px;
+    padding: 0; 
+    margin: 20px auto; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    font-family: 'Highway Gothic', sans-serif;
+    color: white; 
+    text-align: center; 
+/*    display: flex; */
+    flex-direction: column; 
+    overflow: hidden; 
+    box-sizing: border-box;
+}
+
+
+/* unknown purpose, I forgot why this was here */
+.confirmation-message-header { /* uh why is this needed */
+    background-color: #2157a8; 
+    padding: 8px 15px; 
+    border-bottom: 1px solid rgba(0, 0, 0, 0.2); 
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2) inset; 
+    width: 100%; 
+    box-sizing: border-box; 
+}
+
+/* slightly smaller dark blue box thingy with confirmation text */
+.confirmation-text {
+    height: 100px;
+    margin: 16px 16px 10px;
+    background: rgba(0, 0, 0, 0.3);
+    line-height: 1.2em;
+    border-radius: 10px;
+    color: white;
+    font-size: 1.2em; /* i spent an hour here trying to make it responsive
+    unfortunately sanitized css is very limited */
+    font-weight: normal;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.confirmation-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 0 15px 10px; 
+    width: 100%;
+    box-sizing: border-box; 
+}
+
+.confirmation-button {
+    width: 155px !important;
+	height: 50px !important;
+    color: white;
+    padding: 10px 60px;
+    border-radius: 8px;
+    font-size: 1.2rem !important;
+    font-weight: bold;
+    cursor: default; 
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.yes-button {
+    background-color: #1c772c; 
+}
+
+.no-button {
+    background-color: #c9261c; 
+}
+
+.yes-button:hover {
+    background-color: #124d1b;
+}
+
+.no-button:hover {
+    background-color: #8c1b12;
+}
+
+.yes-button:active {
+	background-color: #599563;
+}
+
+.no-button:active {
+	background-color:#da695e ;
+}

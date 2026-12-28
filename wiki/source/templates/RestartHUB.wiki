@@ -1,0 +1,54 @@
+{{#ifeq:{{{IMPALECD|0}}}{{{BLUEBOMBCD|0}}}|00|<div class="mw-collapsible" id="mw-customcollapsible-IMPALE_CD-0-BLUEBOMB_CD-0">
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HP-MOB-0">
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-WIN">
+<span class="mw-customtoggle-CONTINUE-START mw-customtoggle-STARTMESSAGE mw-customtoggle-WIN mw-customtoggle-HP-MOB-0 mw-customtoggle-HP-MOB-{{{BaseHP}}}" style="cursor:pointer;border:1px solid; color:white">Restart.</span>
+</div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HP-MOB--1">
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-WIN">
+<span class="mw-customtoggle-CONTINUE-START mw-customtoggle-STARTMESSAGE mw-customtoggle-WIN mw-customtoggle-HP-MOB--1 mw-customtoggle-HP-MOB-{{{BaseHP}}}" style="cursor:pointer;border:1px solid; color:white">Restart.</span>
+</div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HP-MOB--2">
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-WIN">
+<span class="mw-customtoggle-CONTINUE-START mw-customtoggle-STARTMESSAGE mw-customtoggle-WIN mw-customtoggle-HP-MOB--2 mw-customtoggle-HP-MOB-{{{BaseHP}}}" style="cursor:pointer;border:1px solid; color:white">Restart.</span>
+</div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HP-MOB--3">
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-WIN">
+<span class="mw-customtoggle-CONTINUE-START mw-customtoggle-STARTMESSAGE mw-customtoggle-WIN mw-customtoggle-HP-MOB--3 mw-customtoggle-HP-MOB-{{{BaseHP}}}" style="cursor:pointer;border:1px solid; color:white">Restart.</span>
+</div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HP-MOB--4">
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-WIN">
+<span class="mw-customtoggle-CONTINUE-START mw-customtoggle-STARTMESSAGE mw-customtoggle-WIN mw-customtoggle-HP-MOB--4 mw-customtoggle-HP-MOB-{{{BaseHP}}}" style="cursor:pointer;border:1px solid; color:white">Restart.</span>
+</div>
+</div>
+</div>
+|<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-IMPALE_CD-{{{IMPALECD|0}}}-BLUEBOMB_CD-{{{BLUEBOMBCD|0}}}">
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HP-MOB-0">
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-WIN">
+<span class="mw-customtoggle-CONTINUE-START mw-customtoggle-STARTMESSAGE mw-customtoggle-WIN mw-customtoggle-HP-MOB-0 mw-customtoggle-HP-MOB-{{{BaseHP}}} mw-customtoggle-IMPALE_CD-{{{IMPALECD|0}}}-BLUEBOMB_CD-{{{BLUEBOMBCD|0}}} mw-customtoggle-IMPALE_CD-0-BLUEBOMB_CD-0" style="cursor:pointer;border:1px solid; color:white">Restart.</span>
+</div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HP-MOB--1">
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-WIN">
+<span class="mw-customtoggle-CONTINUE-START mw-customtoggle-STARTMESSAGE mw-customtoggle-WIN mw-customtoggle-HP-MOB--1 mw-customtoggle-HP-MOB-{{{BaseHP}}} mw-customtoggle-IMPALE_CD-{{{IMPALECD|0}}}-BLUEBOMB_CD-{{{BLUEBOMBCD|0}}} mw-customtoggle-IMPALE_CD-0-BLUEBOMB_CD-0" style="cursor:pointer;border:1px solid; color:white">Restart.</span>
+</div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HP-MOB--2">
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-WIN">
+<span class="mw-customtoggle-CONTINUE-START mw-customtoggle-STARTMESSAGE mw-customtoggle-WIN mw-customtoggle-HP-MOB--2 mw-customtoggle-HP-MOB-{{{BaseHP}}} mw-customtoggle-IMPALE_CD-{{{IMPALECD|0}}}-BLUEBOMB_CD-{{{BLUEBOMBCD|0}}} mw-customtoggle-IMPALE_CD-0-BLUEBOMB_CD-0" style="cursor:pointer;border:1px solid; color:white">Restart.</span>
+</div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HP-MOB--3">
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-WIN">
+<span class="mw-customtoggle-CONTINUE-START mw-customtoggle-STARTMESSAGE mw-customtoggle-WIN mw-customtoggle-HP-MOB--3 mw-customtoggle-HP-MOB-{{{BaseHP}}} mw-customtoggle-IMPALE_CD-{{{IMPALECD|0}}}-BLUEBOMB_CD-{{{BLUEBOMBCD|0}}} mw-customtoggle-IMPALE_CD-0-BLUEBOMB_CD-0" style="cursor:pointer;border:1px solid; color:white">Restart.</span>
+</div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-HP-MOB--4">
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-WIN">
+<span class="mw-customtoggle-CONTINUE-START mw-customtoggle-STARTMESSAGE mw-customtoggle-WIN mw-customtoggle-HP-MOB--4 mw-customtoggle-HP-MOB-{{{BaseHP}}} mw-customtoggle-IMPALE_CD-{{{IMPALECD|0}}}-BLUEBOMB_CD-{{{BLUEBOMBCD|0}}} mw-customtoggle-IMPALE_CD-0-BLUEBOMB_CD-0" style="cursor:pointer;border:1px solid; color:white">Restart.</span>
+</div>
+</div>
+</div>}}

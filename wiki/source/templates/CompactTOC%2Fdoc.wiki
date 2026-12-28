@@ -1,0 +1,167 @@
+<noinclude>{{Documentation/notice}}</noinclude>
+
+== How to use CompactTOC ==
+
+The CompactTOC template creates a **custom navigation bar / mini table of contents** that links to sections of the page. It's useful for alphabetical indexes, acronym lists, or glossaries.
+
+Place the template near the top of your page and enable the letters or sections you want.
+
+=== Basic usage ===
+
+<pre>
+{{CompactTOC
+|a=yes
+|b=yes
+|c=yes
+}}
+</pre>
+
+This will generate links like:
+
+<pre>
+A • B • C
+</pre>
+
+which jump to the sections:
+
+<pre>
+== A ==
+== B ==
+== C ==
+</pre>
+
+=== Alphabet navigation ===
+
+For pages with acronyms or glossary entries, enable the letters you need:
+
+<pre>
+{{CompactTOC
+|a=yes
+|b=yes
+|c=yes
+|d=yes
+|e=yes
+}}
+</pre>
+
+Each letter links to its corresponding section header:
+
+<pre>
+== A ==
+== B ==
+== C ==
+== D ==
+== E ==
+</pre>
+
+=== Number section ===
+
+To include a section for numbers (0–9):
+
+<pre>
+|num=yes
+</pre>
+
+Then create the header:
+
+<pre>
+== 0–9 ==
+</pre>
+
+=== Symbol section ===
+
+To include a section for symbols like !, @, #:
+
+<pre>
+|sym=yes
+</pre>
+
+=== Custom links ===
+
+Add extra links not tied to letters:
+
+<pre>
+|custom1=Top
+|custom1link=#top
+</pre>
+
+Or:
+
+<pre>
+|custom1=Glossary
+|custom1link=#Glossary
+</pre>
+
+=== Common options ===
+
+Center the navigation bar:
+
+<pre>
+|center=yes
+</pre>
+
+Float it to the right:
+
+<pre>
+|right=yes
+</pre>
+
+Change the navigation title:
+
+<pre>
+|name=Acronym Index
+</pre>
+
+=== Example for an acronym page ===
+
+<pre>
+{{CompactTOC
+|name=Acronyms
+|center=yes
+|b=yes
+|c=yes
+|d=yes
+|i=yes
+|k=yes
+|l=yes
+|m=yes
+|o=yes
+|p=yes
+|r=yes
+|s=yes
+|t=yes
+}}
+</pre>
+
+This generates a navigation bar like:
+
+<pre>
+Acronyms
+B • C • D • I • K • L • M • O • P • R • S • T
+</pre>
+
+Each link jumps to its corresponding section:
+
+<pre>
+== B ==
+== C ==
+== D ==
+== I ==
+== K ==
+== L ==
+== M ==
+== O ==
+== P ==
+== R ==
+== S ==
+== T ==
+</pre>
+
+=== How it works ===
+
+* Suppresses the default table of contents.
+* Creates a custom navigation box.
+* Automatically generates links to section headers.
+
+Enable only the letters or sections used on your page for clean navigation.
+[[Category:Template documentation]]

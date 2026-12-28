@@ -1,0 +1,8 @@
+{{MessageBox
+|class = leaderboard
+|image = Looker Bee.png
+|header = This article should be regularly looked at for new changes.
+|text = Please regularly update the status of the {{PAGENAME}} article with date of change.
+|comment = Recommended once per week.
+|id = {{{id|leaderboard}}}
+}}<noinclude>{{Documentation}}[[Category:Notice Templates]]</noinclude>

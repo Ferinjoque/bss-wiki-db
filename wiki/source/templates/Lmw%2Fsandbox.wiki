@@ -1,0 +1,5 @@
+{{lmw|1=
+<div style="background-color: lightblue; color: white; aspect-ratio: 10 / 10; max-width: 10%; -webkit-text-stroke: .1em black; paint-order: stroke fill;">Hello World!</div>
+}}
+
+<div style="background-color: lightblue; color: white; aspect-ratio: 10 / 10; max-width: 10%; -webkit-text-stroke: .1em black; paint-order: stroke fill;">Hello World!</div>

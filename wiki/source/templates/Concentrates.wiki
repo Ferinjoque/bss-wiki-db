@@ -1,0 +1,22 @@
+<infobox>
+  <title source="head"/>
+  <image source="img">
+    <caption source="caption1"/>
+  </image>
+  <data source="description">
+    <label>Description</label>
+  </data>
+  <data source="cooldown">
+    <label>Cooldown</label>
+  </data>
+</infobox>
+<noinclude>
+Concentrates usage:<pre>
+{{Concentrates
+|head=Example
+|img=Example
+|description=Example
+|cooldown=Example
+}}
+</pre>
+</noinclude>

@@ -1,0 +1,223 @@
+[[File:Tutorialicon.png|thumb||The Help button.]]
+The '''tutorial''', labeled "Help", provides information on [[Bee Swarm Simulator|the game]] and its basic [[mechanics]]. For new players, it immediately opens after the game loads. Closing the tutorial window will prevent it from automatically opening in the future. The tutorial can be reopened by pressing the red circle with a question mark on it, located at the top right.
+
+==Tutorial==
+<tabber>
+|-|Welcome!=
+{{#tag:tabber|Page 1=
+''Welcome to Bee Swarm Simulator! In this game, you collect pollen from flowers and make honey.''
+[[File:Tutorial1-0.png|300px|left]]
+[[File:Landscape.png|300px|left]]
+{{!}}-{{!}}
+Page 2=
+''But you don't do it alone... You are the leader of your own personal swarm of bees!''
+[[File:Tutorial2.png|300px|left]]
+[[File:Swarmexample.png|300px|left]]
+}}
+|-|Claiming Your Hive=
+{{#tag:tabber|Page 3=
+''To hatch bees, walk up to an unclaimed honeycomb and press "Claim Hive".''
+[[File:Tutorial3.png|300px|left]]
+[[File:Claimhive.png|300px|left]]
+}}
+|-|Hatching Eggs=
+{{#tag:tabber|Page 4=
+''Open the Egg menu, then click and drag an egg onto one of the honeycomb cells.''
+[[File:Tutorial4.png|300px|left]]
+[[File:Moveegg3.png|300px|left]]
+{{!}}-{{!}}
+Page 5=
+''Open the Egg menu, then click and drag an egg onto one of the honeycomb cells.''
+[[File:Tutorial5.png|300px|left]]
+[[File:Hatch1.png|300px|left]]
+}}
+|-|Collecting Pollen=
+{{#tag:tabber|Page 6=
+''Once you have your bees, walk into a flower field. Click to use your [[Scooper|scooper]] to collect pollen.''
+[[File:Tutorial6.png|300px|left]]
+[[File:Collectingpollen.png|300px|left]]
+{{!}}-{{!}}
+Page 7=
+''Your bees will automatically collect pollen from flowers nearby.''
+[[File:Tutorial7.png|300px|left]]
+[[File:Collectingpollen.png|300px|left]]
+}}
+|-|Bee Sleep=
+{{#tag:tabber|Page 8=
+''After a while, your bees will get tired and return to your hive to sleep. After they wake up, they'll come find you.''
+[[File:Tutorial8.png|300px|left]]
+[[File:Sleepbee.png|300px|left]]
+}}
+|-|Making Honey=
+{{#tag:tabber|Page 9=
+''As you collect pollen, the meter on your backpack will fill up.''
+[[File:Tutorial9-0.png|300px|left]]
+[[File:Meterfull.png|300px|left]]
+{{!}}-{{!}}
+Page 10=
+''When it's full, return to your hive and press "Make Honey". Your bees will begin making honey from the collected pollen.''
+[[File:Tutorial10.png|300px|left]]
+[[File:Makehoney.png|300px|left]]
+{{!}}-{{!}}
+Page 11=
+''When it's full, return to your hive and press "Make Honey". Your bees will begin making honey from the collected pollen.''
+[[File:Tutorial11-1.png|300px|left]]
+[[File:Beehoneymaking.png|300px|left]]
+{{!}}-{{!}}
+Page 12=
+''Use honey to buy a faster [[Scooper|scooper]], a bigger backpack, or more bee eggs!''
+[[File:Tutorial12.png|300px|left]]
+[[File:Shopexterior.png|300px|left]]
+{{!}}-{{!}}
+Page 13=
+''Use honey to buy a faster [[Scooper|scooper]], a bigger backpack, or more bee eggs!''
+[[File:Tutorial13-0.png|300px|left]]
+[[File:Shopinterior.png|300px|left]]
+{{!}}-{{!}}
+Page 14=
+''Use honey to buy a faster [[Scooper|scooper]], a bigger backpack, or more bee eggs!''
+[[File:Tutorial14.png|300px|left]]
+[[File:Eggmachine.png|300px|left]]
+}}
+|-|Bugs and Monsters=
+{{#tag:tabber|Page 15=
+''Be careful, Some flower fields have hostile bugs and monsters in them!''
+[[File:Tutorial15-0.png|300px|left]]
+[[File:Ladybugattack.png|300px|left]]
+{{!}}-{{!}}
+Page 16=
+''If they kill you, you lose all the pollen in your backpack.''
+[[File:Tutorial16-0.png|300px|left]]
+[[File:Ladybugattack.png|300px|left]]
+{{!}}-{{!}}
+Page 17=
+''You can't attack monsters yourself, but your bees will defend you!''
+[[File:Tutorial17-0.png|300px|left]]
+[[File:Rhinobattle.png|300px|left]]
+}}
+|-|Bee Types=
+{{#tag:tabber|Page 18=
+''Discover new types of bees by hatching eggs and transforming bees with [[Royal Jelly]].''
+[[File:Tutorial18-0.png|300px|left]]
+[[File:Discoveringbees2.png|300px|left]]
+{{!}}-{{!}}
+Page 19=
+''There are many different types, all with different strengths and abilities!''
+[[File:Tutorial19-0.png|300px|left]]
+[[File:Manytypes.png|300px|left]]
+}}
+|-|Bee Abilities=
+{{#tag:tabber|Page 20=
+''Some boost the pollen you receive from flowers of a certain color.''
+[[File:Tutorial20-0.png|300px|left]]
+[[File:Boostability.png|300px|left]]
+{{!}}-{{!}}
+Page 21=
+''Some collect pollen from many flowers at once!''
+[[File:Tutorial21.png|300px|left]]
+[[File:Areaability.png|300px|left]]
+{{!}}-{{!}}
+Page 22=
+''Activate your bee's abilities by collecting the tokens they spawn.''
+[[File:Tutorial22.png|300px|left]]
+[[File:Activatingabilities.png|300px|left]]
+{{!}}-{{!}}
+Page 23=
+''Combo abilities to boost their power!''
+[[File:Tutorial23-0.png|300px|left]]
+[[File:Combos.png|300px|left]]
+{{!}}-{{!}}
+Page 24=
+''To see a bee's stats and abilities, click on its face in the Bee menu.''
+[[File:Tutorial24-0.png|300px|left]]
+[[File:Beemenu.png|300px|left]]
+{{!}}-{{!}}
+Page 25=
+''To see a bee's stats and abilities, click on its face in the Bee menu.''
+[[File:Tutorial25-0.png|300px|left]]
+[[File:Beeinfobox.png|300px|left]]
+}}
+|-|Bears and Quests=
+{{#tag:tabber|Page 26=
+''There are bears around the map who have quests for you to do.''
+[[File:Tutorial26.png|300px|left]]
+[[File:Bearexamples2.png|300px|left]]
+{{!}}-{{!}}
+Page 27=
+''You can tell they have something for you when you see a "!" symbol in front of them.''
+[[File:Tutorial27.png|300px|left]]
+[[File:Npcnotice.png|300px|left]]
+{{!}}-{{!}}
+Page 28=
+''To talk to a bear, walk onto the platform in front of them and press "Talk to Bear".
+[[File:Tutorial28.png|300px|left]]
+[[File:Talkingtonpcs.png|300px|left]]
+{{!}}-{{!}}
+Page 29=
+''Quests they give you will be listed in the Quest menu.''
+[[File:Tutorial29.png|300px|left]]
+[[File:Questmenu.png|300px|left]]
+{{!}}-{{!}}
+Page 30=
+''There, you can see which tasks you have to complete, and how much progress you've made.''
+[[File:Tutorial30.png|300px|left]]
+[[File:Questprogress.png|300px|left]]
+{{!}}-{{!}}
+Page 31=
+''Completing quests is a great way to earn honey, eggs, and more!''
+[[File:Tutorial31-0.png|300px|left]]
+[[File:Questprogress.png|300px|left]]
+}}
+|-|Making Progress=
+{{#tag:tabber|Page 32=
+''As you hatch more eggs and discover more types of bees, you'll be able to do more things!''
+[[File:Tutorial32-0.png|300px|left]]
+[[File:Egggates.png|300px|left]]
+{{!}}-{{!}}
+Page 33=
+''Gates with numbers on them require you to hatch a certain number of eggs to pass.''
+[[File:Tutorial33.png|300px|left]]
+[[File:Egggates.png|300px|left]]
+{{!}}-{{!}}
+Page 34=
+''Platforms with magnefying ''[sic]'' glass icons require you to discover a certain number of bee types to activate them.''
+[[File:Tutorial34.png|300px|left]]
+[[File:Discovertoys.png|300px|left]]
+{{!}}-{{!}}
+Page 35=
+''You can see how many bees you have and which types you've discovered in the Bee menu.''
+[[File:Tutorial35.png|300px|left]]
+[[File:Beecounts-1.png|300px|left]]
+}}
+|-|That's it!=
+{{#tag:tabber|Page 36=
+''Grow your hive to work your way to the very top of the mountain! Good luck!''
+[[File:Tutorial36.png|300px|left]]
+[[File:Thatsit.png|300px|left]]
+}}
+|-|Oh, also...=
+{{#tag:tabber|Page 37 (Removed)=
+''You can enter Promo-Codes in the ⚙ System Menu! As an example, solve this riddle:''
+
+(Note: This tutorial page has been removed. It was added in as an addition to the [[Ready Player Two]] event.)
+[[File:Tutorial37.png|300px|left]]
+[[File:Thatsit.png|300px|left]]
+}}
+|-|>> ☺=
+{{#tag:tabber|Page 38 (Removed)=
+''>> ☺ These educational games make learning fun. Hop into them and it's begun!''
+
+(Note: This tutorial page has been removed. It was added in as an addition to the [[Ready Player Two]] event.)
+[[File:Tutorial38.png|300px|left]]
+[[File:Thatsit.png|300px|left]]
+}}
+</tabber>
+==Gallery==
+<gallery>
+Tutorial.png|The Help button uncolored.
+PagearrowLeft.png|The left tutorial arrow.
+PagearrowRight.png|The right tutorial arrow.
+</gallery>
+==Trivia==
+*The riddle on the now removed 38th page of the Tutorial (''>> ☺ These educational games make learning fun. Hop into them and it's begun!'') is a hint toward the [[Codes|code]] "Jumpstart".
+[[Category:Bee Swarm Simulator]]

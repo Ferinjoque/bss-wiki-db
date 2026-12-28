@@ -1,0 +1,7 @@
+{{BeeMenu/Content|bg={{#switch: {{{color|}}}
+ | Blue = #6ba9ef
+ | Red = #e55652
+ | Colorless ! White = #b8bcbf
+ | #default = #cccccc
+}}
+|image={{{image}}}|gifted-image={{{gifted-image}}}|name={{{name}}}|description={{{description}}}|rarity={{{rarity}}}|rarity-color={{{rarity-color}}}|color={{{color}}}|energy={{{energy}}}|speed={{{speed}}}|attack={{{attack}}}|color-scheme={{{color-scheme}}}|gifted-color-scheme={{{gifted-color-scheme}}} }}

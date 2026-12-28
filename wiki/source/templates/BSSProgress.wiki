@@ -1,0 +1,144 @@
+{| style="background-color:{{{Color}}};font-size:12px;color:{{{TextColor|white}}};margin:auto;border:2px solid white;border-collapse:collapse;width:75%"
+| colspan=3 style="color:{{{TextColor|white}}}; font-size:2vh; text-align: center; padding: 15px 0; background:{{{MainColor}}};border:2px solid white;border-collapse:collapse;" | '''{{{Username}}}'''
+|-
+| colspan=3 style="color:{{{TextColor|white}}}; text-align:center;border:2px solid white;border-collapse:collapse;" | [[File:{{{Image}}}|150px]]
+|-
+| colspan=3 style="color:{{{TextColor|white}}}; text-align:center;border:2px solid white;border-collapse:collapse;" | ''{{{Description}}}''
+|-
+| style="color:{{{TextColor|white}}}; text-align:center;border:2px solid white;border-collapse:collapse;width:25%" |
+<div class="mw-collapsible" id="mw-customcollapsible-BSSPR-HIVE-START">
+<span class="mw-customtoggle-BSSPR-HIVE-START mw-customtoggle-BSSPR-GEARS-START mw-customtoggle-BSSPR-AMU-START mw-customtoggle-BSSPR-ACH-START mw-customtoggle-BSSPR-HIVE" style="background:linear-gradient(green, green, green, darkgreen, darkgreen, darkgreen); color:white; border:solid 2px darkgreen;border-radius:6px;">Hive</span>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-BSSPR-GEARS">
+<span class="mw-customtoggle-BSSPR-GEARS mw-customtoggle-BSSPR-HIVE" style="background:linear-gradient(green, green, green, darkgreen, darkgreen, darkgreen); color:white; border:solid 2px darkgreen;border-radius:6px;">Hive</span>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-BSSPR-AMU">
+<span class="mw-customtoggle-BSSPR-AMU mw-customtoggle-BSSPR-HIVE" style="background:linear-gradient(green, green, green, darkgreen, darkgreen, darkgreen); color:white; border:solid 2px darkgreen;border-radius:6px;">Hive</span>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-BSSPR-ACH">
+<span class="mw-customtoggle-BSSPR-ACH mw-customtoggle-BSSPR-HIVE" style="background:linear-gradient(green, green, green, darkgreen, darkgreen, darkgreen); color:white; border:solid 2px darkgreen;border-radius:6px;">Hive</span>
+</div>
+| rowspan=2 style="color:{{{TextColor|white}}}; text-align:center;border:2px solid white;border-collapse:collapse;width:50%" |
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-BSSPR-HIVE"> 
+<table style="font-size:12px;color:{{{TextColor|white}}};margin:auto;border:2px solid {{{TextColor|white}}};border-collapse:collapse;">
+<tr>  
+<td style="border:2px solid {{{TextColor|white}}};border-collapse:collapse;">Number of bees:</td>
+<td colspan=2 style="border:2px solid {{{TextColor|white}}};border-collapse:collapse;">{{{NumberOfBees}}}</td>
+</tr>
+<tr>
+<td style="border:2px solid {{{TextColor|white}}};border-collapse:collapse;">Hive color:</td>
+<td colspan=2 style="border:2px solid {{{TextColor|white}}};border-collapse:collapse;">{{{HiveColor}}}</td>
+</tr>
+<tr>
+<td style="border:2px solid {{{TextColor|white}}};border-collapse:collapse;">Hive color:</td>
+<td colspan=2 class="{{#switch:{{{HiveColor}}}|Mixed=rainbowtext|#Default=}}" style="text-align:center; {{#switch:{{{HiveColor}}}|White=white|Red=red|Blue=blue|#Default=white}};border:2px solid {{{TextColor|white}}};border-collapse:collapse;">{{{HiveColor}}}</td>
+</tr>
+</table>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-BSSPR-GEARS"> 
+<table style="font-size:12px;color:{{{TextColor|white}}};margin:auto;border:2px solid {{{TextColor|white}}};border-collapse:collapse;">
+<tr>
+<td style="border:2px solid {{{TextColor|white}}};border-collapse:collapse;width:40%">Tool</td>
+<td style="border:2px solid {{{TextColor|white}}};border-collapse:collapse;width:60%">{{{Tool}}}</td>
+</tr>
+<tr>
+<td style="border:2px solid {{{TextColor|white}}};border-collapse:collapse;width:40%">Bag</td>
+<td style="border:2px solid {{{TextColor|white}}};border-collapse:collapse;width:60%">{{{Bag}}}</td>
+</tr>
+<tr>
+<td style="border:2px solid {{{TextColor|white}}};border-collapse:collapse;width:40%">Mask</td>
+<td style="border:2px solid {{{TextColor|white}}};border-collapse:collapse;width:60%">{{{Mask}}}</td>
+</tr>
+<tr>
+<td style="border:2px solid {{{TextColor|white}}};border-collapse:collapse;width:40%">Belt</td>
+<td style="border:2px solid {{{TextColor|white}}};border-collapse:collapse;width:60%">{{{Belt}}}</td>
+</tr>
+<tr>
+<td style="border:2px solid {{{TextColor|white}}};border-collapse:collapse;width:40%">Boots</td>
+<td style="border:2px solid {{{TextColor|white}}};border-collapse:collapse;width:60%">{{{Boots}}}</td>
+</tr>
+<tr>
+<td style="border:2px solid {{{TextColor|white}}};border-collapse:collapse;width:40%">Left Guard</td>
+<td style="border:2px solid {{{TextColor|white}}};border-collapse:collapse;width:60%">{{{LeftGuard}}}</td>
+</tr>
+<tr>
+<td style="border:2px solid {{{TextColor|white}}};border-collapse:collapse;width:40%">Right Guard</td>
+<td style="border:2px solid {{{TextColor|white}}};border-collapse:collapse;width:60%">{{{RightGuard}}}</td>
+</tr>
+</table>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-BSSPR-AMU"> 
+<table style="font-size:12px;color:{{{TextColor|white}}};margin:auto;border:2px solid {{{TextColor|white}}};border-collapse:collapse;">
+<tr>
+<td style="border:2px solid {{{TextColor|white}}};border-collapse:collapse;">Star Amulet:</td>
+<td style="border:2px solid {{{TextColor|white}}};border-collapse:collapse;">{{{StarAmulet}}}</td>
+</tr>
+<tr>
+<td style="border:2px solid {{{TextColor|white}}};border-collapse:collapse;">Stick Bug Amulet:</td>
+<td style="border:2px solid {{{TextColor|white}}};border-collapse:collapse;">{{{StickBugAmulet}}}</td>
+</tr>
+<tr>
+<td style="border:2px solid {{{TextColor|white}}};border-collapse:collapse;">Snail Amulet</td>
+<td class="border:2px solid {{{TextColor|white}}};border-collapse:collapse;">{{{SnailAmulet}}}</td>
+</tr>
+</table>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-BSSPR-ACH"> 
+<table style="font-size:12px;color:{{{TextColor|white}}};margin:auto;border:2px solid {{{TextColor|white}}};border-collapse:collapse;">
+<tr>
+<td style="border:2px solid {{{TextColor|white}}};border-collapse:collapse;">{{{Achievement1}}}</td>
+</tr>
+<tr>
+<td style="border:2px solid {{{TextColor|white}}};border-collapse:collapse;">{{{Achievement2}}}</td>
+</tr>
+<tr>
+<td style="border:2px solid {{{TextColor|white}}};border-collapse:collapse;">{{{Achievement3}}}</td>
+</tr>
+<tr>
+<td style="border:2px solid {{{TextColor|white}}};border-collapse:collapse;">{{{Achievement4}}}</td>
+</tr>
+<tr>
+<td style="border:2px solid {{{TextColor|white}}};border-collapse:collapse;">{{{Achievement5}}}</td>
+</tr>
+</table>
+</div> 
+| style="color:{{{TextColor|white}}}; text-align:center;border:2px solid white;border-collapse:collapse;width:25%" |
+<div class="mw-collapsible" id="mw-customcollapsible-BSSPR-GEARS-START">
+<span class="mw-customtoggle-BSSPR-HIVE-START mw-customtoggle-BSSPR-GEARS-START mw-customtoggle-BSSPR-AMU-START mw-customtoggle-BSSPR-ACH-START mw-customtoggle-BSSPR-GEARS" style="background:linear-gradient(green, green, green, darkgreen, darkgreen, darkgreen); color:white; border:solid 2px darkgreen;border-radius:6px;">Gears</span>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-BSSPR-HIVE">
+<span class="mw-customtoggle-BSSPR-HIVE mw-customtoggle-BSSPR-GEARS" style="background:linear-gradient(green, green, green, darkgreen, darkgreen, darkgreen); color:white; border:solid 2px darkgreen;border-radius:6px;">Gears</span>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-BSSPR-AMU">
+<span class="mw-customtoggle-BSSPR-AMU mw-customtoggle-BSSPR-GEARS" style="background:linear-gradient(green, green, green, darkgreen, darkgreen, darkgreen); color:white; border:solid 2px darkgreen;border-radius:6px;">Gears</span>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-BSSPR-ACH">
+<span class="mw-customtoggle-BSSPR-ACH mw-customtoggle-BSSPR-GEARS" style="background:linear-gradient(green, green, green, darkgreen, darkgreen, darkgreen); color:white; border:solid 2px darkgreen;border-radius:6px;">Gears</span>
+</div>
+|-
+| style="color:{{{TextColor|white}}}; text-align:center;border:2px solid white;border-collapse:collapse;width:25%" |
+<div class="mw-collapsible" id="mw-customcollapsible-BSSPR-AMU-START">
+<span class="mw-customtoggle-BSSPR-HIVE-START mw-customtoggle-BSSPR-GEARS-START mw-customtoggle-BSSPR-AMU-START mw-customtoggle-BSSPR-ACH-START mw-customtoggle-BSSPR-AMU" style="background:linear-gradient(green, green, green, darkgreen, darkgreen, darkgreen); color:white; border:solid 2px darkgreen;border-radius:6px;">Amulets</span>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-BSSPR-HIVE">
+<span class="mw-customtoggle-BSSPR-HIVE mw-customtoggle-BSSPR-AMU" style="background:linear-gradient(green, green, green, darkgreen, darkgreen, darkgreen); color:white; border:solid 2px darkgreen;border-radius:6px;">Amulets</span>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-BSSPR-GEARS">
+<span class="mw-customtoggle-BSSPR-GEARS mw-customtoggle-BSSPR-AMU" style="background:linear-gradient(green, green, green, darkgreen, darkgreen, darkgreen); color:white; border:solid 2px darkgreen;border-radius:6px;">Amulets</span>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-BSSPR-ACH">
+<span class="mw-customtoggle-BSSPR-ACH mw-customtoggle-BSSPR-AMU" style="background:linear-gradient(green, green, green, darkgreen, darkgreen, darkgreen); color:white; border:solid 2px darkgreen;border-radius:6px;">Amulets</span>
+</div>
+| style="color:{{{TextColor|white}}}; text-align:center;border:2px solid white;border-collapse:collapse;width:25%" |
+<div class="mw-collapsible" id="mw-customcollapsible-BSSPR-ACH-START">
+<span class="mw-customtoggle-BSSPR-HIVE-START mw-customtoggle-BSSPR-GEARS-START mw-customtoggle-BSSPR-AMU-START mw-customtoggle-BSSPR-ACH-START mw-customtoggle-BSSPR-ACH" style="background:linear-gradient(green, green, green, darkgreen, darkgreen, darkgreen); color:white; border:solid 2px darkgreen;border-radius:6px;">Achievements</span>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-BSSPR-HIVE"> 
+<span class="mw-customtoggle-BSSPR-HIVE mw-customtoggle-BSSPR-ACH" style="background:linear-gradient(green, green, green, darkgreen, darkgreen, darkgreen); color:white; border:solid 2px darkgreen;border-radius:6px;">Achievements</span>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-BSSPR-GEARS"> 
+<span class="mw-customtoggle-BSSPR-GEARS mw-customtoggle-BSSPR-ACH" style="background:linear-gradient(green, green, green, darkgreen, darkgreen, darkgreen); color:white; border:solid 2px darkgreen;border-radius:6px;">Achievements</span></div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-BSSPR-AMU"> 
+<span class="mw-customtoggle-BSSPR-AMU mw-customtoggle-BSSPR-ACH" style="background:linear-gradient(green, green, green, darkgreen, darkgreen, darkgreen); color:white; border:solid 2px darkgreen;border-radius:6px;">Achievements</span>
+</div>
+|}

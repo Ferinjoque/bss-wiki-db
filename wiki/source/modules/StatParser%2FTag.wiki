@@ -1,0 +1,58 @@
+local p = {}
+
+
+function p.getTag(stat)
+	local tag = stat.Type .. ":" .. stat.Id
+
+    if (stat.Op) then tag = tag .. '|Op:' .. stat.Op end
+	
+	local params = stat.Params
+	if (params) then 
+		local append = "|Params:"
+		for pType, pValue in pairs(params) do
+			append = append .. "_" .. pType .. ":" .. tostring(pValue)
+		end
+		tag = tag .. append
+	end
+
+	return tag
+end
+
+function p.getTagFromRaw(raw, statType)
+	local tag = ""
+	if (statType == "Bee") then 
+		tag = "Bee:" .. raw.Stat
+	elseif (statType == "Hive") then
+		tag = "Hive:" .. raw.Type
+	elseif (statType == "Ability") then
+		tag = "Ability:" .. raw.Name
+	elseif (statType == "AbilityPool") then
+		tag = "AbilityPool:" .. raw.PoolId
+	elseif (statType == "Upgrade") then
+		if (raw.BeeStat) then 
+			tag = "Bee:" .. raw.BeeStat
+		elseif (raw.HiveBonusStat) then
+			tag = "Hive:" .. raw.HiveBonusStat
+		elseif (raw.BeeAbility) then
+			tag = "Ability:" .. raw.BeeAbility
+		elseif (raw.BeeAbilityPoolId) then
+			tag = "AbilityPool:" .. raw.BeeAbilityPoolId
+		end
+	end
+
+    if (raw.Op) then tag = tag .. '|Op:' .. raw.Op end
+
+	local params = raw.Params
+	if (params) then
+		local append = "|Params:"
+		for pType, pValue in pairs(params) do
+			append = append .. "_" .. pType .. ":" .. tostring(pValue)
+		end
+		tag = tag .. append
+	end
+
+
+	return tag
+end
+
+return p

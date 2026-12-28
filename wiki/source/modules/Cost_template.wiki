@@ -1,0 +1,227 @@
+-- DECLARATIONS
+local p = {}
+
+-- libraries
+local getArgs = require('Dev:Arguments').getArgs
+local colorTemplate = require('Module:Color template')
+local imageTemplate = require('Module:Item image')
+local lang = mw.language.new("en") 
+local tabber = require('Module:Tabber')._main
+
+--- data
+local data = mw.loadData('Module:Item data')
+
+-- system functions + library functions
+local str_gsub = string.gsub
+local str_lower = string.lower
+local mth_fmod = math.fmod
+local imageGen = imageTemplate.image
+local colorGen = colorTemplate.span
+local AFimageGen = imageTemplate.AFimage
+local AFcolorGen = colorTemplate.AFspan
+
+-- constants
+local darkBackground = '#0e191a'
+local lightBackground = '#ffffff'
+
+-- HELPER FUNCTIONS
+-- copy a table
+-- Source - https://stackoverflow.com/a/16077650
+local function deepcopy(o, seen)
+  seen = seen or {}
+  if o == nil then return nil end
+  if seen[o] then return seen[o] end
+
+  local no
+  if type(o) == 'table' then
+    no = {}
+    seen[o] = no
+
+    for k, v in next, o, nil do
+      no[deepcopy(k, seen)] = deepcopy(v, seen)
+    end
+    setmetatable(no, deepcopy(getmetatable(o), seen))
+  else -- number, string, boolean, etc
+    no = o
+  end
+  return no
+end
+-- dealing with truthy/falsy value
+local function conditional(value)
+	local falsy = {0, "", false}
+	for _, fal in pairs(falsy) do 
+		if (value == fal) then
+			return false
+		end
+	end
+	return (value ~= nil) 
+end
+-- sorted pairs()
+local function spairs(t, order)
+    local keys = {}
+    for k in pairs(t) do keys[#keys+1] = k end
+
+    if order then
+        table.sort(keys, function(a,b) return order(t, a, b) end)
+    else
+        table.sort(keys)
+    end
+
+    local i = 0
+    return function()
+        i = i + 1
+        if keys[i] then
+            return keys[i], t[keys[i]]
+        end
+    end
+end
+
+-- MAIN FUNCTIONS
+-- checks if name is legal (not empty, exists in database and has a plural form)
+function p.checkName(name)
+	return not ((not name) or (not data.possibleInputs[name]) or (not data.possibleInputs[name]["plural"]))
+end
+-- creates element
+function p.generate(singular, cost, extra, forceSingle, noLink)
+	if (not p.checkName(singular)) then
+		return error('Template error! ' .. (singular or '<blank or nil>') .. ' not found in database, or lacks a plural form')
+	end
+	
+	-- prepare variables
+	local entry = data.possibleInputs[singular]
+	local plural = entry["plural"]
+	cost = ((tonumber(cost) ~= nil) and lang:formatNum(tonumber(cost), {noCommafy=false})) 
+		or (conditional(cost) and cost)
+		or ''
+
+	-- generate return string
+	extra = (conditional(extra) and extra) or ''
+	local image = imageGen(singular)
+	local color = ((cost ~= '' and (cost .. ' ')) or '')
+			   .. (((forceSingle or cost == '1') and colorGen(singular, singular, "", noLink)) 
+				  or colorGen(singular, plural, "", noLink))
+	return image .. color .. extra
+end
+
+-- creates element (AF edition)
+function p.AFgenerate(singular, cost, extra, forceSingle, noLink)
+	if (not p.checkName(singular)) then
+		return error('Template error! ' .. (singular or '<blank or nil>') .. ' not found in database, or lacks a plural form')
+	end
+	
+	-- prepare variables
+	local entry = data.possibleInputs[singular]
+	local plural = entry["plural"]
+	cost = ((tonumber(cost) ~= nil) and lang:formatNum(tonumber(cost), {noCommafy=false})) 
+		or (conditional(cost) and cost)
+		or ''
+
+	-- generate return string
+	extra = (conditional(extra) and extra) or ''
+	local image = AFimageGen(singular, nil, cost, extra)
+	local color = ((cost ~= '' and (cost .. ' ')) or '')
+			   .. (((forceSingle or cost == '1') and AFcolorGen(singular, singular, "", noLink)) 
+				  or AFcolorGen(singular, plural, "", noLink))
+	return image .. color .. extra
+end
+-- main function
+function p.main(frame)
+	local args = getArgs(frame, {
+		wrapper = 'Template:Cost', 
+		parentOnly = true, 
+		removeBlanks = true
+	})
+    
+	local generate = data.isAprilFools and p.AFgenerate or p.generate
+	if (args["multi"]) then
+		local ret = ""
+		local i = 1
+		while args["name" .. i] do
+			ret = ret .. span(args["name" .. i], args["cost" .. i], args["extra" .. i], 
+							  args["forceSingle" .. i], args["noLink" .. i])
+			i = i + 1
+		end
+		return ret
+	end
+	return generate(args[1], args[2], args[3], args[4], args[5])
+end
+
+-- TEST SUITE
+-- normal main (not locked to Template:Cost)
+function p.normalMain(frame)
+	local args = getArgs(frame, {
+		removeBlanks = true
+	})
+	
+	local generate = p.generate
+	if (args["multi"]) then
+		local ret = ""
+		local i = 1
+		while args["name" .. i] do
+			ret = ret .. span(args["name" .. i], args["cost" .. i], args["extra" .. i], 
+							  args["forceSingle" .. i], args["noLink" .. i])
+			i = i + 1
+		end
+		return ret
+	end
+	return generate(args[1], args[2], args[3], args[4], args[5])
+end
+-- AF main (not locked to Template:Cost)
+function p.AFmain(frame)
+	local args = getArgs(frame, {
+		removeBlanks = true 
+	})
+	
+	local generate = p.AFgenerate
+	if (args["multi"]) then
+		local ret = ""
+		local i = 1
+		while args["name" .. i] do
+			ret = ret .. span(args["name" .. i], args["cost" .. i], args["extra" .. i], 
+							  args["forceSingle" .. i], args["noLink" .. i])
+			i = i + 1
+		end
+		return ret
+	end
+	return generate(args[1], args[2], args[3], args[4], args[5])
+end
+-- display table with all possible inputs
+function p.docsTable(frame)
+	local output = { '{| class="wikitable mw-collapsible COSTTEMPLATE_THEME"',
+		'|+ Possible inputs<br/><small>(sorted in alphabetic order)</small>',
+	}
+	local counter = 0
+	for item, entry in spairs(data.possibleInputs) do
+		if entry["plural"] then
+			if counter == 0 then
+				output[#output + 1] = '|- COSTTEMPLATE_STYLE'
+			end
+			
+			local generate = data.isAprilFools and p.AFgenerate or p.generate 
+			local singular = generate(item,1,'',false)
+			local plural = generate(item,1000,'',false)
+			output[#output + 1] = '| ' .. item .. '<br/><small>\'\'\'Singular\'\'\': ' .. singular.. '</small><br/><small>\'\'\'Plural\'\'\': ' .. plural .. '</small>'
+			
+			counter = mth_fmod(counter + 1, 5)
+		end
+	end
+	output[#output + 1] = '|}'
+	
+	local outputDark = deepcopy(output)
+	local outputLight = deepcopy(output)
+	outputDark = str_gsub(table.concat(outputDark, '\n'), "COSTTEMPLATE_STYLE", ' style="color:white;background-color:' .. darkBackground .. '"')
+	outputDark = str_gsub(outputDark, "COSTTEMPLATE_THEME", "theme-fandomdesktop-dark")
+	outputLight = str_gsub(table.concat(outputLight, '\n'), "COSTTEMPLATE_STYLE",' style="color:black;background-color:' .. lightBackground .. '"')
+	outputLight = str_gsub(outputLight, "COSTTEMPLATE_THEME", "theme-fandomdesktop-light")
+	
+	output = {}
+	output["centerTabs"] = 1;
+	output[1] = "Dark theme"
+	output[2] = outputDark
+	output[3] = "Light theme"
+	output[4] = outputLight
+	
+	return tabber(output)
+end
+
+return p

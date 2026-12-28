@@ -1,0 +1,75 @@
+The Royal Jelly Shop.
+
+Not to be confused with the Royal Jelly Dispenser.
+
+The Royal Jelly Shop is a shop located on a rocky hill between the Rose Field and the Pine Tree Forest, to the right of and just below the Blue Cannon. Players can purchase royal jellies in exchange for honey.
+
+The first royal jelly the player buys will cost 250,000 honey. Each subsequent royal jelly will cost an additional 10,000 honey, eventually reaching a maximum of 1,000,000 honey per royal jelly after a total of 75 royal jellies are purchased.
+
+The formula for the price of one royal jelly is
+
+P
+
+(
+
+n
+
+)
+
+=
+
+{
+
+250,000
+
++
+
+10,000
+
+n
+
+0
+
+≤
+
+n
+
+<
+
+75
+
+1,000,000
+
+n
+
+≥
+
+75
+
+{\displaystyle P(n) = \begin{cases}250{,}000+10{,}000n & 0 \leq n < 75\\1{,}000{,}000 & n \geq 75\end{cases}}
+
+Where
+
+n
+
+{\displaystyle n}
+
+is the amount of royal jelly already purchased.
+
+Royal jellies can be purchased in increments of 1, 10, 100, 1,000, 10,000, 100,000, 1,000,000, 10,000,000, and 100,000,000. Alternatively, the player can manually input a quantity.
+
+## Prices
+
+Note that the prices below assume you are paying the max price for royal jelly.
+
+| [Royal Jelly] Royal Jellies | Honey |
+| --- | --- |
+| 1 | 1,000,000 |
+| 10 | 10,000,000 |
+| 100 | 100,000,000 |
+| 1,000 | 1,000,000,000 |
+| 10,000 | 10,000,000,000 |
+| 100,000 | 100,000,000,000 |
+| 1,000,000 | 1,000,000,000,000 |
+| 10,000,000 | 10,000,000,000,000 |
+| 100,000,000 | 100,000,000,000,000 |

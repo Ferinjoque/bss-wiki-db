@@ -1,0 +1,188 @@
+[
+[
+"Royal Jelly Chances",
+[
+[
+"Variant",
+"Chance"
+],
+[
+"Common",
+"0%"
+],
+[
+"Rare",
+"~70%"
+],
+[
+"Epic",
+"27%"
+],
+[
+"Legendary",
+"3%"
+],
+[
+"Mythic",
+"0.004% (1/25,000)"
+],
+[
+"Event",
+"0%"
+],
+[
+"Gifted",
+"0.4% (1/250)"
+],
+[
+"Mutated (Not radioactive)",
+"0.02% (1/5,000)"
+],
+[
+"Mutated (Radioactive)",
+"1% (1/100)"
+]
+]
+],
+[
+"Chances",
+[
+[
+"Type",
+"Type",
+"Rare",
+"Epic",
+"Legendary",
+"Mythic"
+],
+[
+"Any",
+"Any",
+"69.996% / (1 in ~2)",
+"27% / (1 in ~4)",
+"3% / (1 in ~34)",
+"0.004% / (1 in 25,000)"
+],
+[
+"Gifted",
+"Gifted",
+"0.279984% / (1 in ~358)",
+"0.108% / (1 in ~926)",
+"0.012% / (1 in ~8,334)",
+"1.6e-05% / (1 in 6,250,000)"
+],
+[
+"Radioactive",
+"Mutated",
+"0.69996% / (1 in ~143)",
+"0.27% / (1 in ~371)",
+"0.03% / (1 in ~3,334)",
+"4e-05% / (1 in 2,500,000)"
+],
+[
+"Radioactive",
+"Gifted and Mutated",
+"0.00279984% / (1 in ~35,717)",
+"0.00108% / (1 in ~92,593)",
+"0.00012% / (1 in ~833,334)",
+"1.6e-07% / (1 in 625,000,000)"
+],
+[
+"Not radioactive",
+"Mutated",
+"0.0139992% / (1 in ~7,144)",
+"0.0054% / (1 in ~18,519)",
+"0.0006% / (1 in ~166,667)",
+"8e-07% / (1 in 125,000,000)"
+],
+[
+"Not radioactive",
+"Gifted and Mutated",
+"5.59968e-05% / (1 in ~1,785,817)",
+"2.16e-05% / (1 in ~4,629,630)",
+"2.4e-06% / (1 in ~41,666,667)",
+"3.2e-09% / (1 in 31,250,000,000)"
+]
+]
+],
+[
+"Crafting Uses > Royal Jelly",
+[
+[
+"[Royal Jelly] Royal Jellies",
+"Other ingredients",
+"Result"
+],
+[
+"10",
+"[Strawberry] 50 Strawberries",
+"Red Extract"
+],
+[
+"10",
+"[Blueberry] 50 Blueberries",
+"Blue Extract"
+],
+[
+"10",
+"50 Sunflower Seeds",
+"Oil"
+],
+[
+"10",
+"50 Pineapples",
+"Enzymes"
+],
+[
+"10",
+"50 Gumdrops",
+"Glue"
+],
+[
+"10",
+"5 Honeysuckles / 1 Oil / 1 Enzymes",
+"Soft Wax"
+],
+[
+"33",
+"3 Soft Waxes / 3 Enzymes / [Bitterberry] 33 Bitterberries",
+"Hard Wax"
+],
+[
+"3,333",
+"3 Hard Waxes / 9 Soft Waxes / 6 Purple Potions",
+"Swirled Wax"
+],
+[
+"5,252",
+"5 Hard Waxes / 5 Enzymes / [Neonberry] 25 Neonberries",
+"Caustic Wax"
+],
+[
+"100",
+"3 Glitter",
+"Star Jelly"
+],
+[
+"1",
+"[Strawberry] 50 Strawberries / 1 Stinger",
+"Red Guard"
+],
+[
+"1",
+"[Blueberry] 50 Blueberries / 3 Moon Charms",
+"Blue Guard"
+],
+[
+"5",
+"1 Red Extract / [Strawberry] 50 Strawberries / 5 Stingers",
+"Elite Red Guard"
+],
+[
+"5",
+"1 Blue Extract / [Blueberry] 50 Blueberries / 15 Moon Charms",
+"Elite Blue Guard"
+]
+]
+]
+]

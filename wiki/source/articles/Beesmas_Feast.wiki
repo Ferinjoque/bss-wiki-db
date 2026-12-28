@@ -1,0 +1,71 @@
+{{RemovedContent}}
+{{Machine
+| image=Beesmas Feast2.png
+| caption=The Beesmas Feast after completing [[Polar Bear|Polar Bear's]] Beesmas [[Quests|quest]]
+| cooldown=90 minutes
+| requirement=Completion of Polar Bear's Beesmas quest
+| location=Behind [[Polar Bear]]
+| usage=Obtaining [[bond]], {{Cost|Bitterberry}}, and various [[treats]]
+}}The '''Beesmas Feast''' is a [[:Category:Beesmas|Beesmas]]-exclusive machine which can be unlocked after completing [[Polar Bear]]'s Beesmas [[Quests|quest]].
+
+It can be used every 90 minutes. When used, it grants the player [[bond]] for all of their [[bees]] and a variety of [[treats]]. It is positioned behind Polar Bear. The amount of bond and rewards are affected by the amount of [[Buffs & Debuffs#From NPCs|Polar Power]] the player currently has.
+
+Upon digging into the feast, two notifications appear:<br>
+{{Notification|Default|🍴 Serving up some Beesmas Dinner 🍴}}<br>
+{{Notification|Default|🍴 More Polar Power {{=}} Larger Servings! 🍴}}
+
+If a player walks onto the platform without completing his quest, it displays this message, <span style="background-color:#a61e19;color:white">"An empty plate... where’s the Beesmas Feast, Polar Bear?"</span>
+
+==Rewards==
+{| class="article-table"
+! Reward 
+! | Amount 
+|-
+|[[Bond]] (per [[bee]])
+| | <math>100 + \left\lfloor \frac{\text{PolarPower}^{1.5}}{10} \right\rfloor \cdot 10</math>
+|-
+|{{Cost|Treat}} (total)
+| | <math>2 \cdot \left\lfloor \frac{25 + \left\lfloor \text{PolarPower}^{1.5} + 0.5 \right\rfloor}{2} + 0.5 \right\rfloor</math>
+|-
+|{{Cost|Bitterberry}} (total)
+| | <math>2 \cdot \left\lfloor \frac{10 + \left\lfloor \text{PolarPower}^{0.4} + 0.5 \right\rfloor}{2} + 0.5 \right\rfloor</math>
+|-
+|One of the following:<br>
+{{Cost|Strawberry}}<br>
+{{Cost|Pineapple}}<br>
+{{Cost|Blueberry}}<br>
+{{Cost|Sunflower Seed}}
+| | <math>2 \cdot \left\lfloor 15 + \frac{\left\lfloor \text{PolarPower}^{0.6} + 0.5 \right\rfloor}{2} + 0.5 \right\rfloor</math>
+|}
+
+
+==Gallery==
+<gallery>
+RobloxScreenShot20220228 195119586.png|A player claiming tokens from the Beesmas Feast.
+File:BeesmasFeastPreComplete.jpg|The Beesmas Feast before completing Polar Bear's Beesmas quest.
+</gallery>
+
+==Trivia==
+
+* A variety of foods can be seen on the Beesmas feast. These include:
+** Bitterberries.
+** Treats.
+** A floret of broccoli.
+** A carrot.
+** A stew that seems to contain chives, onions, corn, peas, and meat.
+
+*Polar Bear's feast design is reminiscent to Big Ol' Turkey Legs, a running gag within the [https://www.youtube.com/user/ThnxCya ThnxCya] community. 
+**Polar Bear's dialogue after you complete his Beesmas 2020 quest directly referenced this, with the phrase "''A big ol' turkey and treat...''".
+*[[Onett (Developer)|Onett]] stated on Discord that the Beesmas Feast was made using the Hostage Chicks from the [[Egg Hunt 2020]] event.<ref>[https://discord.com/channels/427553293862961153/427553293862961155/794047192759009302] Discord message from Onett in Bee Swarm Simulator Discord server.</ref>
+*The eating sound is a cut out section of the song "''[https://www.youtube.com/watch?v=SMWi7CLoZ2Q Nom Nom Nom Nom Nom Nom Nom]''", made by Parry Grip.
+*The Beesmas Feast used to drop all the 4 treats but was changed in Beesmas 2022.
+*It was introduced in [[Updates#12.25.2020|Beesmas 2020]], and has returned in every Beesmas since.
+*During the end of Beesmas 2025, after rebooting servers to finish the event, Onett forgot to remove the Beesmas Feast causing it to stay a while longer in older servers, this was fixed shortly after.
+
+==References==
+<references />
+[[Category:Locations]]
+[[Category:Machines]]
+[[Category:Beesmas]]
+[[Category:Beesmas Decorations]]
+[[Category:15 Bee Zone]]

@@ -1,0 +1,106 @@
+-- idea taken from https://loonatheworld.fandom.com/wiki/Template:Lyrics
+-- code stolen from https://community.fandom.com/wiki/Help:Infoboxes/Tags#panel
+-- ported to Lua to allow pseudo-infinite tabs
+
+local p = {}
+
+local getArgs = require('Dev:Arguments').getArgs
+
+-- link encoding code stolen from https://rosettacode.org/wiki/URL_encoding
+local function encodeChar(chr)
+	if (chr==' ') then return '_' 
+	else return string.format("%%%X",string.byte(chr))
+	end
+end
+
+local function addPipes(str)
+	if (type(str) ~= 'string') then
+		return ''
+	elseif (string.match(str,"{{!}}") == nil) then
+		return str
+	end
+	local output, t = string.gsub(str,"{{!}}","|")
+	return output
+end
+
+function p._main(args)
+	args['ActiveTab'] = tonumber(args['ActiveTab'])
+	if (args['ActiveTab'] == nil) then
+		args['ActiveTab'] = 1
+	end
+
+	local output = {
+		'<div class="tabber wds-tabber forceDisplay">', -- tabber wrapper
+		'<div class="wds-tabs__wrapper with-bottom-border">', -- tabs wrapper
+		-- '<div class="wds-tabs__arrow-left"> </div>', -- left arrow
+		'<ul class="wds-tabs"' .. (args["centerTabs"] and ' style="justify-content:center"' or '') .. '>', -- tabs start
+	}
+	
+	-- generating tabs
+	local i = 1
+	while (args[i] ~= '' and args[i] ~= nil) do
+		local tab = ''
+		local dataHash = 'data-hash="' .. mw.uri.anchorEncode(args[i]) .. '"'
+		if (i==args['ActiveTab']*2-1) then
+			tab = '<li class="wds-tabs__tab wds-is-current"' .. dataHash .. '>'
+		else 
+			tab = '<li class="wds-tabs__tab"' .. dataHash .. '>'
+		end
+		tab = tab .. '<div class="wds-tabs__tab-label">'
+				  .. args[i]
+				  .. '</div>'
+				  .. '</li>'
+		output[#output + 1] = tab
+		i = i + 2
+	end
+	output[#output + 1] = '</ul>' -- tabs end
+	-- output[#output + 1] = '<div class="wds-tabs__arrow-right"></div>' -- right arrow
+	output[#output + 1] = '</div>' -- end of tabs
+	
+	-- generating content
+	i = 2
+	while (args[i-1] ~= '' and args[i-1] ~= nil) do
+		local content = ''
+		if (i==args['ActiveTab']*2) then
+			output[#output + 1] = '<div class="wds-tab__content wds-is-current">'
+		else 
+			output[#output + 1] = '<div class="wds-tab__content">'
+		end
+		output[#output + 1] = addPipes(args[i])
+		output[#output + 1] = '</div>'
+		i = i + 2
+	end
+	
+	output[#output + 1] = '</div>' -- end of tabber
+	
+	return table.concat(output, '\n')
+end
+
+function p.testVars(args)
+	if (args['testVar'] ~= 'True') then
+		return ''
+	end
+	
+	local output = {}
+	local i = 2
+	local cnt = 0
+	while (args[i-1] ~= '' and args[i-1] ~= nil) do
+		output[#output + 1] = args[i]
+		i = i + 2
+		cnt = cnt + 1
+	end
+	
+	output[#output + 1] = cnt
+	
+	return table.concat(output, '\n')
+end
+
+function p.main(frame)
+	local args = getArgs(frame, {
+		parentOnly = true, 
+	})
+	
+	return p._main(args)
+end
+
+return p

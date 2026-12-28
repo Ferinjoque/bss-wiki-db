@@ -1,0 +1,2 @@
+'''Bosses''' are a sub-category of [[mobs]]. They exhibit special properties that makes them unique and more powerful compared to normal mobs.
+[[Category:Mobs]]

@@ -1,0 +1,314 @@
+local p = {}
+
+local data = mw.loadData('Module:QrupSandbox/data')
+local getArgs = require('Dev:Arguments').getArgs
+local colorTemplate = require('Module:Color template')
+
+local utility = require('Module:Utility')
+local __sortFunc = function(t, a, b) 
+	return t[a].NumberId < t[b].NumberId
+end
+local spairs = function(t)
+	return utility.spairs(t, __sortFunc)
+end
+
+local parseBeequipData = require('Module:QrupSandbox/BeequipParser').parseBeequipData
+
+local statParser = require('Module:StatParser')
+local getDesc = statParser.getDesc
+
+local function getArraySize(array)
+	local i = 1
+	while (array[i]) do
+		i = i + 1
+	end
+	return i - 1
+end
+
+local function truthy(value)
+	if (type(value) == "boolean") then return value end
+	if (value == "True" or value == 1) then return true
+	elseif (value == "False" or value == 0) then return false
+	else return nil
+	end
+end
+
+local function setDisplay(check)
+	return ((not check and 'beequipTemplateNoDisplay') or '')
+end
+
+local function generateBeequipImage(beequipName, isIcon)
+	local fileName = 'File:' .. beequipName .. '.png'
+	local extra = ((truthy(isIcon) and '|70px|center') or '|link= ')
+	return '[[' .. fileName .. extra ..']]'
+end
+
+local function generateBeeIcon(beeName)
+	return '[[File:' .. beeName .. 'Icon.png|link=' .. beeName .. ' Bee|32px]]'
+end
+
+local function getBeequipColor(beequipColor)
+	local colorClasses = {
+		Red = 'beequipTemplateSidebarBackgroundRed',
+		Blue = 'beequipTemplateSidebarBackgroundBlue',
+		Any = ''
+	}
+	if (colorClasses[beequipColor]) then
+		return colorClasses[beequipColor]
+	else 
+		return ''
+	end
+end
+
+local specialMutationGroups = {
+	["Convert Rate"] = "Convert Amount",
+}
+local function parseRequirements(req)
+	if (req == nil or next(req) == nil) then
+		return ''
+	end
+	
+	-- Bee requirements
+	local ret = {}
+	if (req.Types ~= nil) then
+		local beeString = {'Only for:'}
+		
+		for _, beeName in ipairs(req.Types) do
+			beeString[#beeString + 1] = generateBeeIcon(beeName)
+		end
+		
+		ret[#ret + 1] = table.concat(beeString, ' ')
+	end
+	
+	-- Gifted requirement
+	if (req.Gifted ~= nil) then
+		ret[#ret + 1] = '• Bee must be Gifted'
+	end
+	
+	-- Mutation requirement
+	if (req.Mutation ~= nil) then
+		local mutation = req.Mutation
+		local type = ((type(mutation) == 'boolean' and 'a') or mutation)
+		ret[#ret + 1] = '• Bee must have ' .. type .. ' Mutation'
+	end
+	if (req.MutationGroup ~= nil) then
+		local mutation = req.MutationGroup
+		if (specialMutationGroups[mutation]) then mutation = specialMutationGroups[mutation] end
+		ret[#ret + 1] = '• Bee must have a ' .. mutation .. ' Mutation'
+	end
+	
+	-- Ability requirement
+	if (req.AbilityTags ~= nil) then
+		ret[#ret + 1] = '• Bee must know "' .. req.AbilityTags[1] .. '" ability'
+	end
+		
+	-- Rarity requirement
+	if (req.Rarities ~= nil) then
+		local rarities = req.Rarities
+		local rarityString = '• Bee must be '
+		local size = getArraySize(rarities)
+		if (size == 1) then
+			rarityString = rarityString .. rarities[1]
+		elseif (size == 2) then
+			rarityString = rarityString .. rarities[1] .. ' or ' .. rarities[2]
+		else
+			for _, rarity in ipairs(rarities) do
+				if (rarities[_ + 1]) then
+					rarityString = rarityString .. rarity .. ", "
+				else
+					rarityString = rarityString .. 'or ' .. rarity
+				end
+			end
+		end
+		
+		ret[#ret + 1] = rarityString
+	end
+	
+	return table.concat(ret, '<br/>')
+end
+
+local function getStatColor(stat, type)
+	if (stat.Type == 'Ability' or stat.Type == 'AbilityPool') then
+		return 'beequipTemplatePositiveAbility'
+	elseif (type == "+") then
+		return 'beequipTemplatePositive' .. stat.Type
+	elseif (type == "") then
+		return 'beequipTemplateNeutralStat'
+	elseif (type == "-") then
+		return 'beequipTemplateNegativeStat'
+	else
+		return 'beequipTemplateNeutralStat'
+	end
+end
+
+local function formatStat(stat)
+	--[[
+	if pcall(function() 
+		local formattedStat, colorType = getDesc(stat)
+	end) then
+	else
+		mw.logObject(stat)
+		return ''
+	end
+	]]--
+	local formattedStat, colorType = getDesc(stat, false)
+	return '<span class="' .. getStatColor(stat, colorType) .. '">' .. formattedStat .. '</span>'
+end
+
+local function parseStats(beequip)
+	local ret = {}
+	local addFromTable = function(tbl)
+		for statName, stat in spairs(tbl) do
+			ret[#ret + 1] = formatStat(stat)
+		end
+	end
+	
+	addFromTable(beequip.Modifiers)
+	addFromTable(beequip.Abilities)
+	addFromTable(beequip.HiveBonuses)
+	
+	return table.concat(ret, '<br/>')
+end
+
+local function generateGeneralTemplate(beequip)
+	local beequipName = beequip.BeequipName
+	local req = beequip.Requirements
+	local color = req.Color or 'Any'
+	return [[<table class="infobox beequipTemplateDefault">
+<tr>
+<td class="beequipTemplateTitle" colspan="2">]] .. beequipName .. [[</td>
+</tr>
+<tr class="beequipTemplateOuterBarColor">
+<td class="beequipTemplateOuterBar">
+<center>
+<table class="beequipTemplateDisplayTable">
+<tr>
+<td class="beequipTemplateImageBox">
+<center>]] .. generateBeequipImage(beequipName) .. [[</center>
+</td>
+<td class="beequipTemplateSidebarsWrapper">
+<table class="beequipTemplateSidebars">
+<tr>
+<td class="beequipTemplateSidebar">
+Level: ]] .. req.Lvl .. [[ 
+</td>
+</tr>
+<tr>
+<td class="beequipTemplateSidebar ]] .. getBeequipColor(color) .. [[">
+Color: ]] .. color .. [[ 
+</td>
+</tr>
+<tr>
+<td class="beequipTemplateSidebar">
+Limit: ]] .. beequip.EquipLimit .. [[ 
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td class="beequipTemplateDesc" colspan=2>"]] .. beequip.Description .. [["</td>
+</tr>
+<tr>
+<td class="]] .. setDisplay(beequip.Beesmas) .. [["><span class="beequipTemplateBeesmasBar">🎄Beesmas </span></td>
+</tr>
+</table>
+</center>
+<div class="beequipTemplateRequirementsBar ]] .. setDisplay(req) .. [[">
+]] .. parseRequirements(req) .. [[ 
+</div>
+<center>
+<table class="beequipTemplateStatsBoxOutline">
+<tr>
+<td class="beequipTemplateStatsBox">
+]] .. parseStats(beequip) .. [[</td>
+</tr>
+</table>
+</center>
+</td>
+</tr>
+</table>]]
+end
+
+local function concatBeeReq(req)
+	local beeString = {}
+	for _, beeName in ipairs(req.Types) do
+		beeString[#beeString + 1] = generateBeeIcon(beeName)
+	end
+	if (next(beeString) == nil) then return 'None'
+	else return table.concat(beeString, ' ')
+	end
+end
+
+local function concatOtherReq(req)
+	local ret = {}
+	
+	-- Gifted requirement
+	if (req.Gifted ~= nil) then
+		ret[#ret + 1] = '• Bee must be Gifted'
+	end
+	
+	-- Mutation requirement
+	if (req.Mutation ~= nil) then
+		local mutation = req.Mutation
+		local type = ((type(mutation) == 'boolean' and 'a') or mutation)
+		ret[#ret + 1] = '• Bee must have ' .. type .. ' Mutation'
+	end
+	if (req.MutationGroup ~= nil) then
+		local mutation = req.MutationGroup
+		if (specialMutationGroups[mutation]) then mutation = specialMutationGroups[mutation] end
+		ret[#ret + 1] = '• Bee must have a ' .. mutation .. ' Mutation'
+	end
+	
+	-- Ability requirement
+	if (req.AbilityTags ~= nil) then
+		ret[#ret + 1] = '• Bee must know "' .. req.AbilityTags[1] .. '" ability'
+	end
+		
+	-- Rarity requirement
+	if (req.Rarities ~= nil) then
+		local rarities = req.Rarities
+		local rarityString = '• Bee must be '
+		local size = getArraySize(rarities)
+		if (size == 1) then
+			rarityString = rarityString .. rarities[1]
+		elseif (size == 2) then
+			rarityString = rarityString .. rarities[1] .. ' or ' .. rarities[2]
+		else
+			for _, rarity in ipairs(rarities) do
+				if (rarities[_ + 1]) then
+					rarityString = rarityString .. rarity .. ", "
+				else
+					rarityString = rarityString .. 'or ' .. rarity
+				end
+			end
+		end
+		
+		ret[#ret + 1] = rarityString
+	end
+	
+	if (next(ret) == nil) then return 'None'
+	else return table.concat(ret, '\n')
+	end
+end
+
+function generateTableRow(beequip, methods)
+	local name = beequip.BeequipName
+	local req = beequip.Requirements
+	local output = {
+		'|-',
+		generateBeequipImage(name, 'True') .. '<div style="text-align: center;">' .. colorTemplate.span(name) .. '</div>',
+		beequip.Description,
+		(req.Color or 'Any'),
+		req.Lvl,
+		concatBeeReq(req),
+		concatOtherReq(req),
+		(methods or 'None')
+	}
+	return table.concat(output, '\n|')
+end
+
+p.generateGeneralTemplate = generateGeneralTemplate
+p.generateTableRow = generateTableRow
+
+return p

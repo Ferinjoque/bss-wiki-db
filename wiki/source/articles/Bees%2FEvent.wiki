@@ -1,0 +1,72 @@
+{{DISPLAYTITLE:Event Bees}}
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|-
+! style="width:20%" |Bee
+! style="width:10%" |Icon
+! style="width:40%" |Description
+|-
+|[[File:Bear_Bee.png|50px]][[File:Gifted Bear_Bee.png|50px]] [[Bear Bee]]
+|{{Icon|Bear}}{{Icon|Bear|Gifted}}
+|A friendly bee who transforms you into different bears!
+|-
+|[[File:Cobalt_Bee.png|50px]][[File:Gifted Cobalt Bee.png|50px]] [[Cobalt Bee]]
+|{{Icon|Cobalt}}{{Icon|Cobalt|Gifted}}
+|A superhero and defender of all things Blue! Together with Crimson Bee it works to unite bees of all colors.
+|-
+|[[File:Crimson_Bee.png|50px]][[File:Gifted Crimson Bee.png|50px]] [[Crimson Bee]]
+|{{Icon|Crimson}}{{Icon|Crimson|Gifted}}
+|A superhero and defender of all things Red! Together with Cobalt Bee it works to unite bees of all colors.
+|-
+|[[File:Digital Bee.png|50px]][[File:Gifted Digital Bee.png|50px]] [[Digital Bee]]
+|{{Icon|Digital}}{{Icon|Digital|Gifted}}
+|A virtual bee with malfunctioning AI. It corrupts the game itself.
+|-
+|[[File:Festive Bee.png|50px]][[File:Gifted Festive Bee.png|50px]] [[Festive Bee]]
+|{{Icon|Festive}}<ref>Festive Bee has the exact same ungifted and gifted icon.</ref>
+|A jolly bee who loves giving gifts! It's purely motivated by the joy of others.
+|-
+|[[File:Gummy_Bee.png|50px]][[File:Gifted Gummy Bee.png|50px]] [[Gummy Bee]]
+|{{Icon|Gummy}}{{Icon|Gummy|Gifted}}
+|A squishy bee who's sweet as sugar. Covers flowers in goo to grant you bonus honey!
+|-
+|[[File:Photon_Bee.png|50px]][[File:Gifted Photon Bee.png|50px]] [[Photon Bee]]
+|{{Icon|Photon}}{{Icon|Photon|Gifted}}
+|An entity made of pure light temporarily taking on the form of a bee.
+|-
+|[[File:Puppy_Bee.png|50px]][[File:Gifted Puppy Bee.png|50px]] [[Puppy Bee]]
+|{{Icon|Puppy}}{{Icon|Puppy|Gifted}}
+|A playful bee who only cares about two things, its tennis ball and you!
+|-
+|[[File:Tabby_Bee.png|50px]][[File:Gifted Tabby Bee.png|50px]] [[Tabby Bee]]
+|{{Icon|Tabby}}{{Icon|Tabby|Gifted}}
+|This affectionate bee was raised by cats. It becomes a better worker as it warms up to you.
+|-
+|[[File:Vicious_Bee.png|50px]][[File:Gifted Vicious Bee.png|50px]] [[Vicious Bee]]
+|{{Icon|Vicious}}{{Icon|Vicious|Gifted}}
+|This cold-blooded bee takes great pleasure in inflicting pain.
+|-
+|[[File:Windy Bee.png|50px]][[File:Gifted Windy Bee.png|50px]] [[Windy Bee]]
+|{{Icon|Windy}}{{Icon|Windy|Gifted}}
+|An ethereal bee as powerful and unpredictable as the weather.
+|}
+
+== Audio ==
+The following audio plays when an Event Bee notification pops up:
+
+[[File:Legenddiscover.ogg]]
+
+== Trivia ==
+*This and the [[Bees/Common|Common]] rarity are the only bee rarities that cannot be obtained through normal {{Cost|Royal Jelly}}.
+*This rarity has the least ways of getting a bee of this rarity with only two ways which are Event Bee Eggs and Event Bee Jellies.
+*Bear Bee, Digital Bee, Gummy Bee, Vicious Bee, and Windy Bee are the only Event Bees that aren't obtained by tickets.
+**Prior to the [[Updates#2019-04-05|2019-04-05 update]], Gummy Bee was obtainable by tickets.
+*The audio that plays when an Event Bee notification pops up is the same audio when a [[Bees/Legendary|Legendary Bee]] notification pops up.
+* Bear Bee and Gummy Bee are the only Event Bees that don't have an ability that directly collects pollen.
+*Digital Bee & Bear Bee are the only Event Bees to have a gifted ability.
+*Every Event Bee has 1-3 Ability Tokens that is unique to them. Event Bees share this trait with [[Bees/Mythic|Mythic Bees]].
+*The Event Bees rarity is tied with the [[Bees/Epic|Epic bees]] rarity for having the most bees, being 11.
+==References==
+<references/>
+[[Category:Bees]]
+[[Category:Event]]
+[[zh-tw:蜜蜂/活動蜂]]

@@ -1,0 +1,7 @@
+{{MessageBox
+|class = bot
+|image = Digital Bee.png
+|header = This account is a [[w:Help:Bots|bot]].
+|text = Please contact {{#if:{{{1|}}}|[[User:{{{1}}}]]|the bot's owner}} if you have any questions. If this account is causing problems, please [[Project:Staff|contact an administrator]].
+|id = {{{id|bot}}}
+}}<noinclude>{{Documentation}}[[Category:Notice Templates]]</noinclude>

@@ -1,0 +1,127 @@
+return {
+	stickerData = {
+		["Brown Cub Skin"] = {
+			type = [[Cub]],
+			desc = [["A slightly chubby cub that got into the Royal Jelly."]],
+			buff = [[+1% Pollen]],
+			reward = [[10 Tickets]],
+			methods = [[*Rewarded after completing 300 Brown Bear Quests]],
+			ids = 'type-Not_Categorized',
+		},
+		["Robo Cub Skin"] = {
+			type = [[Cub]],
+			desc = [["They forgot a few drives when constructing this Robo Bear."]],
+			buff = [[+1% Duped Ability Pollen]],
+			reward = [[10 Tickets]],
+			methods = [[*Reward from finishing in the top 10 of the Daily Robo Bear Challenge Leaderboard
+*Reward for winning round 25 of Robo Bear's Challenge for the first time...
+*Or: Rewarded after collecting 250,000 Cogs]],
+			ids = 'type-Not_Categorized'
+		},
+		["Stick Cub Skin"] = {
+			type = [[Cub]],
+			desc = [["This stick nymph evolved to camouflage itself as a bear."]],
+			buff = [[+1% Bee Attack]],
+			reward = [[10 Tickets]],
+			methods = [[*Reward from finishing in the top 25 of the Daily Stick Bug Challenge Leaderboard
+*Dropped by Stick Bug (Unbelievably Rare)
+*Stick Bug Challenge Reward (Unbelievably Rare)]],
+			ids = 'type-Not_Categorized',
+		},
+		["Star Cub Skin"] = {
+			type = [[Cub]],
+			desc = [["A cosmic cub visiting from another galaxy."]],
+			buff = [[+1% Gifted Bee Pollen]],
+			reward = [[10 Tickets]],
+			methods = [[*Awarded after sticking all 12 Star Signs to the Sticker Stack
+*Using the Diamond Star Amulet Generator (1 in a million chance)
+*Sticker Printer (Star Egg, All Gifted Eggs)]],
+			eggs = {
+				['Gifted Diamond'] = 'About 1 in 195',
+				['Gifted Gold'] = 'About 1 in 1,153',
+				['Gifted Mythic'] = 'About 1 in 155',
+				['Gifted Silver'] = 'About 1 in 9,001',
+				['Star'] = 'About 1 in 497',
+			},
+			ids = 'type-Not_Categorized'
+		},
+		["Noob Cub Skin"] = {
+			type = [[Cub]],
+			desc = [["This little noob doesn't know the first thing about running a shop."]],
+			buff = [[+10,000 Capacity]],
+			reward = [[10 Tickets]],
+			methods = [[*This was included in the Cub Buddy Launch Pack]],
+			ids = 'type-Not_Categorized event-Limited',
+		},
+		["Bee Cub Skin"] = {
+			type = [[Cub]],
+			desc = [["A young polar bear going through an identity crisis."]],
+			buff = [[+10,000 Capacity]],
+			reward = [[10 Tickets]],
+			methods = [[*This was the final reward of Bee Bear's 2019 quests]],
+			ids = 'type-Not_Categorized event-Limited',
+		},
+		["Gingerbread Cub Skin"] = {
+			type = [[Cub]],
+			desc = [["A cub made of cookies, brought to life by Honeyday Magic!"]],
+			buff = [[+10,000 Capacity]],
+			reward = [[10 Tickets]],
+			methods = [[*Purchased in Bee Bear's 2020 Catalog for 250 Gingerbread Bears]],
+			ids = 'type-Not_Categorized event-Limited',
+		},
+		["Snow Cub Skin"] = {
+			type = [[Cub]],
+			desc = [["This cruel cub was carved from a Lvl 20 Snowbear's snowball."]],
+			buff = [[+10,000 Capacity]],
+			reward = [[10 Tickets]],
+			methods = [[*This was the final reward of Bee Bear's March 2022 quests]],
+			ids = 'type-Not_Categorized event-Limited',
+		},
+		["Peppermint Robo Cub Skin"] = {
+			type = [[Cub]],
+			desc = [["A clockwork cub composed of cogs and candycanes."]],
+			buff = [[+10,000 Capacity]],
+			reward = [[10 Tickets]],
+			methods = [[*This was the final reward of Bee Bear's April 2023 quests]],
+			ids = 'type-Not_Categorized event-Limited',
+		},
+		["Doodle Cub Skin"] = {
+			type = [[Cub]],
+			desc = [["Cut from cardboard and scribbled up with magic crayons."]],
+			buff = [[+10,000 Capacity]],
+			reward = [[10 Tickets]],
+			methods = [[*This was the final reward of Bee Bear's Summer 2024 quests]],
+			ids = 'type-Not_Categorized event-Limited',
+		},
+	["Gloomy Cub Skin"] = {
+			type = [[Cub]],
+			desc = [["This crybaby's pessimism is reified as a permanent cloud."]],
+			buff = [[+10,000 Capacity]],
+			reward = [[10 Tickets]],
+			methods = [[*This was the final reward of Bee Bear's March 2025 quests]],
+			ids = 'type-Not_Categorized event-Limited',
+		},
+	["Petal Cub Skin"] = {
+			type = [[Cub]],
+			desc = [["A delicate floral cub who's blooming with beauty."]],
+			buff = [[+10,000 Capacity]],
+			reward = [[10 Tickets]],
+			methods = [[*This is the final reward of Bee Bear's April 2026 quests]],
+			ids = 'type-Not_Categorized event-Limited',
+		},
+	},
+	indexOrder = {
+		"Brown Cub Skin",
+		"Robo Cub Skin",
+		"Stick Cub Skin",
+		"Star Cub Skin",
+		"Noob Cub Skin",
+		"Bee Cub Skin",
+		"Gingerbread Cub Skin",
+		"Snow Cub Skin",
+		"Peppermint Robo Cub Skin",
+		"Doodle Cub Skin",
+		"Gloomy Cub Skin",
+		"Petal Cub Skin",
+	}
+}

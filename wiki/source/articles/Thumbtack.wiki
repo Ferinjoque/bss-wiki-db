@@ -1,0 +1,36 @@
+{{Beequip}}
+The {{Color|Thumbtack}} is a level 6 [[Beequip]]. It has an equip limit of two. There is a red color requirement.
+__TOC__
+{{clear}}
+== Possible Stats ==
+{{BeequipStatsTable}}
+== Probabilities ==
+The tables below give the probability of a stat of Thumbtack falling within a given range, and being upgraded within a given range by a wax point. Note that only stats that have a range of base/upgrade stats are shown. 
+
+For smaller ranges, see [[/Probability|the linked subpage]].
+
+{{#invoke:Beequip Stats|main|GetProbabilityTables|Thumbtack|true}}
+== Ways to Obtain==
+* As a very rare drop from the {{Cost|Red Clay Planter|||0}} and {{Cost|Heat-Treated Planter|||0}}.
+* Can be an available product in [[Dapper Bear's Shop|Dapper Bear's Beequip Shop]].
+* As a reward from the [[Stick Bug Challenge]].
+* As a drop from a Level 7 [[Snowbear]].
+=== Outdated Ways ===
+{| class="mw-collapsible mw-collapsed article-table"
+|+
+|-
+|
+* Was a drop from a Level 7 Snowbear during Beesmas 2022, Summer 2024, and Winter 2024.
+|}
+==Gallery==
+<gallery>
+File:Thumbtack1.png|A {{Cost|Thumbtack|||1}} in Dapper Bear's Shop able to be crafted.
+File:ThumbtackStorage.jpg|A {{Cost|Thumbtack|||1}} in the Beequip Storage.
+File:ThumbtackSpicy.jpg|A {{Cost|Thumbtack|||1}} equipped to a Spicy Bee.
+</gallery>
+{{Items}}
+[[Category:Red]]
+[[Category:Beequips]]
+[[Category:Inventory]]
+[[Category:Items]]
+[[zh-tw:圖釘]]

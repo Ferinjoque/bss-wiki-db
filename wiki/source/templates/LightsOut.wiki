@@ -1,0 +1,216 @@
+<div style="float:left">
+<div class="mw-collapsible" id="mw-customcollapsible-LO-11">
+<div class="mw-customtoggle-LO-11 mw-customtoggle-LO-12 mw-customtoggle-LO-21" style="background:{{#switch:{{{11}}}|1=green|0=red|#Default=red}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-LO-11">
+<div class="mw-customtoggle-LO-11 mw-customtoggle-LO-12 mw-customtoggle-LO-21" style="background:{{#switch:{{{11}}}|1=red|0=green|#Default=green}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible" id="mw-customcollapsible-LO-21">
+<div class="mw-customtoggle-LO-21 mw-customtoggle-LO-31 mw-customtoggle-LO-11 mw-customtoggle-LO-22" style="background:{{#switch:{{{21}}}|1=green|0=red|#Default=red}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-LO-21">
+<div class="mw-customtoggle-LO-21 mw-customtoggle-LO-31 mw-customtoggle-LO-11 mw-customtoggle-LO-22" style="background:{{#switch:{{{21}}}|1=red|0=green|#Default=green}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible" id="mw-customcollapsible-LO-31">
+<div class="mw-customtoggle-LO-31 mw-customtoggle-LO-21 mw-customtoggle-LO-41 mw-customtoggle-LO-32" style="background:{{#switch:{{{31}}}|1=green|0=red|#Default=red}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-LO-31">
+<div class="mw-customtoggle-LO-31 mw-customtoggle-LO-41 mw-customtoggle-LO-21 mw-customtoggle-LO-32" style="background:{{#switch:{{{31}}}|1=red|0=green|#Default=green}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible" id="mw-customcollapsible-LO-41">
+<div class="mw-customtoggle-LO-41 mw-customtoggle-LO-51 mw-customtoggle-LO-31 mw-customtoggle-LO-42" style="background:{{#switch:{{{41}}}|1=green|0=red|#Default=red}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-LO-41">
+<div class="mw-customtoggle-LO-41 mw-customtoggle-LO-51 mw-customtoggle-LO-31 mw-customtoggle-LO-42" style="background:{{#switch:{{{41}}}|1=red|0=green|#Default=green}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible" id="mw-customcollapsible-LO-51">
+<div class="mw-customtoggle-LO-51 mw-customtoggle-LO-41 mw-customtoggle-LO-52" style="background:{{#switch:{{{51}}}|1=green|0=red|#Default=red}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-LO-51">
+<div class="mw-customtoggle-LO-51 mw-customtoggle-LO-41 mw-customtoggle-LO-52" style="background:{{#switch:{{{51}}}|1=red|0=green|#Default=green}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+</div>
+
+<div style="float:left">
+<div class="mw-collapsible" id="mw-customcollapsible-LO-12">
+<div class="mw-customtoggle-LO-12 mw-customtoggle-LO-11 mw-customtoggle-LO-22 mw-customtoggle-LO-13" style="background:{{#switch:{{{12}}}|1=green|0=red|#Default=red}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-LO-12">
+<div class="mw-customtoggle-LO-12 mw-customtoggle-LO-11 mw-customtoggle-LO-22 mw-customtoggle-LO-13" style="background:{{#switch:{{{12}}}|1=red|0=green|#Default=green}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible" id="mw-customcollapsible-LO-22">
+<div class="mw-customtoggle-LO-22 mw-customtoggle-LO-12 mw-customtoggle-LO-32 mw-customtoggle-LO-21 mw-customtoggle-LO-23" style="background:{{#switch:{{{22}}}|1=green|0=red|#Default=red}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-LO-22">
+<div class="mw-customtoggle-LO-22 mw-customtoggle-LO-12 mw-customtoggle-LO-32 mw-customtoggle-LO-21 mw-customtoggle-LO-23" style="background:{{#switch:{{{22}}}|1=red|0=green|#Default=green}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible" id="mw-customcollapsible-LO-32">
+<div class="mw-customtoggle-LO-32 mw-customtoggle-LO-33 mw-customtoggle-LO-31 mw-customtoggle-LO-22 mw-customtoggle-LO-42" style="background:{{#switch:{{{32}}}|1=green|0=red|#Default=red}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-LO-32">
+<div class="mw-customtoggle-LO-32 mw-customtoggle-LO-33 mw-customtoggle-LO-31 mw-customtoggle-LO-22 mw-customtoggle-LO-42" style="background:{{#switch:{{{32}}}|1=red|0=green|#Default=green}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible" id="mw-customcollapsible-LO-42">
+<div class="mw-customtoggle-LO-42 mw-customtoggle-LO-32 mw-customtoggle-LO-52 mw-customtoggle-LO-43 mw-customtoggle-LO-41" style="background:{{#switch:{{{42}}}|1=green|0=red|#Default=red}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-LO-42">
+<div class="mw-customtoggle-LO-42 mw-customtoggle-LO-32 mw-customtoggle-LO-52 mw-customtoggle-LO-43 mw-customtoggle-LO-41" style="background:{{#switch:{{{42}}}|1=red|0=green|#Default=green}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible" id="mw-customcollapsible-LO-52">
+<div class="mw-customtoggle-LO-52 mw-customtoggle-LO-42 mw-customtoggle-LO-53 mw-customtoggle-LO-51" style="background:{{#switch:{{{52}}}|1=green|0=red|#Default=red}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-LO-52">
+<div class="mw-customtoggle-LO-52 mw-customtoggle-LO-42 mw-customtoggle-LO-53 mw-customtoggle-LO-51" style="background:{{#switch:{{{52}}}|1=red|0=green|#Default=green}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+</div>
+
+<div style="float:left">
+<div class="mw-collapsible" id="mw-customcollapsible-LO-13">
+<div class="mw-customtoggle-LO-13 mw-customtoggle-LO-14 mw-customtoggle-LO-12 mw-customtoggle-LO-23" style="background:{{#switch:{{{13}}}|1=green|0=red|#Default=red}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-LO-13">
+<div class="mw-customtoggle-LO-13 mw-customtoggle-LO-14 mw-customtoggle-LO-12 mw-customtoggle-LO-23" style="background:{{#switch:{{{13}}}|1=red|0=green|#Default=green}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible" id="mw-customcollapsible-LO-23">
+<div class="mw-customtoggle-LO-23 mw-customtoggle-LO-24 mw-customtoggle-LO-22 mw-customtoggle-LO-33 mw-customtoggle-LO-13" style="background:{{#switch:{{{23}}}|1=green|0=red|#Default=red}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-LO-23">
+<div class="mw-customtoggle-LO-23 mw-customtoggle-LO-24 mw-customtoggle-LO-22 mw-customtoggle-LO-33 mw-customtoggle-LO-13" style="background:{{#switch:{{{23}}}|1=red|0=green|#Default=green}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible" id="mw-customcollapsible-LO-33">
+<div class="mw-customtoggle-LO-33 mw-customtoggle-LO-34 mw-customtoggle-LO-32 mw-customtoggle-LO-43 mw-customtoggle-LO-23" style="background:{{#switch:{{{33}}}|1=green|0=red|#Default=red}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-LO-33">
+<div class="mw-customtoggle-LO-33 mw-customtoggle-LO-34 mw-customtoggle-LO-32 mw-customtoggle-LO-43 mw-customtoggle-LO-23" style="background:{{#switch:{{{33}}}|1=red|0=green|#Default=green}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible" id="mw-customcollapsible-LO-43">
+<div class="mw-customtoggle-LO-43 mw-customtoggle-LO-42 mw-customtoggle-LO-44 mw-customtoggle-LO-53 mw-customtoggle-LO-33" style="background:{{#switch:{{{43}}}|1=green|0=red|#Default=red}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-LO-43">
+<div class="mw-customtoggle-LO-43 mw-customtoggle-LO-42 mw-customtoggle-LO-44 mw-customtoggle-LO-53 mw-customtoggle-LO-33" style="background:{{#switch:{{{43}}}|1=red|0=green|#Default=green}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible" id="mw-customcollapsible-LO-53">
+<div class="mw-customtoggle-LO-53 mw-customtoggle-LO-54 mw-customtoggle-LO-52 mw-customtoggle-LO-43" style="background:{{#switch:{{{53}}}|1=green|0=red|#Default=red}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-LO-53">
+<div class="mw-customtoggle-LO-53 mw-customtoggle-LO-54 mw-customtoggle-LO-52 mw-customtoggle-LO-43" style="background:{{#switch:{{{53}}}|1=red|0=green|#Default=green}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+</div>
+
+<div style="float:left">
+<div class="mw-collapsible" id="mw-customcollapsible-LO-14">
+<div class="mw-customtoggle-LO-14 mw-customtoggle-LO-15 mw-customtoggle-LO-13 mw-customtoggle-LO-24" style="background:{{#switch:{{{14}}}|1=green|0=red|#Default=red}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-LO-14">
+<div class="mw-customtoggle-LO-14 mw-customtoggle-LO-15 mw-customtoggle-LO-13 mw-customtoggle-LO-24" style="background:{{#switch:{{{14}}}|1=red|0=green|#Default=green}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible" id="mw-customcollapsible-LO-24">
+<div class="mw-customtoggle-LO-24 mw-customtoggle-LO-25 mw-customtoggle-LO-23 mw-customtoggle-LO-34 mw-customtoggle-LO-14" style="background:{{#switch:{{{24}}}|1=green|0=red|#Default=red}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-LO-24">
+<div class="mw-customtoggle-LO-24 mw-customtoggle-LO-25 mw-customtoggle-LO-23 mw-customtoggle-LO-34 mw-customtoggle-LO-14" style="background:{{#switch:{{{24}}}|1=red|0=green|#Default=green}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible" id="mw-customcollapsible-LO-34">
+<div class="mw-customtoggle-LO-34 mw-customtoggle-LO-35 mw-customtoggle-LO-33 mw-customtoggle-LO-44 mw-customtoggle-LO-24" style="background:{{#switch:{{{34}}}|1=green|0=red|#Default=red}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-LO-34">
+<div class="mw-customtoggle-LO-34 mw-customtoggle-LO-35 mw-customtoggle-LO-33 mw-customtoggle-LO-44 mw-customtoggle-LO-24" style="background:{{#switch:{{{34}}}|1=red|0=green|#Default=green}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible" id="mw-customcollapsible-LO-44">
+<div class="mw-customtoggle-LO-44 mw-customtoggle-LO-45 mw-customtoggle-LO-43 mw-customtoggle-LO-34 mw-customtoggle-LO-54" style="background:{{#switch:{{{44}}}|1=green|0=red|#Default=red}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-LO-44">
+<div class="mw-customtoggle-LO-44 mw-customtoggle-LO-45 mw-customtoggle-LO-43 mw-customtoggle-LO-34 mw-customtoggle-LO-54" style="background:{{#switch:{{{44}}}|1=red|0=green|#Default=green}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible" id="mw-customcollapsible-LO-54">
+<div class="mw-customtoggle-LO-54 mw-customtoggle-LO-55 mw-customtoggle-LO-53 mw-customtoggle-LO-44" style="background:{{#switch:{{{54}}}|1=green|0=red|#Default=red}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-LO-54">
+<div class="mw-customtoggle-LO-54 mw-customtoggle-LO-55 mw-customtoggle-LO-53 mw-customtoggle-LO-44" style="background:{{#switch:{{{54}}}|1=red|0=green|#Default=green}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+</div>
+
+<div style="float:left">
+<div class="mw-collapsible" id="mw-customcollapsible-LO-15">
+<div class="mw-customtoggle-LO-15 mw-customtoggle-LO-14 mw-customtoggle-LO-25" style="background:{{#switch:{{{15}}}|1=green|0=red|#Default=red}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-LO-15">
+<div class="mw-customtoggle-LO-15 mw-customtoggle-LO-14 mw-customtoggle-LO-25" style="background:{{#switch:{{{15}}}|1=red|0=green|#Default=green}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible" id="mw-customcollapsible-LO-25">
+<div class="mw-customtoggle-LO-25 mw-customtoggle-LO-15 mw-customtoggle-LO-35 mw-customtoggle-LO-24" style="background:{{#switch:{{{25}}}|1=green|0=red|#Default=red}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-LO-25">
+<div class="mw-customtoggle-LO-25 mw-customtoggle-LO-15 mw-customtoggle-LO-35 mw-customtoggle-LO-24" style="background:{{#switch:{{{25}}}|1=red|0=green|#Default=green}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible" id="mw-customcollapsible-LO-35">
+<div class="mw-customtoggle-LO-35 mw-customtoggle-LO-34 mw-customtoggle-LO-25 mw-customtoggle-LO-45" style="background:{{#switch:{{{35}}}|1=green|0=red|#Default=red}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-LO-35">
+<div class="mw-customtoggle-LO-35 mw-customtoggle-LO-34 mw-customtoggle-LO-25 mw-customtoggle-LO-45" style="background:{{#switch:{{{35}}}|1=red|0=green|#Default=green}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible" id="mw-customcollapsible-LO-45">
+<div class="mw-customtoggle-LO-45 mw-customtoggle-LO-44 mw-customtoggle-LO-55 mw-customtoggle-LO-35" style="background:{{#switch:{{{45}}}|1=green|0=red|#Default=red}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-LO-45">
+<div class="mw-customtoggle-LO-45 mw-customtoggle-LO-44 mw-customtoggle-LO-55 mw-customtoggle-LO-35" style="background:{{#switch:{{{45}}}|1=red|0=green|#Default=green}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible" id="mw-customcollapsible-LO-55">
+<div class="mw-customtoggle-LO-55 mw-customtoggle-LO-45 mw-customtoggle-LO-54" style="background:{{#switch:{{{55}}}|1=green|0=red|#Default=red}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-LO-55">
+<div class="mw-customtoggle-LO-55 mw-customtoggle-LO-45 mw-customtoggle-LO-54" style="background:{{#switch:{{{55}}}|1=red|0=green|#Default=green}};width:50px;height:50px;border:solid 2px black;"></div>
+</div>
+</div>
+<br> <br> <br> <br> <br> <br> <br> <br> <br> <br>
+<div class="mw-collapsible {{#switch:{{{11}}}|1=|0=mw-collapsed|#Default=mw-collapsed}}" id="mw-customcollapsible-LO-11">
+<div class="mw-collapsible {{#switch:{{{12}}}|1=|0=mw-collapsed|#Default=mw-collapsed}}" id="mw-customcollapsible-LO-12">
+<div class="mw-collapsible {{#switch:{{{13}}}|1=|0=mw-collapsed|#Default=mw-collapsed}}" id="mw-customcollapsible-LO-13">
+<div class="mw-collapsible {{#switch:{{{14}}}|1=|0=mw-collapsed|#Default=mw-collapsed}}" id="mw-customcollapsible-LO-14">
+<div class="mw-collapsible {{#switch:{{{15}}}|1=|0=mw-collapsed|#Default=mw-collapsed}}" id="mw-customcollapsible-LO-15">
+<div class="mw-collapsible {{#switch:{{{21}}}|1=|0=mw-collapsed|#Default=mw-collapsed}}" id="mw-customcollapsible-LO-21">
+<div class="mw-collapsible {{#switch:{{{22}}}|1=|0=mw-collapsed|#Default=mw-collapsed}}" id="mw-customcollapsible-LO-22">
+<div class="mw-collapsible {{#switch:{{{23}}}|1=|0=mw-collapsed|#Default=mw-collapsed}}" id="mw-customcollapsible-LO-23">
+<div class="mw-collapsible {{#switch:{{{24}}}|1=|0=mw-collapsed|#Default=mw-collapsed}}" id="mw-customcollapsible-LO-24">
+<div class="mw-collapsible {{#switch:{{{25}}}|1=|0=mw-collapsed|#Default=mw-collapsed}}" id="mw-customcollapsible-LO-25">
+<div class="mw-collapsible {{#switch:{{{31}}}|1=|0=mw-collapsed|#Default=mw-collapsed}}" id="mw-customcollapsible-LO-31">
+<div class="mw-collapsible {{#switch:{{{32}}}|1=|0=mw-collapsed|#Default=mw-collapsed}}" id="mw-customcollapsible-LO-32">
+<div class="mw-collapsible {{#switch:{{{33}}}|1=|0=mw-collapsed|#Default=mw-collapsed}}" id="mw-customcollapsible-LO-33">
+<div class="mw-collapsible {{#switch:{{{34}}}|1=|0=mw-collapsed|#Default=mw-collapsed}}" id="mw-customcollapsible-LO-34">
+<div class="mw-collapsible {{#switch:{{{35}}}|1=|0=mw-collapsed|#Default=mw-collapsed}}" id="mw-customcollapsible-LO-35">
+<div class="mw-collapsible {{#switch:{{{41}}}|1=|0=mw-collapsed|#Default=mw-collapsed}}" id="mw-customcollapsible-LO-41">
+<div class="mw-collapsible {{#switch:{{{42}}}|1=|0=mw-collapsed|#Default=mw-collapsed}}" id="mw-customcollapsible-LO-42">
+<div class="mw-collapsible {{#switch:{{{43}}}|1=|0=mw-collapsed|#Default=mw-collapsed}}" id="mw-customcollapsible-LO-43">
+<div class="mw-collapsible {{#switch:{{{44}}}|1=|0=mw-collapsed|#Default=mw-collapsed}}" id="mw-customcollapsible-LO-44">
+<div class="mw-collapsible {{#switch:{{{45}}}|1=|0=mw-collapsed|#Default=mw-collapsed}}" id="mw-customcollapsible-LO-45">
+<div class="mw-collapsible {{#switch:{{{51}}}|1=|0=mw-collapsed|#Default=mw-collapsed}}" id="mw-customcollapsible-LO-51">
+<div class="mw-collapsible {{#switch:{{{52}}}|1=|0=mw-collapsed|#Default=mw-collapsed}}" id="mw-customcollapsible-LO-52">
+<div class="mw-collapsible {{#switch:{{{53}}}|1=|0=mw-collapsed|#Default=mw-collapsed}}" id="mw-customcollapsible-LO-53">
+<div class="mw-collapsible {{#switch:{{{54}}}|1=|0=mw-collapsed|#Default=mw-collapsed}}" id="mw-customcollapsible-LO-54">
+<div class="mw-collapsible {{#switch:{{{55}}}|1=|0=mw-collapsed|#Default=mw-collapsed}}" id="mw-customcollapsible-LO-55">
+{{{WinMessage}}}
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>

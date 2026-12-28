@@ -1,0 +1,111 @@
+[
+[
+"",
+[
+[
+"Health",
+"Damage"
+],
+[
+"300,000",
+"75"
+]
+]
+],
+[
+"",
+[
+[
+"Battle Points",
+"Bond"
+],
+[
+"0",
+"0"
+]
+]
+],
+[
+"",
+[
+[
+"Honey",
+"Level"
+],
+[
+"Varies on capture time",
+"8"
+]
+]
+],
+[
+"",
+[
+[
+"Time to defeat",
+"Amount of Mondo Chick Blessing"
+],
+[
+"<5 seconds",
+"x10"
+],
+[
+"6 – 10 seconds",
+"x9"
+],
+[
+"11 – 15 seconds",
+"x8"
+],
+[
+"16 – 20 seconds",
+"x7"
+],
+[
+"21 – 30 seconds",
+"x6"
+],
+[
+"31 – 59 seconds",
+"x5"
+],
+[
+"1:00 - 2:30",
+"x4"
+],
+[
+"2:31 - 5:00",
+"x3"
+],
+[
+"5:01 - 10:00",
+"x2"
+],
+[
+"10:01 - 15:00",
+"x1"
+]
+]
+],
+[
+"Audio",
+[
+[
+"Information",
+"Audio"
+],
+[
+"The chirping noise made from the Mondo Chick",
+"https://bee-swarm-simulator.fandom.com/wiki/File:Mondochickchirp.ogg"
+],
+[
+"The following audio plays when the Mondo Chick breaks out of its egg",
+"https://bee-swarm-simulator.fandom.com/wiki/File:Mondochickhatch.ogg"
+],
+[
+"The chirping noise made when the Mondo Chick is captured",
+"https://bee-swarm-simulator.fandom.com/wiki/File:Mondo_Capture.ogg"
+]
+]
+]
+]

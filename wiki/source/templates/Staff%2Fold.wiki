@@ -1,0 +1,55 @@
+<infobox layout="stacked">
+  <header>Staff List</header>
+  <header>Bureaucrats</header>
+  <data source="DiscordGumdrop"><label>[[User:GumdropTheGummyBee|GumdropTheGummyBee]]</label></data>
+  <data source="DiscordOlphium"><label>[[User:Olphium|Olphium]]</label></data>
+  <data source="DiscordRolledOut34"><label>[[User:RolledOut34|RolledOut34]]</label></data>
+  <data source="DiscordBSV"><label>[[User:BSV001|BSV001]]</label></data>
+  <data source="DiscordMartika"><label>[[User:Martika14|Martika14]]</label></data>
+  <data source="DiscordRyan"><label>[[User:RyanTheRyan|RyanTheRyan]]</label></data>
+  <header>Administrators</header>
+  <data source="DiscordCbkguy"><label>[[User:Cbkguy|Cbkguy]]</label></data>
+  <data source="DiscordGalaxyGourmet"><label>[[User:GalaxyGourmet|GalaxyGourmet]]</label></data>
+  <data source="DiscordTahaym"><label>[[User:Tahaym|Tahaym]]</label></data>
+  <data source="DiscordDvH2"><label>[[User:DvH2|DvH2]]</label></data>
+  <data source="DiscordJoshDaNoob"><label>[[User:JoshDaNoob|JoshDaNoob]]</label></data>
+  <header>Content Moderators</header>
+  <data source="DiscordDemraw"><label>[[User:Demraw|Demraw]]</label></data>
+  <data source="DiscordTsunami"><label>[[User:TsunamiTheWindyBee|TsunamiTheWindyBee]]</label></data>
+  <data source="DiscordNoobyguy775"><label>[[User:Noobyguy775|Noobyguy775]]</label></data>
+  <header>Discussions Moderators</header>
+  <data source="DiscordTheBulletDragon"><label>[[User:TheBulletDragon|TheBulletDragon]]</label></data>
+  <data source="DiscordLuckyflower05"><label>[[User:Luckyflower05|Luckyflower05]]</label></data>
+  <data source="Discord1EjTheCoke"><label>[[User:1EjTheCoke|1EjTheCoke]]</label></data>
+  <data source="DiscordQrupafjzvm"><label>[[User:Qrupafjzvm|Qrupafjzvm]]</label></data>
+  <data source="DiscordStarJellyBearr"><label>[[User:StarJellyBearr|StarJellyBearr]]</label></data>
+  <data source="DiscordTabby"><label>[[User:XXTotallyProBeeSwarmPlayerXx|XXTotallyProBeeSwarmPlayerXx]]</label></data>
+  <header>Rollback</header>
+  <data source="DiscordMarshadowIsMeta"><label>[[User:Roll7477|Roll7477]]</label></data>
+  <header>Community Manager</header>
+  <data source="DiscordOishiiOnIno"><label>[[User:OishiiOnIno|OishiiOnIno]]</label></data>
+  <group collapse="closed">
+    <header>Former Staff</header>
+	<data source="DiscordAWSMANW"><label>[[User:AWSM1ANW|AWSM1ANW]]</label></data>
+	<data source="DiscordXelistren"><label>[[User:Xelistren|Xelistren]]</label></data>
+	<data source="DiscordCharisk"><label>[[User:Charisk_Dreemurr|Charisk Dreemurr]]</label></data>
+	<data source="DiscordIvan"><label>[[User:Ivan_Clemente|Ivan Clemente]]</label></data>
+	<data source="DiscordRaidAll"><label>[[User:RaidAll|RaidAll]]</label></data>
+	<data source="DiscordCapuchino"><label>[[User:CapuchinoGaming|CapuchinoGaming]]</label></data>
+	<data source="DiscordRegularChild"><label>[[User:RegularChild|RegularChild]]</label></data>
+	<data source="DiscordWorld"><label>[[User:WorldJudgement|WorldJudgement]]</label></data>
+	<data source="DiscordCrystal98TR"><label>[[User:Crystal98TR|Crystal98TR]]</label></data>
+	<data source="DiscordNumber1riker"><label>[[User:Number1riker|Number1riker]]</label></data>
+	<data source="DiscordDark1amethyst"><label>[[User:Dark1amethyst|Dark1amethyst]]</label></data>
+	<data source="DiscordL1242092"><label>[[User:L1242092|L1242092]]</label></data>
+	<data source="DiscordManylce"><label>[[User:Manylce|Manylce]]</label></data>
+	<data source="DiscordJesseTheBeast"><label>[[User:JesseTheBeast|JesseTheBeast]]</label></data>
+	<data source="DiscordTrigger"><label>[[User:Trigger_the_Rage_Bee|Trigger the Rage Bee]]</label></data>
+	<data source="DiscordElusiveIllusions1011"><label>[[User:ElusiveIllusions1011|ElusiveIllusions1011]]</label></data>
+	<data source="DiscordOldLuckEE"><label>[[User:OldLuckEE|OldLuckEE]]</label></data>
+  </group>
+  <header>Bots</header>
+  <data source="DiscordBot"><label>[[User:Bambam_Bot|Bambam Bot]]</label></data>
+  <data source="DiscordWikiBot"><label>[[User:BSSWikiBot|BSSWikiBot]]</label></data>
+  <data source="DiscordBeekeeperBot"><label>[[User:BeekeeperBot|BeekeeperBot]]</label></data>
+</infobox>

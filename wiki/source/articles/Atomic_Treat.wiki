@@ -1,0 +1,60 @@
+{{Consumables
+|image=Atomic Treat.png
+|description=Always causes a random Mutation in a bee! Mutations grant bonus stats.
+}}
+[[File:Atomic Treat Token.png|thumb|An atomic treat token.|120px]]
+An {{Color|Atomic Treat}}, when fed to a [[Bees|bee]], raises its [[bond]] by 1000 and gives the bee a random [[mutation]]. The mutations are [[Bee Attack|Attack]], [[System Page#Convert Amount|Convert Amount]], [[System Page#Gather Total|Gather Amount]], [[Energy]], and [[System Page#Bee Ability Rate|Bee Ability Rate]]. These are not the favorite treat of any bee.
+
+== Ways to Obtain ==
+*As a very rare drop from defeating the [[Coconut Crab]].
+*As a rare reward from the [[Robo Bear Challenge]].
+*As a rare drop from [[Sprout#Debug Sprout|Debug Sprouts]].
+*As a very rare drop from a [[Mythic Meteor Shower|Mythic Meteor]].
+
+=== Quests ===
+* Brown Bear rewards {{Cost|Atomic Treat}} on the completion of these quests:
+** Brown Bear's 125th quest rewards {{Cost|Atomic Treat|1}}.
+** Brown Bear's 225th quest rewards {{Cost|Atomic Treat|1}}.
+** Brown Bear's 375th quest rewards {{Cost|Atomic Treat|1}}.
+* Completing Science Bear's "Repairing the White Drive" quest rewards {{Cost|Atomic Treat|1}}.
+
+=== Beesmas ===
+* Completing [[Bee Bear]]’s “Searching For Snowflakes” quest rewards {{Cost|Atomic Treat|1}} and other items.
+* Purchasing the Radioactive Bundle in [[Bee Bear's Catalog]] for {{Cost|Snowflake|150}} and {{Cost|Gingerbread Bear|150}} grants{{Cost|Atomic Treat|5}} and other items.
+
+=== Outdated Ways ===
+{| class="mw-collapsible mw-collapsed article-table"
+|+
+|-
+|
+*From purchasing certain bundles from [[Bee Bear's Catalog]]:
+**Purchasing the Tempting Treat Pack for {{Cost|Gingerbread Bear|10}} during Beesmas 2024 granted {{Cost|Atomic Treat|3}} and other items.
+**Purchasing it for the price of {{Cost|Snowflake|1000}} during Beesmas 2021.
+**Purchasing it for the price of {{Cost|Gingerbread Bear|10}} during Beesmas 2020.
+*Completing [[Digital Bee (NPC)|Digital Bee]]'s final puzzle in the ''[[Ready Player Two|Ready Player 2 Event]]''.
+*As a reward from certain quests:
+**Completing Bee Bear's "Retro Ho Ho" quest from Winter 2024 rewarded {{Cost|Atomic Treat|1}} and other items.
+**Completing Bee Bear's "Peppermint Preparation (4/5)" quest from Beesmas 2022 rewarded {{Cost|Atomic Treat|3}} and other items.
+**Completing Bee Bear's 'Snow Cub Reformation (5/5)' quest from Beesmas 2021 rewarded {{Cost|Atomic Treat|3}} and other items.
+**Completing Bee Bear's "A Beesmas Miracle" quest from Beesmas 2021 rewarded {{Cost|Atomic Treat|1}} and other items.
+**Completing Bee Bear's "Bee Cub Workshop 5" quest from Beesmas 2019 rewarded {{Cost|Atomic Treat|1}} and other items.
+**Brown Bear's Beesmas 2022 quest rewards {{Cost|Atomic Treat|1}}.
+*Opening the [[Ornament Presents|Shady Present]] rewarded {{Cost|Atomic Treat|5}} and other items.
+*Opening the Mondo Present rewarded {{Cost|Atomic Treat|6}} and other items.
+*Redeeming certain expired [[codes]]:
+**3YearParty (Gave {{Cost|Atomic Treat|1}} + other stuff).
+**BillionVisits (Gave {{Cost|Atomic Treat|1}} + other stuff).
+**"FourYearFiesta" (Gave {{Cost|Atomic Treat|1}} + other stuff).
+*Purchasing certain offers in the Robux Shop: 
+**Purchasing the Merry Mutations Pack for {{Cost|Robux|1700}} granted {{Cost|Atomic Treat|5}} and other items.
+**Purchasing the Merry Mythic Pack for {{Cost|Robux|800}} granted {{Cost|Atomic Treat|5}} and other items.
+**Purchasing the Cyber Monday Pack for {{Cost|Robux|800}} granted {{Cost|Atomic Treat|1}} and other items.
+**Purchasing the Cyber Monday Special for {{Cost|Robux|800}} granted {{Cost|Atomic Treat|1}} and other items.
+*Completing [[Gummy Bear]]'s [[Gummy Beacon]] quest rewarded {{Cost|Atomic Treat|10}} and other items.
+*Opening the [[Gift Boxes|Emerald Gift Box]] rewarded {{Cost|Atomic Treat|1}} and other items.
+*Giving Science Bear a present rewarded {{Cost|Atomic Treat|1}} and other items.
+|}
+{{Inventory}}
+[[Category:Items]]
+[[Category:Inventory]]
+[[Category:Treats]]

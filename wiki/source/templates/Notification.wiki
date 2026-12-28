@@ -1,0 +1,127 @@
+<templatestyles src="Template:Notification/styles.css"/>
+<span class="notificationTemplateBase notificationTemplate-{{#invoke:Sanitize|main|{{lc:{{{1|{{{style|Default}}}}}}}}}}" style="font-size: {{{3|{{{size|20}}}}}}px">{{{2|{{{text}}}}}}</span><noinclude>
+
+
+This template creates a notification with color based on your input. It's meant to standardize the colors and widths of notifications across different pages.
+
+Input functions:
+
+<code><nowiki>{{ Notification | <style> | <text> | <font size> }}</nowiki></code>
+
+Additionally, please use "<nowiki>{{=}}</nowiki>" if you want to display an equal sign,  and "<nowiki>{{!}}</nowiki>" if you want to display a pipe (|).
+
+Rather than manual inputting the styles, there are twelve default styles that standardize all notification colors.
+
+{| class="wikitable" text-align="center"
+!Input Style
+!Code
+!width="400"|Output
+|-
+|rowspan="2"|Default
+|<code><nowiki>{{Notification|Default|Default text!}}</nowiki></code>
+|rowspan="2"|{{Notification|Default|Default Text!}}
+|-
+|<code><nowiki>{{Notification|2=Default text!}}</nowiki></code>
+|-
+|Goo
+|<code><nowiki>{{Notification|Goo|Goo-flavored!}}</nowiki></code>
+|{{Notification|Goo|Goo-flavored!}}
+|-
+|Honey
+|<code><nowiki>{{Notification|Honey|Wow! Sprouts, Honeystorm, Vicious defeat, etc.|18}}</nowiki></code>
+|{{Notification|Honey|Wow! Sprouts, Honeystorm, Vicious defeat, etc.|18}}
+|-
+|Meteor
+|<code><nowiki>{{Notification|Meteor|{{</nowiki>[[Template:Emoji|Emoji]]<nowiki>|Meteor}}A Meteor Shower has been summoned!{{Emoji|Meteor}}|17}}</nowiki></code>
+|{{Notification|Meteor|{{Emoji|Meteor}}A Meteor Shower has been summoned!{{Emoji|Meteor}}|17}}
+|-
+|Digital
+|<code><nowiki>{{Notification|Digital|Field corrupted!}}</nowiki></code>
+|{{Notification|Digital|Field corrupted!}}
+|-
+|Vicious
+|<code><nowiki>{{Notification|Vicious|Vicious Bee is attacking [player] at the Pepper Patch!|16}}</nowiki></code>
+|{{Notification|Vicious|Vicious Bee is attacking [player] at the Pepper Patch!|16}}
+|-
+|Coconut
+|<code><nowiki>{{Notification|Coconut|{{Emoji|Coconut}}*combo coconut sounds* do do do do}}</nowiki></code>
+|{{Notification|Coconut|{{Emoji|Coconut}}*combo coconut sounds* do do do do}}
+|-
+|Gray
+|<code><nowiki>{{Notification|Gray|Windy Bee, Supreme Sprouts, etc.}}</nowiki></code>
+|{{Notification|Gray|Windy Bee, Supreme Sprouts, etc.}}
+|-
+|Red
+|<code><nowiki>{{Notification|Red|Festive Sprout, Retro Swarm HP loss}}</nowiki></code>
+|{{Notification|Red|Festive Sprout, Retro Swarm HP loss}}
+|-
+|Chick
+|<code><nowiki>{{Notification|Chick|{{Emoji|Chick}} Mondo Chick spawned! {{Emoji|Chick}}}}</nowiki></code>
+|{{Notification|Chick|{{Emoji|Chick}} Mondo Chick spawned! {{Emoji|Chick}}}}
+|-
+|Bond
+|<code><nowiki>{{Notification|Bond|Precise Bee bond increased by 33 (1,461,471/10,000,000,000)!|13}}</nowiki></code>
+|{{Notification|Bond|Precise Bee bond increased by 33 (1,461,471/10,000,000,000)!|13}}
+|-
+|Stickbug
+|<code><nowiki>{{Notification|Stickbug|{{Emoji|Warning}} Stick Bug's headed to the Mountain Top Field! {{Emoji|Warning}}|15}}</nowiki></code>
+|{{Notification|Stickbug|{{Emoji|Warning}} Stick Bug's headed to the Mountain Top Field! {{Emoji|Warning}}|15}}
+|-
+|Sticker
+|<code><nowiki>{{Notification|Sticker|It's a sticker!}}</nowiki></code>
+|{{Notification|Sticker|It's a sticker!}}
+|}
+
+Styles (classes) can be found here and changed at [[Template:Notification/styles.css]].
+[[Category:Templates]]
+[[Category:Templates used on any main page]]
+
+<templatedata>
+{
+	"params": {
+		"style": {
+			"aliases": [
+				"1"
+			],
+			"label": "Style",
+			"description": "Apply a style to the notification background and text. Leave empty to maintain default.",
+			"type": "string",
+			"suggestedvalues": [
+				"Default",
+				"Goo",
+				"Honey",
+				"Meteor",
+				"Digital",
+				"Vicious",
+				"Coconut",
+				"Gray",
+				"Red",
+				"Chick",
+				"Bond",
+				"Stickbug",
+				"Sticker"
+			],
+			"default": "Default"
+		},
+		"size": {
+			"aliases": [
+				"3"
+			],
+			"label": "Font Size",
+			"description": "Font size. Keep in mind you may have to shrink the font size to fit all text.",
+			"type": "number",
+			"autovalue": "20"
+		},
+		"text": {
+			"aliases": [
+				"2"
+			],
+			"label": "Text",
+			"description": "Notification's text. Keep in mind you may have to shrink the font size to fit all text.",
+			"type": "string"
+		}
+	},
+	"description": "Creates a replica of the in-game notification in its various styles"
+}
+</templatedata>
+</noinclude>

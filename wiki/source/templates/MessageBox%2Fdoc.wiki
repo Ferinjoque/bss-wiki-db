@@ -1,0 +1,14 @@
+<noinclude>{{Documentation/notice}}</noinclude>
+
+
+; Usage
+: See [[w:c:dev:Template:MessageBox|MessageBox Template on Fandom Dev wiki]]
+
+<!--
+; Parameters
+: 
+-->
+
+<!-- Insert any TemplateData, categories, interlanguage links, or other data here -->
+
+<noinclude>[[Category:Template documentation]]</noinclude>

@@ -1,0 +1,19 @@
+{{DailyCheck}}
+''(Leaderboard as of 2026-07-31)''
+
+{{LB
+|name1=UncleDenniss|amount1=723
+|name2=dondreak|amount2=721
+|name3=Mommybobajelly|amount3=702
+|name4=FreeSpiritAquae|amount4=679
+|name5=Rodr1c|amount5=661
+|name6=V1RGO_R1S1NG|amount6=658
+|name7=a_znanat|amount7=641
+|name8=OLNIKYE|amount8=629
+|name9=SuperDD0111|amount9=612
+|name10=nickname999999999999|amount10=601}}
+
+The '''All-Time Top Honey Bee Helpers''' is one of the {{WikiVariables|LeaderboardCount}} [[leaderboards]] in the game. This leaderboard shows how many [[Honey Bee (NPC)|Honey Bee]] quests players have completed over time. It shows 10 leaderboard positions at a time. The player can scroll down the leaderboard to see more players, all the way to the 100th place. Only legitimate players appear on the leaderboards for lengths of time (hackers/exploiters will be removed).
+
+{{MapNav}}
+[[Category:Leaderboards]]

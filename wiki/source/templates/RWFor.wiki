@@ -1,0 +1,8 @@
+{{Userbox1
+|border-c = {{{border|blue}}}
+|id = [[File:HDBCbadge.png|42x42px]]
+|id-c = {{{imgbg|skyblue}}}
+|info-c = {{{bgcolor|gold}}}
+|info-lh = 1.1
+|info = This user has been an editor on the {{SITENAME}} for '''{{YMD|year={{{year|2021}}}|month={{{month|11}}}|day={{{day|10}}}}}'''.
+}}

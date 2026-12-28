@@ -1,0 +1,21 @@
+{| class="fandom-table"
+<caption style="text-align:center; border:none"> Rating of '''{{{BeeName}}}''' </caption>
+|-
+! style="background-color:rgba(0,0,0,0) |
+! style="background-color:#fff; color:gray; text-align:center" | '''Earlygame'''
+! style="background-color:#FFD500; color:gray; text-align:center" | '''Midgame'''
+! style="background-color:#00ced8; color:gray; text-align:center" | '''Endgame'''
+|-
+| style="background-color:#ceab10; color:gray" | '''Non-gifted'''
+| style="color:gray; text-align:center; background-color:{{#switch:{{{EarlyNonGifted}}}|S=green|A=limegreen|B=yellow|C=orange|D=orangered|F=red|}}" | '''{{{EarlyNonGifted}}}'''
+| style="color:gray; text-align:center; background-color:{{#switch:{{{MidNonGifted}}}|S=green|A=limegreen|B=yellow|C=orange|D=orangered|F=red|}}" | '''{{{MidNonGifted}}}'''
+| style="color:gray; text-align:center; background-color:{{#switch:{{{EndNonGifted}}}|S=green|A=limegreen|B=yellow|C=orange|D=orangered|F=red|}}" | '''{{{EndNonGifted}}}'''
+|-
+| style="background-color:gold; color:gray" | '''Gifted'''
+| style="color:gray; text-align:center; background-color:{{#switch:{{{EarlyGifted}}}|S=green|A=limegreen|B=yellow|C=orange|D=orangered|F=red|}}" | '''{{{EarlyGifted}}}'''
+| style="color:gray; text-align:center; background-color:{{#switch:{{{MidGifted}}}|S=green|A=limegreen|B=yellow|C=orange|D=orangered|F=red|}}" | '''{{{MidGifted}}}'''
+| style="color:gray; text-align:center; background-color:{{#switch:{{{EndGifted}}}|S=green|A=limegreen|B=yellow|C=orange|D=orangered|F=red|}}" | '''{{{EndGifted}}}'''
+|-
+| style="background-color:white; color:gray" | '''Overall:'''
+| colspan="3" style="text-align:center" | '''{{{OverallRatings}}}'''
+|}

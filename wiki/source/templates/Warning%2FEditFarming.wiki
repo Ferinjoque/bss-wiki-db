@@ -1,0 +1,7 @@
+{| style="font-size:1.5vh; color:#000; width:100%; background:#dcde59; padding: 15px 0; border:none; color:#FFF; border-left:15px solid #c0c242; margin-bottom:15px"
+|-
+|style="padding-left:10px; width:100px"|[[File:Hasty Bee.png|100px|link= ]] 
+|style="padding: 0.25em 0.5em;"|'''''<span style="color:#36352c">You have been editing too fast.</span>'''''
+
+<p style="padding-left:15px; color:#36352c">{{{1|You have been editing articles too many times in a row. Please read the '''[[Editing Guidelines|<span style="color:#36352c">Editing Guidelines</span>]]''' if you would like to avoid further reminders/warnings.}}}</p>
+|}

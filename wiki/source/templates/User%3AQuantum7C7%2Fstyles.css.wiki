@@ -1,0 +1,125 @@
+/* === Smooth Classic Rainbow RGB Text === */
+@keyframes smoothRainbow {
+  0%     { color: #FF0000; }  /* Red */
+  14.2%  { color: #FF7F00; }  /* Orange */
+  28.5%  { color: #FFFF00; }  /* Yellow */
+  42.8%  { color: #00FF00; }  /* Green */
+  57.1%  { color: #0000FF; }  /* Blue */
+  71.4%  { color: #4B0082; }  /* Indigo */
+  85.7%  { color: #8B00FF; }  /* Violet */
+  100%   { color: #FF0000; }  /* Red (loop back) */
+}
+
+@keyframes smoothRainbowGlow {
+  0%    { color: #FF0000; text-shadow: 0 0 5px #FF0000; }
+  14.2% { color: #FF7F00; text-shadow: 0 0 5px #FF7F00; }
+  28.5% { color: #FFFF00; text-shadow: 0 0 5px #FFFF00; }
+  42.8% { color: #00FF00; text-shadow: 0 0 5px #00FF00; }
+  57.1% { color: #0000FF; text-shadow: 0 0 5px #0000FF; }
+  71.4% { color: #4B0082; text-shadow: 0 0 5px #4B0082; }
+  85.7% { color: #8B00FF; text-shadow: 0 0 5px #8B00FF; }
+  100%  { color: #FF0000; text-shadow: 0 0 5px #FF0000; }
+}
+
+.rgb-text {
+  animation: smoothRainbow 4s linear infinite;
+  font-weight: bold;
+}
+
+.rgb-glow-text {
+  display: inline-block;
+  font-weight: bold;
+  animation: smoothRainbowGlow 4s linear infinite;
+}
+
+/* === Horizontal Marquee Animation === */
+@keyframes marqueeScroll {
+  0%   { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+
+@keyframes marqueeScrollLTR {
+  0%   { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+.marquee-wrapper {
+  overflow: hidden;
+  width: 100%;
+  display: block;
+  position: relative;
+}
+
+.marquee-text {
+  display: inline-block;
+  white-space: nowrap;
+  animation: marqueeScroll 6s linear infinite;
+}
+
+.marquee-text-ltr {
+  display: inline-block;
+  white-space: nowrap;
+  animation: marqueeScrollLTR 6s linear infinite;
+}
+
+.rgb-marquee-text {
+  display: inline-block;
+  white-space: nowrap;
+  font-weight: bold;
+  animation: 
+    smoothRainbow 4s linear infinite,
+    marqueeScroll 6s linear infinite;
+}
+
+.rgb-marquee-text-ltr {
+  display: inline-block;
+  white-space: nowrap;
+  font-weight: bold;
+  animation: 
+    smoothRainbow 4s linear infinite,
+    marqueeScrollLTR 6s linear infinite;
+}
+
+.rgb-marquee-glow-text {
+  display: inline-block;
+  white-space: nowrap;
+  font-weight: bold;
+  animation: 
+    smoothRainbowGlow 4s linear infinite,
+    marqueeScroll 6s linear infinite;
+}
+
+.rgb-marquee-glow-text-ltr {
+  display: inline-block;
+  white-space: nowrap;
+  font-weight: bold;
+  animation: 
+    smoothRainbowGlow 4s linear infinite,
+    marqueeScrollLTR 6s linear infinite;
+}
+
+/* Optional: Pause marquee on hover */
+/*
+.marquee-text:hover,
+.marquee-text-ltr:hover,
+.rgb-marquee-text:hover,
+.rgb-marquee-text-ltr:hover,
+.rgb-marquee-glow-text:hover,
+.rgb-marquee-glow-text-ltr:hover {
+  animation-play-state: paused;
+}
+*/
+
+/* === Accessibility: Respect reduced motion === */
+@media (prefers-reduced-motion: reduce) {
+  .rgb-text,
+  .rgb-glow-text,
+  .marquee-text,
+  .marquee-text-ltr,
+  .rgb-marquee-text,
+  .rgb-marquee-text-ltr,
+  .rgb-marquee-glow-text,
+  .rgb-marquee-glow-text-ltr {
+    animation: none !important;
+  }
+}

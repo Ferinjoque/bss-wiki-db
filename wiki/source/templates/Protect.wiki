@@ -1,0 +1,8 @@
+{{MessageBox
+|class = disambig 
+|image = Rascal Bee.png
+|header = Candidate For Protection
+|text = It has been proposed that this {{#switch: {{NAMESPACE}}|Template = template|User = userpage|Category = category|{{SITENAME}} = project page|Help = help page|File = file|Template talk = talk page|User talk = talk page|Category talk = talk page|{{SITENAME}} talk = talk page|File talk = talk page|#default = article}} should be [[mw:Help:Protected_pages|protected]].
+|comment = Remember to check [{{fullurl:{{FULLPAGENAME}}|action=history}} the page history] before protecting the page.
+|id = {{{id|protect}}}
+}}<noinclude>{{Documentation}}[[Category:Notice Templates]]</noinclude><includeonly>{{#ifeq:{{{nocat}}}|1||[[Category:Candidates for deletion]]}}</includeonly>

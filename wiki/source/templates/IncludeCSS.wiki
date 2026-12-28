@@ -1,0 +1,7 @@
+<includeonly>{{#switch:{{{1}}}
+|Color = Template:Color/styles.css
+|Beequip = Template:Beequip/styles.css
+|#default = Template:Sanitized/styles.css
+}}</includeonly><noinclude>
+This template is an attempt to circumvent limitations to TemplateStyles not applying on mobile devices when placed directly in the page. It does this by using a template to insert the stylesheet in instead. Please add the stylesheet to the #switch command before using it.
+</noinclude>

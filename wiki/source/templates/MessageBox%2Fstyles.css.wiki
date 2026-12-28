@@ -1,0 +1,201 @@
+/* General MessageBox style */
+.mbox {
+    display: flex;
+    position: relative;
+    background-color: var(--theme-page-background-color--secondary);
+    border-left: 10px solid #fff;
+    border-radius: 3px;
+    margin-bottom: 5px;
+    min-height: 32px;
+    color: var(--theme-body-text-color);
+}
+
+
+.mbox__content {
+    display: flex;
+    width: 100%;
+    padding: 8px 15px;
+    gap: 15px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.mbox__content__image {
+    display: block;
+}
+
+.mbox__content__wrapper {
+    display: flex;
+    flex-direction: column;
+    width:100%;
+}
+
+.mbox__content__header {
+    display: block;
+    font-weight: bold;
+}
+
+.mbox__content__text {
+    display: block;
+}
+
+.mbox__content__text__comment {
+    font-size: small;
+}
+
+.mbox__content__aside {
+    display: flex;
+    max-width: 15%;
+    min-width: 100px;
+    vertical-align: middle;
+    text-align: center;
+    padding: 0 15px;
+    border-left: 1px solid var(--theme-body-text-color);
+}
+
+.mbox__close {
+    position: absolute;
+    right: 0;
+    top: 0;
+    padding: 2px 7px;
+    font-weight: bold;
+    font-size: 16px;
+    color: var(--theme-body-text-color);
+    cursor: pointer;
+    transition: all .15s ease-in;
+}
+
+.mbox__close:hover {
+    color: #777;
+}
+
+.mbox__close:after {
+    content: '×';
+}
+
+.mw-collapsed + .mbox__close {
+    transform: rotate(45deg);
+    padding: 4px 7px 5px 2px;
+}
+
+/* Mobile skin fixes */
+body.skin-fandommobile .mbox__content__image {
+    width: 60px;
+}
+
+body.skin-fandommobile .mbox__content__image .article-media-thumbnail {
+    margin-bottom: unset;
+}
+
+/* Custom styles for different notices */
+
+/* smaller and center-aligned message box */
+.mbox.small {
+    width: 50%;
+    margin-left: auto; margin-right: auto;
+}
+
+/* remove 'x' (Note that it is still possible to be collapsed if no ID is assigned. */
+.mbox.nocollapse .mbox__close:after {
+    content: '' !important;
+}
+
+/* Template:Assumption */
+body.theme-fandomdesktop-dark .mbox.assumption {
+    background-color: rgba(255, 255, 255, .486);
+    border-left-color: #fff;
+}
+body.theme-fandomdesktop-light .mbox.assumption {
+    background-color: rgb(200, 200, 200);
+    border-left-color: grey;
+    color: black;
+}
+
+/* Template:Bot  */
+.mbox.bot {
+    background-color: #023b00;
+    border-left-color: #c4b8a3;
+}
+
+/* Template:Citation */
+.mbox.citation {
+    background-color: #A80000;
+    border-left-color: #490085;
+}
+
+/* Template:Disambig */
+.mbox.disambig {
+    background-color: #9e443a;
+    border-left-color: #401110;
+}
+
+/* Template:Delete */
+body.theme-fandomdesktop-light .mbox.delete {
+    background-color: #fff;
+    border: 4px red;
+    border-style: solid dashed;
+    border-radius: 0px;
+    color: #000;
+}
+body.theme-fandomdesktop-dark .mbox.delete {
+    background-color: grey;
+    border: 4px red;
+    border-style: solid dashed;
+    border-radius: 0px;
+    color: #000;
+}
+.mbox.delete .mbox__close {
+    color: #000;
+}
+
+/* Template:Update */
+.mbox.update {
+    background-color: rgba(212, 141, 0, .8);
+    border-left-color: white;
+}
+
+/* Template:Fanon */
+.mbox.fanon {
+    background-color: #513951;
+    border-left-color: purple;
+}
+
+/* Template:Inaccurate */
+.mbox.inaccurate {
+    background-color: #828282;
+    border-left-color: #666666;
+}
+
+/* Template:Leaderboard Check */
+.mbox.leaderboard {
+    background-color: #44ba4a;
+    border-left-color: green;
+}
+
+/* Template:Missing */
+.mbox.missing {
+    background-color: #000;
+    border-left-color: red;
+    color: #fff;
+}
+.mbox.missing .mbox__close {
+    color: #fff;
+}
+
+/* Template:OngoingEvent  */
+.mbox.ongoingevent {
+    background-color: rgba(21, 143, 109, .8);
+    border-left-color: #DA81F5;
+}
+
+/* Template:RemovedContent */
+.mbox.removedcontent {
+    background-color: rgba(255, 0, 0, .361);
+    border-left-color: rgba(255, 255, 255, .851);
+}
+
+/* Template:Stub  */
+.mbox.stub {
+    background-color: #006032;
+    border-left-color: green;
+}

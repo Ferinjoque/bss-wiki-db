@@ -1,0 +1,69 @@
+<table class="infobox" style="font-size:12px; color:white; width:300px; border:none; color:#000;">
+<tr>
+<td colspan="2" style="text-align:center; font-size:3vh;padding:7px;background:#D2E6F3;">
+{{{name}}}
+</td>
+</tr>
+<tr style="background-color:#A8B8C2;">
+<td style="padding:8px;">
+<center>
+<table style="border-radius:10px;width:280px;background:#D2E6F3;padding:5px;">
+<td style="width:50%;">
+
+<table style="font-size:10px;">
+<tr>
+<td style="border-radius:5px;background:#B4C5D0;width:50%;padding-left:3px;">
+Level: {{{level}}}
+</td>
+</tr>
+<tr>
+<td style="border-radius:5px;background:{{#switch:{{{color}}}|Red=\#EF9A9A|Blue=\#90CAF9|Any=\#B4C5D0|#Default=\#B4C5D0}};padding-left:3px;">
+Color: {{{color}}}
+</td>
+</tr>
+<tr>
+<td style="border-radius:5px;background:#B4C5D0;padding-left:3px;">
+Limit: {{{limit}}}
+</td>
+</tr>
+<!--
+<tr>
+<td style="border-radius:5px;background:gray;padding-left:3px;">
+Potential: {{{potential}}}
+</td>
+</tr>
+-->
+</table>
+
+</td>
+</tr>
+<tr>
+<td style="font-style:italic;" colspan=2>"{{{description}}}"</td>
+</tr>
+<tr>
+<td style="display:{{#switch:{{{beesmas}}}|yes=a|true=a|no=none|#Default=none}}">
+<span style="border-radius:3px;background:#DC5C5C;padding:4px;color:#C5FFCA;font-weight:bold">🎄Beesmas </span>
+</td>
+</tr>
+</table>
+</center>
+
+<div style="font-size:12px;background:#8F9DA5;width:270px;border-radius:8px;padding-left:7px;display:{{#if:{{{requirement|}}}|a|none}};margin-top:10px;">
+{{{requirement}}}
+</div>
+<center>
+<table style="border-radius:10px;width:280px;background:#D2E6F3;padding:5px;font-size:15px;margin-top:10px;">
+<tr>
+<td style="border-radius:5px;background:#96A5AD;padding-left:15px;">
+<span style="color:#C5FFCA;">{{{stats}}}<br/></span>
+<span style="display:{{#if:{{{hive|}}}|a|none}};color:#FFEC89;font-size:12px;">{{{hive}}}<br/></span>
+<span style="display:{{#if:{{{bonusstats|}}}{{{bonushive|}}}|a|none}};">Additional stats <br/>
+<span style="display:{{#if:{{{bonusstats|}}}|a|none}};color:#C5FFCA;">{{{bonusstats}}}<br/></span>
+<span style="display:{{#if:{{{bonushive|}}}|a|none}};color:#FFEC89;font-size:12px;">{{{bonushive}}}</span></span>
+</td>
+</tr>
+</table>
+</center>
+</td>
+</tr>
+</table>

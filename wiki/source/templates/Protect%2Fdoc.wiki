@@ -1,0 +1,35 @@
+<noinclude>{{Documentation/notice}}</noinclude>
+
+
+; Usage
+: Type {{T|Protect}} onto a page to add the notice.
+
+
+{{T|Protect}} results in 
+{{Protect|nocat=1}}
+
+<includeonly><templatedata>
+{
+	"params": {
+		"ID": {
+			"label": "MessageBox collapse ID",
+			"description": "Usually this doesn't need to be changed unless the template is used twice in the same page",
+			"default": "protect",
+			"type": "string"
+		},
+		"nocat": {
+			"label": "strip category",
+			"description": "set to 1 to omit adding Category:Candidates for deletion",
+			"type": "boolean"
+		}
+	},
+	"paramOrder": [
+		"ID",
+		"nocat"
+	],
+	"format": "inline"
+}
+</templatedata></includeonly>
+
+<!-- Insert any TemplateData, categories, interlanguage links, or other data here -->
+<noinclude>[[Category:Template documentation]]</noinclude>

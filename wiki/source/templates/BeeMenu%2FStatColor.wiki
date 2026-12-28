@@ -1,0 +1,3 @@
+{{#ifexpr: {{{value|0}}} < {{{target|0}}} | #FF4444
+ | {{#ifexpr: {{{value|0}}} > {{{target|0}}} | #00FF00 | #FFFF00 }}
+}}

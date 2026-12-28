@@ -1,0 +1,30 @@
+{{DailyCheck}}
+''(Leaderboard as of 2026-07-27)''
+
+{{LB|outlinecolor=#0B4383
+|name1=ruiream|amount1=2,682,430,771,720||name2=A_h3y2|amount2=2,015,183,865,000|
+|name3=3JKotik|amount3=1,715,604,845,803|
+|name4=ohFrags|amount4=1,343,455,910,000|
+|name5=Pincode01|amount5=1,176,394,590,000|
+|name6=kil23e|amount6=1,176,394,590,000|
+|name7=zZacharyz|amount7=1,007,911,710,000|
+|name8=conditive|amount8=1,007,911,710,000|
+|name9=BuffBrunoUno|amount9=1,007,911,710,000|
+|name10=DJosephYT|amount10=988,347,416,890|}}
+
+The '''Highest Damage to a Single Puffshroom''' is one of {{WikiVariables|LeaderboardCount}} [[leaderboards]] in the game. This leaderboard shows the most amount of damage a player has done to a single [[Puffshroom]]. Only 10 positions appear at a time, and you can scroll down to see the other 90.
+
+== Location ==
+This leaderboard is located inside of [[Dapper Bear’s Shop]] on the left side of [[Dapper Bear]]. 
+
+== Achievements==
+*Sometime in late December 2021, one billion damage was dealt to a single Puffshroom for the first time.
+* Sometime between February and March 2022, ten billion damage was dealt to a single Puffshroom for the first time.
+* HavingFun2228 was the first player who dealt '''100 billion damage to a single puffshroom.'''
+* SupereamXD was the first player who dealt '''1 trillion damage to a single puffshroom.'''
+==Trivia==
+*This and the [[Highest Robo Bear Challenge Scores]] leaderboard are the only ones with a different background frame color other than brown.
+
+{{MapNav}}
+[[Category:Leaderboards]]
+[[Category:Locations]]

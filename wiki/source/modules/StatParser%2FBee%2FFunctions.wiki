@@ -1,0 +1,135 @@
+local lang = mw.language.new("en") 
+local formatNum = function (num)
+	return lang:formatNum(tonumber(num), {noCommafy=false}) 
+end
+
+-- helper functions
+local function getMinMax(stat, default)
+	local base = stat.Base or {}
+	local upgrade = stat.Upgrade or {}
+	
+	local minVal = stat.minVal or base.Value or upgrade.Value or default
+	while (type(minVal) == "table" and minVal.Value) do minVal = minVal.Value end
+	if (type(minVal) == "table") then minVal = minVal[1] end
+	
+	local maxVal = stat.maxVal or base.Value or upgrade.Value or default
+	while (type(maxVal) == "table" and maxVal.Value) do maxVal = maxVal.Value end
+	if (type(maxVal) == "table") then maxVal = maxVal[2] end
+	
+	return minVal, maxVal
+end
+
+local function getSign(minVal, maxVal, border)
+	if (minVal == border and maxVal == border) then return "" end
+	if (minVal <= border and maxVal <= border) then return "-" end
+	if (minVal >= border and maxVal >= border) then return "+" end
+	return ""
+end
+
+-- add type, resolution 1
+local addByOne = {}
+
+function addByOne.getDefaultResolution()
+	return 1
+end
+
+function addByOne.getSignedValue(stat, value, isUpgrade, isInterval)
+	value = value or 0
+	isUpgrade = isUpgrade or isInterval
+	if (value > 0) then return "+" .. formatNum(value)
+	elseif (value < 0) then return "-" .. formatNum(-value)
+	else return value
+	end
+end
+
+function addByOne.getDesc(stat, name)
+	local minVal, maxVal = getMinMax(stat, 0)
+	local sign = getSign(minVal, maxVal, 0)
+	return sign .. name, sign
+end
+
+-- mul type, resolution 0.01
+local mulByPer = {}
+
+function mulByPer.getDefaultResolution()
+	return 0.01
+end
+
+function mulByPer.getSignedValue(stat, value, isUpgrade, isInterval)
+	value = value or 0
+	isUpgrade = isUpgrade or isInterval
+	if (not isUpgrade) then
+		-- is base stat
+		if (value > 1) then return "+" .. formatNum((value-1) * 100) .. "%"
+		elseif (value < 1) then return "-" .. formatNum(math.abs(value-1) * 100) .. "%"
+		else return (value-1) .. "%"
+		end
+	else 
+		-- is upgrade
+		if (value > 0) then return "+" .. formatNum(value * 100) .. "%"
+		elseif (value < 0) then return "-" .. formatNum(math.abs(value * 100))  .. "%"
+		else return formatNum(value * 100) .. '%'
+		end
+	end
+end
+
+function mulByPer.getDesc(stat, name)
+	local base = stat.Base or {}
+	local upgrade = stat.Upgrade or {}
+	local minVal, maxVal
+	if (stat.minVal) then
+		minVal = stat.minVal
+		maxVal = stat.maxVal
+	elseif (stat.Base and stat.Base.Value) then
+		minVal = stat.Base.Value
+		if (minVal.Value) then minVal = minVal.Value end
+		if (type(minVal) == "table") then minVal = minVal[1] end
+		
+		maxVal = stat.Base.Value
+		if (maxVal.Value) then maxVal = maxVal.Value end
+		if (type(maxVal) == "table") then maxVal = maxVal[2] end
+	elseif (stat.Upgrade and stat.Upgrade.Value) then
+		-- the start at 0/1 rule exists here!
+		-- cus in this branch there's no base so it starts at 0
+		minVal = stat.Upgrade.Value
+		if (minVal.Value) then minVal = minVal.Value end
+		if (type(minVal) == "table") then minVal = minVal[1] end
+		minVal = minVal + 1 -- cus starts at 0
+		
+		maxVal = stat.Upgrade.Value
+		if (maxVal.Value) then maxVal = maxVal.Value end
+		if (type(maxVal) == "table") then maxVal = maxVal[2] end
+		maxVal = maxVal + 1 -- cus starts at 0
+	end
+	
+	local sign = getSign(minVal, maxVal, 1)
+	return sign .. name .. "%", sign
+end
+
+-- add type, resolution 0.01
+local addByPer = {}
+
+function addByPer.getDefaultResolution()
+	return 0.01
+end
+
+function addByPer.getSignedValue(stat, value, isUpgrade, isInterval)
+	value = value or 0
+	isUpgrade = isUpgrade or isInterval
+	if (value > 0) then return "+" .. formatNum(value * 100) .. "%"
+	elseif (value < 0) then return "-" .. formatNum(math.abs(value) * 100) .. "%"
+	else return value .. "%"
+	end
+end
+
+function addByPer.getDesc(stat, name)
+	local minVal, maxVal = getMinMax(stat, 0)
+	local sign = getSign(minVal, maxVal, 0)
+	return sign .. name .. "%", sign
+end
+
+return {
+	addByOne = addByOne,
+	mulByPer = mulByPer,
+	addByPer = addByPer
+}

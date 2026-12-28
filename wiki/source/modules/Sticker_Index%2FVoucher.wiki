@@ -1,0 +1,78 @@
+return {
+	stickerData = {
+		["Bear Bee Voucher"] = {
+			type = 'Voucher',
+			desc = [["Can be redeemed for a Bear Bee Egg (once per account)."]],
+			buff= '+0.5% Pollen',
+			reward = '10 Tickets',
+			methods = [[*Purchased for 800 Robux
+*Reward from Retro Swarm Challenge (Nearly Impossible)
+*Dropped by Tunnel Bear (Nearly Impossible)]],
+			ids = 'type-Not_Categorized'
+		},
+		["Cub Buddy Voucher"] = {
+			type = 'Voucher',
+			desc = [["Can be redeemed for a Cub Buddy (if you don't already have one)."]],
+			buff= '+2% Honey From Tokens',
+			reward = '3 Micro-Converters',
+			methods = [[*Rewarded from Bee Bear's 15th Quest (if you already own a Cub Buddy)
+*Purchased for 600 Robux (if you already own a Cub Buddy)
+*Reward from Robo Bear Challenge (Unfathomably Rare)]],
+			ids = 'type-Not_Categorized',
+		},
+		["x2 Bee Gather Voucher"] = {
+			type = 'Voucher',
+			desc = [["Redeem to activate x2 Bee Gather (once per account)."]],
+			buff= '+2% Bee Gather Pollen',
+			reward = '1 Glue',
+			methods = [[*Purchased for 400 Robux
+*Reward from Retro Swarm Challenge (Nearly Impossible)
+*Dropped by Wild Windy Bee (Nearly Impossible)]],
+			ids = 'type-Not_Categorized'
+		},
+		["x2 Convert Speed Voucher"] = {
+			type = 'Voucher',
+			desc = [["Redeem to activate x2 Convert Speed (once per account)."]],
+			buff= '+10% Convert Rate',
+			reward = '1 Enzymes',
+			methods = [[*Purchased for 250 Robux
+*Reward from Retro Swarm Challenge (Nearly Impossible)
+*Reward from Ant Challenge (Nearly Impossible)
+*(Not listed) Reward for completing Bubble Bee Man's Beesmas 2024 quest]],
+			ids = 'type-Not_Categorized'
+		},
+		["Offline Voucher"] = {
+			type = 'Voucher',
+			desc = [["Permanently allows Planters and Blender to progress offline (up to 24 hours at a time)."]],
+			buff= '+5% Epic Bee Pollen',
+			reward = '1 Nectar Shower Vial',
+			methods = [[*Included in the Seasonal Slumber Special
+*Included in the Restful Gift Box
+*Reward from Stick Bug Challenge (Unfathomably Rare)
+*Reward from Robo Bear Challenge (Unfathomably Rare)
+*Sticker Planter (Unfathomably Rare)]],
+			ids = 'type-Not_Categorized'
+		},
+		["Ticket Voucher"] = {
+			type = 'Voucher',
+			desc = [["Can be redeemed for 100 Tickets (max 1 redeemed per day)."]],
+			buff= '+1% Ticket Chance',
+			reward = '1 Ticket Planter',
+			methods = [[*Purchased for 400 Robux
+*Included in various Beemsas bundles and quest rewards
+*Reward for completing 250 Sticker-Seeker quests
+*Reward for finishing in the top 100 of the following Daily Leaderboards: Ant Challenge, Stick Bug Challenge, Robo Bear Challenge, Retro Swarm Challenge, Damage to a Single Puffshroom
+*Ticket Planter (Unfathomably Rare)]],
+			ids = 'type-Not_Categorized'
+		},
+	},
+	
+	indexOrder = {
+		"Bear Bee Voucher",
+		"Cub Buddy Voucher",
+		"x2 Bee Gather Voucher",
+		"x2 Convert Speed Voucher",
+		"Offline Voucher",
+		"Ticket Voucher",
+	}
+}

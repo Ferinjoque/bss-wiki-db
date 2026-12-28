@@ -1,0 +1,68 @@
+{| class="mw-collapsible fandom-table"
+!Nectar Type
+!Buffs
+!Fields
+!Planter Bonuses
+|-
+| style="text-align: center" | [[File:ComfortingNectarIcon.png|frameless|45x45px|link=https://bee-swarm-simulator.fandom.com/wiki/File:ComfortingNectarIcon.png]]<br/>Comforting
+|x1.2 - x2 Colorless Bee [[System_Page#Convert_Rate|Convert Rate]]<br/>
+x1.1 - x1.5 [[System_Page#Blue_Pollen|Blue Pollen]] <br/>
+x1.1 - x2 [[System_Page#Convert_Rate_At_Hive|Convert Rate At Hive]]
+|[[Dandelion Field]]<br/>
+[[Bamboo Field]]<br/>
+[[Pine Tree Forest]]
+|x1.2 from [[Blue Clay Planter]]<br/>
+x1.25 from [[Tacky Planter]]<br/>
+x1.4 from [[Hydroponic Planter]]<br/>
+x1.5 from [[Petal Planter]]
+|-
+| style="text-align: center" | [[File:MotivatingNectarIcon.png|frameless|63x63px|link=https://bee-swarm-simulator.fandom.com/wiki/File:MotivatingNectarIcon.png]]<br/>Motivating
+|x1.1 - x1.5 [[System_Page#Convert_Rate|Convert Rate]]<br/>
+x1.1 - x1.5 [[System_Page#Blue_Pollen|Blue Pollen]]<br/>
++1% - +5% [[System_Page#Bee_Ability_Rate|Bee Ability Rate]]
+|[[Mushroom Field]]<br/>
+[[Spider Field]]<br/>
+[[Stump Field]]<br/>
+[[Rose Field]]
+|x1.2 from [[Candy Planter]]<br/>
+x1.3 from [[Pesticide Planter]]<br/>
+x1.4 from [[Heat-Treated Planter]]
+|-
+| style="text-align: center" | [[File:Images-satisfying_nectar.png|frameless|45x45px|link=https://bee-swarm-simulator.fandom.com/wiki/File:Images-satisfying_nectar.png]]<br/>Satisfying
+|x1.2 - x2 <u>Red</u> [[System_Page#Convert_Rate|Convert Rate]]<br/>
+x1.2 - x2 [[System_Page#White_Pollen|White Pollen]]<br/>
+x1.05 - x1.5 [[System_Page#Honey_At_Hive|Honey at Hive]]
+|[[Sunflower Field]]<br/>
+[[Pineapple Patch]]<br/>
+[[Pumpkin Patch]]
+|x1.2 from [[Red Clay Planter]]<br/>
+x1.25 from [[Tacky Planter]]<br/>
+x1.3 from [[Pesticide Planter]]<br/>
+x1.5 from [[Petal Planter]]
+|-
+| style="text-align: center" | [[File:RefreshingNectarIcon.png|frameless|67x67px|link=https://bee-swarm-simulator.fandom.com/wiki/File:RefreshingNectarIcon.png]]<br/>Refreshing
+|x1.2 - x2 <u>Blue</u> [[System_Page#Convert_Rate|Convert Rate]]<br/>
+x1.1 - x1.5 [[System_Page#Red_Pollen|Red Pollen]]<br/>
++5% - +20% [[Instant_Conversion#Unique_Instant_Conversion|Unique Instant Conversion]]
+|[[Blue Flower Field]]<br/>
+[[Strawberry Field]]<br/>
+[[Coconut Field]]
+|x1.2 from [[Blue Clay Planter]]<br/>
+x1.4 from [[Hydroponic Planter]]
+|-
+| style="text-align: center" | [[File:InvigoratingNectarIcon.png|frameless|45x45px|link=https://bee-swarm-simulator.fandom.com/wiki/File:InvigoratingNectarIcon.png]]<br/>Invigorating
+|x1.1 - x1.5 [[System_Page#Convert_Rate|Convert Rate]]<br/>
+x1.1 - x1.5 [[System_Page#Red_Pollen|Red Pollen]]<br/>
+x1.02 - x1.10 [[System_Page#Bee_Attack|Bee Attack]]
+|[[Clover Field]]<br/>
+[[Cactus Field]]<br/>
+[[Mountain Top Field]]<br/>
+[[Pepper Patch]]
+|x1.2 from [[Red Clay Planter]]<br/>
+x1.4 from [[Heat-Treated Planter]]
+|-
+|colspan=4|<small>* In addition to these buffs, each nectar grants x1.01 - x1.05 [[System_Page#Honey_Per_Pollen|Honey Per Pollen]].</small>
+|}
+<noinclude>
+[[Category:Templates]]
+<noinclude>

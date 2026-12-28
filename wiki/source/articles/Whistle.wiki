@@ -1,0 +1,34 @@
+{{Beequip}}
+__TOC__
+The {{Color|Whistle}} is a [[Bond|level]] 8 [[Beequip]]. It has an equip limit of one. There is no color requirement. It can only be equipped to [[Brave Bee]], [[Commander Bee]], [[Rascal Bee]], [[Demo Bee]], [[Cool Bee]], and [[Rage Bee]].
+{{clear}}
+== Possible Stats ==
+{{BeequipStatsTable}}
+== Probabilities ==
+The tables below give the probability of a stat of Whistle falling within a given range, and being upgraded within a given range by a wax point. Note that only stats that have a range of base/upgrade stats are shown. 
+
+For smaller ranges, see [[/Probability|the linked subpage]].
+
+{{#invoke:Beequip Stats|main|GetProbabilityTables|Whistle|true}}
+==Ways to Obtain==   
+*Can be a product available for purchase in [[Dapper Bear's Shop]].
+*As a drop from specific [[Planter|planters]] in the [[Basic_Bee_Gate|5 Bee Zone]].
+**As an exceptionally rare drop from harvesting the {{Cost|Plastic Planter|4=0}}.
+**As a very rare drop from harvesting {{Cost|Pesticide Planter|4=0}}
+**As a very rare drop from harvesting {{Cost|The Planter Of Plenty|4=0}}.
+*As a reward from [[Robo Bear Challenge]].
+
+==Gallery==
+<gallery>
+File:Whistle1.png|A {{Cost|Whistle|4=0}} in Dapper Bear's Shop.
+File:Whistle2.png|A {{Cost|Whistle|4=0}} in the Beequip Storage.
+</gallery>
+==Trivia==
+*This is one of eight [[beequip]]s to give a negative stat.
+** The other seven are {{Cost|Kazoo|4=0}}, {{Cost|Beesmas Top|4=0}}, {{Cost|Toy Horn|4=0}}, {{Cost|Toy Drum|4=0}}, [[Pink Eraser]], [[Demon Talisman]], and {{Cost|Lump Of Coal|4=0}}.
+
+[[Category:Beequips]]
+[[Category:Items]]
+[[zh-tw:口哨]]
+{{Items}}
+[[Category:Inventory]]

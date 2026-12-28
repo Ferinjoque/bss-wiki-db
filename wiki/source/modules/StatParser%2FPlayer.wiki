@@ -1,0 +1,303 @@
+local funcs = require('Module:StatParser/Player/Functions')
+
+local applyTagsToLink = function(name) 
+	return function (stat)
+		if (not stat or not stat.Params) then return name end
+	
+		local params = stat.Params
+		if (params.Color) then
+			if (type(params.Color) == "string") then return params.Color .. " " .. name
+			else return name
+			end
+		end
+
+		if (params.Tag) then return params.Tag .. " " .. name end
+	
+		return name
+	end
+end
+
+local applyTagsToName = function (name)
+	return function (stat)
+		if (not stat or not stat.Params) then return name end
+		local params = stat.Params
+		if (params.Color) then
+			if (type(params.Color) == "string") then return params.Color .. " " .. name
+			else return table.concat(params.Color, "/") .. " " .. name
+			end
+		end
+	
+		if (params.Tag) then return params.Tag .. " " .. name end
+	
+		if (params.Zone) then return params.Zone .. " " .. name end
+		
+		if (params.Type) then return params.Type .. " " .. name end
+	
+		return name
+	end
+end
+
+local hiveStats = {
+	--A
+	["AbilityTokenLifespan"] = {
+		Name = "Ability Token Lifespan",
+		Link = "Ability Tokens#Ability Token Lifespan",
+		Funcs = funcs.perInterval
+	},
+	--B
+	["BaseConversionRate"] = {
+		Name = applyTagsToName("Convert Amount"),
+		Funcs = funcs.bothInterval
+	},
+	["BaseProductionRate"] = {
+		Name = applyTagsToName("Convert Rate"),
+		Funcs = funcs.perInterval
+	},
+	["BattleBondMultiplier"] = {
+		Name = "Bond From Battle",
+		Funcs = funcs.perInterval,
+	},
+	["BeeAbilityRate"] = {
+		Name = "Bee Ability Rate",
+		Funcs = funcs.perInterval
+	},
+	["BeeAttack"] = {
+		Name = applyTagsToName("Bee Attack"),
+		Link = function (stat)
+			if (not stat.Params) then return "System Page#Bee Attack"
+			else return "System Page#" .. applyTagsToLink("Attack")(stat)
+			end
+		end,
+		Funcs = funcs.bothInterval
+	},
+	["BeeAttackMultiplier"] = {
+		Name = applyTagsToName("Bee Attack"),
+		Link = "System Page#Attack Multiplier",
+		Funcs = funcs.perInterval
+	},
+	["BeeMovespeedMultiplier"] = {
+		Name = 'Bee Movespeed',
+		Link = 'Stats#Speed',
+		Funcs = funcs.perInterval
+	},
+	["BombPollen"] = {
+		Name = applyTagsToName('Bomb Pollen'),
+		Funcs = funcs.perInterval
+	},
+	--C
+	["CollectorPollenMultiplier"] = { -- outdated
+		Name = applyTagsToName("Pollen From Tools"),
+		Link = "System Page#Tool Pollen",
+		Funcs = funcs.perInterval
+	},
+	["ContainerSpace"] = {
+		Name = "Capacity",
+		Link = "System Page#Capacity Multiplier",
+		Funcs = funcs.bothInterval
+	},
+	["ContainerSpaceMultiplier"] = {
+		Name = function (stat)
+			if (stat.Params and type(stat.Params.Color) == "string") then
+				return stat.Params.Color .. " Field Capacity"
+			end
+			return applyTagsToName("Capacity")(stat)
+		end,
+		Link = "System Page#Capacity Multiplier",
+		Funcs = funcs.perInterval
+	},
+	["ConversionAtHive"] = {
+		Name = function (stat)
+			if (stat.Params and type(stat.Params.Color) == "string") then
+				return stat.Params.Color .. 'Bee Convert Rate At Hive'
+			end
+			return applyTagsToName('Convert Rate At Hive')(stat)
+		end,
+		Link = "System Page#Convert Rate At Hive",
+		Funcs = funcs.perInterval
+	},
+	["CriticalChance"] = {
+		Name = "Critical Chance",
+		Funcs = funcs.perInterval
+	},
+	["CriticalPower"] = {
+		Name = "Critical Power",
+		Funcs = funcs.perInterval
+	},
+	--D
+	["DamageReduction"] = {
+		Name = "Defense",
+		Funcs = funcs.perInterval
+	},
+	--G
+	["GooAmount"] = {
+		Name = "Goo",
+		Funcs = funcs.perInterval
+	},
+	["GooConversion"] = {
+		Name = "Goo Conversion",
+		Funcs = funcs.perInterval
+	},
+	--H
+	["HoneyAtHive"] = {
+		Name = applyTagsToName('Honey At Hive'),
+		Funcs = funcs.perInterval
+	},
+	["HoneyFromInstantConversion"] = {
+		Name = function (stat)
+			return 'Honey From Instant ' .. applyTagsToName('Conversion')(stat)
+		end,
+		Link = '',
+		Funcs = funcs.perInterval
+	},
+	["HoneyFromTokens"] = {
+		Name = "Honey From Tokens",
+		Funcs = funcs.perInterval
+	},
+	["HoneyPerGoo"] = {
+		Name = 'Honey Per Goo',
+		Link = '',
+		Funcs = funcs.perInterval
+	},
+	--L
+	["Luck"] = {
+		Name = "Loot Luck",
+		Funcs = funcs.perInterval
+	},
+	--M
+	["MarkDurationMultiplier"] = {
+		Name = "Mark Duration",
+		Link = '',
+		Funcs = funcs.perInterval
+	},
+	["MaxBeeEnergy"] = {
+		Name = "Max Bee Energy",
+		Link = "Stats#Energy",
+		Funcs = funcs.perInterval
+	},
+	["MonsterCooldownReduction"] = {
+		Name = "Monster Respawn Time",
+		Link = "",
+		Funcs = funcs.subInterval
+	},
+	["MovementCollection"] = {
+		Name = "Movement Collection",
+		Funcs = funcs.bothInterval
+	},
+	--N
+	["NectarMultiplier"] = {
+		Name = applyTagsToName("Nectar"),
+		Link = "Nectar",
+		Funcs = funcs.perInterval
+	},
+	--P
+	["PlayerMovespeed"] = {
+		Name = "Player Movespeed",
+		Link = "System Page#Movespeed",
+		Funcs = funcs.bothInterval
+	},
+	["PollenBonus"] = {
+		Name = applyTagsToName("Pollen"),
+		Link = function (stat)
+			return "System Page#" .. applyTagsToLink("Pollen")(stat)
+		end, 
+		Funcs = funcs.perInterval
+	},
+	["PollenConversion"] = {
+		Name = function (stat)
+			local tags = applyTagsToLink("")(stat)
+			return "Instant " .. tags .. "Conversion"
+		end,
+		Link = function (stat)
+			return "System Page#Instant " .. applyTagsToLink("Conversion")(stat)
+		end, 
+		Funcs = funcs.perInterval
+	},
+	["PollenPreserved"] = {
+		Name = "Unique Instant Conversion",
+		Link = "Instant Conversion#Unique Instant Conversion",
+		Funcs = funcs.uic
+	},
+	["PollenValue"] = {
+		Name = "Honey Per Pollen",
+		Funcs = funcs.perInterval
+	},
+	--S
+	["SuperCritChance"] = {
+		Name = "Super-Crit Chance",
+		Funcs = funcs.perInterval
+	},
+	["SuperCritPower"] = {
+		Name = "Super-Crit Power",
+		Funcs = funcs.perInterval
+	},
+	--T
+	["TicketChance"] = {
+		Name = "Ticket Chance",
+		Funcs = funcs.perInterval
+	},
+	["TreatBondMultiplier"] = {
+		Name = "Bond From Treats",
+		Funcs = funcs.perInterval
+	}
+}
+
+function getDefaultResolution(stat)
+	local id = stat.Id
+	local funcs = hiveStats[id].Funcs
+	if (type(funcs) == "function") then funcs = funcs(stat) end
+	return funcs.getDefaultResolution()
+end
+
+function getBaseResolution(stat)
+	local base = stat.Base
+	if (base and base.Resolution) then return base.Resolution end
+	return nil
+end
+
+function getUpgradeResolution(stat)
+	local upgrade = stat.Upgrade
+	if (upgrade and upgrade.Resolution) then return upgrade.Resolution end
+	return nil
+end
+
+local function getName(stat, link)
+	local id = stat.Id
+	local statType = hiveStats[id]
+	
+	local statName = statType.Name
+	if (type(statName) == "function") then statName = statName(stat) end
+	if (not link) then return statName end
+	
+	local statLink = statType.Link
+	if (type(statLink) == "function") then statLink = statLink(stat) end
+	if (not statLink) then
+		return "[[System Page#" .. statName .. "|" .. statName .. "]]"
+	elseif (statLink == "") then
+		return statName
+	else
+		return "[[" .. statLink .. "|" .. statName .. "]]"
+	end
+end
+
+function getDesc(stat, link)
+	local id = stat.Id
+	local funcs = hiveStats[id].Funcs
+	if (type(funcs) == "function") then funcs = funcs(stat) end
+	return funcs.getDesc(stat, getName(stat, link))
+end
+
+function getSignedValue(stat, value, isUpgrade, isInterval)
+	local id = stat.Id
+	local funcs = hiveStats[id].Funcs
+	if (type(funcs) == "function") then funcs = funcs(stat) end
+	return funcs.getSignedValue(stat, value, isUpgrade, isInterval)
+end
+
+return {
+	getDefaultResolution = getDefaultResolution,
+	getBaseResolution = getBaseResolution,
+	getUpgradeResolution = getUpgradeResolution,
+	getName = getName,
+	getDesc = getDesc,
+	getSignedValue = getSignedValue,
+}

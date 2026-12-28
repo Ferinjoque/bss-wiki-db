@@ -1,0 +1,4 @@
+-- Timports the Mbox module from the [[w:c:dev:Global Lua Modules]].
+local Mbox = require('Dev:Mbox')
+-- See more details about this module at [[w:c:dev:Global_Lua_Modules/Mbox]]
+return Mbox

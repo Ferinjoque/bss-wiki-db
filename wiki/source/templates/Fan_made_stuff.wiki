@@ -1,0 +1,29 @@
+<infobox>
+  <title source="title1">
+    <default>{{PAGENAME}}</default>
+  </title>
+  <image source="image1">
+    <caption source="caption1"/>
+  </image>
+  <data source="what_that_fan_item_is_from_(ie:_shop_item">
+    <label>What that fan item is from (ie: Shop Item</label>
+  </data>
+  <data source="how_much_honey_and/or_what_crafting_matrial_(optional)">
+    <label>How much honey and/or what crafting matrial (Optional)</label>
+  </data>
+  <data source="boosts_they_will_give_(optional)">
+    <label>Boosts they will give (Optional)</label>
+  </data>
+</infobox>
+<noinclude>
+Example usage:<pre>
+{{Fan made stuff
+|title1=Example
+|image1=Example
+|caption1=Example
+|what_that_fan_item_is_from_(ie:_shop_item=Example
+|how_much_honey_and/or_what_crafting_matrial_(optional)=Example
+|boosts_they_will_give_(optional)=Example
+}}
+</pre>
+</noinclude>

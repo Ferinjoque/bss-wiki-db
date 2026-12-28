@@ -1,0 +1,7 @@
+{{MessageBox
+|class = update
+|image = Carpenter Bee.png
+|header = This piece of content recently got an update.
+|text = {{{1|We are in the process of catching up to the game. Please feel free to help us by '''[{{fullurl:{{FULLPAGENAME}}|action=edit}} updating this information]'''.}}}
+|id = {{{id|update}}}
+}}<noinclude>{{Documentation}}[[Category:Notice Templates]]</noinclude><includeonly>{{#ifeq:{{NAMESPACE}}|{{ns:0}}|[[Category:Recent Update]]}}</includeonly>

@@ -1,0 +1,130 @@
+<templatestyles src="CompactTOC/styles.css" />{{#if:{{{allowtoc|}}}||__NOTOC__}}<!--
+-->{{#ifeq:{{{center|{{#ifeq:{{{1}}}|short1|yes}}}}}|yes |
+<div class="compacttoc-wrapper-center"><!--
+-->}}<!--
+
+ Start contents box
+
+ --><div role="navigation" {{#if:{{{allowtoc|}}}||id="toc"}} 
+         class="toc plainlinks hlist compacttoc-main {{#ifeq:{{{center|{{#ifeq:{{{1}}}|short1|yes}}}}}|yes |compacttoc-center |{{#ifeq:{{{right}}}|yes |compacttoc-right}}}}" 
+         {{#ifeq:{{{name}}}|no |aria-label="Contents" |aria-labelledby="tocheading"}}
+         style="text-align:{{{align|left}}};">
+<!--
+
+ "[name]/Contents"
+
+     -->{{#ifeq:{{{name}}}|no |
+         |   <div id="toctitle" class="toctitle compacttoc-title {{#ifeq:{{{side|{{#ifeq:{{{1}}}|short1|yes}}}}}|yes |compacttoc-inline}}"><!--
+              --><span id="tocheading" class="compacttoc-heading">{{{name|{{MediaWiki:Toc}}}}}{{#ifeq:{{{side|{{#ifeq:{{{1}}}|short1|yes}}}}}|yes |&#58;&nbsp;<!--(colon and space)-->}}</span><!--
+          --></div><!--
+     -->}}
+<!--
+
+ Links
+
+     --><div class="compacttoc-links {{#ifeq:{{{side|{{#ifeq:{{{1}}}|short1|yes}}}}}|yes |compacttoc-inline}}"><!--
+            -->{{#ifeq:{{{top}}}|yes |
+&nbsp;&#9642; [[#top|Top]]}}<!--
+            -->{{#if:{{{pre1|{{{preSec1|}}}}}} |
+&nbsp;&#9642; [[{{{pre1link|{{{preSec1link|#{{{pre1|{{{preSec1}}} }}} }}} }}}|{{{pre1name|{{{preSec1name|{{{pre1|{{{preSec1}}} }}} }}} }}}]] <!--
+            -->}} {{#if:{{{pre2|{{{preSec2|}}}}}} |
+&nbsp;&#9642; [[{{{pre2link|{{{preSec2link|#{{{pre2|{{{preSec2}}} }}} }}} }}}|{{{pre2name|{{{preSec2name|{{{pre2|{{{preSec2}}} }}} }}} }}}]] <!--
+               -->}} {{#if:{{{pre3|{{{preSec3|}}}}}} |
+&nbsp;&#9642; [[{{{pre3link|{{{preSec3link|#{{{pre3|{{{preSec3}}} }}} }}} }}}|{{{pre3name|{{{preSec3name|{{{pre3|{{{preSec3}}} }}} }}} }}}]] <!--
+                  -->}} {{#if:{{{pre4|{{{preSec4|}}}}}} |
+&nbsp;&#9642; [[{{{pre4link|{{{preSec4link|#{{{pre4|{{{preSec4}}} }}} }}} }}}|{{{pre4name|{{{preSec4name|{{{pre4|{{{preSec4}}} }}} }}} }}}]] <!--
+                     -->}} {{#if:{{{pre5|{{{preSec5|}}}}}} |
+&nbsp;&#9642; [[{{{pre5link|{{{preSec5link|#{{{pre5|{{{preSec5}}} }}} }}} }}}|{{{pre5name|{{{preSec5name|{{{pre5|{{{preSec5}}} }}} }}} }}}]] <!--
+                        -->}} {{#if:{{{pre6|{{{preSec6|}}}}}} |
+&nbsp;&#9642; [[{{{pre6link|{{{preSec6link|#{{{pre6|{{{preSec6}}} }}} }}} }}}|{{{pre6name|{{{preSec6name|{{{pre6|{{{preSec6}}} }}} }}} }}}]] <!--
+                           -->}} {{#if:{{{pre7|{{{preSec7|}}}}}} |
+&nbsp;&#9642; [[{{{pre7link|{{{preSec7link|#{{{pre7|{{{preSec7}}} }}} }}} }}}|{{{pre7name|{{{preSec7name|{{{pre7|{{{preSec7}}} }}} }}} }}}]] <!--
+                              -->}} {{#if:{{{pre8|{{{preSec8|}}}}}} |
+&nbsp;&#9642; [[{{{pre8link|{{{preSec8link|#{{{pre8|{{{preSec8}}} }}} }}} }}}|{{{pre8name|{{{preSec8name|{{{pre8|{{{preSec8}}} }}} }}} }}}]] <!--
+                                 -->}} {{#ifeq:{{{prebreak|}}}|yes|<br />
+
+<nowiki />}} <!--
+-->{{#ifeq:{{{sym}}}|yes |
+[[#!$@{{{2|}}}|!$@]]&nbsp;&#9642;&nbsp;}}<!--
+-->{{#ifeq:{{{num}}}|yes |
+{{#if:{{{0-9}}}|&nbsp;&#9642; {{{0-9|[[#0–9{{{2|}}}|0–9]]}}} }} }}<!--
+-->{{#ifeq:{{{symnum}}}|yes |
+* [[#!–9{{{2|}}}|!–9]] }}{{#ifeq:{{{letters}}}|no||
+{{#if:{{{a}}}|<!--&nbsp;&#9642;--> {{{a|[[#A{{{2|}}}|A]]}}}
+}}{{#if:{{{b}}}|&nbsp;&#9642; {{{b|[[#B{{{2|}}}|B]]}}}
+}}{{#if:{{{c}}}|&nbsp;&#9642; {{{c|[[#C{{{2|}}}|C]]}}}
+}}{{#if:{{{d}}}|&nbsp;&#9642; {{{d|[[#D{{{2|}}}|D]]}}}
+}}{{#if:{{{e}}}|&nbsp;&#9642; {{{e|[[#E{{{2|}}}|E]]}}}
+}}{{#if:{{{f}}}|&nbsp;&#9642; {{{f|[[#F{{{2|}}}|F]]}}}
+}}{{#if:{{{g}}}|&nbsp;&#9642; {{{g|[[#G{{{2|}}}|G]]}}}
+}}{{#if:{{{h}}}|&nbsp;&#9642; {{{h|[[#H{{{2|}}}|H]]}}}
+}}{{#if:{{{i}}}|&nbsp;&#9642; {{{i|[[#I{{{2|}}}|I]]}}}
+}}{{#if:{{{j}}}|&nbsp;&#9642; {{{j|[[#J{{{2|}}}|J]]}}}
+}}{{#if:{{{k}}}|&nbsp;&#9642; {{{k|[[#K{{{2|}}}|K]]}}}
+}}{{#if:{{{l}}}|&nbsp;&#9642; {{{l|[[#L{{{2|}}}|L]]}}}
+}}{{#if:{{{m}}}|&nbsp;&#9642; {{{m|[[#M{{{2|}}}|M]]}}}
+}}{{#if:{{{n}}}|&nbsp;&#9642; {{{n|[[#N{{{2|}}}|N]]}}}
+}}{{#if:{{{o}}}|&nbsp;&#9642; {{{o|[[#O{{{2|}}}|O]]}}}
+}}{{#if:{{{p}}}|&nbsp;&#9642; {{{p|[[#P{{{2|}}}|P]]}}}
+}}{{#if:{{{q}}}|&nbsp;&#9642; {{{q|[[#Q{{{2|}}}|Q]]}}}
+}}{{#if:{{{r}}}|&nbsp;&#9642; {{{r|[[#R{{{2|}}}|R]]}}}
+}}{{#if:{{{s}}}|&nbsp;&#9642; {{{s|[[#S{{{2|}}}|S]]}}}
+}}{{#if:{{{t}}}|&nbsp;&#9642; {{{t|[[#T{{{2|}}}|T]]}}}
+}}{{#if:{{{u}}}|&nbsp;&#9642; {{{u|[[#U{{{2|}}}|U]]}}}
+}}{{#if:{{{v}}}|&nbsp;&#9642; {{{v|[[#V{{{2|}}}|V]]}}}
+}}{{#if:{{{w}}}|&nbsp;&#9642; {{{w|[[#W{{{2|}}}|W]]}}}
+}}{{#if:{{{x}}}|&nbsp;&#9642; {{{x|[[#X{{{2|}}}|X]]}}}
+}}{{#if:{{{y}}}|&nbsp;&#9642; {{{y|[[#Y{{{2|}}}|Y]]}}}
+}}{{#if:{{{z}}}|&nbsp;&#9642; {{{z|[[#Z{{{2|}}}|Z]]}}}
+}}}} <!--
+-->{{#ifeq:{{{nobreak|{{#ifeq:{{{1}}}|short1|yes}}}}}|yes | |<nowiki />
+
+<nowiki />}}<!--
+
+ Custom links
+
+-->{{#if:{{{custom1|{{{Sec1|}}}}}} |
+&nbsp;&#9642; [[{{{custom1link|{{{Sec1link|#{{{custom1|{{{Sec1}}} }}} }}} }}}|{{{custom1name|{{{Sec1name|{{{custom1|{{{Sec1}}} }}} }}} }}}]] <!--
+-->}} {{#if:{{{custom2|{{{Sec2|}}}}}} |
+&nbsp;&#9642; [[{{{custom2link|{{{Sec2link|#{{{custom2|{{{Sec2}}} }}} }}} }}}|{{{custom2name|{{{Sec2name|{{{custom2|{{{Sec2}}} }}} }}} }}}]] <!--
+   -->}} {{#if:{{{custom3|{{{Sec3|}}}}}} |
+&nbsp;&#9642; [[{{{custom3link|{{{Sec3link|#{{{custom3|{{{Sec3}}} }}} }}} }}}|{{{custom3name|{{{Sec3name|{{{custom3|{{{Sec3}}} }}} }}} }}}]] <!--
+      -->}} {{#if:{{{custom4|{{{Sec4|}}}}}} |
+&nbsp;&#9642; [[{{{custom4link|{{{Sec4link|#{{{custom4|{{{Sec4}}} }}} }}} }}}|{{{custom4name|{{{Sec4name|{{{custom4|{{{Sec4}}} }}} }}} }}}]] <!--
+         -->}} {{#if:{{{custom5|{{{Sec5|}}}}}} |
+&nbsp;&#9642; [[{{{custom5link|{{{Sec5link|#{{{custom5|{{{Sec5}}} }}} }}} }}}|{{{custom5name|{{{Sec5name|{{{custom5|{{{Sec5}}} }}} }}} }}}]] <!--
+            -->}} {{#if:{{{custom6|{{{Sec6|}}}}}} |
+&nbsp;&#9642; [[{{{custom6link|{{{Sec6link|#{{{custom6|{{{Sec6}}} }}} }}} }}}|{{{custom6name|{{{Sec6name|{{{custom6|{{{Sec6}}} }}} }}} }}}]] <!--
+               -->}} {{#if:{{{custom7|{{{Sec7|}}}}}} |
+&nbsp;&#9642; [[{{{custom7link|{{{Sec7link|#{{{custom7|{{{Sec7}}} }}} }}} }}}|{{{custom7name|{{{Sec7name|{{{custom7|{{{Sec7}}} }}} }}} }}}]] <!--
+                  -->}} {{#if:{{{custom8|{{{Sec8|}}}}}} |
+&nbsp;&#9642; [[{{{custom8link|{{{Sec8link|#{{{custom8|{{{Sec8}}} }}} }}} }}}|{{{custom8name|{{{Sec8name|{{{custom8|{{{Sec8}}} }}} }}} }}}]] <!--
+                     -->}}<!--
+
+ "See also" etc links
+
+-->{{#ifeq:{{{seealso}}}|yes |
+&nbsp;&#9642; [[#See also|See also]] }}<!--
+-->{{#ifeq:{{{notesfirst}}}|yes |
+&nbsp;&#9642; [[#Notes|Notes]] }}<!--
+-->{{#ifeq:{{{refs|{{#ifeq:{{{1}}}|short1|yes}}}}}|yes |
+&nbsp;&#9642; [[#References|References]] }}<!--
+-->{{#ifeq:{{{notes}}}|yes |
+&nbsp;&#9642; [[#Notes|Notes]] }}<!--
+-->{{#ifeq:{{{further}}}|yes |
+&nbsp;&#9642; [[#Further reading|Further reading]] }}<!--
+-->{{#ifeq:{{{extlinks}}}|yes |
+&nbsp;&#9642; [[#External links|External links]] <!--
+-->}}
+<!-- --></div><!--
+
+ End contents box
+
+ --></div><!--
+
+-->{{#ifeq:{{{center|{{#ifeq:{{{1}}}|short1|yes}}}}}|yes |
+</div><!--
+-->}}<noinclude>
+
+{{Documentation}}
+</noinclude>

@@ -1,0 +1,76 @@
+<includeonly>{{#invoke:Tabber|main}}</includeonly><noinclude>
+This template creates tabbed content. <br>
+It's basically [[w:c:community:Help:Tabber|<code><nowiki><tabber></nowiki></code>]], but forced to render on mobile devices. <br>
+It uses a [[Module:Tabber|Lua module]].
+
+== Usage ==
+<code><nowiki>{{</nowiki> Tabber <br> 
+| ''&lt;Tab label 1&gt;'' | ''&lt;Tab content 1&gt;'' <br>
+[ | ''&lt;Tab label 2&gt; '' | ''&lt;Tab content 2&gt; '' | ... ] '''''(optional)''''' <br>
+| ''&lt;ActiveTab=Tab to be active&gt;  '''(optional)'''''  <br>
+| ''&lt;centerTabs=1&gt;  '''(optional)'''''  <br>
+<nowiki>}}</nowiki></code>
+
+; Tab label 1, Tab content 1 (string)
+The label on the button and the content of the first tab.
+
+; Tab label 2, Tab content 2,... (string)
+The label on the button and the content of subsequent tabs.
+
+; Tab to be active (number)
+Chooses which tab to be opened first. <br>
+If left blank, the first tab is chosen. <br>
+You can also set it to a number outside the amount of tabs declared to have no active tabs.
+
+; centerTabs (anything)
+If this value is declared at all, the tabs will be centered.
+
+; Notes
+Since this is a template, you'd need to replace pipes ( | ) with <nowiki>{{!}}</nowiki> and equal signs ( = ) with <nowiki>{{=}}</nowiki>.
+
+== Example ==
+=== Common usage ===
+Code: 
+<pre>{{Tabber
+|Tab 1|Text on tab 1
+|Tab 2|Text on tab 2}}
+</pre>
+
+Result: 
+{{Tabber|Tab 1|Text on tab 1|Tab 2|Text on tab 2}}
+=== Complex tabbers ===
+Code:
+<pre>{{Tabber
+|Tab 1|Text on tab 1
+|Tab 2|Text on tab 2
+|Tab 3|{{Tabber|Tab 4|Text on tab 4
+               |Tab 5|Text on tab 5}}
+}}
+</pre>
+
+Result:
+{{Tabber|Tab 1|Text on tab 1|Tab 2|Text on tab 2|Tab 3|{{Tabber|Tab 4|Text on tab 4|Tab 5|Text on tab 5}}}}
+===Pick a different tab to be active first ===
+Code: 
+<pre>{{Tabber
+|Tab 1|Text on tab 1
+|Tab 2|Text on tab 2
+|Tab 3|Text on tab 3
+|ActiveTab=2}}
+</pre>
+
+Result: 
+{{Tabber|Tab 1|Text on tab 1|Tab 2|Text on tab 2|Tab 3|Text on tab 3|ActiveTab=2}}
+
+===Centered tabs===
+Code: 
+<pre>{{Tabber|centerTabs=1
+|Tab 1|Text on tab 1
+|Tab 2|Text on tab 2}}
+</pre>
+
+Result: 
+{{Tabber|centerTabs=1|Tab 1|Text on tab 1|Tab 2|Text on tab 2}}
+[[Category:Templates]]
+[[Category:Templates used on any main page]]
+</noinclude>

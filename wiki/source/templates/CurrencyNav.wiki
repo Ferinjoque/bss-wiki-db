@@ -1,0 +1,12 @@
+{{clear}}
+<templatestyles src="Template:Items/styles.css" />
+{| class="NavTable"
+! class="NavTitle" | Currencies
+|-
+
+<!--CURRENCY-->
+
+| class="NavLinks NavLinksBasicEven"| '''[[File:FlrsW3b.png|35px|link=Pollen]] [[Pollen]] • {{ILink|Honey}} • {{ILink|Ticket}} • {{ILink|Brick}} • {{ILink|Cog}} • {{ILink|Snowflake}} • {{ILink|Gingerbread Bear}}'''
+|}<noinclude>[[Category:Templates]]
+[[Category:Templates_used_on_any_main_page]]
+</noinclude>

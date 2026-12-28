@@ -1,0 +1,278 @@
+local statParser = require('Module:StatParser')
+local getDesc = statParser.getDesc
+local getSignedValue = statParser.getSignedValue
+local getDefaultResolution = statParser.getDefaultResolution
+
+local randomBias = require('Module:RandomBias')
+local ModifiedResolve = require('Module:RQValue').ModifiedResolve
+local resolve = function(stat, quality, rng, oldRNG)
+	local errorMargin = 1E-6
+	local function equal(x1, x2)
+		return math.abs(x1 - x2) < errorMargin
+	end
+	local editRounded = function(block)
+		if (block.resolution and block.roundedMin) then
+			if (equal(block.roundedMin, block.minValue - block.resolution * 0.5)) then
+				block.roundedMin = block.roundedMin + block.resolution
+			end
+			if (equal(block.roundedMax, block.maxValue + block.resolution * 0.5)) then
+				block.roundedMax = block.roundedMax - block.resolution
+			end
+		end
+	end
+	
+	local rq = ModifiedResolve(stat, quality, rng, oldRNG)
+	if (rq.chance) then editRounded(rq.chance) end
+	if (rq.value) then editRounded(rq.value) end
+	return rq
+end
+
+local tabber = require('Module:Tabber')._main
+
+local utility = require('Module:Utility')
+local spairs = utility.spairs
+local idpairs = function(t)
+	local __sortFunc = function(t, a, b) 
+		return t[a].NumberId < t[b].NumberId
+	end
+	return spairs(t, __sortFunc)
+end
+
+local defaultPrecision = -5
+local roundWithInterval = utility.roundWithInterval
+local roundPrecise = function (num, override)
+	local prec = override or defaultPrecision
+	return utility.roundToNonZeroDecimal(num, 2, -prec, -prec-2)
+end
+
+local errorMargin = 1E-6
+local function equal(x1, x2)
+	return math.abs(x1 - x2) < errorMargin
+end
+
+local function getTableInterval(minValue, maxValue, interval, useTableInterval)
+	local tableColsMin = 3
+	local tableColsMax = 7
+	local trueMaxCols = 99
+	local L, R = math.floor(minValue / interval + 0.5), math.floor(maxValue / interval + 0.5)
+	local dist = math.abs(R - L)
+	
+	if (not useTableInterval) then
+		if (dist <= trueMaxCols) then return interval, dist, true end
+		
+		if ((dist % trueMaxCols) == 0) then
+			return (dist / trueMaxCols) * interval, trueMaxCols, true
+		else
+			local length = math.ceil(dist / trueMaxCols)
+			local cols = math.ceil(dist / length)
+			if ((dist % length) == 0) then
+				return length * interval, cols, true
+			else
+				return length * interval, cols, false
+			end
+		end
+	end
+	
+	
+	if (dist <= tableColsMin) then return interval, dist, true end
+	local minDist, bestI = dist, dist
+	for i = tableColsMin, tableColsMax, 1 do
+		if ((dist % i) == 0) then
+			return (dist / i) * interval, i, true
+		end
+		local length = math.ceil(dist / i)
+		local last = dist % length
+		if (minDist > last) then
+			minDist = last
+			bestI = i
+		end
+	end
+	return math.ceil(dist / bestI) * interval, bestI, false
+end
+
+local function generateCells(stat, rq, quality, useTableInterval, isUpgrade, interval, noInterval, tableInterval, extraCol, numStatCols, influence)
+	local ret = {}
+
+	local minVal = rq.roundedMin or rq.minValue or rq.value
+	local maxVal = rq.roundedMax or rq.maxValue or rq.value
+	local rqMin = rq.minValue or rq.value
+	local rqMax = rq.maxValue or rq.value
+	local sign = ((minVal > maxVal) and -1) or 1
+	local biasValue = rq.biasValue
+
+	local getProbability = function (L, R)
+		if (noInterval) then
+			return sign * randomBias.probabilityOfBetweenXAndY(sign * rqMin, sign * rqMax, sign * biasValue, influence, sign * L, sign * R)
+		else
+			return sign * randomBias.probabilityOfBetweenXAndY(sign * rqMin, sign * rqMax, sign * biasValue, influence, sign * (L - 0.5 * interval), sign * (R + 0.5 * interval))
+		end
+	end
+	local insertCell = function (L, R)
+		local odds = getProbability(L, R) * 100
+		local oddsString = ((odds > 0) and (roundPrecise(odds) .. "%")) or "-"
+		ret[#ret + 1] = "| " .. oddsString
+	end
+	
+	
+	for i = 1, numStatCols, 1 do
+		if (noInterval) then
+			local L = roundWithInterval(minVal + sign * (i-1) * tableInterval, interval)
+			local R = roundWithInterval(minVal + sign * i * tableInterval, interval)
+			R = sign * math.min(sign * R, sign * maxVal)
+			insertCell(L, R)
+		else
+			local L = roundWithInterval(minVal + sign * (i-1) * tableInterval, interval)
+			local R = roundWithInterval(minVal + sign * (i * tableInterval - interval), interval)
+			R = sign * math.min(sign * R, sign * maxVal)
+			insertCell(L, R)
+		end
+	end
+	if (extraCol) then
+		insertCell(maxVal, maxVal)
+	end
+	
+	local averageValue = sign * randomBias.averageValue(sign * rqMin, sign * rqMax, sign * biasValue, influence, (noInterval and 0.0001) or interval)
+	ret[#ret + 1] = "| " .. getSignedValue(stat, roundPrecise(averageValue), isUpgrade)
+	
+	return table.concat(ret, '\n')
+end
+
+local function generateProbabilityTable(stat, isUpgrade, rq, useTableInterval, oldRNG)
+	local minVal = rq.roundedMin or rq.minValue or rq.value
+	local maxVal = rq.roundedMax or rq.maxValue or rq.value
+	local sign = ((minVal > maxVal) and -1) or 1
+	local interval, noInterval = rq.resolution, false
+	if (not interval) then
+		interval, noInterval = getDefaultResolution(stat) / 10, true -- temp solution
+	end
+	
+	local tableInterval, numStatCols, extraCol = getTableInterval(minVal, maxVal, interval, useTableInterval)
+	extraCol = (extraCol and (not noInterval))
+	
+	local ret = {}
+	if (noInterval) then
+		ret[#ret + 1] = "''Note that this stat may be displayed as its rounded value in-game. It is not rounded internally, however.''"
+	end
+	ret[#ret + 1] = [[{| class="wikitable" style="border:2px solid"
+|-
+! rowspan="2" | Potential
+! colspan="]] .. tostring(numStatCols + ((extraCol and 1) or 0)) .. [[ | Stat ranges
+! rowspan="2" | Average
+|-
+]]
+	for i = 1, numStatCols, 1 do
+		if (noInterval) then
+			local L = roundWithInterval(minVal + sign * (i-1) * tableInterval, interval)
+			local R = roundWithInterval(minVal + sign * i * tableInterval, interval)
+			R = sign * math.min(sign * R, sign * maxVal)
+			ret[#ret + 1] = "!" .. getSignedValue(stat, L, isUpgrade) .. "-" .. getSignedValue(stat, R, isUpgrade)
+		else
+			local L = roundWithInterval(minVal + sign * (i-1) * tableInterval, interval)
+			local R = roundWithInterval(minVal + sign * (i * tableInterval - interval), interval)
+			R = sign * math.min(sign * R, sign * maxVal)
+			if (not equal(L, R)) then
+				ret[#ret + 1] = "!" .. getSignedValue(stat, L, isUpgrade) .. "-" .. getSignedValue(stat, R, isUpgrade)
+			else
+				ret[#ret + 1] = "!" .. getSignedValue(stat, L, isUpgrade)
+			end
+		end
+	end
+	if (extraCol) then
+		ret[#ret + 1] = "!" .. getSignedValue(stat, maxVal, isUpgrade)
+	end
+	
+	for quality = 0, 1, 0.1 do
+		local rq
+		if (not isUpgrade) then
+			rq = resolve(stat.Base, quality, nil, oldRNG).value
+		else
+			rq = resolve(stat.Upgrade.Value, quality, nil, oldRNG).value
+		end
+		local potential = roundWithInterval(quality * 5, 0.5) .. " ★"
+		ret[#ret + 1] = "|-"
+		ret[#ret + 1] = "|'''" .. potential .. "'''" 
+		ret[#ret + 1] = generateCells(stat, rq, quality, useTableInterval, isUpgrade, interval, noInterval, tableInterval, extraCol, numStatCols, rq.influence)
+	end
+	
+	ret[#ret + 1] = "|}"
+	return table.concat(ret, '\n')
+end
+
+local function generateProbabilityTables(beequip, statType, useTableInterval)
+	local tabs = {}
+	local function addStats(tbl)
+		local tabs = {}
+		for tag, stat in idpairs(tbl) do
+			if (stat[statType]) then
+				local block = stat[statType]
+				local rq
+				if (statType == "Base") then
+					rq = resolve(block, 0.5, nil, beequip.OldRNG).value
+				else
+					rq = resolve(block.Value, 0.5, nil, beequip.OldRNG).value
+				end
+				local minVal = rq.roundedMin or rq.minValue or rq.value
+				local maxVal = rq.roundedMax or rq.maxValue or rq.value
+				if (rq.randomBias and minVal ~= maxVal) then
+					tabs[#tabs + 1] = getDesc(stat, false)
+					tabs[#tabs + 1] = generateProbabilityTable(stat, (statType == "Upgrade"), rq, useTableInterval, beequip.OldRNG)
+				end
+			end
+		end
+		if (next(tabs) == nil) then return '' end
+		return tabber(tabs)
+	end
+	
+	local modTabber = addStats(beequip.Modifiers)
+	if (modTabber ~= "") then
+		tabs[#tabs + 1] = "Bee Stats"
+		tabs[#tabs + 1] = modTabber
+	end
+	
+	local hiveTabber = addStats(beequip.HiveBonuses)
+	if (hiveTabber ~= "") then
+		tabs[#tabs + 1] = "Hive Bonuses"
+		tabs[#tabs + 1] = hiveTabber
+	end
+	
+	if (next(tabs) == nil) then return "" end
+	return tabber(tabs)
+end
+
+local function generateProbabilityTabbers(beequip, useTableInterval)
+	local tabs = {}
+	
+	local baseTabber = generateProbabilityTables(beequip, "Base", useTableInterval)
+	if (baseTabber ~= "") then 
+		tabs[#tabs + 1] = "Base"
+		tabs[#tabs + 1] = baseTabber
+	end
+	
+	local upgradeTabber = generateProbabilityTables(beequip, "Upgrade", useTableInterval)
+	if (upgradeTabber ~= "") then 
+		tabs[#tabs + 1] = "Upgrade"
+		tabs[#tabs + 1] = upgradeTabber
+	end
+
+	if (next(tabs) == nil) then return "" end
+	
+	local toggleId = "Beequip-" .. string.gsub(beequip.BeequipName,"%s+","") .. "-ProbabilityTabbers"
+	return [[''Results are rounded to the 3rd-5th decimal digits. Note that the precise percentages may be off due to floating point errors.''<br/>
+<span class="mw-customtoggle-]] .. toggleId .. [[ wds-button wds-issecondary">Show/hide tables</span><br>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-]] .. toggleId .. [[">
+]] .. tabber(tabs) ..[[
+</div>]]
+end
+
+local function sandbox()
+	local parse = require('Module:Beequip Stats/BeequipParser').parseBeequipData
+	local data = mw.loadData('Module:Beequip Stats/data')
+	local beequip = parse(data["Bandage"])
+	
+	return generateProbabilityTabbers(beequip, true)
+end
+
+return {
+	sandbox = sandbox,
+	generateProbabilityTabbers = generateProbabilityTabbers
+}

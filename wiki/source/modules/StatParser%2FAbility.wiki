@@ -1,0 +1,77 @@
+local abilityPools = { -- this is cheating. i don't care.
+	['Bomb'] = {
+		Pool = {
+			{"Buzz Bomb", 1}, 
+			{"Red Bomb", 1},
+			{"Blue Bomb", 1}
+		}
+	},
+	['Bomb+'] = {
+		Pool = {
+			{"Buzz Bomb+", 1}, 
+			{"Red Bomb+", 1}, 
+			{"Blue Bomb+", 1}
+		},
+		Link = 'Bomb'
+	},
+	['Boost'] = {
+		Pool = {
+			{"Blue Boost", 1},
+			{"Red Boost", 1}
+		},
+		DisplayName = 'Boost (no White Boost)'
+	}
+}
+
+function getDefaultResolution(stat)
+	return 0
+end
+
+function getBaseResolution(stat)
+	return 0
+end
+
+function getUpgradeResolution(stat)
+	return 0
+end
+
+function getName(stat, uselink)
+	local id = stat.Id
+	local link, name = id, id
+	if (stat.Type == 'AbilityPool') then
+		local pool = abilityPools[id]
+		if (pool.Link) then link = pool.Link end
+		if (pool.DisplayName) then name = pool.DisplayName end
+	end
+	
+	if (uselink) then return '[[Ability Tokens#' .. link .. '|' .. name .. ']]'
+	else return name
+	end
+end
+
+function getDesc(stat, uselink)
+	local id = stat.Id
+	local link, name = id, id
+	if (stat.Type == 'AbilityPool') then
+		local pool = abilityPools[id]
+		if (pool.Link) then link = pool.Link end
+		if (pool.DisplayName) then name = pool.DisplayName end
+	end
+	
+	if (uselink) then return '+Ability: [[Ability Tokens#' .. link .. '|' .. name .. ']]', "+"
+	else return "+Ability: " .. name, "+"
+	end
+end
+
+function getSignedValue(stat, value, isUpgrade)
+	return "-"
+end
+
+return {
+	getDefaultResolution = getDefaultResolution,
+	getBaseResolution = getBaseResolution,
+	getUpgradeResolution = getUpgradeResolution,
+	getName = getName,
+	getDesc = getDesc,
+	getSignedValue = getSignedValue,
+}

@@ -1,0 +1,99 @@
+p = {}
+
+local lang = mw.language.new("en") 
+local formatNum = function (num)
+	return lang:formatNum(tonumber(num), {noCommafy=false}) 
+end
+
+
+local rarityRate = {
+	["Rare"] = 0.69996,
+	["Epic"] = 0.27,
+	["Legendary"] = 0.03,
+	["Mythic"] = 0.00004,
+}
+local giftedRate = 0.004
+local radioactiveMutationRate = 0.01
+local persistentMutationRate = 0.0002
+
+local function estimateJelly(chance)
+	local diff = 1E-9
+	local function equal(x, y)
+		return (math.abs(x-y) < diff) 
+	end
+	local jelly = math.ceil(1 / chance)
+	if (equal(jelly * chance, 1)) then return formatNum(jelly)
+	else return "~" .. formatNum(jelly)
+	end
+end
+
+local function getValue(chance)
+	return tostring(chance * 100) .. [[%<br>
+(1 in ]] .. estimateJelly(chance) .. ")"
+end
+
+function p.getTable()
+	local ret = {[[{| class="article-table"
+! colspan="2"|Type
+!Rare
+!Epic
+!Legendary
+!Mythic]]}
+
+	-- any
+	ret[#ret + 1] = [[|-
+! colspan="2"|Any
+| ]] .. getValue(rarityRate["Rare"]) .. [[&nbsp;
+| ]] .. getValue(rarityRate["Epic"]) .. [[&nbsp;
+| ]] .. getValue(rarityRate["Legendary"]) .. [[&nbsp;
+| ]] .. getValue(rarityRate["Mythic"])
+	
+	-- gifted
+	ret[#ret + 1] = [[|-
+! colspan="2"|Gifted
+| ]] .. getValue(rarityRate["Rare"] * giftedRate) .. [[&nbsp;
+| ]] .. getValue(rarityRate["Epic"] * giftedRate) .. [[&nbsp;
+| ]] .. getValue(rarityRate["Legendary"] * giftedRate) .. [[&nbsp;
+| ]] .. getValue(rarityRate["Mythic"] * giftedRate)
+
+	-- radioactive
+	ret[#ret + 1] = [[|-
+! rowspan="2" |Radioactive]]
+	-- mutated
+	ret[#ret + 1] = "! Mutated"
+	ret[#ret + 1] = [[| ]] .. getValue(rarityRate["Rare"] * radioactiveMutationRate) .. [[&nbsp;
+| ]] .. getValue(rarityRate["Epic"] * radioactiveMutationRate) .. [[&nbsp;
+| ]] .. getValue(rarityRate["Legendary"] * radioactiveMutationRate) .. [[&nbsp;
+| ]] .. getValue(rarityRate["Mythic"] * radioactiveMutationRate)
+
+	-- mutated and gifted
+	ret[#ret + 1] = [[|-
+! Gifted and Mutated
+| ]] .. getValue(rarityRate["Rare"] * radioactiveMutationRate * giftedRate) .. [[&nbsp;
+| ]] .. getValue(rarityRate["Epic"] * radioactiveMutationRate * giftedRate) .. [[&nbsp;
+| ]] .. getValue(rarityRate["Legendary"] * radioactiveMutationRate * giftedRate) .. [[&nbsp;
+| ]] .. getValue(rarityRate["Mythic"] * radioactiveMutationRate * giftedRate)
+
+	-- non-radioactive
+	ret[#ret + 1] = [[|-
+! rowspan="2" |Not radioactive]]
+	-- mutated
+	ret[#ret + 1] = "! Mutated"
+	ret[#ret + 1] = [[| ]] .. getValue(rarityRate["Rare"] * persistentMutationRate) .. [[&nbsp;
+| ]] .. getValue(rarityRate["Epic"] * persistentMutationRate) .. [[&nbsp;
+| ]] .. getValue(rarityRate["Legendary"] * persistentMutationRate) .. [[&nbsp;
+| ]] .. getValue(rarityRate["Mythic"] * persistentMutationRate)
+
+	-- mutated and gifted
+	ret[#ret + 1] = [[|-
+! Gifted and Mutated
+| ]] .. getValue(rarityRate["Rare"] * persistentMutationRate * giftedRate) .. [[&nbsp;
+| ]] .. getValue(rarityRate["Epic"] * persistentMutationRate * giftedRate) .. [[&nbsp;
+| ]] .. getValue(rarityRate["Legendary"] * persistentMutationRate * giftedRate) .. [[&nbsp;
+| ]] .. getValue(rarityRate["Mythic"] * persistentMutationRate * giftedRate)
+
+	ret[#ret + 1] = "|}"
+	return table.concat(ret, '\n')
+end
+
+return p

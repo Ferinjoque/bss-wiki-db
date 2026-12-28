@@ -1,0 +1,14 @@
+<no<includeonly></includeonly>include>{{Documentation/notice}}</no<includeonly></includeonly>include>
+
+<!--
+; Usage
+:
+-->
+
+<!--
+; Parameters
+: 
+-->
+
+<!-- Insert any TemplateData, categories, interlanguage links, or other data here -->
+<no<includeonly></includeonly>include>[[Category:Template documentation]]</no<includeonly></includeonly>include>

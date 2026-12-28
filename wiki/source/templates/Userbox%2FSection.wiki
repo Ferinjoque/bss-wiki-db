@@ -1,0 +1,4 @@
+| style="{{{style|}}}" class="{{{class|}}}" |{{{content|}}}
+<noinclude>
+{{documentation}}
+[[Category:Templates|{{PAGENAME}}]]</noinclude>

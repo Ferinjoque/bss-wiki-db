@@ -1,0 +1,49 @@
+{{Unobtainable}}
+{{Beequip}}
+The {{Color|Festive Wreath}} is a [[Bond|level]] 10 [[:Category:Beesmas|Beesmas]] [[beequip]]. It has an equip limit of one. It has a red color requirement. It can only be equipped to [[Festive Bee]].
+__TOC__
+{{clear}}
+== Possible Stats ==
+{{BeequipStatsTable}}
+== Probabilities ==
+The tables below give the probability of a stat of Festive Wreath falling within a given range, and being upgraded within a given range by a wax point. Note that only stats that have a range of base/upgrade stats are shown. 
+
+For smaller ranges, see [[/Probability|the linked subpage]].
+
+{{#invoke:Beequip Stats|main|GetProbabilityTables|Festive Wreath|true}}
+==Ways To Obtain==
+'''There are currently no ways to obtain a {{Cost|Festive Wreath|||0}} without trading.'''
+===Outdated Ways===
+{| class="mw-collapsible mw-collapsed article-table"
+|+
+|-
+|
+*Opening the [[Gift Boxes|Festive Gift Box]] during [[:Category:Beesmas|Beesmas]] 2021 and beyond, located behind [[Onett's Lid Art]]. Before Beesmas Summer 2024, if you already have the Festive Wreath, you would get {{Cost|Ticket|250}} and a {{Cost|Festive Planter|||0}} instead.
+*Completing [[Bee Bear|Bee Bear's]] 25th Beesmas 2020 [[Quests|quest]].
+
+|}
+==Gallery==
+<gallery>
+Screen Shot 2021-02-01 at 3.02.39 PM.png|left|thumb|Bee Bear's Festive Bee wearing a Festive Wreath.
+Festive Mark Image.jpg|thumb|Festive Mark on a field.
+File:1st Edition Gifted Festive Bee with Festive Wreath.png|A First Edition Mutated Gifted Festive Bee wearing a Festive Wreath.
+File:FestiveWreathInCase.jpg|Festive Wreath in a player's Beequip Case.
+</gallery>
+==Trivia== 
+*The {{Cost|Festive Wreath|4=1}} and the {{Cost|Reindeer Antlers|4=1}} share many similarities: 
+**The two are the only Beequips to have models visible on the bee that they are equipped to.
+**Before the [[Updates#2024-01-12|2024-01-12 update]]'s removal of permanent Beequips, the two were the only permanent Beequips in the game. 
+***This was the second permanent Beequip added to the game, preceded by the Reindeer Antlers.
+***They were the only Beequips that cannot be discarded.
+***{{Cost|Caustic Wax}} were unable to be used on these two Beequips. However, this is no longer the case.
+*A model of a Festive Bee with the Festive Wreath can be found outside the map, next to a model of a [[Puppy Bee]] with Reindeer Antlers.
+*This is the one of three Beequips to give a unique ability.
+**The other two are {{Cost|Snowglobe|4=1}} and {{Cost|Reindeer Antlers|4=1}}.
+*The model of the Festive Wreath on Festive Bee is the [https://www.roblox.com/catalog/191097654/Deluxe-Christmas-Wreath Deluxe Christmas Wreath] Roblox accessory.
+{{Items}}
+[[Category:Beequips]]
+[[Category:Beesmas]]
+[[Category:Items]]
+[[Category:Permanent Beequip]]
+[[Category:Red]]
+[[zh-tw:歡樂花圈]]

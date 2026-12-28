@@ -1,0 +1,20 @@
+<infobox>
+</infobox>
+<noinclude>
+== Usage & preview ==
+Type in this:
+
+<pre>
+{{Infobox book/Draft
+}}
+
+</pre>
+
+to see this:
+
+{{Infobox book/Draft
+}}
+
+
+[{{fullurl:{{ns:Template}}:{{PAGENAME}}}}?action=purge Click here to refresh the preview above]
+</noinclude>

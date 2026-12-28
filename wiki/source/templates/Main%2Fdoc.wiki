@@ -1,0 +1,2 @@
+This template creates a hat note to a main article.
+<includeonly>[[Category:Hatnote templates|{{PAGENAME}}]]</includeonly><noinclude>[[Category:Template documentation|{{PAGENAME}}]]</noinclude>

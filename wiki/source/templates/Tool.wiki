@@ -1,0 +1,243 @@
+<templatestyles src="Template:Tool/styles.css"/>
+{| class="infobox templateToolDefault" 
+|-
+| colspan=2 class="templateToolTitle" |'''{{{ToolName|{{PAGENAME}}}}}'''
+|-
+| colspan="2" |<center> [[File:{{{image}}}|150px]]</center>
+|-
+| colspan=2 class="templateToolHeader" |Overview
+|-
+| class="templateToolDefaultCell" |'''Price'''
+|{{{price}}} Honey
+|-
+| class="templateToolDefaultCell" |'''{{texttip|Shop|Location where tool can be purchased.}}'''
+|[[{{{shop}}}]]
+|-
+| colspan=2 class="templateToolHeader" |Pollen Collection
+|-
+| class="templateToolDefaultCell" |'''{{texttip|No. flowers|Number of flowers collected per swing}}'''
+|{{{range}}} Flowers
+|-
+| class="templateToolDefaultCell" |'''Collecting Pattern'''
+|{{{pattern}}}
+|-
+|<!--autofix-->
+|
+|-
+|colspan=2|<table border="0" cellspacing="1" cellpadding="1" id="collector" class="wikitable toolbackground templateToolFlowerField {{#switch:{{{ToolName|{{PAGENAME}}}}}
+|Scythe|Super-Scooper=toolTemplateScythe
+|Rake=toolTemplateRake
+|Scooper=toolTemplateScooper
+|Magnet|Electro-Magnet=toolTemplateNine-Base
+|Vacuum=toolTemplateNine-Base toolTemplateOne-Spike
+|Pulsar=toolTemplatePulsar
+|Honey Dipper=toolTemplatePorcelain
+|Porcelain Dipper=toolTemplatePorcelain
+|Bubble Wand=toolTemplateBubble
+|Scissors=toolTemplateScissors
+|Golden Rake=toolTemplateGoldenRake
+|Spark Staff=toolTemplateSpark
+|Petal Wand=toolTemplatePetal
+|Tide Popper=toolTemplateTide
+|Dark Scythe=toolTemplateDarkScythe
+|Gummyballer=toolTemplateGummyballer
+|Clippers=toolTemplateClippers
+|Sticker-Seeker=toolTemplateSticker-Seeker
+|Super-Scooper=toolTemplateSuper-Scooper
+|#default={{{ToolName|{{lc:{{PAGENAME}}}}}}}}}" align="center">
+<tr>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+</tr>
+<tr>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+</tr>
+</table>
+|-
+| style="templateToolDefaultCell"|'''Collecting Time'''
+|{{{time}}}
+|-
+| style="templateToolDefaultCell"|'''{{texttip|Base Collection|Number of pollen it can collect per flower}}'''
+|{{{collectbase}}}
+|-
+|colspan=2|<table border="0" cellspacing="1" cellpadding="1" style="" id="collector" class="wikitable templateToolStatsTable" align=center>
+   <tr>
+<th>{{texttip|Flowers|amount of pollen collected per flower}}</th>
+<td>Single</td>
+<td>Double</td>
+<td>Triple</td>
+<td>Large</td>
+<td>Star</td>
+</tr> 
+   <tr>
+<td>White</td>
+<td>{{#expr:1*{{{collectbase|1}}}*{{{whitemultiplier|1}}}}}</td>
+<td>{{#expr:2*{{{collectbase|1}}}*{{{whitemultiplier|1}}}}}</td>
+<td>{{#expr:3*{{{collectbase|1}}}*{{{whitemultiplier|1}}}}}</td>
+<td>{{#expr:4*{{{collectbase|1}}}*{{{whitemultiplier|1}}}}}</td>
+<td>{{#expr:5*{{{collectbase|1}}}*{{{whitemultiplier|1}}}}}</td>
+</tr> 
+   <tr>
+<td>Red</td>
+<td>{{#expr:1*{{{collectbase|1}}}*{{{redmultiplier|1}}}}}</td>
+<td>{{#expr:2*{{{collectbase|1}}}*{{{redmultiplier|1}}}}}</td>
+<td>{{#expr:3*{{{collectbase|1}}}*{{{redmultiplier|1}}}}}</td>
+<td>{{#expr:4*{{{collectbase|1}}}*{{{redmultiplier|1}}}}}</td>
+<td>{{#expr:5*{{{collectbase|1}}}*{{{redmultiplier|1}}}}}</td>
+</tr> 
+   <tr>
+<td>Blue</td>
+<td>{{#expr:1*{{{collectbase|1}}}*{{{bluemultiplier|1}}}}}</td>
+<td>{{#expr:2*{{{collectbase|1}}}*{{{bluemultiplier|1}}}}}</td>
+<td>{{#expr:3*{{{collectbase|1}}}*{{{bluemultiplier|1}}}}}</td>
+<td>{{#expr:4*{{{collectbase|1}}}*{{{bluemultiplier|1}}}}}</td>
+<td>{{#expr:5*{{{collectbase|1}}}*{{{bluemultiplier|1}}}}}</td>
+</tr> 
+<tr>
+<td colspan=7>''Special Multiplier(s): {{#switch:{{{specialmultiplier| }}}| =None|#Default={{{specialmultiplier}}}}}''</td>
+</tr>
+</table>
+|-
+|}
+<includeonly>{{#ifeq:{{NAMESPACE}}|{{ns:0}}|[[Category:Items]][[Category:Tools]]}}</includeonly>
+<noinclude>
+{{Documentation}}
+[[Category:Templates]]
+[[Category:Templates used on any main page]]
+</noinclude>

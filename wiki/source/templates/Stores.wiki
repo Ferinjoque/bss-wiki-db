@@ -1,0 +1,25 @@
+<infobox>
+  <title source="title1">
+    <default>{{PAGENAME}}</default>
+  </title>
+  <image source="image1">
+    <caption source="caption1"/>
+  </image>
+  <data source="row1">
+    <label>Location</label>
+  </data>
+</infobox>
+<noinclude>
+Example usage:<pre>
+{{Stores
+|title1=Example
+|image1=Example
+|caption1=Example
+|row1=Example
+|row2=Example
+}}
+</pre>
+</noinclude><noinclude>
+[[Category:Templates]]
+[[Category:Templates used on any main page]]
+</noinclude>

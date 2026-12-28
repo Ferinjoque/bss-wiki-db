@@ -1,0 +1,113 @@
+{{Datamined|Star Amulet's possible stats and relevant information.|December 19th, 2024}}
+{{tocright}}
+The '''Star Amulet''' is an [[amulet]] that can be purchased in five different tiers from machines in the [[Star Hall]]. 
+
+The amulets grant buffs to the owner and always increase [[capacity]] as they go up a tier. Higher tier amulets grant more and better buffs. Diamond and Supreme Star Amulets also have additional [[Passive Abilities#Star Amulet Passives|Star Passive]] abilities. 
+
+Each Star Amulet requires the user to have a certain number of [[gifted bee]] types discovered. After the user generates a Star Amulet, the user must wait 1 second to generate another one.
+
+The quality of the amulet increases linearly with the number of discovered gifted bee types up to a certain number, where its quality is maxed:
+* For non-Supreme Star Amulets, the player needs 45 types.
+* For Supreme Star Amulet, the player needs 50 types.
+** Note that this is currently not attainable, as there are only a total of 46 bee types in the game.
+
+When the player generates a Star Amulet, the following audio plays, with the sound pitch decreasing when going up in tiers:
+
+[[File:Amulet Generation Star.ogg]]
+
+== Requirements ==
+{| class="sortable fandom-table"
+!Requirement(s)
+!Amulet
+|-
+|5 [[Gifted Bee]] types discovered, costs {{Hover|25M|25,000,000}} [[honey]]
+|[[File:Bronze star.png|40px]] Bronze Star Amulet
+|-
+|10 [[Gifted Bee]] types discovered, costs {{Hover|50M|50,000,000}} [[honey]]
+|[[File:Silver Star Amulet.png|40px]] Silver Star Amulet
+|-
+|20 [[Gifted Bee]] types discovered, costs {{Hover|250M|250,000,000}} [[honey]]
+|[[File:Gold star.png|40px]] Gold Star Amulet
+|-
+|30 [[Gifted Bee]] types discovered, costs {{Hover|1B|1,000,000,000}} [[honey]]
+|[[File:Diamond star.png|40px]] Diamond Star Amulet
+|-
+|40 [[Gifted Bee]] types discovered, costs {{Hover|10B|10,000,000,000}} [[honey]] and an option to spend {{Hover|500B|500,000,000,000}} honey for guaranteed two [[Passive Abilities]]
+|[[File:Supremeicon.png|40px]] Supreme Star Amulet
+|}
+
+== Possible Buffs and Passives ==
+{{Redirect|For more information on how amulets generate, see [[Amulet#Generation]].}}
+{{Tabber
+|Bronze Star Amulet|
+[[File:Bronze star.png|thumb|100x100px|right|The icon for the Bronze Star Amulet.]]
+{{#invoke:Amulet Stats|main|GetAmuletGeneralTable|Bronze Star Amulet}}
+
+The tables below give the percentage of a certain stat on the amulet having strength within a specific range, at a few quality milestones. To see the percentage of a certain stat having a specific strength value, see [[Star Amulet/Probability#Bronze Star Amulet|the designated subpage]].
+
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Bronze Star Amulet|true}}
+|Silver Star Amulet|
+[[File:Silver Star Amulet.png|thumb|100x100px|right|The icon for the Silver Star Amulet.]]
+{{#invoke:Amulet Stats|main|GetAmuletGeneralTable|Silver Star Amulet}}
+
+The tables below give the percentage of a certain stat on the amulet having strength within a specific range, at a few quality milestones. To see the percentage of a certain stat having a specific strength value, see [[Star Amulet/Probability#Silver Star Amulet|the designated subpage]].
+
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Silver Star Amulet|true}}
+|Gold Star Amulet|
+[[File:Gold star.png|thumb|100x100px|right|The icon for the Gold Star Amulet.]]
+{{#invoke:Amulet Stats|main|GetAmuletGeneralTable|Gold Star Amulet}}
+
+The tables below give the percentage of a certain stat on the amulet having strength within a specific range, at a few quality milestones. To see the percentage of a certain stat having a specific strength value, see [[Star Amulet/Probability#Gold Star Amulet|the designated subpage]].
+
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Gold Star Amulet|true}}
+|Diamond Star Amulet|
+[[File:Diamond star.png|thumb|100x100px|right|The icon for the Diamond Star Amulet.]]
+{{#invoke:Amulet Stats|main|GetAmuletGeneralTable|Diamond Star Amulet}}
+
+The tables below give the percentage of a certain stat on the amulet having strength within a specific range, at a few quality milestones. To see the percentage of a certain stat having a specific strength value, see [[Star Amulet/Probability#Diamond Star Amulet|the designated subpage]].
+
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Diamond Star Amulet|true}}
+|Supreme Star Amulet|
+[[File:Supremeicon.png|thumb|100x100px|right|The icon for the Supreme Star Amulet.]]
+{{#invoke:Amulet Stats|main|GetAmuletGeneralTable|Supreme Star Amulet}}
+
+The Supreme Star Passives are the main feature of Supreme Star Amulets. There are 6 passives that the player can get, with a 1/6 chance of getting a specific one. There is also a 1/50 chance to get another passive, resulting in two passive abilities. 
+
+If the player has {{Hover|500B|500,000,000,000}} honey or more when generating an amulet, they can choose to spend that amount to guarantee a double passive. 
+
+The tables below give the percentage of a certain stat on the amulet having strength within a specific range, at a few quality milestones. To see the percentage of a certain stat having a specific strength value, see [[Star Amulet/Probability#Supreme Star Amulet|the designated subpage]]. Note that as of currently, the player can only have at most 46 discovered gifted types; the rest are only added for completion's sake.
+
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Supreme Star Amulet|true}}
+}}
+
+==Trivia==
+*The Supreme Star Amulet Generator takes the place of the original spot taken by Diamond Star Amulet Generator, only a bit more moved back.
+*The Diamond Star Amulet and Supreme Star Amulet are the only two Amulets in the game that can have or always have passive abilities on them.
+* The Diamond Star Amulet can only give 2 types of [[Passive Abilities|passive abilities]], being Guiding Star and Star Shower.
+
+*The Supreme Star Amulet is the only Star Amulet added after the original release of Star Amulets. It was introduced in the [[Updates#2020-06-06|2020-06-06 update]], while the others were released in the [[Updates#2018-07-11|2018-07-11 update]].
+**The Star Amulets used to require the gifted bee types in the player's [[hive]]. However, this was changed to only requiring discovering gifted bee types when the Supreme Star Amulet was added in the game.
+
+* The Supreme Star Amulet is the only Star Amulet that can have double passive abilities.
+
+* The Diamond Star Amulet is the only Star Amulet that has received a buff after its release.
+** In the [[Updates#2020-06-06|2020-06-06 update]], Diamond Star Amulets got a 1/100 chance of getting a passive when generated.
+
+*The summoned Gummy Star/Pop Star/Scorching Star rotates counterclockwise around the player.
+*The background audio of Supreme Star Amulet passive abilities plays 3 times for Gummy and Scorching star, 1.5 times for Pop star and 7 times for Star Saw.
+
+* An [[Ant Pass]] token is located behind the Supreme Star Amulet Generator.
+** It used to be behind the Diamond Star Amulet Generator before the Supreme Star Amulet Generator took its place.
+
+* The Star Shower passive functions similarly to [[Science Bear|Science Bear's]] [[Beesmas Lights]].
+*The audio for obtaining a Star Amulet was the same audio for completing the [[Ready Player Two]] ROBLOX event (if the player has ALL the event badges).
+*When the Star Shower Passive is activated, the big star that indicates the area that the stars will fall has a slightly stretched top.
+*If a player dies while Scorching Star, Pop Star, or Gummy Star is active, the star will continue to hover wherever the player dies. It will be without the star's model and will not follow the player, but it will still play its tune. It will also continue giving the buffs that the passive grants.
+**In some cases, if the player has activated Pop Star and reaches the time limit, sometimes it will activate another Pop Star buff. However, it won't count the number of popped bubbles.
+*If the player has between 490 billion and 500 billion honey, it is still possible to buy the offer of granting a guaranteed double passive on a Supreme Star Amulet, costing only 490 billion.
+*The Diamond Star Amulet has a 1/1,000,000 chance of giving a Star Cub Skin.
+
+{{Items}}
+[[Category:Amulet]]
+[[Category:Accessories]]
+[[zh-tw:星星護符]]

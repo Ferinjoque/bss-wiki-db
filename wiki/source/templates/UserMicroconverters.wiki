@@ -1,0 +1,23 @@
+<infobox>
+  <title source="title1"/>
+  <image source="image1">
+    <caption source="caption1"/>
+  </image>
+</infobox>
+<noinclude>
+Example usage:
+<pre>
+{{UserMicroconverters
+
+  | title1=Example
+
+  | image1=Example
+
+  | caption1=Example
+
+}}
+</pre>
+<templatedata>
+{"params":{"title1":{"suggested":true},"image1":{"suggested":true},"caption1":{"suggested":true}},"sets":[],"maps":{}}
+</templatedata>
+</noinclude>

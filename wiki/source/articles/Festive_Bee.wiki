@@ -1,0 +1,83 @@
+{{Bee
+|color = Red
+|rarity = Event
+|image-orig = Festive Bee.png
+|image-gifted = FestiveBee Gifted.png
+|description = A jolly bee who loves giving gifts! It's purely motivated by the joy of others.
+|energy = 20
+|speed = 16.1
+|attack = 1
+|skincolor1 = #ad2222
+|skincolor2 = #227d3d
+|skincolor3 = #ad2222
+}}'''Festive Bee''' is a [[:Category:Red|Red]] [[Bees/Event|Event bee]]. It can be purchased in the [[Ticket Tent]] for {{Cost|Ticket|500}}.
+
+Like all other Event bees, this bee does not have a favorite treat, and the only way to make it gifted is by feeding it a {{Cost|Star Treat|4=0}}, {{Cost|Gingerbread Bear}} or {{Cost|Aged Gingerbread Bear}}.
+
+Festive Bee likes the [[Mountain Top Field]], [[Mushroom Field]], and the [[Pine Tree Forest]]. It dislikes the [[Blue Flower Field]].
+
+== Stats ==
+* Collects 40 [[Pollen]] in 4 seconds.
+* Makes 150 [[Honey]] in 1 second.
+* +20% [[Stats#Speed|Movespeed]], +30 [[Stats#Gather Amount|Gather Amount]], +70 [[System Page#Convert Amount|Convert Amount]], +75% [[System Page#Convert Rate|Convert Speed]].
+* 🌟 [[Gifted Bee|Gifted Hive Bonus]]: x1.25 [[System Page#Convert Rate At Hive|Convert Rate at Hive]]
+
+=== Abilities ===
+* '''[[Ability Tokens#Festive Gift|[Festive Gift]]]''': Grants random gifts including [[Treats]], honey, and "[[Ability Tokens#Festive Blessing|Festive Blessing]]" to all players on the server. Gifts are improved with [[Level]]. A message will appear saying "<span style="background:red;color:white">🎁 Festive Gifts from [Player's Display Name]! 🎁</span>". If Gifted, can grant rarer gifts and "[[Ability Tokens#Beesmas Cheer|Beesmas Cheer]]".
+* '''[[Ability Tokens#Mark|[Honey Mark]]]'''  : Marks a random area on the [[Fields|field]] for 7 seconds (+0.2s per level) that grants 2 Conversion Links and x1.25 Convert Rate while you stand in it. Stacks up to 3 times.
+* '''[[Ability Tokens#Bomb|[Red Bomb+]]]''': Collects 10 pollen from 29 surrounding red [[Flowers]] (+10% pollen per level). You can combo with other bombs to increase power.
+
+{{Stat|pollen = 40|pollentime = 4|color = red|honey = 150|honeytime = 1|rarity = event}}
+
+== Gallery ==
+<gallery>
+FestiveFaceOutline.png|Festive Bee's face.
+FestiveIcon.png|Festive Bee's ungifted & gifted icon.
+RobloxScreenShot20181221 085755690 (2).png|Gifted Festive Bee's hive slot.
+2x event.PNG|Festive Bee in the 2x Event Beesmas Event icon.
+Fbpbss.png|1st Edition Festive Bee in the Festive Bee pack.
+Festiveossas.png|Festive Bee on top of the Ticket Tent.
+Festive.PNG.png|1st Edition Festive Bee.
+Festive but with bear.png|Festive Bee alongside Bee Bear, Puppy Bee, and the Gingerbread Cub Buddy.
+Gifted 1st.PNG|1st Edition Gifted Festive Bee.
+RobloxScreenShot20210211 140532300 (2).png|Festive Bee wearing a Festive Wreath.
+File:Festive Gift Token Repicture.png|Festive Gift token.
+File:Festive Gift Token on a Field.png|A Festive Gift token on a field.
+File:Festive Mark.png|Festive Mark token.
+File:Festive Mark Image.jpg|An active Festive Mark on a field.
+File:Hivesticker flying festive bee.png|The Flying Festive Bee [[Sticker]].
+</gallery>
+
+== Trivia ==
+* When Festive Bee's egg was moved to the [[Ticket Tent]], it replaced [[Gummy Bee]]'s spot.
+* This was the third Event bee to have ability tokens that can be summoned by non-Event bees (Honey Mark and Red Bomb+), the first being [[Photon Bee]] ([[Ability Token#Haste|Haste]]) and the second being [[Vicious Bee]] (Blue Bomb+).
+* Festive Bee likes the [[Pine Tree Forest]]. This is a reference due to most Christmas trees being pine trees.
+** This also makes it the only red bee to like this field.
+* Festive Bee, [[Buoyant Bee]], and [[Digital Bee]] are the only bees that can apply buffs to the entire server. (More specifically, Festive Gifts, Balloon Parties, and Field Corruption respectively.)
+* Festive Bee, [[Rage Bee]] and [[Spicy Bee]] are the only red bees to produce tokens that don't give primary benefit to only red (Festive Bee yields Honey Mark tokens and both Rage Bee and Spicy Bee yield [[Ability Tokens#Rage|Rage]] tokens).
+* This was the second bee available to be bought for Robux, the first being [[Bear Bee]].
+** However, this was the first bee to be obtainable through both [[quests]] and Robux; and the second bee to be obtained through quests overall, the first being Gummy Bee.
+* When Festive Gift activates, it plays the first few notes from the classic Christmas song "[[Wikipedia:Deck the Halls|Deck the Halls]]". 
+** The first 8 notes play when collecting the Festive Gift token; the next 5 notes play when collecting the Festive Blessing token; and the last 4 notes of the phrase play when collecting the Beesmas Cheer token.
+* A [[First Edition Bee|First Edition]] Festive Bee's flag is offset and is placed behind where it normally is to make room for the bee's bow.
+* Due to a bug, Festive Bees obtained from the Ticket Tent before the [[Updates#2019-09-28|2019-09-28 Update]] might have received a First Edition Flag in that update despite not being a true First Edition Bee.
+* It was the only Event bee that could have been obtained in two different ways (excluding Robux packs) at the same time: The Festive Present next to Bee Bear and in the Ticket Tent for 500 tickets during Beesmas 2019.
+* Festive Bee, along with [[Windy Bee]], are the only bees with tinted wings when not gifted. 
+**Additionally, they are the only two bees to maintain their base body color between non-gifted and gifted forms.
+* Festive Bee is the only bee to have identical bee icons for both their non-gifted and gifted icons variants.
+* Bee Bear's Festive Bee is female.
+** Festive Bee was obtainable during the first three Beesmas events with means besides tickets.
+** It could be obtained during [[:Category:Beesmas|Beesmas 2018]] by completing the Bee Bear questline or by purchasing the Festive Bee Pack for {{Cost|Robux|1,600}} in the [[Robux Shop]].
+** It could have been obtained through the [[Ornament Presents|Festive Present]], in the Beesmas 2019 Event. If the player already had Festive Bee, they would instead get {{Cost|Ticket|500}}.
+** In Beesmas 2020, Festive Bee could've been obtained after finishing Bee Bear's first questline. If the player already had a Festive Bee, they were awarded {{Cost|Ticket|500}} instead.
+* Festive Bee, [[Puppy Bee]], and [[Demon Bee]] are the only [[bees]] that have an exclusive [[beequip]] for themselves.
+* Festive Bee is the only non-colorless bee capable of making Mark tokens.
+* After Beesmas 2020, the models of Festive and Puppy Bee, wearing their respective exclusive beequips, were moved outside of the main map, just behind [[Commando Chick's Hideout]].
+* Festive Bee and [[Riley Bee]] are the only red bees to like three fields.
+* Festive bee is the only bee to have a [[:Category:Beesmas|Beesmas]]-exclusive [[sticker]].
+
+{{BeeNav}}
+[[Category:Bees]]
+[[Category:Red]]
+[[Category:Event]]
+[[zh-tw:歡樂蜂]]

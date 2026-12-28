@@ -1,0 +1,79 @@
+{{Datamined|Shell Amulet's possible stats and relevant information.|December 19th, 2024}}
+{{tocright}}
+The '''Shell Amulet''' is an [[amulet]] given by defeating the [[Stump Snail]] in the [[Stump Field]]. The amulet's tier varies, with higher tiers being unlocked once the player reaches a certain amount of Stump Snail defeats.
+
+The amulets grant buffs to the owner and always increase [[goo]] and [[Stump Field]] pollen as they go up a tier. Higher tier amulets grant more and better buffs. 
+
+The chance of getting an amulet of a higher tier and the quality of the amulet increases linearly with the number of Stump Snail kills up to an unknown number, where its quality is maxed.
+
+==Requirement(s)==
+<!-- is this table accurate? -->
+{| class="sortable fandom-table"
+!Requirement(s)
+!Amulet
+|-
+|At least 1 [[Stump Snail]] defeat
+|[[File:BronzeShell.png|40px]] Bronze Shell Amulet
+|-
+|At least 1 [[Stump Snail]] defeat
+|[[File:SilverShell.png|40px]] Silver Shell Amulet
+|-
+|At least 5 [[Stump Snail]] defeats
+|[[File:GoldShell.png|40px]] Gold Shell Amulet
+|-
+|At least 7 [[Stump Snail]] defeats
+|[[File:DiamondShell.png|40px]] Diamond Shell Amulet
+|-
+|At least 15 [[Stump Snail]] defeats
+|[[File:SupremeShell.png|40px]] Supreme Shell Amulet
+|}
+
+== Possible Buffs ==
+{{Redirect|For more information on how amulets generate, see [[Amulet#Generation]].}}
+
+{{Tabber
+|Bronze Shell Amulet|
+[[File:BronzeShell.png|thumb|right|The icon for the Bronze Shell Amulet.]]
+{{#invoke:Amulet Stats|main|GetAmuletGeneralTable|Bronze Shell Amulet}}
+
+The tables below give the percentage of a certain stat on the amulet having strength within a specific range, at a few quality milestones. To see the percentage of a certain stat having a specific strength value, see [[Shell Amulet/Probability#Bronze Shell Amulet|the designated subpage]].
+
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Bronze Shell Amulet|true}}
+|Silver Shell Amulet|
+[[File:SilverShell.png|thumb|right|The icon for the Silver Shell Amulet.]]
+{{#invoke:Amulet Stats|main|GetAmuletGeneralTable|Silver Shell Amulet}}
+
+The tables below give the percentage of a certain stat on the amulet having strength within a specific range, at a few quality milestones. To see the percentage of a certain stat having a specific strength value, see [[Shell Amulet/Probability#Silver Shell Amulet|the designated subpage]].
+
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Silver Shell Amulet|true}}
+|Gold Shell Amulet|
+[[File:GoldShell.png|thumb|right|The icon for the Gold Shell Amulet.]]
+{{#invoke:Amulet Stats|main|GetAmuletGeneralTable|Gold Shell Amulet}}
+
+The tables below give the percentage of a certain stat on the amulet having strength within a specific range, at a few quality milestones. To see the percentage of a certain stat having a specific strength value, see [[Shell Amulet/Probability#Gold Shell Amulet|the designated subpage]].
+
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Gold Shell Amulet|true}}
+|Diamond Shell Amulet|
+[[File:DiamondShell.png|thumb|right|The icon for the Diamond Shell Amulet.]]
+{{#invoke:Amulet Stats|main|GetAmuletGeneralTable|Diamond Shell Amulet}}
+
+The tables below give the percentage of a certain stat on the amulet having strength within a specific range, at a few quality milestones. To see the percentage of a certain stat having a specific strength value, see [[Shell Amulet/Probability#Diamond Shell Amulet|the designated subpage]].
+
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Diamond Shell Amulet|true}}
+|Supreme Shell Amulet|
+[[File:SupremeShell.png|thumb|right|The icon for the Supreme Shell Amulet.]]
+{{#invoke:Amulet Stats|main|GetAmuletGeneralTable|Supreme Shell Amulet}}
+
+The tables below give the percentage of a certain stat on the amulet having strength within a specific range, at a few quality milestones. To see the percentage of a certain stat having a specific strength value, see [[Shell Amulet/Probability#Supreme Star Amulet|the designated subpage]].
+
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Supreme Shell Amulet|true}}
+}}
+
+==Trivia==
+
+*The Shell Amulet is the second amulet to be dropped by a mob with the first amulet being the [[King Beetle Amulet]] which is dropped by [[King Beetle]].
+*The Shell Amulet is the only amulet to boost [[goo]].
+**It is also the only amulet to boost [[System Page#Goo Conversion|goo conversion]] and [[System Page#Defense|defense]].
+{{Items}}
+[[Category:Amulet]]
+[[Category:Accessories]]

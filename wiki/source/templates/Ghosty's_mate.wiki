@@ -1,0 +1,8 @@
+<div align=center; style="background: linear-gradient(45deg, white, lightorange, darkblue, blue); padding: 20px; border-radius: 10px; border: solid 10px Orange; color: blue; text-shadow: 0 0 10px Orange; font-weight: bold; font-size: 130%;">
+
+<span style="font-size: 200%; font-family: 'Albertus';"> Ghosty's mate! </span>
+
+[[File:Ghosty_.png|thumb|107px]]
+Hello! If you have this badge then technically you are my friend! congrats! If you have this badge you are now part of the ghost squad!
+
+</div>

@@ -1,0 +1,173 @@
+[[File:Quest Completion.png|thumb|The exclamation mark that appears when a quest giver has a quest ready to complete or give out.]]
+'''Quest Givers''' are interactive [[:Category:NPC|NPC]] characters who give [[quests]] to the player to complete. In return, they give various rewards upon completion. There are a total of 13 quest givers in-game, excluding traveling quest givers.
+
+When the player receives a quest from a quest giver, the following audio plays: [[File:Queststart.ogg]]
+
+When the player completes a quest in a main questline, a message will appear, stating:
+
+{{Notification||{{Emoji|Check}}{Name of quest} is ready for {Quest Giver}!}}
+
+If the player completes a repeatable quest, a message will appear, stating:
+
+{{Notification||{{Emoji|Check}}{Name of quest} is ready to turn in!}}
+
+Along with this message, the following sound effect is also played:
+
+[[File:Ring.ogg]]
+
+This is to remind the player to go to the quest giver to claim their rewards. The message will also appear again whenever the player rejoins the game if they had not turned it in before.
+
+When the player hands in a quest to a quest giver, a message will appear stating:
+
+{{Notification||{{Emoji|Check}}{Name of quest} Complete!}}
+
+Afterwards, the following audio plays:
+
+[[File:Questend.ogg]]
+
+== Permanent NPCs ==
+
+{| class="article-table"
+|-
+! scope="col" |'''Quest Giver'''
+! scope="col" |'''Location'''
+! scope="col" |'''Requirement(s)'''
+|-
+|[[Black Bear]]
+|Near the [[Sunflower Field]], [[Ticket Tent]], [[Red Cannon]], and [[Red HQ]].
+|None
+|-
+|[[Brown Bear]]
+|Near the [[Clover Field]], [[Wealth Clock]], [[Honeystorm|Honeystorm Summoner]], and [[Blue HQ]].
+|None
+|-
+|[[Mother Bear]]
+|Near the Sunflower Field and [[Treat Shop]].
+|None
+|-
+|[[Panda Bear]]
+|Near the [[Bamboo Field]], [[Gumdrop Shop]], and the [[Global Top Battlers|Global Top Battlers Leaderboard]].
+|5 Bees
+|-
+|[[Science Bear]]
+|Near the [[Yellow Cannon]].
+|10 Bees
+|-
+|[[Dapper Bear]]
+|Inside of [[Dapper Bear’s Shop]].
+|10 Bees + [[Propeller Hat]] + [[Hiking Boots]] (or better)
+|-
+|[[Honey Bee (NPC)|Honey Bee]]
+|On the rock near the [[Pine Tree Forest]].
+|15 Bees
+|-
+|[[Polar Bear]]
+|Above the [[Cactus Field]] and [[Werewolf's Cave]].
+|15 Bees
+|-
+|[[Robo Bear]]
+|Behind of the [[Rose Field]].
+|15 Bees
+|-
+|[[Gifted Riley Bee]]
+|In the [[Red HQ]] and near the [[Top Riley Bee Helpers|Top Riley Bee Helpers Leaderboard]].
+|15 Bees + 4 Red Bee Types Discovered + [[Translator]]
+|-
+|[[Gifted Bucko Bee]]
+|Inside the [[Blue HQ]] on the second floor and near the [[Top Bucko Bee Helpers|Top Bucko Bee Helpers Leaderboard]].
+|4 Blue Bee Types Discovered + [[Translator]]
+|-
+|[[Stick Bug]]
+|On top of the largest mushroom in the [[Mushroom Field]].
+|[[Translator]]
+|-
+|[[Sticker-Seeker Quest Machine]]
+|In the [[Hive Hub]].
+|15 Bees + [[Sticker-Seeker]]
+|-
+|[[Onett]]
+|Past the [[Bear Gate]].
+|30 Bees
+|-
+|[[Spirit Bear]]
+|Near the [[Coconut Field]] and [[Pepper Patch]].
+|35 Bees
+|}
+
+== Traveling/Other NPCs ==
+
+Traveling NPCs are NPCs who have made appearances as quest givers in certain updates before being removed again. They may return in succeeding updates.
+
+{| class="article-table"
+|-
+! scope="col" |'''Quest Giver'''
+! scope="col" |'''Location'''
+! scope="col" |'''Requirement(s)'''
+! scope="col" |'''Visiting Dates'''
+|-
+|[[Sun Bear]]
+|Near the [[Noob Shop]], [[Honey Dispenser]], and [[Ant Challenge]]. (first four visits)
+Near the [[Basic Egg Shop]] / In front of the Sunflower Field(fifth visit)
+|None
+|2018-04-27 - 2018-05-13 (First visit).
+
+
+2018-09-10 - 2018-10-08 (Second visit).
+
+2019-09-28 - 2019-10-28 (Third visit).
+
+2020-04-06 - 2020-05-21 (Fourth visit).
+
+2024-08-01 - 2025-04-30 (Fifth visit).
+|-
+|[[Gummy Bear]]
+|Near the Noob Shop, Honey Dispenser, and [[Gummy Cannon]].(During Goo Event)
+Gummy Lair (Current Location for Beesmas quests)
+|20 Bees + Goo Badge - Hotshot
+|2018-05-26 - 2018-06-24
+Present (Permanent)
+|-
+|[[Bee Bear]]
+|Near the Noob Shop, Honey Dispenser, and Ant Challenge. (First visit).
+Next to the [[All-Time Top Honeymakers]] leaderboard (Second visit onwards).
+|None
+|2018-12-19 - 2019-02-01 (First visit).
+
+
+2019-12-21 - 2020-02-10 (Second visit).
+
+2020-12-25 - 2021-03-01 (Third visit).
+
+2021-12-26 - 2022-04-01 (Fourth visit).
+
+2022-12-26 - 2023-05-07 (Fifth visit).
+
+2024-07-16 - 2024-10-28 (Sixth visit).
+
+2024-12-17 - 2025-04-30 (Seventh visit).
+
+2025-12-25 - 2026-06-08 (Eighth visit).
+|-
+|[[Bubble Bee Man]]
+|
+First encounter: Near the [[Global Top Battlers Leaderboard]], [[Bamboo Field]], and [[Panda Bear]].
+
+Second encounter: Past the [[Bear Gate]] and the [[Obstacle Courses#30 Bee Zone Obby|Moon Obby]].
+|
+First encounter: 5 Bees
+
+Second encounter: 30 Bees
+|
+2018-12-19 - 2019-12-21 (Behind Top Battlers Leaderboard)
+
+2019-12-21 – Present (In 30 Bee Zone)
+|-
+|[[Egg Hunt Info]]
+|Near the Noob Shop, Honey Dispenser, and Ant Challenge.
+|None
+|2019-04-17 - 2019-05-13
+|}
+
+[[Category:Bears]]
+[[Category:Quest Bees]]
+[[Category:NPC]]

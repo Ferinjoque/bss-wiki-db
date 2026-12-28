@@ -1,0 +1,77 @@
+{| class="infobox" style="font-size:12px; color:white; width:300px; background:#a58b59;padding:0; border:none; color:#FFF;"
+|-
+|colspan=2 style="background-color:#684a12; font-size:2vh; text-align: center; padding: 15px 0; color:#FFF"|'''{{PAGENAME}}'''
+|-
+| colspan="2"|<center> [[File:{{{image}}}|150px]]</center>
+|-
+|colspan=2 style="background-color:#684a12; text-align:center"|Overview
+|-
+| style="padding-left:5px;"|Species
+|{{{type}}}
+|-
+| style="padding-left:5px;"|Location
+|{{{location}}}
+|-
+|style="padding-left:5px;"|Bee Prerequisites
+|{{{bees}}} {{#switch:{{{bees}}}|#Default=bees|none|None|no|No|0|n= }}
+|-
+|colspan=2 style="background-color:#684a12; text-align:center"|Color Scheme
+|-
+|colspan=2|
+<table>
+    <tr>
+<!--1-->    <td><div style="background:{{{basecolor1|#FFF}}}; padding:{{#switch:{{{basecoloramount|2}}}|#Default=50|2=25}}px 70px; color:#000; border-radius:10px 10px 0 0"> </div>
+{{#switch:{{{basecoloramount|2}}}|#Default= |2=<div style="background:{{{basecolor2|#000}}}; padding:25px 70px; color:#000;"> </div>}}
+        <div style="background:#FFF; padding:5px 0 {{#switch:{{{basecoloramount|2}}}|#Default=20|2=5}}px 10px; color:#000; margin:0 auto; border-radius:0 0 10px 10px">
+<p style="margin:0 auto; font-weight:700; font-size:150%; font-family:Source Sans Pro">Fur</p>
+<p style="margin:0 auto;font-size: 90%; height: 15px; line-height: 150%;">{{{basecolor1|#FFF}}}</p>
+{{#switch:{{{basecoloramount|2}}}|#Default= |2=<p style="margin:0 auto;font-size: 90%;height: 15px; line-height: 100%;">{{{basecolor2|#000}}}</p>}}</div>
+
+<!--2-->    <td><div style="background:{{#switch:{{{shadecoloramount|2}}}|#Default={{{shadecolor1|#FFF}}}|2=linear-gradient(to bottom, {{{shadecolor1|#FFF}}} 15%, {{{shadecolor2|#000}}} 85%)}}; padding:50px 70px; color:#000; border-radius:10px 10px 0 0"> </div>
+        <div style="background:#FFF; padding:5px 0 {{#switch:{{{shadecoloramount|2}}}|#Default=20|2=5}}px 10px; color:#000; margin:0 auto; border-radius:0 0 10px 10px">
+<p style="margin:0 auto; font-weight:700; font-size:150%; font-family:Source Sans Pro">Fur Shade{{#switch:{{{shadecoloramount|2}}}|#Default= |2=s}}</p>
+<p style="margin:0 auto;font-size: 90%;height: 15px; line-height: 150%;">{{{shadecolor1|#FFF}}}</p>
+{{#switch:{{{shadecoloramount|2}}}|#Default= |2=<p style="margin:0 auto;font-size: 90%;height: 15px; line-height: 100%;">{{{shadecolor2|#000}}}</p>}}
+        </div>
+    </tr>
+    <tr>
+<!--3-->    <td><div style="background:{{#switch:{{{snoutcoloramount|2}}}|#Default={{{snoutcolor1|#FFF}}}|2=linear-gradient(to bottom, {{{snoutcolor1|#FFF}}} 15%, {{{snoutcolor2|#000}}} 85%)}}; padding:50px 70px; color:#000; border-radius:10px 10px 0 0"> </div>
+        <div style="background:#FFF; padding:5px 0 {{#switch:{{{snoutcoloramount|2}}}|#Default=20|2=5}}px 10px; color:#000; margin:0 auto; border-radius:0 0 10px 10px">
+<p style="margin:0 auto; font-weight:700; font-size:150%; font-family:Source Sans Pro">Snout</p>
+<p style="margin:0 auto;font-size: 90%;height: 15px; line-height: 150%;">{{{snoutcolor1|#FFF}}}</p>
+{{#switch:{{{snoutcoloramount|2}}}|#Default= |2=<p style="margin:0 auto;font-size: 90%;height: 15px; line-height: 100%;">{{{snoutcolor2|#000}}}</p>}}
+        </div>
+<!--4-->    <td><div style="background:{{{torsocolor1|#FFF}}}; padding:{{#switch:{{{torsocoloramount|2}}}|#Default=50|2=25}}px 70px; color:#000; border-radius:10px 10px 0 0"> </div>
+{{#switch:{{{torsocoloramount|2}}}|#Default= |2=<div style="background:{{{torsocolor2|#000}}}; padding:25px 70px; color:#000;"> </div>}}
+        <div style="background:#FFF; padding:5px 0 {{#switch:{{{torsocoloramount|2}}}|#Default=20|2=5}}px 10px; color:#000; margin:0 auto; border-radius:0 0 10px 10px">
+<p style="margin:0 auto; font-weight:700; font-size:150%; font-family:Source Sans Pro">Torso</p>
+<p style="margin:0 auto;font-size: 90%; height: 15px; line-height: 150%;">{{{torsocolor1|#FFF}}}</p>
+{{#switch:{{{torsocoloramount|2}}}|#Default= |2=<p style="margin:0 auto;font-size: 90%;height: 15px; line-height: 100%;">{{{torsocolor2|#000}}}</p>}}</div>
+    </tr>
+    <tr>
+                <td><div style="background:{{{armscolor|#FFF}}}; padding:50px 70px; color:#000; border-radius:10px 10px 0 0"> </div>
+<!--5-->    <div style="background:#FFF; padding:5px 0 20px 10px; color:#000; margin:0 auto; border-radius:0 0 10px 10px">
+<p style="margin:0 auto; font-weight:700; font-size:150%; font-family:Source Sans Pro">Arms</p>
+<p style="margin:0 auto;font-size: 90%;height: 15px; line-height: 150%;">{{{armscolor|#FFF}}}</p>
+        </div>
+                <td><div style="background:{{{legscolor|#FFF}}}; padding:50px 70px; color:#000; border-radius:10px 10px 0 0"> </div>
+<!--6-->    <div style="background:#FFF; padding:5px 0 20px 10px; color:#000; margin:0 auto; border-radius:0 0 10px 10px">
+<p style="margin:0 auto; font-weight:700; font-size:150%; font-family:Source Sans Pro">Legs</p>
+<p style="margin:0 auto;font-size: 90%;height: 15px; line-height: 150%;">{{{legscolor|#FFF}}}</p>
+        </div>
+    </tr>
+    <tr>
+<!--7-->    {{#switch:{{{enableother|no}}}|y|yes=<td><div style="background:{{{othercolor1|#FFF}}}; padding:{{#switch:{{{othercoloramount|2}}}|#Default=50|2=25}}px 70px; color:#000; border-radius:10px 10px 0 0"> </div>
+{{#switch:{{{othercoloramount|2}}}|#Default= |2=<div style="background:{{{othercolor2|#000}}}; padding:25px 70px; color:#000;"> </div>}}
+        <div style="background:#FFF; padding:5px 0 {{#switch:{{{othercoloramount|2}}}|#Default=20|2=5}}px 10px; color:#000; margin:0 auto; border-radius:0 0 10px 10px">
+<p style="margin:0 auto; font-weight:700; font-size:150%; font-family:Source Sans Pro">{{{othername|Other}}}</p>
+<p style="margin:0 auto;font-size: 90%; height: 15px; line-height: 150%;">{{{othercolor1|#FFF}}}</p>
+{{#switch:{{{othercoloramount|2}}}|#Default= |2=<p style="margin:0 auto;font-size: 90%;height: 15px; line-height: 100%;">{{{othercolor2|#000}}}</p>}}</div>|#Default= }}
+    </tr>
+</table>
+|}<includeonly>{{#ifeq:{{NAMESPACE}}|{{ns:0}}|[[Category:NPC]][[Category:Bears]]}}</includeonly>
+<noinclude>
+{{Documentation}}
+[[Category:Templates]]
+[[Category:Templates_used_on_any_main_page]]
+</noinclude>

@@ -1,0 +1,36 @@
+<center>'''Usage'''<br>
+Remember, parameters are '''character-sensitive'''. </center>
+{| class=wikitable width=100% align=center
+!Parameter
+!Accepted Inputs
+!Definition
+|-
+|image
+|image file
+|Shows brief image of the field
+|-
+|fieldcolor
+|White, Red, Blue, Assorted
+|Color type of the field. It can be classified if the flower color is dominant (for red and blue fields, it can be classified if there are no opposite flower color on the field).
+|-
+|bees
+|any number, none
+|Shows number of bees required to go to the field.
+|-
+|width
+|number
+|Displays width of field. Also used to calculate flower count. The dimensions are always based on direction where the mountain is seen (away from the hives). This means, the hill is directing north, while the hives are directing south. 
+|-
+|height
+|number
+|Displays width of field. Also used to calculate flower count. The dimensions are always based on direction where the mountain is seen (away from the hives). This means, the hill is directing north, while the hives are directing south.
+|-
+|flowercount
+|number
+|Displays total amount of flowers. Only needed for non-rectangular fields.
+|}
+<br>
+<center>'''Flower Dimensions'''<br>
+The actual flower count is multiplied by length and width, where height=length. On other table that is shown on the page is either miscounted, or not completely counted because of the props (such as giant strawberries at the Strawberry Field) at the field. 
+
+The props do not remove the flowers but obstruct them. And because of that, the editors failed to find what type and size of the flower is. </center>

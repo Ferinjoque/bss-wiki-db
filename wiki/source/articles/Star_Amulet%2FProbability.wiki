@@ -1,0 +1,16 @@
+The tables below give the percentage of a certain stat having a specific strength value, at as many quality milestones as possible. Due to the size of the tables affecting readability, it has been moved to a separate subpage.
+
+== Bronze Star Amulet ==
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Bronze Star Amulet|false}}
+
+== Silver Star Amulet ==
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Silver Star Amulet|false}}
+
+== Gold Star Amulet ==
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Gold Star Amulet|false}}
+
+== Diamond Star Amulet ==
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Diamond Star Amulet|false}}
+
+== Supreme Star Amulet ==
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Supreme Star Amulet|false}}

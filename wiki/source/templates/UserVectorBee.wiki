@@ -1,0 +1,5 @@
+{| class="userboxitem" style="border: 1px solid black;background: gray; {{#switch:{{{moz|yes}}}|yes={{roundy|20px}}|no=}}" cellspacing="0" cellpadding="0"
+! style="background: green;{{#switch:{{{moz|yes}}}|yes={{roundy|60px}}|no=}}" | [[File:VectorBee_Gifted.png|40px]]
+| style=" color: black;" |  This user is a fan of '''''[[Vector Bee]]'''''.
+|}
+<noinclude>[[Category:Templates]][[Category:Userboxes]]</noinclude>

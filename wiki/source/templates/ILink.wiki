@@ -1,0 +1,6 @@
+[[File:{{{1|Honey}}}.png|{{{px|25}}}px|link={{{link|{{{1|Honey}}}}}}]] [[{{#if:{{{link|}}}<!--
+-->|{{{link}}}{{!}}{{{2|{{{1|Honey}}}}}}<!--
+-->|{{{2|{{{1|Honey}}}}}}}}]]<noinclude>
+[[Category:Templates]]
+[[Category:Templates_used_on_any_main_page]]
+</noinclude>

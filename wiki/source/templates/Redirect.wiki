@@ -1,0 +1,14 @@
+<templatestyles src="Template:Redirect/styles.css" />
+<span class="redirect-template-default">''{{{1|{{{Text|Not to be confused with [[Template:Redirect]].}}}}}}''</span><noinclude>
+
+Not to be confused with #REDIRECT or redirect pages. Also, use [[Template:Main]] when applicable.
+Please note that this template may be useless but mostly serves to standardize "Not to be confused with…" text formatting.
+
+The inputs are as follows:
+
+<code><nowiki>{{ Redirect | <Text> }}</nowiki></code>
+
+Text uses the "1" input or the "Text" input
+[[Category:Templates]]
+[[Category:Templates used on any main page]]
+</noinclude>

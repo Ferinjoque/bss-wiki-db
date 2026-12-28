@@ -1,0 +1,19 @@
+<div class="mw-collapsible {{#switch:{{{StartBox}}}|0=mw-collapsed|1=|#Default=}}" id="mw-customcollapsible-MAZE-{{{X}}}-{{{Y}}}">
+<div style="float:left">
+<div style="background:black;width:50px;height:50px;border:solid 2px gray;"></div>
+<div {{#switch:{{{Left}}}|1=class="mw-customtoggle-MAZE-{{{X}}}-{{{Y}}} mw-customtoggle-MAZE-{{{X}}}-{{#expr: {{{Y}}} - 1 }}"|0=|#Default=class="mw-customtoggle-MAZE-{{{X}}}-{{{Y}}} mw-customtoggle-MAZE-{{{X}}}-{{#expr: {{{Y}}} - 1 }}"}} style="background:{{#switch:{{{Left}}}|F=linear-gradient(180deg, black 50%, white 50%) |1=white|0=black|#Default=white}};width:50px;height:50px;border:solid 2px gray;"></div>
+<div style="background:black;width:50px;height:50px;border:solid 2px gray;"></div>
+</div>
+<div style="float:left">
+<div {{#switch:{{{Up}}}|1=class="mw-customtoggle-MAZE-{{{X}}}-{{{Y}}} mw-customtoggle-MAZE-{{#expr: {{{X}}} - 1 }}-{{{Y}}}"|0=|#Default=class="mw-customtoggle-MAZE-{{{X}}}-{{{Y}}} mw-customtoggle-MAZE-{{#expr: {{{X}}} - 1 }}-{{{Y}}}"}} style="background:{{#switch:{{{Up}}}|F=linear-gradient(180deg, black 50%, white 50%) |1=white|0=black|#Default=white}};width:50px;height:50px;border:solid 2px gray;"></div>
+<div style="background:green;width:50px;height:50px;border:solid 2px gray;"></div>
+<div {{#switch:{{{Down}}}|1=class="mw-customtoggle-MAZE-{{{X}}}-{{{Y}}} mw-customtoggle-MAZE-{{#expr: {{{X}}} + 1 }}-{{{Y}}}"|0=|#Default=class="mw-customtoggle-MAZE-{{{X}}}-{{{Y}}} mw-customtoggle-MAZE-{{#expr: {{{X}}} + 1 }}-{{{Y}}}"}} style="background:{{#switch:{{{Down}}}|F=linear-gradient(180deg, black 50%, white 50%) |1=white|0=black|#Default=white}};width:50px;height:50px;border:solid 2px gray;"></div>
+</div>
+<div style="float:left">
+<div style="background:black;width:50px;height:50px;border:solid 2px gray;"></div>
+<div {{#switch:{{{Right}}}|1=class="mw-customtoggle-MAZE-{{{X}}}-{{{Y}}} mw-customtoggle-MAZE-{{{X}}}-{{#expr: {{{Y}}} + 1 }}"|0=|#Default=class="mw-customtoggle-MAZE-{{{X}}}-{{{Y}}} mw-customtoggle-MAZE-{{{X}}}-{{#expr: {{{Y}}} + 1 }}"}} style="background:{{#switch:{{{Right}}}|F=linear-gradient(180deg, black 50%, white 50%) |1=white|0=black|#Default=white}};width:50px;height:50px;border:solid 2px gray;"></div>
+<div style="background:black;width:50px;height:50px;border:solid 2px gray;"></div>
+</div>
+{{{X}}}-{{{Y}}}
+{{#ifeq:{{{EndBox}}}|1|<br> <br> <br> <br> <br> <br> <br> <br> {{{WinMessage}}}|}}
+</div>

@@ -1,0 +1,165 @@
+{{Documentation/notice}}
+;Usage:
+ {{tlx|babel|the language code|the language proficiency}}
+
+;Recognized language codes are<nowiki>:</nowiki>
+{{columns|6|
+* af
+* an
+* ar
+* ast
+* az
+* bar
+* be
+* bg
+* bn
+* bo
+* br
+* ca
+* ceb
+* cmn
+* cs
+* csb
+* cy
+* da
+* de
+* dv
+* el
+* en-gb
+* en-ph
+* en-us
+* eo
+* es
+* et
+* eu
+* ext
+* fa
+* fi
+* fil
+* fo
+* fr
+* fr-ca
+* fro
+* frr
+* fy
+* ga
+* gd
+* gl
+* gn
+* grc
+* gsw
+* gu
+* gv
+* ha
+* he
+* hes
+* hi
+* hr
+* hu
+* hy
+* id
+* io
+* is
+* it
+* ja
+* jbo
+* ka
+* kk
+* ko
+* kw
+* la
+* li
+* lt
+* lv
+* mi
+* mk
+* ml
+* mn
+* mo
+* ms
+* mz
+* m2
+* nds
+* ni
+* nl
+* nn
+* no
+* non
+* non-gut
+* nrn-ork
+* nrn-zet
+* oc
+* pl
+* ps
+* pt
+* pt-br
+* pt-pt
+* rm
+* ro
+* ru
+* sco
+* sk
+* sl
+* sli
+* so
+* sq
+* sr
+* stq
+* sv
+* szl
+* ta
+* th
+* tl
+* tlh
+* tr
+* tt
+* uk
+* ur
+* val
+* vi
+* vls
+* vmf
+* yi
+* yue
+* zh
+* zu
+* en
+}}
+;Recognized profiency levels are<nowiki>:</nowiki>
+:* '''0''' for ''does not understand'',
+:* '''1''' for ''basic'',
+:* '''2''' for ''intermediate'',
+:* '''3''' for ''advanced'',
+:* '''4''' for ''near-native'',
+:* '''5''' for ''professional'',
+:* '''N''' for ''native speaker''.
+
+{| class="wikitable"
+|+ Examples
+|-
+!Code
+!Result
+|-
+|<code>{{tlx|babel|ru|0}}</code>
+|{{babel|ru|0}}
+|-
+|<code>{{tlx|babel|fr|N}}</code>
+|{{babel|fr|N}}
+|-
+|<code>{{tlx|babel|en|2}}</code>
+|{{babel|en|2}}
+|-
+|}<includeonly>[[Category:Templates|{{PAGENAME}}]]
+
+<!-- Interlanguage links -->
+[[de:Vorlage:Babel]]
+[[es:Plantilla:Babel]]
+[[fr:Modèle:Babel]]
+[[it:Template:Babel]]
+[[ja:テンプレート:Babel]]
+[[nl:Sjabloon:Babel]]
+[[pl:Szablon:Babel]]
+[[pt:Predefinição:Babel]]
+[[vi:Bản_mẫu:Babel]]
+[[zh:Template:Babel]]
+</includeonly>

@@ -1,0 +1,9 @@
+{| style="color: #fff; background-color:#1c68355c; margin: 10px auto; border: 2px solid #ffffffd9; border-left: 15px solid #ffffffd9; border-radius: 5px"
+|-
+| style="padding-left: 10px; width: 100px; font-size: 2vh; vertical-align: middle;" | [[File:7-Pronged Cog.png|100px|link= ]]
+| style="padding: 0.25em 0.5em;" | <div style="display: flex; flex-direction: column; height: 100%; padding-right: 15px; ">'''This piece of content is unobtainable or inaccessible.'''<p style="margin: 0; color: #dbdbdb; font-size:1.5vh;">{{{1|This content can no longer be obtained or accessed but still exists in the game. This content may still be subject to updates, so feel free to edit below.}}}</p></div>
+|}
+<includeonly>[[Category:Unobtainable]]</includeonly><noinclude>
+[[Category:Templates]]
+[[Category:Notice Templates]]
+</noinclude>

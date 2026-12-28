@@ -1,0 +1,20 @@
+<span class="status helpcursor" style="font-weight: bold">{{#switch: {{lc:{{{1|{{User:{{BASEPAGENAME}}/Status}}}}}}}
+| online  = {{#if:{{{link|}}}|[[{{{link}}}|<span style="color: green"> Online</span>]] [[File:Led_green.png|20px|link={{{img_link|}}}]]
+|<span style="color: green">Online</span> [[File:Led_green.png|20px|link={{{img_link|}}}]]}}
+| around={{#if:{{{link|}}}|[[{{{link}}}|<span style="color: blue"> Around</span>]] [[File:Led_blue.png|20px|link={{{img_link|}}}]]
+|<span style="color: blue">Around</span> [[File:Led_blue.png|20px|link={{{img_link|}}}]]}}
+| busy={{#if:{{{link|}}}|[[{{{link}}}|<span style="color: orange"> Busy</span>]] [[File:Led_amber.png|20px|link={{{img_link|}}}]]
+|<span style="color: orange">Busy</span> [[File:Led_amber.png|20px|link={{{img_link|}}}]]}}
+| away={{#if:{{{link|}}}|[[{{{link}}}|<span style="color: gold">Away</span>]] [[File:Led_yellow.png|20px|link={{{img_link|}}}]]
+|<span style="color: gold">Away</span> [[File:Led_yellow.png|20px|link={{{img_link|}}}]]}}
+| offline={{#if:{{{link|}}}|[[{{{link}}}|<span style="color:red; {{#if:{{{blink|}}}||text-decoration:blink}}">Offline</span>]] [[File:Led_red.png|20px|link={{{img_link|}}}]]
+|<span style="color:red; {{#if:{{{blink|}}}||text-decoration:blink}}"> Offline</span> [[File:Led_red.png|20px|link={{{img_link|}}}]]}}
+| sleep = {{#if:{{{sleep|}}}|
+{{#if:{{{link|}}}|[[{{{link}}}|<span style="color:blue">{{{sleep}}}</span>]] [[File:Led_blue.png|20px|link={{{img_link|}}}]]
+|<span style="color:blue">{{{sleep}}}</span> [[File:Led_blue.png|20px|link={{{img_link|}}}]]}}|
+{{#if:{{{link|}}}|[[{{{link}}}|<span style="color:red; {{#if:{{{blink|}}}||text-decoration:blink}}">Sleeping</span>]] [[File:Led_red.png|20px|link={{{img_link|}}}]]
+|<span style="color:red; {{#if:{{{blink|}}}||text-decoration:blink}}"> Sleeping</span> [[File:Led_red.png|20px|link={{{img_link|}}}]]}} }}
+| [[Template:Statustop2/doc/unknown|<span style="color: gray; text-decoration: blink">Unknown</span>]] [[File:Led_grey.png|20px|link={{{img_link|}}}]]
+}}</span>
+<noinclude>{{Documentation}}
+[[Category:General wiki templates]]</noinclude>

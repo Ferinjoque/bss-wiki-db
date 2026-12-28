@@ -1,0 +1,22 @@
+{{Beequip}}
+The {{Color|Demon Talisman}} is a [[Bond|level]] 13 [[beequip]]. It has an equip limit of one. There is a red color requirement. It can only be equipped to a [[Mutation|mutated]] [[Demon Bee]].
+__TOC__
+{{clear}}
+== Possible Stats ==
+{{BeequipStatsTable}}
+== Probabilities ==
+The tables below give the probability of a stat of Demon Talisman falling within a given range, and being upgraded within a given range by a wax point. Note that only stats that have a range of base/upgrade stats are shown. 
+
+For smaller ranges, see [[/Probability|the linked subpage]].
+
+{{#invoke:Beequip Stats|main|GetProbabilityTables|Demon Talisman|true}}
+==Ways to obtain== 
+*Can be purchased from [[Dapper Bear's Shop|Dapper Bear's Beequip Shop]].
+*As a drop from the {{Cost|Heat-Treated Planter|||0}} and {{Cost|Pesticide Planter|||0}}.
+*As an exceptionally rare reward from [[Robo Bear Challenge]].
+{{Items}}
+[[Category:Beequips]]
+[[Category:Items]]
+[[Category:Inventory]]
+[[Category:Red]]
+[[zh-tw:惡魔護身符]]

@@ -1,0 +1,871 @@
+[
+[
+"Usage > Favor",
+[
+[
+"Item",
+"Favor per item"
+],
+[
+"Ticket",
+"200"
+],
+[
+"Gumdrops",
+"25"
+],
+[
+"Coconut",
+"20"
+],
+[
+"Stinger",
+"250"
+],
+[
+"Micro-Converter",
+"250"
+],
+[
+"Honeysuckle",
+"100"
+],
+[
+"Whirligig",
+"100"
+],
+[
+"Field Dice",
+"250"
+],
+[
+"Smooth Dice",
+"100-999"
+],
+[
+"Loaded Dice",
+"375-999 (Cannot determine exact favor)"
+],
+[
+"Jelly Beans",
+"25"
+],
+[
+"Red Extract",
+"500"
+],
+[
+"Blue Extract",
+"500"
+],
+[
+"Glitter",
+"2,000"
+],
+[
+"Glue",
+"2,000"
+],
+[
+"Oil",
+"500"
+],
+[
+"Enzymes",
+"500"
+],
+[
+"Tropical Drink",
+"750"
+],
+[
+"Purple Potion",
+"1,000"
+],
+[
+"Marshmallow Bee",
+"500"
+],
+[
+"Magic Bean",
+"1,000"
+],
+[
+"Festive Bean",
+"5,000"
+],
+[
+"Cloud Vial",
+"5,000"
+],
+[
+"Night Bell",
+"5,000"
+],
+[
+"Box-O-Frogs",
+"5,000"
+],
+[
+"Ant Pass",
+"250"
+],
+[
+"Treat",
+"0"
+],
+[
+"Atomic Treat",
+"50,000"
+],
+[
+"Star Treat",
+"250,000"
+],
+[
+"Sunflower Seed",
+"5"
+],
+[
+"Strawberry",
+"5"
+],
+[
+"Pineapple",
+"5"
+],
+[
+"Blueberry",
+"5"
+],
+[
+"Bitterberry",
+"50"
+],
+[
+"Neonberry",
+"50"
+],
+[
+"Moon Charm",
+"20"
+],
+[
+"Soft Wax",
+"250"
+],
+[
+"Hard Wax",
+"1,000"
+],
+[
+"Caustic Wax",
+"1000-9999 (Cannot determine exact favor)"
+],
+[
+"Swirled Wax",
+"5,000"
+],
+[
+"Turpentine",
+"<50,000"
+],
+[
+"Basic Egg",
+"1"
+],
+[
+"Silver Egg",
+"5,000"
+],
+[
+"Gold Egg",
+"10,000"
+],
+[
+"Diamond Egg",
+"20,000"
+],
+[
+"Mythic Egg",
+"50,000"
+],
+[
+"Star Egg",
+"250,000"
+],
+[
+"Gifted Silver Egg",
+"50,000"
+],
+[
+"Gifted Gold Egg",
+"100,000"
+],
+[
+"Gifted Diamond Egg",
+"100,000"
+],
+[
+"Gifted Mythic Egg",
+"250,000"
+],
+[
+"Royal Jelly",
+"0"
+],
+[
+"Star Jelly",
+"2,500"
+],
+[
+"Specific Bee Eggs",
+"250"
+]
+]
+],
+[
+"Usage > Honey",
+[
+[
+"Item",
+"Honey per item"
+],
+[
+"Tickets",
+"10,000 Honey"
+],
+[
+"Gumdrops",
+"2,000 Honey"
+],
+[
+"Coconuts",
+"100,000 Honey"
+],
+[
+"Stingers",
+"50,000 Honey"
+],
+[
+"Micro-Converters",
+"500,000 Honey"
+],
+[
+"Honeysuckles",
+"100-999 Honey"
+],
+[
+"Whirligigs",
+"25,000 Honey"
+],
+[
+"Field Dice",
+"500,000 Honey"
+],
+[
+"Smooth Dice",
+"1,500,000 Honey"
+],
+[
+"Loaded Dice",
+"5,000,000 Honey"
+],
+[
+"Jelly Beans",
+"10,000 Honey"
+],
+[
+"Red Extracts",
+"1,000,000 Honey"
+],
+[
+"Blue Extracts",
+"1,000,000 Honey"
+],
+[
+"Glitter",
+"2,500,000 Honey"
+],
+[
+"Glues",
+"2,500,000 Honey"
+],
+[
+"Oils",
+"1,000,000 Honey"
+],
+[
+"Enzymes",
+"1,000,000 Honey"
+],
+[
+"Tropical Drinks",
+"2,000,000 Honey"
+],
+[
+"Purple Potions",
+"2,000,000 Honey"
+],
+[
+"Marshmallow Bees",
+"1,000,000 Honey"
+],
+[
+"Magic Beans",
+"200,000 Honey"
+],
+[
+"Festive Beans",
+"25,000,000 Honey"
+],
+[
+"Cloud Vials",
+"1,000,000 Honey"
+],
+[
+"Night Bells",
+"1,000,000 Honey"
+],
+[
+"[Box-O-Frogs] Boxes-O-Frogs",
+"1,000,000 Honey"
+],
+[
+"Ant Passes",
+"100,000 Honey"
+],
+[
+"Treats",
+"100 Honey"
+],
+[
+"Atomic Treats",
+"5,000,000 Honey"
+],
+[
+"Star Treats",
+"10,000,000 Honey"
+],
+[
+"Sunflower Seeds",
+"25,000 Honey"
+],
+[
+"[Strawberry] Strawberries",
+"25,000 Honey"
+],
+[
+"Pineapples",
+"25,000 Honey"
+],
+[
+"[Blueberry] Blueberries",
+"25,000 Honey"
+],
+[
+"[Bitterberry] Bitterberries",
+"50,000 Honey"
+],
+[
+"[Neonberry] Neonberries",
+"50,000 Honey"
+],
+[
+"Moon Charms",
+"50,000 Honey"
+],
+[
+"Soft Waxes",
+"500,000 Honey"
+],
+[
+"Hard Waxes",
+"1,000,000 Honey"
+],
+[
+"Caustic Waxes",
+"5,000,000 Honey"
+],
+[
+"Swirled Waxes",
+"3,750,000 Honey"
+],
+[
+"Turpentines",
+"36,600,000 Honey"
+],
+[
+"Basic Eggs",
+"10,000 Honey"
+],
+[
+"Silver Eggs",
+"1,000,000 Honey"
+],
+[
+"Gold Eggs",
+"1,000,000 Honey"
+],
+[
+"Diamond Eggs",
+"5,000,000 Honey"
+],
+[
+"Mythic Eggs",
+"25,000,000 Honey"
+],
+[
+"Star Eggs",
+"5,000,000 Honey"
+],
+[
+"Gifted Silver Eggs",
+"15,000,000 Honey"
+],
+[
+"Gifted Gold Eggs",
+"20,000,000 Honey"
+],
+[
+"Gifted Diamond Eggs",
+"25,000,000 Honey"
+],
+[
+"Gifted Mythic Eggs",
+"50,000,000 Honey"
+],
+[
+"[Royal Jelly] Royal Jellies",
+"1,000 Honey"
+],
+[
+"[Star Jelly] Star Jellies",
+"1,000,000 Honey"
+],
+[
+"[Basic Egg] Honey Bee Egg",
+"50,000 Honey"
+]
+]
+],
+[
+"Usage > Badge Shivers",
+[
+[
+"",
+"Badge(s)",
+"Item",
+"Reward (not including honey)"
+],
+[
+"",
+"Sunflower Master",
+"Sunflower Seeds",
+"6 Micro-Converters, 6 Field Dice, 1 Magic Bean"
+],
+[
+"",
+"Strawberry Master",
+"[Strawberry] Strawberries",
+"6 Micro-Converters, 6 Field Dice, 1 Magic Bean"
+],
+[
+"",
+"Pine Tree Master",
+"[Blueberry] Blueberries",
+"6 Micro-Converters, 6 Field Dice, 1 Magic Bean"
+],
+[
+"",
+"Rose Master",
+"Oils",
+"6 Micro-Converters, 6 Field Dice, 3 Magic Beans"
+],
+[
+"",
+"Pineapple Master",
+"Pineapples",
+"6 Micro-Converters, 50 Moon Charms, 1 Magic Bean"
+],
+[
+"",
+"Bamboo Master",
+"[Blueberry] Blueberries",
+"6 Micro-Converters, 6 Field Dice, 1 Magic Bean"
+],
+[
+"",
+"Spider Master",
+"Stingers",
+"6 Micro-Converters, 6 Field Dice, 3 Magic Beans"
+],
+[
+"",
+"Cactus Master",
+"Stingers",
+"6 Micro-Converters, 6 Field Dice, 3 Magic Beans"
+],
+[
+"",
+"Dandelion Master",
+"Treats",
+"6 Micro-Converters,6 Field Dice, 1 Magic Bean"
+],
+[
+"",
+"Battle Ace",
+"Ant Passes",
+"27 Stingers"
+],
+[
+"",
+"Pumpkin Master",
+"Treats",
+"6 Micro-Converters, 50 Moon Charms, 1 Magic Bean"
+],
+[
+"",
+"Blue Flower Master",
+"Blue Extracts",
+"6 Micro-Converters, 6 Field Dice, 3 Magic Beans"
+],
+[
+"",
+"Clover Master",
+"[Royal Jelly] Royal Jellies",
+"6 Micro-Converters, 6 Field Dice, 1 Magic Bean"
+],
+[
+"",
+"Stump Master",
+"Glues",
+"6 Micro-Converters, 3 Glitter, 9 Jelly Beans"
+],
+[
+"",
+"Pine Tree",
+"Enzymes",
+"6 Micro-Converters, 6 Field Dice, 3 Magic Beans"
+],
+[
+"",
+"Goo Ace",
+"Gumdrops",
+"5 Glues, 50 Moon Charms, [Royal Jelly] 50 Royal Jellies"
+],
+[
+"",
+"Goo Grandmaster",
+"Gumdrops",
+"1 Star Jelly, 5 Glues, 50 Moon Charms"
+],
+[
+"",
+"Playtime Grandmaster",
+"Tickets",
+"1 Gifted Gold Egg, 15 Jelly Beans, 50 Moon Charms"
+],
+[
+"",
+"Quest Grandmaster",
+"Tickets",
+"1 Gifted Diamond Egg, 25 Jelly Beans, 50 Moon Charms"
+],
+[
+"",
+"Mushroom + Pumpkin",
+"Magic Beans",
+"1 Star Jelly, 5,000 Treats"
+],
+[
+"",
+"Pineapple Grandmaster + Pumpkin Grandmaster",
+"Pineapples",
+"1 Star Jelly, 50 Moon Charms, 5,000 Treats"
+],
+[
+"",
+"Strawberry Master + Pine Tree Master",
+"[Strawberry] Strawberries",
+"1 Star Jelly, 6 Micro-Converters, 5 Magic Beans"
+],
+[
+"",
+"Sunflower Master + Bamboo Master",
+"Sunflower Seeds",
+"1 Star Jelly, 3 Glitter, 10 Jelly Beans"
+],
+[
+"",
+"Bamboo Master + Cactus Master",
+"[Blueberry] Blueberries",
+"1 Star Jelly, 5 Magic Beans, 5,000 Treats"
+],
+[
+"",
+"Pine Tree Master + Spider Master",
+"Blue Extracts",
+"1 Star Jelly, 6 Micro-Converters, 5 Glues"
+],
+[
+"",
+"Pineapple Master + Cactus Master",
+"Tropical Drinks",
+"1 Star Jelly, 50 Moon Charms, 3 Glitter"
+],
+[
+"",
+"Dandelion Master + Rose Master",
+"Treats",
+"1 Star Jelly, 3 Magic Beans, 3 Glitter"
+],
+[
+"",
+"Sunflower + Blue Flower",
+"Oils",
+"1 Star Jelly, 6 Field Dice, 10 Jelly Beans"
+],
+[
+"",
+"Playtime Ace + Blue Flower Master",
+"Field Dice",
+"1 Star Jelly, 10 Blue Extracts, 5,000 Treats"
+],
+[
+"",
+"Grandmaster Clover + Grandmaster Strawberry",
+"[Royal Jelly] Royal Jellies",
+"1 Star Jelly, 6 Micro-Converters, 5 Glitter"
+],
+[
+"",
+"Playtime Ace + Mushroom Master",
+"Micro-Converters",
+"1 Star Jelly, 10 Red Extracts, 5,000 Treats"
+],
+[
+"",
+"Playtime Master + Pineapple Master",
+"Enzymes",
+"1 Star Jelly, 50 Moon Charms, 1 Night Bell"
+],
+[
+"",
+"Rose + Pine Tree",
+"Red Extracts",
+"1 Star Jelly, 6 Field Dice, 15 Coconuts"
+],
+[
+"",
+"Battle Ace + Rose Ace + Spider Ace",
+"Ant Pass",
+"3 Micro-Converters, 6 Stingers, 1 Magic Bean"
+],
+[
+"",
+"Battle Master + Cactus Master + Clover Master",
+"Ant Passes",
+"3 Micro-Converters, 6 Stingers, 3 Enzymes"
+],
+[
+"",
+"Rose Master + Bamboo Master",
+"Red Extracts",
+"1 Star Jelly, 6 Field Dice, 15 Coconuts"
+],
+[
+"",
+"Pine Tree Grandmaster",
+"Blue Extracts",
+"1 Star Jelly, 5 Glues, 6 Micro-Converters"
+]
+]
+],
+[
+"Responses",
+[
+[
+"Message",
+"Favor amount"
+],
+[
+"\"They're muffled, a bit grating.\"",
+"0-99,999"
+],
+[
+"\"They're soft yet endearing.\"",
+"100,000-999,999"
+],
+[
+"\"They're modest but uplifting\"",
+"1,000,000-4,999,999"
+],
+[
+"\"They're lively, anxious\"",
+"5,000,000-9,999,999"
+],
+[
+"\"They're blissful, triumphant!\"",
+"10,000,000+"
+]
+]
+],
+[
+"Responses",
+[
+[
+"Message",
+"Amount of favor added"
+],
+[
+"\"They stop quite suddenly.\"",
+"0.1-99"
+],
+[
+"\"Right as they fade, a hum is heard.\"",
+"100-999"
+],
+[
+"\"Right as they fade, a lively rattle is heard.\"",
+"1,000-9,999"
+],
+[
+"\"Right as they begin to fade, a drumroll is heard.\"",
+"10,000-99,999"
+],
+[
+"\"Right as they fade, a glorious clash is heard!\"",
+"100,000+"
+]
+]
+],
+[
+"Responses",
+[
+[
+"Message",
+"Favor amount"
+],
+[
+"\"Merely a hum...\"",
+"0-99,999"
+],
+[
+"\"A coyishly soft melody.\"",
+"100,000-499,999"
+],
+[
+"\"Vibrant chiming - calm and carefree.\"",
+"500,000-999,999"
+],
+[
+"\"Playfully teasing chimes and chirping.\"",
+"1,000,000-2,499,999"
+],
+[
+"\"An eager song - contagious and uplifting.\"",
+"2,500,000-4,999,999"
+],
+[
+"\"Shimmering chimes over a humbling bellow.\"",
+"5,000,000-7,499,999"
+],
+[
+"\"Like thunder roaring through a deep valley!\"",
+"7,500,000-9,999,999"
+],
+[
+"\"You can tell that it's time!\"",
+"10,000,000+"
+]
+]
+],
+[
+"Responses",
+[
+[
+"Outcome",
+"Dialogue"
+],
+[
+"When it grants a badge reward",
+"\"A cool breeze emanates from the shrine.\" / \"Your {Badge} begins to shiver.\" / \"The {Item} is sucked away into the shrine.\" / \"The winds swirl rewards around you!\""
+],
+[
+"When it grants a badge reward for a combination of two or more badges",
+"\"A cool breeze emanates from the shrine.\" / \"Your {Badges} begin to shiver.\" / \"The {Item} glows, then evaporates away.\" / \"The winds swirl rewards around you!\""
+],
+[
+"When it grants a badge reward from donating ant passes",
+"\"A cool breeze emanates from the shrine.\" / \"Your {Badges} begin to shiver.\" / \"The Ant Pass violently shred [sic] into a thousand pieces.\" / \"The winds swirl rewards around you!\""
+],
+[
+"When it grants a badge reward from donating gumdrops",
+"\"A cool breeze emanates from the shrine.\" / \"Your {Badges} begin to shiver.\" / \"The Gumdrops spontaneously disappears.\" / \"The winds swirl rewards around you!\""
+],
+[
+"When it grants a badge reward from donating magic beans",
+"\"A cool breeze emanates from the shrine.\" / \"Your {Badges} begin to shiver.\" / \"The Magic Bean dissolve [sic] into a pile of sand.\" / \"The winds swirl rewards around you!\""
+],
+[
+"When it summons clouds and grants field wind buffs",
+"\"The {Items} are blown away in a sudden whirlwind.\" / \"The air becomes cool and soothing.\" / \"You hear subtle chimes clinging in the distance.\" / (Depends on the player's total favor) / (Depends on the favor impact of the donation) / \"Clouds form over some of the fields.\""
+],
+[
+"When it spawns Wild Windy Bee",
+"\"A sudden breeze sweeps the {Item} into the sky.\" / \"Windy Bee's buzz is heard in the distance.\" / \"Amelodic chimes grow louder and louder...\" / \"Wild Windy Bee is in one of the fields.\""
+],
+[
+"When it spawns Bean Bugs",
+"\"The {items} vanish and pop right before your eyes.\" / \"Nothing seems to happen.\""
+],
+[
+"When donating a Spirit Petal",
+"\"The Spirit Petal floats gently up into the sky.\" / \"The chimes ring. Clouds obscure the sun.\" / \"The air stands still.\" / \"You feel as if someone is watching...\" / \"Suddenly, a breeze disturbs your bees.\""
+],
+[
+"When cloud vials are donated to obtain a Windy Bee (Succeed)",
+"\"The Cloud Vials shatter into dust.\" / \"Windy Bee's buzz is heard in the distance.\" / (Depends on the player's total favor) / \"You call out to the bee...\" / \"And it calls back to you!\""
+],
+[
+"When cloud vials are donated to obtain a Windy Bee (Fail)",
+"\"The Cloud Vials shatter into dust.\" / \"Windy Bee's buzz is heard in the distance.\" / (Depends on the player's total favor) / \"You call out to the bee...\" / \"But it doesn't respond...\""
+],
+[
+"When jelly bean(s) are donated (single-time, Ready Player Two Event, although still possible)",
+">>☺️ Into a cash register she mooved. [sic] / >>☺️ Then her jellybean counting improved."
+],
+[
+"When attempting to donate a second Spirit Petal",
+"\"The Spirit Petal floats gently up to the sky.\" / \"And then falls back right into your hand.\" / \"Spirit Bear shouts up to you:\" / \"“Only one, dear!”\""
+]
+]
+],
+[
+"Galentine Shrine > 2025, 2024, 2022 and 2021",
+[
+[
+"Buffs (Galentine's Blessing)",
+"Rewards"
+],
+[
+"+50% Capacity / +15% Instant Bee Ability conversion / +50% Rose Field pollen / +50% Blue Flower Field pollen / +50% Sunflower Field pollen / +5% Ticket Chance / +5% Loot Luck / +1% Super-Crit Chance",
+"1 Present / 10 Jelly Beans / 5 Purple Potions / 25 Honeysuckles / 50 Gumdrops / 1 Ticket Planter"
+]
+]
+],
+[
+"Galentine Shrine > 2020",
+[
+[
+"Buffs (Galentine's Blessing)",
+"Rewards"
+],
+[
+"+50% Capacity / +20% Instant Bee Ability conversion / +10% Instant Bubble Conversion / +50% Rose Field pollen / +50% Blue Flower Field pollen / +50% Sunflower Field pollen / +5% Ticket Chance / +5% Loot Luck",
+"1 Present / 5 Jelly Beans / 5 Purple Potions / 1 Gold Egg / 25 Gumdrops / 25 Tickets"
+]
+]
+]
+]

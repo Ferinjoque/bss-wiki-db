@@ -1,0 +1,1419 @@
+{{Datamined}}
+{{Bear
+|image =Brown.png
+|type = Quest Bear
+|location = Near the Clover Field and the Wealth Clock.
+|bees = None
+|basecoloramount=1
+|basecolor1 = #634929
+|shadecoloramount = 1
+|shadecolor1 = #554026
+|snoutcoloramount = 2
+|snoutcolor1 = #634929
+|snoutcolor2 = #C8A77F
+|torsocolor1 = #785d3d
+|torsocoloramount = 1
+|armscolor = #94744e
+|legscolor = #634b2f
+|enableother = n
+}}'''Brown Bear''' is a [[Quest Givers|quest giver]] and one of eight permanent [[:Category:Bears|bears]] that can be accessed in the game, the others being [[Black Bear]], [[Mother Bear]], [[Panda Bear]], [[Science Bear]], [[Dapper Bear]], [[Polar Bear]], and [[Spirit Bear]]. He is located behind the [[Clover Field]] and next to the [[Wealth Clock]] and the [[Top Brown Bear Helpers]] leaderboard. His [[quests]] primarily focus on collecting [[pollen]] from randomized [[fields]]. After initiating a quest, a new one will be available in 1 hour.
+
+== Quests ==
+Brown Bear is an infinite quest giver. His quests requires collecting pollen from a selection of fields, scaling up in difficulty the more the player completes, with the reward also getting bigger the more difficult it gets. Certain quests are only given if the player has reached a minimum number of bees.
+
+=== Scaling ===
+The amount of quests the player has to collect from a field is defined by the function <math> P(x) </math>, where <math> x </math> is a hard-coded number that is different for each quest. The value of <math> P(x) </math> scales with the number of Brown Bear quests the player has done.
+
+The function <math> P(x) </math> is defined as follows:
+* Let <math> cnt </math> be the number of Brown Bear quests the player has done as of claiming the quest.
+* We define 3 variables:
+** <math>base = \left \lfloor \frac{2500 \times x + 0.5}{100} \right \rfloor \times 100</math>
+** <math>inc = \left \lfloor \frac{5000 \times x + 0.5}{100} \right \rfloor \times 100</math>
+** <math>max = \left \lfloor \frac{10000000000000 \times x + 0.5}{100} \right \rfloor \times 100</math>
+* Then, we take the following steps:
+** <math>basePollen = base + cnt \times inc</math>
+** Let <math>scaling</math> be equal to:
+*** <math>{(\frac{cnt}{1000})}^4</math> if <math>\frac{cnt}{1000} < 1</math>
+*** <math>{(\frac{cnt}{1000})}^2</math> otherwise
+** <math>requiredPollen = basePollen + (max - basePollen) \times scaling</math>
+** <math>interval = 10^{\max(\left \lfloor \log_{10}(requiredPollen) \right \rfloor - 1, 1)}</math>
+** <math>roundedPollen = \left \lfloor \frac{requiredPollen}{interval} + 0.5 \right \rfloor \times interval</math>
+** The function returns <math>roundedPollen</math>.
+
+=== Possible quests ===
+There are a total of 41 different quests Brown Bear can give.
+{| class="article-table mw-collapsible mw-collapsed"
+!Quest name
+!Minimum number of<br>bees required
+!Requirements
+|-
+|Brown Bear: Sun-Dand
+|0
+|
+* Collect <math>P(0.3)</math> Pollen from Sunflower Field.
+* Collect <math>P(0.3)</math> Pollen from Dandelion Field.
+|-
+|Brown Bear: Mush-Clove
+|0
+|
+* Collect <math>P(0.5)</math> Pollen from Clover Field.
+* Collect <math>P(0.3)</math> Pollen from Mushroom Field.
+|-
+|Brown Bear: Bluf-Clove
+|0
+|
+* Collect <math>P(0.6)</math> Pollen from Clover Field.
+* Collect <math>P(0.3)</math> Pollen from Blue Flower Field.
+|-
+|Brown Bear: White-Mush
+|0
+|
+* Collect <math>P(0.6)</math> White Pollen.
+* Collect <math>P(0.3)</math> Pollen from Mushroom Field.
+|-
+|Brown Bear: White-Bluf
+|0
+|
+* Collect <math>P(0.6)</math> White Pollen.
+* Collect <math>P(0.3)</math> Pollen from Blue Flower Field.
+|-
+|Brown Bear: Solo-Clove
+|15
+|
+* Collect <math>P(1)</math> Pollen from Clover Field.
+|-
+|Brown Bear: Straw-Spide
+|5
+|
+* Collect <math>P(0.5)</math> Pollen from Strawberry Field.
+* Collect <math>P(0.5)</math> Pollen from Spider Field.
+|-
+|Brown Bear: Bamb-Spide
+|5
+|
+* Collect <math>P(0.5)</math> Pollen from Bamboo Field.
+* Collect <math>P(0.5)</math> Pollen from Spider Field.
+|-
+|Brown Bear: White-Bamb-Mush
+|5
+|
+* Collect <math>P(0.6)</math> White Pollen.
+* Collect <math>P(0.4)</math> Pollen from Bamboo Field.
+* Collect <math>P(0.3)</math> Pollen from Mushroom Field.
+|-
+|Brown Bear: Red-Straw-Sun
+|5
+|
+* Collect <math>P(0.6)</math> Red Pollen.
+* Collect <math>P(0.3)</math> Pollen from Strawberry Field.
+* Collect <math>P(0.2)</math> Pollen from Sunflower Field.
+|-
+|Brown Bear: Blue-Clov-Spide
+|5
+|
+* Collect <math>P(0.6)</math> Blue Pollen.
+* Collect <math>P(0.3)</math> Pollen from Clover Field.
+* Collect <math>P(0.2)</math> Pollen from Spider Field.
+|-
+|Brown Bear: Solo-Spide
+|5
+|
+* Collect <math>P(1.1)</math> Pollen from Spider Field.
+|-
+|Brown Bear: Solo-Straw
+|5
+|
+* Collect <math>P(1.1)</math> Pollen from Strawberry Field.
+|-
+|Brown Bear: Solo-Bamb
+|5
+|
+* Collect <math>P(1.1)</math> Pollen from Bamboo Field.
+|-
+|Brown Bear: Blue-Pinap-Clov
+|10
+|
+* Collect <math>P(0.8)</math> Blue Pollen.
+* Collect <math>P(0.6)</math> Pollen from Pineapple Patch.
+* Collect <math>P(0.3)</math> Pollen from Clover Field.
+|-
+|Brown Bear: Red-Pinap-Dand
+|10
+|
+* Collect <math>P(0.8)</math> Red Pollen.
+* Collect <math>P(0.6)</math> Pollen from Pineapple Patch.
+* Collect <math>P(0.2)</math> Pollen from Dandelion Field.
+|-
+|Brown Bear: Pinap-Bamb
+|10
+|
+* Collect <math>P(0.6)</math> Pollen from Pineapple Patch.
+* Collect <math>P(0.5)</math> Pollen from Bamboo Field.
+|-
+|Brown Bear: Pinap-Straw
+|10
+|
+* Collect <math>P(0.6)</math> Pollen from Pineapple Patch.
+* Collect <math>P(0.5)</math> Pollen from Strawberry Field.
+|-
+|Brown Bear: Solo-Cact
+|15
+|
+* Collect <math>P(1.1)</math> Pollen from Cactus Field.
+|-
+|Brown Bear: White-Cact-Sun
+|15
+|
+* Collect <math>P(0.8)</math> White Pollen.
+* Collect <math>P(0.6)</math> Pollen from Cactus Field.
+* Collect <math>P(0.3)</math> Pollen from Sunflower Field.
+|-
+|Brown Bear: Blue-Pump-Bluf
+|15
+|
+* Collect <math>P(0.8)</math> Blue Pollen.
+* Collect <math>P(0.6)</math> Pollen from Pumpkin Patch.
+* Collect <math>P(0.3)</math> Pollen from Blue Flower Field.
+|-
+|Brown Bear: Red-Cact-Rose
+|15
+|
+* Collect <math>P(0.8)</math> Red Pollen.
+* Collect <math>P(0.5)</math> Pollen from Cactus Field.
+* Collect <math>P(0.5)</math> Pollen from Rose Field.
+|-
+|Brown Bear: Blue-Pine-Mush
+|15
+|
+* Collect <math>P(0.8)</math> Blue Pollen.
+* Collect <math>P(0.6)</math> Pollen from Pine Tree Forest.
+* Collect <math>P(0.4)</math> Pollen from Mushroom Field.
+|-
+|Brown Bear: White-Pine-Straw
+|15
+|
+* Collect <math>P(0.8)</math> White Pollen.
+* Collect <math>P(0.6)</math> Pollen from Pine Tree Forest.
+* Collect <math>P(0.4)</math> Pollen from Strawberry Field.
+|-
+|Brown Bear: White-Rose-Bamb
+|15
+|
+* Collect <math>P(0.8)</math> White Pollen.
+* Collect <math>P(0.6)</math> Pollen from Rose Field.
+* Collect <math>P(0.4)</math> Pollen from Bamboo Field.
+|-
+|Brown Bear: Red-Pump-Dand
+|15
+|
+* Collect <math>P(0.8)</math> Red Pollen.
+* Collect <math>P(0.6)</math> Pollen from Pumpkin Patch.
+* Collect <math>P(0.4)</math> Pollen from Dandelion Field.
+|-
+|Brown Bear: Red-Mount-Mush
+|25
+|
+* Collect <math>P(0.8)</math> Red Pollen.
+* Collect <math>P(0.7)</math> Pollen from Mountain Top Field.
+* Collect <math>P(0.4)</math> Pollen from Mushroom Field.
+|-
+|Brown Bear: Blue-Mount-Bluf
+|25
+|
+* Collect <math>P(0.8)</math> Blue Pollen.
+* Collect <math>P(0.7)</math> Pollen from Mountain Top Field.
+* Collect <math>P(0.4)</math> Pollen from Blue Flower Field.
+|-
+|Brown Bear: Solo-Mount
+|25
+|
+* Collect <math>P(1.2)</math> Pollen from Mountain Top Field.
+|-
+|Brown Bear: Mount-Spide-Rose-Pinap
+|25
+|
+* Collect <math>P(0.4)</math> Pollen from Mountain Top Field.
+* Collect <math>P(0.2)</math> Pollen from Spider Field.
+* Collect <math>P(0.2)</math> Pollen from Rose Field.
+* Collect <math>P(0.2)</math> Pollen from Pineapple Patch.
+|-
+|Brown Bear: Mount-Bamb-Pump-Sun
+|25
+|
+* Collect <math>P(0.4)</math> Pollen from Mountain Top Field.
+* Collect <math>P(0.2)</math> Pollen from Bamboo Field.
+* Collect <math>P(0.2)</math> Pollen from Pumpkin Patch.
+* Collect <math>P(0.2)</math> Pollen from Sunflower Field.
+|-
+|Brown Bear: Blue-Coco-Bluf
+|35
+|
+* Collect <math>P(0.8)</math> Blue Pollen.
+* Collect <math>P(0.7)</math> Pollen from Coconut Field.
+* Collect <math>P(0.4)</math> Pollen from Blue Flower Field.
+|-
+|Brown Bear: Red-Coco-Mush
+|35
+|
+* Collect <math>P(0.8)</math> Red Pollen.
+* Collect <math>P(0.7)</math> Pollen from Coconut Field.
+* Collect <math>P(0.4)</math> Pollen from Mushroom Field.
+|-
+|Brown Bear: White-Pepp-Pinap
+|35
+|
+* Collect <math>P(0.8)</math> White Pollen.
+* Collect <math>P(0.7)</math> Pollen from Pepper Patch.
+* Collect <math>P(0.4)</math> Pollen from Pineapple Patch.
+|-
+|Brown Bear: White-Pepp-Bamb
+|35
+|
+* Collect <math>P(0.8)</math> White Pollen.
+* Collect <math>P(0.7)</math> Pollen from Pepper Patch.
+* Collect <math>P(0.4)</math> Pollen from Bamboo Field.
+|-
+|Brown Bear: Coco-Pepp-Clove-Pine
+|35
+|
+* Collect <math>P(0.3)</math> Pollen from Coconut Field.
+* Collect <math>P(0.3)</math> Pollen from Pepper Patch.
+* Collect <math>P(0.3)</math> Pollen from Clover Field.
+* Collect <math>P(0.3)</math> Pollen from Pine Tree Forest.
+|-
+|Brown Bear: Coco-Mount-Cact-Rose
+|35
+|
+* Collect <math>P(0.3)</math> Pollen from Coconut Field.
+* Collect <math>P(0.3)</math> Pollen from Mountain Top Field.
+* Collect <math>P(0.3)</math> Pollen from Cactus Field.
+* Collect <math>P(0.3)</math> Pollen from Rose Field.
+|-
+|Brown Bear: Solo-Coco
+|35
+|
+* Collect <math>P(1.2)</math> Pollen from Coconut Field.
+|-
+|Brown Bear: Solo-Stump
+|40
+|
+* Collect <math>P(1.2)</math> Pollen from Stump Field.
+|-
+|Brown Bear: Red-Stump-Mush
+|40
+|
+* Collect <math>P(0.8)</math> Red Pollen.
+* Collect <math>P(0.7)</math> Pollen from Stump Field.
+* Collect <math>P(0.3)</math> Pollen from Mushroom Field.
+|-
+|Brown Bear: Blue-Stump-Rose
+|40
+|
+* Collect <math>P(0.8)</math> Red Pollen.
+* Collect <math>P(0.7)</math> Pollen from Stump Field.
+* Collect <math>P(0.3)</math> Pollen from Rose Field.
+|}
+
+== Rewards ==
+Each quest always rewards {{Cost|Ticket|1}}, and increasing amounts of {{Cost|Royal Jelly|}} and {{Cost|Honey|}} depending on the difficulty of the current quest. Every 3 quests, the player is also rewarded {{Cost|Jelly Beans|3}}. Certain thresholds may reward other items as well.
+
+The amount of {{Cost|Royal Jelly|}} rewarded can be found using the below table.
+{| class="article-table mw-collapsible mw-collapsed"
+!Number of quests completed
+!{{Cost|Royal Jelly|4=0}} amount
+|-
+|0-5 || 1
+|-
+|6-15 || 2
+|-
+|16-25 || 3
+|-
+|26-30 || 5
+|-
+|31-40 || 10
+|-
+|41-50 || 20
+|-
+|51-60 || 30
+|-
+|61-75 || 50
+|-
+|76-100 || 100
+|-
+|101-110 || 125
+|-
+|111-120 || 150
+|-
+|121-125 || 250
+|-
+|126-150 || 500
+|-
+|151-200 || 750
+|-
+|201-225 || 1,000
+|-
+|226-250 || 1,500
+|-
+|251-300 || 2,000
+|-
+|301-350 || 3,000
+|-
+|351-400 || 5,000
+|-
+|401-450 || 7,500
+|-
+|451-500 || 10,000
+|-
+|501-525 || 12,500
+|-
+|526-550 || 15,000
+|-
+|551-575 || 25,000
+|-
+|576-600 || 50,000
+|-
+|601-700 || 100,000
+|-
+|701-800 || 250,000
+|-
+|801-900 || 500,000
+|-
+|901-1,000 || 1,000,000
+|-
+|1,001-1,250 || 1,250,000
+|-
+|1,251-1,500 || 1,500,000
+|-
+|1,501-2,000 || 2,000,000
+|-
+|2,001-2,250 || 2,250,000
+|-
+|2,251-2,500 || 2,500,000
+|}
+
+Every known milestone is listed below. Bolded quest numbers are special milestones that Brown Bear notifies the player about in their dialogue. <!-- not sure if this line works tbh -->
+{| class="article-table mw-collapsible mw-collapsed"
+!Quest Number
+!Reward
+|-
+|5
+|{{Cost|Field Dice|3}}
+|-
+|10
+|{{Cost|Micro-Converter|5}}
+|-
+|15
+|{{Cost|Field Dice|5}}
+|-
+|20
+|{{Cost|Bitterberry|25}}
+|-
+|'''25'''
+|{{Cost|Silver Egg|1}}
+|-
+|30
+|{{Cost|Micro-Converter|5}}
+|-
+|35
+|{{Cost|Oil|1}}
+|-
+|40
+|{{Cost|Bitterberry|50}}
+|-
+|45
+|{{Cost|Enzymes|1}}
+|-
+|'''50'''
+|{{Cost|Gold Egg|1}}
+|-
+|55
+|{{Cost|Magic Bean|1}}
+|-
+|60
+|{{Cost|Bitterberry|50}}
+|-
+|65
+|{{Cost|Field Dice|5}}
+|-
+|70
+|{{Cost|Micro-Converter|5}}
+|-
+|'''75'''
+|{{Cost|Diamond Egg|1}}
+|-
+|80
+|{{Cost|Micro-Converter|10}}
+|-
+|85
+|{{Cost|Tropical Drink|1}}
+|-
+|90
+|{{Cost|Star Jelly|1}}
+|-
+|95
+|{{Cost|Gumdrops|100}}
+|-
+|'''100'''
+|{{Cost|Mythic Egg|1}}
+|-
+|105
+|{{Cost|Oil|1}}
+|-
+|111
+|{{Cost|Box-O-Frogs|5}}
+|-
+|115
+|{{Cost|Enzymes|1}}
+|-
+|120
+|{{Cost|Magic Bean|1}}
+|-
+|123
+|{{i|Shy Brown Bear Sticker|Sticker}}1 '''Shy Brown Bear Sticker'''
+|-
+|125
+|{{Cost|Atomic Treat|1}}
+|-
+|130
+|{{Cost|Enzymes|1}}
+|-
+|135
+|{{Cost|Bitterberry|50}}
+|-
+|140
+|{{Cost|Glue|1}}
+|-
+|145
+|{{Cost|Field Dice|5}}
+|-
+|'''150'''
+|{{Cost|Ticket|100}}
+|-
+|155
+|{{Cost|Micro-Converter|5}}
+|-
+|160
+|{{Cost|Oil|3}}
+|-
+|165
+|{{Cost|Enzymes|1}}
+|-
+|170
+|{{Cost|Micro-Converter|5}}
+|-
+|175
+|{{Cost|Gumdrops|100}}
+|-
+|180
+|{{Cost|Bitterberry|50}}
+|-
+|185
+|{{Cost|Oil|1}}
+|-
+|190
+|{{Cost|Magic Bean|1}}
+|-
+|195
+|{{Cost|Star Jelly|1}}
+|-
+|'''200'''
+|{{Cost|Mythic Egg|1}}
+|-
+|205
+|{{Cost|Field Dice|5}}
+|-
+|210
+|{{Cost|Bitterberry|50}}
+|-
+|215
+|{{Cost|Micro-Converter|5}}
+|-
+|220
+|{{Cost|Magic Bean|1}}
+|-
+|225
+|{{Cost|Atomic Treat|1}}
+|-
+|230
+|{{Cost|Enzymes|3}}
+|-
+|235
+|{{Cost|Glue|1}}
+|-
+|240
+|{{Cost|Gumdrops|100}}
+|-
+|245
+|{{Cost|Bitterberry|50}}
+|-
+|'''250'''
+|{{Cost|Ticket|250}}
+|-
+|255
+|{{Cost|Oil|3}}
+|-
+|260
+|{{Cost|Box-O-Frogs|5}}
+|-
+|265
+|{{Cost|Field Dice|5}}
+|-
+|270
+|{{Cost|Micro-Converter|5}}
+|-
+|'''275'''
+|{{Cost|Gifted Gold Egg|1}}
+|-
+|280
+|{{Cost|Magic Bean|1}}
+|-
+|285
+|{{Cost|Oil|3}}
+|-
+|290
+|{{Cost|Gumdrops|100}}
+|-
+|295
+|{{Cost|Bitterberry|50}}
+|-
+|'''300'''
+|{{Cost|Brown Cub|1}}
+|-
+|305
+|{{Cost|Enzymes|3}}
+|-
+|310
+|{{Cost|Glue|3}}
+|-
+|315
+|{{Cost|Star Jelly|3}}
+|-
+|320
+|{{Cost|Field Dice|5}}
+|-
+|325
+|{{Cost|Micro-Converter|10}}
+|-
+|330
+|{{Cost|Bitterberry|75}}
+|-
+|333
+|{{Cost|Box-O-Frogs|3}}
+|-
+|335
+|{{Cost|Gumdrops|150}}
+|-
+|340
+|{{Cost|Gold Egg|1}}
+|-
+|345
+|{{Cost|Magic Bean|3}}
+|-
+|'''350'''
+|{{Cost|Ticket|250}}
+|-
+|355
+|{{Cost|Enzymes|5}}
+|-
+|360
+|{{Cost|Oil|5}}
+|-
+|365
+|{{Cost|Field Dice|5}}
+|-
+|370
+|{{Cost|Bitterberry|75}}
+|-
+|375
+|{{Cost|Atomic Treat|1}}
+|-
+|380
+|{{Cost|Micro-Converter|5}}
+|-
+|385
+|{{Cost|Micro-Converter|10}}
+|-
+|390
+|{{Cost|Gold Egg|1}}
+|-
+|395
+|{{Cost|Glue|5}}
+|-
+|'''400'''
+|{{Cost|Mythic Egg|1}}
+|-
+|405
+|{{Cost|Gumdrops|50}}
+|-
+|410
+|{{Cost|Oil|10}}
+|-
+|415
+|{{Cost|Field Dice|5}}
+|-
+|420
+|{{Cost|Neonberry|4}}
+|-
+|'''425'''
+|{{Cost|Gifted Diamond Egg|1}}
+|-
+|430
+|{{Cost|Micro-Converter|10}}
+|-
+|435
+|{{Cost|Enzymes|10}}
+|-
+|440
+|{{Cost|Gifted Silver Egg|1}}
+|-
+|444
+|{{Cost|Box-O-Frogs|4}}
+|-
+|445
+|{{Cost|Magic Bean|3}}
+|-
+|'''450'''
+|{{Cost|Ticket|250}}
+|-
+|455
+|{{Cost|Magic Bean|5}}
+|-
+|460
+|{{Cost|Field Dice|7}}
+|-
+|465
+|{{Cost|Star Jelly|5}}
+|-
+|470
+|{{Cost|Glue|5}}
+|-
+|475
+|{{Cost|Box-O-Frogs|5}}
+|-
+|480
+|{{Cost|Oil|15}}
+|-
+|485
+|{{Cost|Bitterberry|75}}
+|-
+|490
+|{{Cost|Micro-Converter|15}}
+|-
+|495
+|{{Cost|Gold Egg|1}}
+|-
+|'''500'''
+|{{Cost|Star Treat|1}}
+|-
+|505
+|{{Cost|Enzymes|15}}
+|-
+|510
+|{{Cost|Glue|5}}
+|-
+|515
+|{{Cost|Field Dice|8}}
+|-
+|520
+|{{Cost|Tropical Drink|10}}
+|-
+|525
+|{{Cost|Diamond Egg|1}}
+|-
+|530
+|{{Cost|Oil|25}}
+|-
+|535
+|{{Cost|Magic Bean|5}}
+|-
+|540
+|{{Cost|Bitterberry|75}}
+|-
+|545
+|{{Cost|Micro-Converter|15}}
+|-
+|'''550'''
+|{{Cost|Ticket|250}}
+|-
+|555
+|{{Cost|Box-O-Frogs|5}}
+|-
+|560
+|{{Cost|Gumdrops|200}}
+|-
+|565
+|{{Cost|Enzymes|25}}
+|-
+|570
+|{{Cost|Oil|25}}
+|-
+|575
+|{{Cost|Magic Bean|7}}
+|-
+|580
+|{{Cost|Star Jelly|10}}
+|-
+|585
+|{{Cost|Tropical Drink|15}}
+|-
+|590
+|{{Cost|Bitterberry|100}}
+|-
+|595
+|{{Cost|Atomic Treat|3}}
+|-
+|'''600'''
+|{{Cost|Mythic Egg|1}}
+|-
+|'''650'''
+|{{Cost|Ticket|250}}
+|-
+|'''700'''
+|{{Cost|Mythic Egg|1}}
+|-
+|'''750'''
+|{{Cost|Ticket|500}}
+|-
+|'''800'''
+|{{Cost|Mythic Egg|1}}
+|-
+|'''1000'''
+|{{Cost|Star Treat|5}}
+|}
+
+== Dialogue ==
+{| class="article-table mw-collapsible mw-collapsed"
+!Quest
+!Dialogue
+|-
+|First quest
+|Hey there bud! Ready to get started? The road to an awesome hive is paved by [Royal Jelly]! If you want to unlock Epic, Legendary, and even Mythic Bees, you'll need [Royal Jelly] for sure. I've got plenty to share, and not just [Royal Jelly]... After certain milestones, I'll give all sorts of cool rewards, including Gold, Diamond, and even Mythic [Eggs]! But those'll ''[sic] ''come way down the road. For now, let's keep it simple. Check out the quest I've put in your Quest Menu, and report back when you've collected all the pollen.
+
+''-During-''
+
+Looks like you haven't quite finished my quest yet. Check the quest menu, then collect all of the requested pollen. Come back when the meters are filled all the way up, and I'll give you your prize!
+
+''-Completion-''
+
+Great job bud! Here's some [Royal Jelly]. You've completed [# of Brown Bear quests] of my quests so far. Complete [#] more, and I'll give you [milestone reward]. And if you complete [#] more, I'll give you a [major milestone reward]! I haven't quite finished preparing the next quest for you. Come back to me in [time left], and we'll be ready to roll.
+|-
+|Repeatable Quests
+|Welcome back! You ready for a new quest? Complete it and I'll give you some [Royal Jelly] - and a [Ticket]! You've completed [# of Brown Bear quests] of my quests so far. And every new quest becomes a bit more challenging. Check your Quest Menu to see what's up next!
+
+''-During-''
+
+Looks like you haven't quite finished my quest yet. Check the quest menu, then collect all of the requested pollen. Come back when the meters are filled all the way up, and I'll give you your prize!
+
+''-Completion-''
+
+Great job bud! Here's some [Royal Jelly]. You've completed [# of Brown Bear quests] of my quests so far. Complete [#] more, and I'll give you [milestone reward]. And if you complete [#] more, I'll give you a [major milestone reward]!<br />
+
+''Past Cooldown''<br>
+Looks like it's been over an hour since I gave you your last quest. Talk to me again when you're ready for the next one.
+
+''Cooldown''
+
+I haven't quite finished preparing the next quest for you. Come back to me in [time left], and we'll be ready to roll.
+|-
+|Reaching Major Milestone
+|''Completion''
+
+Great job bud! Here's some [Royal Jelly]. And, more importantly, a [milestone reward]! You've completed [# of Brown Bear quests] of my quests so far. Complete [#] more, and I'll give you [milestone reward]. And if you complete [#] more, I'll give you a [major milestone reward]!
+|-
+|Reaching Minor Milestone
+|''Completion''
+
+Great job bud! Here's some [Royal Jelly]. And, as a bonus: [milestone reward]! You've completed [# of Brown Bear quests] of my quests so far. Complete [#] more, and I'll give you [milestone reward]. And if you complete [#] more, I'll give you a [major milestone reward]!
+|-
+|Cooldown
+|Remember, I can only give one quest once an hour. I need a bit more time to finish preparing your next reward. Check back with me in [time left], and we'll be ready to go!
+|-
+|Exclusive Beesmas Dialogue 2018
+|What's up, bud? '''You are given a choice to give a present to Brown Bear or continue talking like normal. You choose to give him a present.''' Ah, of course! Time to exchange some Beemas gifts. Let me see what you got me this year... Whoa! A 1-year subscription to Bearmazon Prime! I'll get so much out of this, you have NO idea! Thanks buddy. Here's a little something I know you're gonna love as well.
+|-
+|Exclusive Beesmas Dialogue 2020
+|Man, it's cold! '''You are given a choice to give a present to Brown Bear or continue talking like normal. You choose to give him a present.''' But not too cold for us to exchange gifts! SO what is it, huh? What'd you get ol' Brown Bear? Whoa! A 1-year subscription to Bearmazon Prime! I'll get so much out of this, you have NO idea! Thanks bud. Now look at what I got you, including the [Royal Jelly Ornament]! With this on the Beesmas Tree, you'll receive the following boosts: +25% Convert Rate; +25% Capacity in the Clover Field; and +20% Pollen from "Bomb" abilities! Happy Beesmas!
+|-
+|Exclusive Beesmas Dialogue 2021
+|Man, it's cold! '''You are given a choice to give a present to Brown Bear or continue talking like normal. You choose to give him a present.''' But not too cold for us to exchange gifts! So what is it, huh? What'd you get ol' Brown Bear? Whoa! A 1 year subscription to Bearmazon Prime! I'll get so much out of this, you have NO idea! Thanks bud. Now look at what I got you, including the [Royal Jelly Ornament]! With that on the Beesmas Tree, you'll receive the following boosts: +25% Convert Rate; +25% Capacity in the Clover Field; And +20% Pollen from "Bomb" abilities! Happy Beesmas!
+|-
+|Exclusive Beesmas Dialogue 2022
+|Man, it's cold! '''You are given a choice to give a present to Brown Bear or continue talking like normal. You choose to give him a present.''' Maybe your present will help warm me up! Can't wait to find out. ...(krumple krumple)... Whoa! A 25$ Ubear Eats gift card! I'm ordering some warm soup and hot cocoa right away. I hope they deliver to ROBLOX games... Thanks bud. Now check out what I got you, some [Royal Jelly], a [Glue]... And the [Royal Jelly Ornament]! With that on the Beesmas Tree, you'll receive the following boosts: +25% Convert Rate +25% Capacity in the Clover Field And +20% Pollen from "Bomb" abilities! Happy Beesmas!
+|-
+|Exclusive Beesmas Dialogue 2024 Summer
+|Man, it's REALLY cold this summer! '''You are given a choice to give a present to Brown Bear or continue talking like normal. You choose to give him a present.''' You got something in that [Present] that could warm me up? ...(krumple krumple)... Whoa! It's a 90 day membership to Beequinox, the bougiest bee-themed gym around! I think they've even got a steam room! That'll warm me up for sure. Is this you hinting that I need to work out more? Haha! Just playing. Thanks bud! Now check out what I got YOU: the [Royal Jelly Ornament]! With that on the Beesmas Tree, you'll receive the following boosts: +25% Convert Rate, +25% Capacity in the Clover Field And +20% Pollen from "Bomb" abilities! Happy Beesmas!
+|-
+|Exclusive Beesmas Dialogue 2024 Winter
+|Brrrr, it's cold! '''You are given a choice to give a present to Brown Bear or continue talking like normal. You choose to give him a present.''' But not too cold for us to exchange gifts! So what is it, huh? What'd you get ol' Brown Bear? ...(krumple krumple)... Whoa! A 12 month subscription to ChatGPBee! Not sure exactly how I'll use this, but I'll try it out! Maybe it can come up with quests to give you. Or maybe it can just keep me company. Thanks bud! Now look at what I got you, including the [Royal Jelly Ornament]! With that on the Beesmas Tree, you'll receive the following boosts: +25% Convert Rate +25% Capacity in the Clover Field And +20% Pollen from "Bomb" abilities! Happy Beesmas!
+|}
+
+{{Clear}}
+== Beesmas Quest - Brown Bear's Stockings ==
+<tabber>
+2026=
+{| class="article-table mw-collapsible mw-collapsed"
+!Requirements
+!Rewards
+|-
+|
+* Collect 1,000,000 [[Pollen]] from the [[Clover Field]].
+* Collect 500 [[Ability Tokens]].
+* Collect 250 Tokens from [[Sprout]]s.
+* Collect 25 [[Bitterberry|Bitterberries]].
+* Collect 5 [[Field Dice]].
+* Collect 5 [[Micro-Converter]]s.
+|
+{{Cost|Honey|3000000}}<br>
+{{Cost|Ticket|10}}<br>
+{{Cost|Star Jelly|1}}<br>
+1 [[Slot Swapper]]<br>
+{{Cost|Gingerbread Bear|1}}<br>
+Access to the [[Stockings]]
+|}
+{| class="article-table mw-collapsible mw-collapsed"
+!Quest
+!Dialogue
+|-
+|Brown Bear's Stockings
+|
+''Initial dialogue not yet documented.''
+
+
+''- During -''
+
+''Not yet documented.''
+
+
+''- Completion -''
+
+That's all we need. Let's stuff those Stockings! <!--
+-->...(crump crump)... <!--
+-->And now let's hang em up! <!--
+-->Alright! Now that's a cozy fireplace! <!--
+-->There's a little bit of everything in those Stockings. <!--
+-->Now that they're up there, you can use them once every hour. <!--
+-->You'll get 3 surprises each time, and you never know what they'll be! <!--
+-->But 1 will almost always be a Beequip for your bees to enjoy. <!--
+-->Thanks for the help bud! Happy Honeydays!
+|}
+
+
+|-|2025=
+{|class="article-table mw-collapsible mw-collapsed"
+{{RemovedContent}}
+!Requirements
+!Rewards
+|-
+|
+*Collect 2,500,000 [[Pollen]] from the [[Clover Field]].
+*Pop 10 [[Blooms]] in the Clover Field.
+*Complete 10 Rounds in the [[Retro Swarm Challenge]].
+*Collect 250 [[Brick]] Tokens.
+*Collect 5 [[Field Dice]]
+*Defeat 25 [[Ladybug]]s
+*Defeat 25 [[Rhino Beetle]]s
+|{{Cost|Honey|5,000,000}}<br>
+{{Cost|Ticket|10}}<br>
+{{Cost|Star Jelly|1}}<br>
+{{Cost|Smooth Dice|1}}<br>
+{{Cost|Snowflake|25}}<br>
+Access to the [[Stockings]]
+|}
+{|class="article-table mw-collapsible mw-collapsed"
+!Quest
+!Dialogue
+|-
+|Brown Bear's Stockings
+|
+Hey there bud! Merry Beesmas! <!--
+-->You know, [Presents] are great and all, but there's something even better. <!--
+-->Usually, they'd be hanging right on those hooks! <!--
+-->That's right. I'm talking about stockings, stuffed full of goodies! <!--
+-->But I've ran out of stuff to stuff them with. <!--
+-->Hey... Could you help me gather more stuff? <!--
+-->Just as a heads up, it won't be easy... <!--
+-->To do this quest, you'll need to participate in the Retro Swarm Challenge. <!--
+-->A minigame where you and your bees defend your hive from Zombies and Slimes! <!--
+-->That means you'll need at least 10 bees! <!--
+-->You can find the portal to the Retro Swarm Challenge beyond the 10 Bee Gate. <!--
+-->Here's everything we'll need: <!--
+-->Collect 2,500,00 Pollen from the Clover Field... <!--
+-->Pop 10 Blooms in the Clover Field... <!--
+-->Complete 10 Rounds in the Retro Swarm Challenge... <!--
+-->Collect 250 [Brick] Tokens... <!--
+-->Collect 5 [Field Dice]... <!--
+-->And defeat 25 Ladybugs and Rhino Beetles!
+
+''- During -''<br>
+N/A
+
+''- Completion -''<br>
+That's all we need. Lets [sic] stuff these stockings right up! <!--
+-->We're putting a little bit of everything in here... <!--
+-->Alright! <!--
+-->Those are some well-stuffed Stockings! <!--
+-->Double-stuffed with Beesmas fluff! <!--
+-->Now that there [sic] up there, you can use the Stockings once every hour. <!--
+-->You'll get 3 suprises [sic] each time, and you never know what they'll be! <!--
+-->But I can guarantee at least 1 will be a Beequip for your bees to enjoy. <!--
+-->Once you obtain a [Beequip Case], that is. <!--
+-->Thanks for the help bud! Happy Honeydays!
+|}
+
+|-|2024 (Winter)=
+{{RemovedContent}}
+{|class="article-table mw-collapsible mw-collapsed"
+!Requirements
+!Rewards
+|-
+|
+*Collect 750,000 Red [[Pollen]]
+*Collect 250,000 Pollen from the [[Clover Field]]
+*Defeat 10 [[Ladybug]]s
+*Collect 50 [[Ability Tokens#Bomb|Bomb]] Tokens
+*Collect 3 [[Field Dice]]
+*Collect 3 [[Sticker]]s without [[Trading]]
+|{{Cost|Honey|4,000,000}}<br>
+{{Cost|Ticket|5}}<br>
+{{Cost|Smooth Dice|1}}<br>
+{{Cost|Hard Wax|1}}<br>
+{{Cost|Gingerbread Bear|1}}
+|}
+{|class="article-table mw-collapsible mw-collapsed"
+!Quest
+!Dialogue
+|-
+|Brown Bear's Stockings
+|Hey there bud! Happy Honeydays! I’m trying to make things cozy around the Clover Field by setting up a fireplace. But there’s something missing… We need some Stockings to hang on those hooks! Will you help me stuff some up? Here’s what we’ll need: Collect 750,000 Red Pollen… Collect 250,000 Pollen from the Clover Field… Defeat 10 Ladybugs… Collect 50 Bomb Tokens… Collect 3 Field Dice… And collect 3 Stickers! You can find hidden Stickers stuck on walls around the map, and from many other sources. Check the Sticker Index in your Egg Menu for more information.
+
+''- During -''<br>
+N/A
+
+''- Completion -''<br>
+That's all we need. Let's stuff those Stockings! ...(crump crump)... Alright! Now that's a cozy fireplace! And now let's hang em up! There's a little bit of everything in those Stockings. Now that there [sic] up there, you can use them once every hour. You'll get 3 suprises [sic] each time, and you never know what they'll be! But 1 will almost always be a Beequip for your bees to enjoy. Thanks for the help bud! Happy Honeydays!
+|}
+
+|-|2024 (Summer)=
+{{RemovedContent}}
+{| class="article-table mw-collapsible mw-collapsed"
+!Requirements
+!Rewards
+|- 
+|
+*Collect 200,000 [[Pollen]] from the [[Clover Field]].
+*Collect 200,000 [[Pollen]] with [[Bees/Rare|Rare Bees]].
+*Defeat 10 [[Ladybug]]s.
+*Collect 50 [[Brick]] tokens.
+*Obtain 3 [[Field Dice]] to give to Brown Bear.
+*Obtain 1 Green Plus Sign [[Sticker]] to give to Brown Bear.
+|1,000,000 [[Honey]]<br>
+10x [[Ticket]]s<br>
+3x [[Royal Jelly]]<br>
+3x [[Whirligig]]s<br>
+1x [[Red Extract]]<br>
+1x [[Blue Extract]]<br>
+25x [[Snowflake]]s<br>
+Access to the [[Stockings]] 
+|}
+
+{| class="article-table mw-collapsible mw-collapsed"
+!Quest
+!Dialogue
+|-
+|Brown Bear's Stockings
+|Hey there bud! Merry Beesmas! Or is it Summermas? Things are weird this year. Look at all this snow! Wouldn't it be great if we could warm up around a fire? That's why I've up this fireplace! But it's just not Beesmas without Stocking [sic] on the mantle... If you help me stuff some Stockings, I'll have some special rewards for you! It'll be fun! Sound like a deal? For this quest, you'll need to collect [Brick] tokens. Those can only be found through the portal near the Stump Field. HEY! You're paying attention, right? This is important, don't want you to get lost. The portal to the Retro Swarm Challenge is past the Stump Field, behind the Pineapple Patch in the 10 Bee Zone. Once you're in there, join a team and defeat some Brick Blooms! You'll also need to find me a specific Sticker. Look up the Sticker in the Sticker Index to see where it can be found. Lets ''[sic]'' stuff those Stockings and get that fireplace rolling! Good luck!
+
+''-During-''
+
+N/A
+
+''-Completion-''
+
+That's all we need. Let's stuff those Stockings! ...(crump crump)... And now let's hang em up! Alright! Now that's what I call a fireplace! There's a little bit of everything in those Stockings. Now that there ''[sic]'' up there, you can use them once every hour. You'll get 3 suprises ''[sic]'' each time, and you never know what they'll be! But I can guarantee at least 1 will be a Beequip for your bees to enjoy. Thanks for the help bud! Happy Honeydays!
+|}
+
+|-|2022=
+{{RemovedContent}}
+{| class="article-table mw-collapsible mw-collapsed"
+!Requirements
+!Rewards
+|-
+|
+*Collect 8,000 [[Pollen]] from the [[Mushroom Field]].
+*Collect 8,000 [[Pollen]] from the [[Blue Flower Field]].
+*Collect 25 Tokens from [[Ladybug]]s.
+*Collect 25 Tokens from [[Rhino Beetle]]s.
+*Use 1 [[Field Dice]].
+*Use 1 [[Micro-Converter]].
+|30,000 [[Honey]]<br>
+1× [[Royal Jelly]]<br>
+1× [[Atomic Treat]]<br>
+5× [[Whirligig]]s<br>
+1× [[Gingerbread Bear]]
+|}
+
+{| class="article-table mw-collapsible mw-collapsed"
+!Quest
+!Dialogue
+|-
+|Brown Bear's Stockings
+|
+Hey there bud! Merry Beesmas! I've been working overtime to try to put together something special for you beekeepers... But I'm falling a bit behind, heh. See, those hooks are made for Stockings, and that's just what we'll do. Help me stuff those Stockings, and some [Royal Jelly] I'll give to you. Here's what we'll need: Collect 8,000 pollen from the Mushroom Field... Collect 8,000 pollen from the Blue Flower Field... Collect 25 Tokens from Ladybugs... Collect 25 Tokens from Rhino Beetles... Use 1 [Field Dice]... And use 1 [Micro-Converter]!
+
+''-During-''
+
+N/A
+
+''-Completion-''
+
+That's all we need. Lets just stuff em<sup>[sic]</sup> right up! We're putting a little bit of everything in these... Alright! Those are some well-stuffed Stockings! Double-stuffed with Beesmas fluff! Now that there up there, you can use the Stockings once every hour. You'll get 3 suprises<sup>[sic]</sup> each time, and you never know what they'll be! But I can guarantee at least 1 will be a Beequip for your bees to enjoy. Thanks for the help bud! Happy Honeydays!
+|}
+
+|-|2021=
+
+{{RemovedContent}}
+{| class="article-table mw-collapsible mw-collapsed"
+!Requirements
+!Rewards
+|- 
+|
+*Collect 10,000 [[Pollen]] from the [[Clover Field]].
+*Collect 7,500 [[Pollen|Red Pollen]].
+* Collect 7,500 [[Pollen|Blue Pollen]].
+*Defeat 3 [[Ladybug]]s.
+*Defeat 3 [[Rhino Beetle]]s.
+* Collect 25 [[Ability Tokens]].
+| 30,000 [[Honey]]<br>
+3x [[Ticket]]s<br>
+1x [[Royal Jelly]]<br>
+1x [[Magic Bean]]<br>
+3x [[Micro-Converter]]s<br>
+10x [[Snowflake]]s<br>
+Access to the [[Stockings]] 
+|}
+
+{| class="article-table mw-collapsible mw-collapsed"
+!Quest
+!Dialogue
+|-
+|Brown Bear's Stockings
+|Hey there bud! Merry Beesmas! I've been working overtime to try to put something special together for you beekeepers... But I'm falling a bit behind, heh. See, those hooks are made for Stockings, and that's just what we'll do. Help me stuff those Stockings, and some [Royal Jelly] I'll give to you. Here's what we'll need: Collect 10,000 Pollen from the Blue Flower Field... Collect 10,000 Pollen from the Clover Field... Collect 7,500 Red pollen... Collect 7,500 Red pollen... Defeat 3 Ladybugs and 3 Rhino Beetles... And collect 25 Ability Tokens! ''[sic see note below]''
+
+''-During-''
+
+N/A
+
+''-Completion-''
+
+That's all we need. Lets just stuff em right up! We're putting a little bit of everything in these... Alright! Those are some well-stuffed Stockings! Double-stuffed with Beesmas fluff! Now that there up there ''[sic]'', you can use the Stockings once every hour. You'll get 3 surprises each time, and you never know what they'll be! But I can guarantee at least 1 will be a Beequip for your bees to enjoy. Thanks for the help bud! Happy Honeydays! 
+|}
+
+NOTE: Just like last year, the dialogue for Brown Bear does not match up with the requirements. The requirements are correct.
+
+|-|2020=
+
+{{RemovedContent}}
+{| class="article-table mw-collapsible mw-collapsed"
+!Requirements
+!Rewards
+|-
+|
+* Collect 10,000 [[Pollen|Red Pollen]]
+*Collect 10,000 [[Pollen]] from the [[Dandelion Field]]
+* Collect 20 Tokens from [[Ladybug]]s
+* Collect 30 [[Ability Tokens]] 
+|25,000 [[Honey]]<br>
+10x [[Snowflake]]<br>
+3x [[Micro-Converter]]<br>
+1x [[Royal Jelly]]<br>
+Access to the [[Stockings]]
+|}
+
+{| class="article-table mw-collapsible mw-collapsed"
+!Quest
+!Dialogue
+|-
+|Brown Bear's Stockings
+|Hey there bud! Happy Honeydays! I've been working overtime to try to put something special together for you beekeepers... But I'm falling a bit behind, heh. See, those hooks are made for Stockings, and that's just what we'll do. Help me stuff those Stockings, and some [Royal Jelly] I'll give to you. Here's what we'll need: Collect 10,000 Pollen from the Blue Flower Field... Collect 10,000 Pollen from the Mushroom Field... Collect 15 Tokens from Ladybugs and collect 30 Ability Tokens! ''[sic see note below]''
+
+''-During-''
+
+N/A
+
+''-Completion-''
+
+That's all we need. Lets just stuff em right up! We're putting a little bit of everything in these... Alright! Those are some well-stuffed Stockings! Double-stuffed with Beesmas fluff! Now that there up there ''[sic]'', you can use the Stockings once every hour. You'll get 3 surprises each time, and you never know what they'll be! But I can guarantee at least 1 will be a Beequip for your bees to enjoy. Thanks for the help bud! Happy Honeydays! 
+|}
+
+NOTE: The dialogue for Brown Bear does not match up with the requirements. The requirements are correct.
+</tabber>
+
+{{clear}}
+== Other Quests ==
+<tabber>
+|-|Bee Swarm Fall 2024 Quest=
+{{RemovedContent}}
+{| class="article-table mw-collapsible mw-collapsed"
+!Quest
+!Requirements
+!Rewards
+|-
+|⌛Waiting With Sun Bear (3/6): And Brown Bear
+| 
+*Earn 3 Clover Badges.
+*Use 25 [[Royal Jelly|Royal Jellies]]
+*Collect 12,500,000 Pollen from the [[Clover Field]].
+*Collect 5,000,000 Pollen with the [[Vacuum]].
+*Collect 250 Tokens from [[Honeystorm]]s.
+*Collect 10 [[Stinger]]s.
+*Collect 5 [[Hard Wax]]es.
+*Collect 5 [[Red Extract]]s.
+*Collect 5 [[Blue Extract]]s.
+*Apply 10 Stacks of [[Clover Field]] Boost
+*Defeat 25 [[Rhino Beetle]]s 
+*Defeat 10 [[Giant Ant]]s  
+|50,000,000 [[Honey]]<br>
+20x [[Ticket]]s<br>
+5x [[Enzymes]]<br>
+1x [[Red Balloon]]<br>
+1x Star Jelly 
+|
+|}
+{| class="article-table mw-collapsible mw-collapsed"
+!Quest
+!Dialogue
+|-
+|⌛Waiting With Sun Bear (3/6): And Brown Bear 
+|Hey there bud! Mother Bear sent you, right? No need to explain. Sun Bear told me the whole spiel. Us bears are giving you quests to buy more time for the developer of this game. Well, let's get right into it! I'm not gonna ask questions. This quest out to keep you busy for a while!
+''-During-''
+
+N/A
+
+''-Completion-''
+
+Guess that quest was too easy! Either that, or Onett is just WAY slower than we thought. Nah. He's always been slow! He's been trying to open some lid up there for over 6 years. Everything lines up! Three more quests to go to earn that [Stranded Sun Bear Sticker]. I think Polar Bear's got the next one for you. 
+|}
+|-|Egg Hunt (2020)=
+{{RemovedContent}}
+{| class="article-table mw-collapsible mw-collapsed"
+!Quest
+!Requirements
+!Rewards
+|-
+|Commando Chick's Hideout
+|
+* Cut the vines
+* Capture 1 [[Commando Chick]]
+|
+* 1x [[Royal Jelly#Royal Jelly Variants|Rage Bee Jelly]] (Upon receiving quest)
+*5x [[Stinger]] (Upon receiving quest)
+----
+*10,000 [[honey]]
+*5x [[Ticket]]
+*1x [[Royal Jelly]]
+* 1x [[Field Dice]]
+*25x [[Gumdrops]]
+|}
+
+{| class="article-table mw-collapsible mw-collapsed"
+!Quest
+!Dialogue
+|-
+|Commando Chick's Hideout
+|These Chicks🐣 are really getting out of hand... The longer we wait, the more dangerous they become! I saw one that look ''[sic]'' totally mad! It had glowing red eyes, and looked up to no good. Tried to catch it, but it was too fast. It ran away behind the vines near the Wealth Clock. We've got to catch it, but be careful. This is no ordinary Chick🐣... I think it could be armed and dangerous. Here, I'll give you a [Rage Bee Jelly] and some [Stingers] to help in the fight.
+
+''-During-''
+
+The strange Chick🐣 is hiding behind the vines near the Wealth Clock. You'll need to equip a certain tool to cut through... I think a pair of Clippers should do the trick. You can buy them for 2200 Honey in Noob Bear's Shop.
+
+''-Completion-''
+
+Phew, that looked intense! Thanks to you, that crazy Chick🐣 is back in a basket where it belongs. I think we just might be able to get this Chick🐣 infestation under control after all. Great job bud! Here's some rewards for your effort! 
+|}
+|-|2019 Ornament Quest=
+{{RemovedContent}}
+{| class="article-table mw-collapsible mw-collapsed"
+!Quest
+!Requirements
+!Rewards
+|-
+|Brown Bear's Ornament
+|
+*Collect 25,000 [[Pollen]] from the [[Clover Field]]
+* Collect 50 [[Ability Tokens]]
+*Defeat 5 [[Ladybug]]s
+|30,000 [[Honey]]<br>
+5x [[Ticket]]<br>
+1x [[Royal Jelly]]<br>
+[[Ornaments|Royal Jelly Ornament]]
+|}
+
+{| class="article-table mw-collapsible mw-collapsed"
+!Quest
+!Dialogue
+|-
+|Brown Bear's Ornament
+|Ho ho ho! Merry Beesmas bud! Can you believe another year has gone by already? They seem to be getting faster and faster. But the year's not complete until the Beesmas Tree is decorated! And I've got a royal idea for an [Ornament]... I'll start working on it while you finish these tasks: Collect 25,000 Pollen from the Clover Field... Collect 50 Ability Tokens... And defeat 5 Ladybugs!
+
+''-During-''
+
+N/A
+
+''-Completion-''
+
+That was fast! Ok then, let me just finish up. ...(Snip snip snip)... ...(Glue glue glue)... Oh... didn't quite turn out as I expected. But it'll work! It's a [Royal Jelly Ornament]! It represents the thousand of [Royal Jellies] I give out everyday! See, I even drew my face on it. With this on the Beesmas Tree, you'll receive the following boosts: +10% Capacity; x1.15 Pollen from "Bomb" Bee Abilities; And x1.25 Pollen from the Clover Field! Don't forget to keep an eye out for gift boxes hidden around the map. Once you've put enough [Ornaments] on the tree, they're yours to open! Good luck, and Happy Honeydays!
+|}
+|-|Egg Hunt (2019)=
+{{RemovedContent}}
+{| class="article-table mw-collapsible mw-collapsed"
+|-
+!Quest
+!Requirements
+!Rewards
+|-
+|Egg Hunt: Brown Bear
+|
+* Obtain 3 [[Plastic Egg]]s
+|1,500 [[Honey]]<br>
+1x [[Marshmallow Bee]]<br>
+3x [[Micro-Converter]]s<br>
+1x [[Royal Jelly]]
+|}
+
+{| class="article-table mw-collapsible mw-collapsed"
+|-
+!Quest
+!Dialogue
+|-
+|Egg Hunt: Brown Bear
+|Hey there bud! You here for the Egg Hunt? Well then, let's get right into it! When it comes to Egg Hunts, I like to keep things traditional. I've gone ahead and hidden 3 [Plastic Eggs] around the map for you to hunt down! Snoop around and check all the nooks and crannys ''[sic]''. Some of them are pretty sneaky. Return all 3 to me, and I'll give you a tasty [Marshmallow Bee]. You'll need 3 of those if you want to earn Bee Swarm's Egg Hunt Egg! Got it? Great! Happy hunting.
+
+''-During-''
+
+Having trouble? Here's a hint. All 3 of the [Plastic Eggs] are hidden right here in the starting zone! No need to search behind any of the bee gates. That should save you time.
+
+''-Completion-''
+
+Great work! I thought I had you with the one in the maze. I'll just take those [Plastic Eggs] and reuse them next year. And in return - here's one delicious [Marshmallow Bee]! But don't eat it!! You'll need to turn in 3 for the Egg Hunt Egg. 
+|}
+</tabber>
+
+{{clear}}
+== Old Repeatable Quests ==
+{{RemovedContent}}
+The quests required you to collect pollen from 1 field in a certain zone, with the pollen requirement changing depending on the number of bees in the player's [[hive]], and the zone the field is in. 
+
+These quests had a 4-hour cooldown in between quests, as opposed to the current 1-hour cooldown.
+
+{| class="article-table mw-collapsible mw-collapsed"
+!rowspan="2" | Number of bees (tier)
+!colspan="3" | Pollen requirement
+!rowspan="2" | Rewards
+|-
+![[Sunflower Field]], [[Dandelion Field]], [[Clover Field]], [[Mushroom Field]], [[Blue Flower Field]]
+![[Strawberry Field]], [[Bamboo Field]], [[Spider Field]], [[Pineapple Patch]]
+![[Pumpkin Patch]], [[Cactus Field]], [[Pine Tree Forest]], [[Rose Field]]
+|-
+!<5 Bees (tier 1)
+|5,000 || N/A || N/A
+|{{Cost|Royal Jelly|1}}<br>
+{{Cost|Ticket|1}}<br>
+|-
+!5-14 Bees (tier 2)
+|8,500 || 17,000 || N/A
+|{{Cost|Royal Jelly|1}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Honey|10,000}}<br>
+{{Cost|Treat|10}} (20% chance)
+|-
+!15-24 Bees (tier 3)
+|15,000 || 30,000 || 45,000
+|{{Cost|Royal Jelly|1}}<br>
+{{Cost|Ticket|1}}<br>
+{{Cost|Honey|20,000}}<br>
+{{Cost|Treat|25}} (20% chance)<br>
+{{Cost|Magic Bean|1}} (10% chance)
+|-
+!25-29 Bees (tier 4)
+|100,000 || 200,000 || 300,000
+|{{Cost|Royal Jelly|1}}<br>
+{{Cost|Ticket|2}}<br>
+{{Cost|Honey|50,000}}<br>
+{{Cost|Treat|50}} (20% chance)<br>
+{{Cost|Magic Bean|1}} (20% chance)
+|-
+!30+ Bees (tier 5)
+|250,000 || 500,000 || 750,000
+|{{Cost|Royal Jelly|1}}<br>
+{{Cost|Ticket|2}}<br>
+{{Cost|Honey|200,000}}<br>
+{{Cost|Treat|100}} (20% chance)<br>
+{{Cost|Magic Bean|1}} (20% chance)<br>
+{{Cost|Star Jelly|1}} (2% chance)
+|}
+
+{| class="article-table mw-collapsible mw-collapsed"
+!Type
+!Dialogue
+|-
+|Initial (First Talk)
+|Hey there! I'm Brown Bear. You ever heard of [Royal Jelly]? It's a special food that changes a bee's type! Apply it to a bee's honeycomb cell, and it'll instantly transform! The great thing is the new type will always be Rare, Epic, or Legendary. Well, I happen to have a LOT of [Royal Jelly]. Don't ask me how I got it. And if you complete my quests I'll give you some. I'll only give you 1 quest every 4 hours, though. Come talk to me again whenever you're ready for a quest!
+|-
+|Quests
+|Welcome back! You ready for a new quest? Complete it and I'll give you a jar of [Royal Jelly] and a [Ticket]! Check your Quest menu to see your next task. 
+
+''-During-''
+
+Looks like you haven't quite finished my quest. Check the quest menu, then collect pollen from the field I've written down. Come back when the meter is filled all the way up. 
+
+''-Completion-''
+
+Great job bud! Here's a [Royal Jelly]! Apply it to a bee's honeycomb cell and the bee will transform into a new type. In 4 hours, I'll have another quest ready for you.
+
+''-Cooldown-''
+
+Remember, I'll only give you 1 quest every 4 hours. I need some time to prepare your next rewards!
+|}
+
+==Gallery==
+<gallery hideaddbutton="true" orientation="square">
+Brown Bear.PNG|Brown Bear.
+BrownBear.png|Brown Bear's perspective view.
+Brownbearbeta.png|Brown Bear's beta face.
+Screen Shot 2020-04-20 at 10.38.56 PM.png|The Top Brown Bear Helpers Leaderboard.
+Brown 2.png|A newer version of the leaderboard.
+Brown bear leaderboard 2025.png|A newer version of the leaderboard in 2025.
+Brown Cub.png|The Brown Cub skin.
+Hivesticker shy brown bear.png|The Shy Brown Bear [[Sticker]].
+</gallery>
+
+==Trivia==
+*Before the [[Updates#2020-04-06|2020-04-19 Update]], Brown Bear's quests only focused on a single [[Fields|Field]] and were scaled relative to the number of bees in the player's hive.
+* Prior to the [[Updates#2018-09-10|2018-09-10 update]], Brown Bear gave a "daily" quest every 16 hours. However, after the 2018-09-10 update, it changed to 4 hours. After the [[Updates#2020-04-06|2020-04-19]] update, he gave a quest every hour.
+*There is a {{Cost|Royal Jelly|}} token on a hill behind Brown Bear. The player can reach it by having high [[System Page#Jump Power|Jump Power]] or by using the [[Parachute]] or [[Glider]] and glide down to it from the top of the [[Blue HQ]] roof.
+*He is one of the three permanent [[:Category:Bears|Bears]] that can be found in the [[Starter Zone]], the others being [[Black Bear]] and [[Mother Bear]].
+*Brown Bear, [[Polar Bear]], and Black Bear are the only three bears with infinite quests.
+**Brown Bear is typically the first bear to start giving endless quests for new players. He is also one of the six quest givers that give repeating quests.
+*Brown Bear is the only bear that guarantees royal jelly and tickets for the completion of each quest.
+*Brown Bear uses the [https://www.roblox.com/bundles/68/Knight-Animation-Package Knight Animation Package], the same as [[Sun Bear]].
+*He, Black Bear, and Mother Bear were "Nice" in 2018, as stated by [[Bee Bear]] during the [[:Category:Beesmas|Beesmas 2018 Event]].
+*If the player gave Brown Bear a [[Present]] during the Beesmas 2018 Event, he would give a star jelly and [[Clover Field]] [[Field Boost|Boost]] x4.
+*The Brown Cub rewarded for completing 300 of Brown Bear's quests is one of the six [[Cub Buddy]] skins.
+**Lipsisas was the first player to get a Brown Cub Buddy skin.
+*The Beesmas 2020 present dialogue is a merge of Beesmas 2018 and 2019.
+*Brown Bear is the only NPC that you can give presents to that could receive the same present twice.
+*Brown Bear is the only infinite quest bear whose quests scale in difficulty.
+*Excluding event quests, Black Bear & Brown Bear are the only bears that ''only'' require pollen to be collected.
+*If someone somehow gets the Brown Cub Buddy from Brown Bear without owning a Cub Buddy first, they will need to obtain the Black Cub as it only acts as "equipment" for the Cub Buddy.
+*Brown Bear is stated to have known [[Spirit Bear]] since he was a cub.
+**Brown Bear is also stated by [[Spirit Bear]] to be very reserved - meaning he does not let on much to others.
+* Brown Bear is one of the 3 Bears along with Robo Bear and Bee Bear to give out a cub buddy
+* Brown Bear visited the Wind Shrine as revealed by [[Spirit Bear]]. It is unknown what he was doing, but he was not donating.
+* Brown Bear is stated by [[Black Bear]] to spend most of his time near the [[Clover Field]]. Coincidentally, the same field that is above [[King Beetle's Lair|King Beetle’s Lair]]. Black Bear also states that it could have something to do with his [[Royal Jelly]] stockpile.
+{{QuestNav}}
+[[Category:Bears]]
+[[Category:Quest Giver]]
+[[Category:NPC]]
+[[Category:Starter Zone]]
+[[zh-tw:棕熊]]
+[[Category:Pages that uses original tabber]]

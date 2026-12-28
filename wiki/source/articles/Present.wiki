@@ -1,0 +1,35 @@
+{{RemovedContent}}
+__NOTOC__
+{{Redirect|This article is about the gifts given to NPCs. Not to be confused with [[Ornament Presents]] and [[Gift Boxes]].}}
+{{Consumables
+|image = Present.png
+|description = A festively wrapped gift. Exchange it with an NPC for prizes!
+|cooldown = (None)
+}}
+A {{Color|Present}} is a Beesmas-exclusive [[:Category:Inventory|inventory item]] that has appeared in every [[Beesmas]] event since 2020 following its debut in 2018 and hiatus in 2019. Presents can be given to most NPCs in the game in exchange for various prizes from the NPC. Each NPC can only receive one gift.
+
+To give a present, the player needs to talk to an NPC of their choice. When interacted with, special dialogue will appear, allowing the player to give the present to the chosen NPC. If the player does not have a present in their inventory or have already recently given said NPC a present, normal dialogue will display. Some NPCs may have other requirements for the player before it allows itself to receive a gift. 
+
+{{clear}}
+
+<!-- To edit a previous year, place the year after the link (e.g. /2020)-->
+{{Tabber
+|2025|{{:Present/2025}}
+|2024 (Winter)|{{:Present/2024 (Winter)}}
+|2024 (Summer)|{{:Present/2024 (Summer)}}
+|2022|{{:Present/2022}}
+|2021|{{:Present/2021}}
+|2020|{{:Present/2020}}
+|2018|{{:Present/2018}}
+|2026}}
+
+==Trivia == 
+*During Beesmas 2021, players who had given a present to [[Honey Bee (NPC)|Honey Bee]] before 2022-01-06 would be refunded with their present due to a bug with the Bag of Honey Ornament's boost.
+*There were 11 presents in Beesmas 2018: 6 from Bee Bear, 3 from locations, 1 from Onett from the Beesmas x2 event, and 1 from the code "ByeBeeBear" (Expired). However, only 10 presents could have been used.
+*When the Beesmas 2018 event ended, the present token in the 30 Bee Zone was replaced by an {{Cost|Enzymes}} token.
+
+{{Items}}
+[[Category:Items]]
+[[Category:Beesmas]]
+[[Category:Inventory]]
+[[Category:Events]]

@@ -1,0 +1,85 @@
+/* For [[Template:AprilFoolsDelete]] */
+/* Courtersy of [[User:TsunamiTheWindyBee]] */
+
+.article-table-wrapper {
+	border: none;
+}
+
+.AFDelete-colorCycle {
+	animation: 3s linear 0s infinite running TTWB-colorCycleAnimation;
+}
+
+.AFDelete-GloomyCub {
+	position: absolute;
+	left: 50%;
+	opacity: 0.1;
+}
+
+.AFDelete-mainTable {
+	font-size: 1.5vh; 
+	width: 100%; 
+	background: linear-gradient(113deg, #e31430, grey 20%, cyan 30%, tan 60%, #759133 65%, indigo 78%, #678578 93%); 
+	padding: 15px 0; 
+	border: none; 
+	color: #FFF; 
+	border-left: 15px solid #b00219;
+	margin-bottom: 15px;
+}
+
+.AFDelete-RascalCell {
+	padding-left: 10px; 
+	width: 100px;
+	border: none !important;
+	vertical-align: middle;
+}
+
+.AFDelete-SPIN {
+  animation: mymove 5s infinite linear !important;
+}
+
+@keyframes mymove {
+	0% {transform: rotate(0deg);}
+	50% {transform: rotate(180deg);}
+	100% {transform: rotate(1800deg);}
+}
+
+.AFDelete-TextCell {
+	padding: 0.25em 0.5em; 
+	text-shadow: 0 0 20px yellow;
+	border: none !important;
+}
+
+.AFDelete-TabbedText {
+	padding-left: 15px;
+}
+
+/* this is why you should hate fandom btw */
+.AFDelete-purpleColor {
+	color: purple;
+}
+
+.AFDelete-brownColor {
+	color: brown;
+}
+
+.AFDelete-limeColor {
+	color: #3abf00;
+}
+
+.AFDelete-whiteColor {
+	color: white;
+}
+
+.AFDelete-orangeColor {
+	color: orange;
+	background-color: cyan;
+}
+
+.AFDelete-blackColor {
+	color: black;
+	background-color: white;
+}
+
+.AFDelete-outline {
+	text-shadow: 1px 1px 1px  black, 1px -1px 1px  black, -1px 1px 1px  black, -1px -1px 1px  black;
+}

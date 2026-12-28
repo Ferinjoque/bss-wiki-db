@@ -1,0 +1,225 @@
+==2024 (Summer)==
+{{RemovedContent}}
+{{Tabber
+|Bundles|{{{!}} class{{=}}"article-table"
+{{!}}-
+!Bundle
+!Price
+!Gives
+{{!}}-
+{{!}}[[File:Glue.png|50px|center]]<div style{{=}}"text-align: center;">Arts & Crafts Bundle
+{{!}}{{Cost|Snowflake|40}}<br>
+{{Cost|Gingerbread Bear|2}}
+{{!}}{{Cost|Glue|1}}<br>
+{{Cost|Glitter|1}}<br>
+{{Cost|Red Extract|1}}<br>
+{{Cost|Blue Extract|1}}<br>
+{{Cost|Soft Wax|3}}
+{{!}}-
+{{!}}[[File:Atomic Treat.png|50px|center]]<div style{{=}}"text-align: center;">Radioactive Bundle
+{{!}}{{Cost|Gingerbread Bear|6}}
+{{!}}{{Cost|Atomic Treat|1}}<br>
+{{Cost|Caustic Wax|1}}<br>
+{{Cost|Neonberry|6}}<br>
+{{Cost|Bitterberry|66}}
+{{!}}-
+{{!}}[[File:Honeysuckle.png|50px|center]]<div style{{=}}"text-align: center;">Quick Convert Bundle
+{{!}}{{Cost|Snowflake|123}}
+{{!}}{{Cost|Honeysuckle|50}}<br>
+{{Cost|Whirligig|25}}<br>
+{{Cost|Enzymes|10}}<br>
+{{Cost|Micro-Converter|5}}
+{{!}}-
+{{!}}[[File:Purple Potion.png|50px|center]]<div style{{=}}"text-align: center;">Violet Bundle
+{{!}}{{Cost|Snowflake|400}}<br>
+{{Cost|Gingerbread Bear|20}}
+{{!}}{{Cost|Purple Potion|20}}<br>
+{{Cost|Red Extract|20}}<br>
+{{Cost|Blue Extract|20}}<br>
+{{Cost|Motivating Vial|1}}
+{{!}}-
+{{!}}[[File:Loaded Dice.png|50px|center]]<div style{{=}}"text-align: center;">Dicey Bundle
+{{!}}{{Cost|Snowflake|333}}
+{{!}}{{Cost|Loaded Dice|3}}<br>
+{{Cost|Smooth Dice|13}}<br>
+{{Cost|Field Dice|33}}<br>
+{{Cost|Black Balloon|1}}
+{{!}}-
+{{!}}[[File:Bubble Light.png|50px|center]]<div style{{=}}"text-align: center;">Blinding Bundle
+{{!}}{{Cost|Snowflake|750}}
+{{!}}1 [[Bubble Light]] Beequip<br>
+1 Beesmas Light Sticker (Random Color)<br>
+{{Cost|Moon Charm|100}}<br>
+{{Cost|Neonberry|20}}
+{{!}}-
+{{!}}[[File:Toy Drum.png|50px|center]]<div style{{=}}"text-align: center;">Percussive Bundle
+{{!}}{{Cost|Snowflake|808}}<br>
+{{Cost|Gingerbread Bear|8}}<br />
+{{!}}1 [[Toy Drum]] Beequip<br>
+{{Cost|Coconut|25}}<br>
+{{Cost|Hard Wax|25}}<br>
+1 Music Bee Jelly
+{{!}}-
+{{!}}[[File:Toy Horn.png|50px|center]]<div style{{=}}"text-align: center;">Fanfare Bundle
+{{!}}{{Cost|Gingerbread Bear|25}}
+{{!}}1 [[Toy Horn]] Beequip<br>
+{{Cost|White Balloon|5}}<br>
+{{Cost|Oil|20}}<br>
+{{Cost|Swirled Wax|1}}
+{{!}}-
+{{!}}[[File:Snow Tiara.png|50px|center]]<div style{{=}}"text-align: center;">Royal Winter Bundle
+{{!}}{{Cost|Snowflake|2,500}}
+{{!}}1 [[Snow Tiara]] Beequip<br>
+{{Cost|Star Jelly|3}}<br>
+{{Cost|Glitter|10}}<br>
+1 Diamond Bee Jelly
+{{!}}-
+{{!}}[[File:Sticker Planter.png|50px|center]]<div style{{=}}"text-align: center;">Sticky Sticker Bundle
+{{!}}{{Cost|Gingerbread Bear|50}}
+{{!}}{{Cost|Sticker Planter|5}}<br>
+1 [[Peppermint Antennas]] Beequip<br>
+1 Basic Hive Skin (Random Color)<br>
+{{Cost|Gumdrops|1000}}
+{{!}}-
+{{!}}[[File:Beesmas Tree Hat.png|50px|center]]<div style{{=}}"text-align: center;">Festive Bundle
+{{!}}{{Cost|Snowflake|750}}<br>
+{{Cost|Gingerbread Bear|75}}
+{{!}}1 [[Beesmas Tree Hat]] Beequip<br>
+{{Cost|Festive Bean|2}}<br>
+{{Cost|Festive Planter|3}}<br>
+{{Cost|Glitter|20}}
+{{!}}-
+{{!}}[[File:Hivesticker palm tree.png|50px|center]]<div style{{=}}"text-align: center;">Tropical Bundle
+{{!}}{{Cost|Snowflake|2,500}}<br>
+{{Cost|Gingerbread Bear|100}}
+{{!}}{{I|Palm Tree Sticker|Sticker}} 1 Palm Tree Sticker<br>
+{{Cost|Coconut|250}}<br>
+{{Cost|Tropical Drink|25}}<br>
+{{Cost|Swirled Wax|10}}<br>
+{{Cost|Super Smoothie|3}}<br>
+{{Cost|Refreshing Vial|1}}
+{{!}}}
+|Eggs & Jellies|{{{!}} class{{=}}"article-table"
+! colspan{{=}}"4" style{{=}}"text-align:center" {{!}}Eggs
+{{!}}-
+!Egg
+!Price
+!Description
+{{!}}-
+{{!}}[[File:Silver_Egg.png|50px|center]]<div style{{=}}"text-align: center;">{{Color|Silver Egg}}
+{{!}}{{Cost|Snowflake|25}}<br>
+{{Cost|Gingerbread Bear|5}}
+{{!}}Hatches into a Rare, [[Bees/Epic|Epic]], [[Bees/Legendary|Legendary]], or [[Bees/Mythic|Mythic Bee]]!
+{{!}}-
+{{!}}[[File:Gold_Egg.png|50px|center]]<div style{{=}}"text-align: center;">{{Color|Gold Egg}}
+{{!}}{{Cost|Gingerbread Bear|10}}
+{{!}}Hatches into a Epic, [[Bees/Legendary|Legendary]], or [[Bees/Mythic|Mythic Bee]]!
+{{!}}-
+{{!}}[[File:Diamond_Egg.png|50px|center]]<div style{{=}}"text-align: center;">{{Color|Diamond Egg}}
+{{!}}{{Cost|Snowflake|1000}}
+{{!}}Always hatches into a Legendary or Mythic Bee!
+{{!}}-
+{{!}}[[File:Mythic_Egg.png|50px|center]]<div style{{=}}"text-align: center;">{{Color|Mythic Egg}}
+{{!}}{{Cost|Snowflake|500}}<br>
+{{Cost|Gingerbread Bear|100}}
+{{!}}Always hatches into a random Mythic bee!
+{{!}}}
+{{{!}} class{{=}}"article-table"
+! colspan{{=}}"4" style{{=}}"text-align:center" {{!}}Jellies
+{{!}}-
+!Jelly
+!Price
+!Description
+{{!}}-
+{{!}}[[File:Royal Jelly.png|50px|center]]<div style{{=}}"text-align: center;">{{Color|Royal Jelly}}
+{{!}}{{Cost|Snowflake|10}}
+{{!}}Transforms a bee into a special bee!
+{{!}}-
+{{!}}[[File:Star Jelly.png|50px|center]]<div style{{=}}"text-align: center;">{{Color|Star Jelly}}
+{{!}}{{Cost|Snowflake|500}}
+{{!}}Transforms a bee into a random [[Gifted Bee|gifted bee]]!
+{{!}}}
+|Stickers|{{{!}} class{{=}}"article-table"
+{{!}}-
+!Sticker
+!Price
+{{!}}-
+{{!}}[[File:hivesticker rubber duck.png|50px|center]]<div style{{=}}"text-align: center">Rubber Duck Sticker
+{{!}}{{Cost|Snowflake|30}}
+{{!}}-
+{{!}}[[File:hivesticker oblique leaf.png|50px|center]]<div style{{=}}"text-align: center">Random Leaf Sticker
+{{!}}{{Cost|Snowflake|50}}
+{{!}}-
+{{!}}[[File:hivesticker yellow coffee mug.png|50px|center]]<div style{{=}}"text-align: center">Yellow Coffee Mug Sticker
+{{!}}{{Cost|Snowflake|70}}
+{{!}}-
+{{!}}[[File:hivesticker simple sun.png|50px|center]]<div style{{=}}"text-align: center">Simple Sun Sticker
+{{!}}{{Cost|Snowflake|100}}
+{{!}}-
+{{!}}[[File:hivesticker window.png|50px|center]]<div style{{=}}"text-align: center">Window Sticker
+{{!}}{{Cost|Snowflake|250}}
+{{!}}-
+{{!}}[[File:hivesticker simple mountain.png|50px|center]]<div style{{=}}"text-align: center">Simple Mountain Sticker
+{{!}}{{Cost|Snowflake|250}}
+{{!}}-
+{{!}}[[File:hivesticker traffic light.png|50px|center]]<div style{{=}}"text-align: center">Traffic Light Sticker
+{{!}}{{Cost|Snowflake|300}}
+{{!}}-
+{{!}}[[File:hivesticker pale heart.png|50px|center]]<div style{{=}}"text-align: center">Pale Heart Sticker
+{{!}}{{Cost|Snowflake|300}}
+{{!}}-
+{{!}}[[File:hivesticker waxing crescent moon.png|50px|center]]<div style{{=}}"text-align: center">Waxing Crescent Moon Sticker
+{{!}}{{Cost|Snowflake|400}}
+{{!}}-
+{{!}}[[File:hivesticker scooper.png|50px|center]]<div style{{=}}"text-align: center">Random Tool Sticker
+{{!}}{{Cost|Snowflake|500}}
+{{!}}-
+{{!}}[[File:hivesticker pink cupcake.png|50px|center]]<div style{{=}}"text-align: center">Pink Cupcake Sticker
+{{!}}{{Cost|Snowflake|600}}
+{{!}}-
+{{!}}[[File:hivesticker spore covered puffshroom.png|50px|center]]<div style{{=}}"text-align: center">Spore Covered Puffshroom Sticker
+{{!}}{{Cost|Snowflake|1200}}
+{{!}}-
+{{!}}[[File:hivesticker blob bumble bee.png|50px|center]]<div style{{=}}"text-align: center">Blob Bumble Bee Sticker
+{{!}}{{Cost|Snowflake|2500}}
+{{!}}-
+{{!}}[[File:hivesticker walking stick nymph.png|50px|center]]<div style{{=}}"text-align: center">Walking Stick Nymph Sticker
+{{!}}{{Cost|Snowflake|7500}}
+{{!}}-
+{{!}}[[File:hivesticker capricorn star sign.png|50px|center]]<div style{{=}}"text-align: center">Random Star Sign
+{{!}}{{Cost|Snowflake|15000}}<br>
+{{Cost|Gingerbread Bear|25}}
+{{!}}}
+|Other|{{{!}} class{{=}}"article-table"
+{{!}}-
+!Item
+!Price
+!Description
+{{!}}-
+{{!}}[[File:Present.png|50px|center]]<div style{{=}}"text-align: center;">{{Color|Present}}
+{{!}}{{Cost|Snowflake|250}}<br>
+{{Cost|Gingerbread Bear|10}}
+{{!}}A festively wrapped gift. Exchange it with an NPC for prizes!
+{{!}}-
+{{!}}[[File:Ticket Planter.png|50px|center]]<div style{{=}}"text-align: center;">{{Color|Ticket Planter}}
+{{!}}{{Cost|Snowflake|100}}
+{{!}}Grows in ~2 hours playtime. Grants at least 10 [[Ticket]]s and spawns a [[Puffshroom]]!
+{{!}}-
+{{!}}[[File:Festive Planter.png|50px|center]]<div style{{=}}"text-align: center;">{{Color|Festive Planter}}
+{{!}}{{Cost|Snowflake|100}}<br>
+{{Cost|Gingerbread Bear|10}}
+{{!}}Grows in about 4 hours playtime. Grants many rewards and [[Nectar]] boosts!
+{{!}}-
+{{!}}[[File:Reindeer Antlers.png|50px|center]]<div style{{=}}"text-align: center;">{{Color|Reindeer Antlers}}
+{{!}}{{Cost|Gingerbread Bear|150}}
+{{!}}This Beequip enhances Puppy Bee's "Fetch" and teaches it "Focus"! (Random Potential)
+{{!}}-
+{{!}}[[File:Super Smoothie.png|50px|center]]<div style{{=}}"text-align: center;">50 {{Color|Super Smoothie|Super Smoothies}}
+{{!}}{{Cost|Gingerbread Bear|500}}
+{{!}}50 Super Smoothies! Grants many boosts for 20 minutes.
+{{!}}-
+{{!}}[[File:Star Treat.png|50px|center]]<div style{{=}}"text-align: center;">{{Color|Star Treat}}
+{{!}}{{Cost|Snowflake|10000}}
+{{!}}Turns a bee into a Gifted Bee!
+{{!}}}
+}}

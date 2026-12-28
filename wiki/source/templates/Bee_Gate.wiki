@@ -1,0 +1,37 @@
+<infobox>
+  <title source="title1"/>
+  <image source="image1">
+    <caption source="caption1"/>
+  </image>
+  <data source="mobs">
+    <label>Mobs</label>
+  </data>
+  <data source="bears">
+    <label>Quest Givers</label>
+  </data>
+  <data source="shops">
+    <label>Shops</label>
+  </data>
+  <data source="fields">
+    <label>Fields</label>
+  </data>
+  <data source="extras">
+    <label>Extras</label>
+  </data>
+</infobox><includeonly>{{#ifeq:{{NAMESPACE}}|{{ns:0}}|[[Category:Locations]][[Category:Gates]]}}</includeonly>
+<noinclude>
+Example usage:<pre>
+{{Bee Area
+|title1=Example
+|image1=Example
+|caption1=Example
+|mobs=Example
+|quest givers=Example
+|shops=Example
+|fields=Example
+|extras=Example
+}}
+</pre>
+[[Category:Templates]]
+[[Category:Templates_used_on_any_main_page]]
+</noinclude>

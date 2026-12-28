@@ -1,0 +1,30 @@
+<noinclude>{{Documentation/notice}}</noinclude>
+
+
+; Usage
+: Type {{T|Citation}} onto a page to add the notice.
+
+
+{{T|Citation}} results in 
+{{Citation}}
+
+<includeonly><templatedata>
+{
+	"params": {
+		"ID": {
+            "label": "MessageBox collapse ID",
+			"description": "Usually this doesn't need to be changed unless the template is used twice in the same page",
+			"default": "citation",
+            "type": "string"
+		}
+	},
+	"description": "",
+	"paramOrder": [
+		"ID"
+	],
+	"format": "inline"
+}
+</templatedata></includeonly>
+
+<!-- Insert any TemplateData, categories, interlanguage links, or other data here -->
+<noinclude>[[Category:Template documentation]]</noinclude>

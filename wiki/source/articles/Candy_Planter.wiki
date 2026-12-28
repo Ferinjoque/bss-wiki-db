@@ -1,0 +1,109 @@
+{{Datamined|
+* Some of the planter's stats are corrected from the in-game description.
+* The probability of the planter spawning a puffshroom, and the probability of that puffshroom being a certain rarity.
+* How the planter generates its loot.
+|December 19th, 2024}}
+{{Assumption|How the planter generates its loot is unclear with only the datamined information. Some information has been verified (the number of tokens it spawns and the guaranteed items), but the rest are assumptions.}}
+{{Planter
+|image1=Candy Planter.png
+|description=Alone, grows in about 4 hours and stores around 1 million Pollen. Grants bonus Gumdrops and Jelly Beans.
+|reusable=Yes
+|cost=5,000,000 [[Honey]], 5 [[Magic Bean]]s, 30 [[Gumdrops]], 3 [[Jelly Beans]], 5 [[Soft Wax]]es.
+|grow=~4 hours
+|growbonus=+25% in the [[Strawberry Field]], [[Pineapple Patch]], and [[Coconut Field]].
+|pollen=1,000,000 Pollen
+|pollenbonus=+10% White Pollen
+|nectar=+20% Motivating
+|item=Gumdrops<br>
+Jelly Beans
+}}
+
+The {{Color|Candy Planter}} is a reusable [[planter]] added in the [[Updates#2021-12-26|2021-12-26 update]]. Alone, it grows in about 4 hours and stores 1 million [[pollen]]. When harvested, it grants bonus {{Cost|Gumdrops}} and {{Cost|Jelly Beans}}. It can be purchased at the [[Dapper Bear's Shop]].
+
+{| class="article-table"
+!Crafting Ingredients
+|-
+|{{Cost|Honey|5,000,000}}<br>
+{{Cost|Magic Bean|5}}<br>
+{{Cost|Gumdrops|30}}<br>
+{{Cost|Jelly Beans|3}}<br>
+{{Cost|Soft Wax|5}}
+|}
+
+It grows 25% faster in the [[Strawberry Field]], [[Pineapple Patch]], and [[Coconut Field]], and gives 10% bonus white [[pollen]] from harvests. It also grants 20% more [[Nectar|Motivating Nectar]]. 
+
+Harvesting a fully grown Candy Planter has a {{Hover|1/7|14.28%}} chance to spawn a [[Puffshroom]]. The spawned puffshroom is between levels 4–5, and has a: 
+* ~{{#expr: (100 * 1 / 1.25) round 2}}% chance of being a Common Puffshroom, 
+* ~{{#expr: (100 * 0.2 / 1.25) round 2}}% chance of being a Rare Puffshroom, 
+* ~{{#expr: (100 * 0.05 / 1.25) round 2}}% chance of being an Epic Puffshroom, 
+
+==Drops==
+When claimed, the planter gives up to 14 tokens worth of items. If the planter was fully grown when claimed, 3 of the tokens are guaranteed to be {{Cost|Gumdrops|5}}, {{Cost|Jelly Beans|1}} and {{Cost|Ticket|1}}. The others are picked randomly from the following, non-exhaustive list (note that the list does not include rewards based on the [[Fields|field]] the planter is in):
+<!--Likely still missing drops-->
+{{Tabber
+|Bonus|{{{!}} class{{=}}"article-table"
+{{!}}-
+{{!}}{{Cost|Jelly Beans}}<br>
+{{Cost|Gumdrops}}<br>
+{{Cost|Glue}} (Rare, Increments of 1 or 10)
+{{!}}}
+|Other|{{{!}} class{{=}}"article-table"
+{{!}}-
+{{!}}{{Cost|Oil}}<br>
+{{Cost|Treat}}<br>
+{{Cost|Ticket}}<br>
+{{Cost|Coconut}}<br>
+{{Cost|Strawberry}}<br>
+{{Cost|Sunflower Seed}}<br>
+{{Cost|Pineapple}}<br>
+{{Cost|Blueberry}}<br>
+{{Cost|Bitterberry}}<br>
+{{Cost|Neonberry}}<br>
+{{Cost|Stinger}}<br>
+{{Cost|Soft Wax}}<br>
+{{Cost|Hard Wax}}<br>
+{{Cost|Field Dice}}<br>
+{{Cost|Royal Jelly}}<br>
+{{Cost|Moon Charm}}<br>
+{{Cost|Whirligig}}<br>
+{{Cost|Blue Extract}}<br>
+{{Cost|Red Extract}}<br>
+{{Cost|Enzymes}}<br>
+{{Cost|Glitter}}<br>
+{{Cost|Star Jelly|||0}} (Rare)<br>
+{{Cost|Bottle Cap|||0}} (Very Rare)<br>
+{{Cost|Sweatband|||0}} (Very Rare)<br>
+{{Cost|Purple Potion|||0}} (Very Rare)<br>
+{{Cost|Super Smoothie|||0}} (Very Rare)<br>
+{{Cost|Caustic Wax|||0}} (Very Rare)<br>
+{{Cost|Swirled Wax|||0}} (Very Rare)<br>
+{{Cost|Gold Egg|||0}} (Very Rare)<br>
+{{Cost|Turpentine|||0}} (Exceptionally Rare)
+{{!}}}
+|Special|{{{!}} class{{=}}"article-table"
+{{!}}-
+{{!}}{{Cost|Gumdrops|Bonus amount}} (When harvested from [[Blue Flower Field]], [[Strawberry Field]] or [[Pineapple Patch]])<br>
+{{Cost|Glue|10}} (Rare)<br>
+{{Cost|Glue|10}} (When harvested from [[Stump Field]] three times in a row,  1 week cooldown)<br>
+{{Cost|Swirled Wax|1}} (When harvested from [[Cactus Field]], 1 month cooldown)<br>
+{{Cost|Caustic Wax|1}} (When harvested from [[Mountain Top Field]], 1 month cooldown)<br>
+{{Cost|Pink Cupcake Sticker|1}} (Very rare when you harvest from [[Strawberry Field]])<br>
+{{!}}}
+}}
+
+==Gallery==
+<gallery hideaddbutton="true" navigation="true">
+Candy Planter Model.png|The Candy Planter.
+CandyplanterFull.jpg|A fully grown Candy Planter.
+CandyPlanterPuffshroom.png|A Candy Planter hosting a [[Puffshroom]].
+PlantersShop.jpg|The Candy Planter in [[Dapper Bear's Shop]], along with the [[Plastic Planter|Plastic]], [[Tacky Planter|Tacky]], [[Pesticide Planter|Pesticide]] and [[The Planter Of Plenty|Planter Of Plenty]] planters.
+CandyPlanterInventory.jpg|Candy Planter in a player's inventory.
+A just planted Candy Planter..jpg|A newly placed Candy Planter.
+Turpentine from candy planter.png| A {{Cost|Turpentine|||0}} from the Candy Planter.
+</gallery>
+
+{{Items}}
+[[Category:Inventory]]
+[[Category:Items]]
+[[Category:Crafted]]
+[[zh-tw:糖果盆栽]]

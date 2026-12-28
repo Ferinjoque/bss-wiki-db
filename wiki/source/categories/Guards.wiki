@@ -1,0 +1,6 @@
+This category houses all pages about '''guards'''. Guards are a type of [[:Category:Accessories|accessory]] worn on the player's shoulders. Some guards are worn on the left shoulder, while others are worn on the right shoulder. This allows the player to wear two types of guards at once.
+
+Guards gives the player numerous buffs like any other accessory. All guards grant extra [[System Page#Capacity Multiplier|capacity]] to the player. There are currently 12 guards in the game.
+
+[[Category:Items]]
+[[Category:Accessories]]

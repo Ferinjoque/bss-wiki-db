@@ -1,0 +1,7 @@
+{| style="font-size:1.5vh; color:#000; width:100%; background:rgb(255, 161, 30); padding: 15px 0; border:none; color:#000; border-left:15px #000 solid; margin-bottom:15px"
+|-
+| style="padding-left:10px; width:100px; font-family:Impact; font-size:26pt; text-align:center; line-height:100%;" |NOT FOR SALE!
+| style="padding: 0.25em 0.5em;" |'''This game asset is <u>no longer for sale</u>.'''
+
+<p style="padding-left:15px; color:rgba(0,0,0,0.75)">{{{1|}}}</p>
+|}

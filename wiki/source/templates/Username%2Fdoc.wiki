@@ -1,0 +1,20 @@
+;Description
+: Adds the username of the registered Wikia user who is viewing the page. If no user is logged in, the supplied alt text is displayed instead.
+
+;Syntax
+: {{t|Username|alt text}}
+: Optional '''''alt text''''' is what is displayed when no user is logged in. If nothing is supplied as alt text, users will see "<nowiki>guy</nowiki>" when not logged in.
+
+;Examples
+: <pre>{{Username}} is the best.</pre>
+:: '''Gives…'''
+::: {{Username}} is the best.
+:: '''If not logged in, you see…'''
+::: <nowiki>guy</nowiki> is the best.
+
+: <pre>[[Special:Mypage|{{Username|Visitor}}'s userpage is good too]].</pre>
+:: '''Gives…'''
+::: [[Special:Mypage|{{Username|Visitor}}'s userpage is good too]].
+:: '''If not logged in, you see…'''
+::: [[Special:Mypage|Visitor's userpage is good too]].
+</syntaxhighlight>

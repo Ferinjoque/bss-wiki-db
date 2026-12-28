@@ -1,0 +1,34 @@
+{{Datamined|King Beetle Amulet's possible stats and relevant information.|December 19th, 2024}}
+{{Assumption|The quality of the amulet increases linearly. The formula for calculating the quality of the amulet is unknown, so this can't be confirmed.}}
+[[File:King Beetle Amulet.png|thumb|220x220px]]
+The '''King Beetle Amulet''' is an [[amulet]] with a {{Hover|1/7|≈14.287%}} chance of dropping upon defeating the [[King Beetle]].<ref name="starjourney3">Mentioned in Onett's dialogue for [[Onett#Dialogue|Star Journey 3]].</ref>
+
+The amulet grants a random number of [[Buffs & Debuffs|buffs]]. The buffs can be field-specific [[Field Boost|pollen boosts]], [[System Page#Convert Rate|Convert Rate]] bonuses, and/or [[System Page#Bee Attack|Bee Attack]] bonuses. 
+
+The quality of the amulet increases linearly with the number of times the King Beetle is defeated, up to a maximum of 100 defeats where its quality is maxed.<ref name="starjourney3"/>
+
+If the player has three or more types of amulets, the King Beetle Amulet will be above the player's right shoulder. If the player has two types, it will be above their left shoulder, and if it's the only type, it will be above their head.
+
+== Possible Buffs ==
+{{Redirect|For more information on how amulets generate, see [[Amulet#Generation]].}}
+
+{{#invoke:Amulet Stats|main|GetAmuletGeneralTable|King Beetle Amulet}}
+
+The tables below give the percentage of a certain stat on the amulet having strength within a specific range, at a few quality milestones. To see the percentage of a certain stat having a specific strength value, see [[King Beetle Amulet/Probability|the designated subpage]].
+
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|King Beetle Amulet|true}}
+
+== Trivia ==
+* The King Beetle Amulet used to be a guaranteed drop by King Beetle but was changed some time after.
+* The amulet looks like King Beetle's head, but with a 45 degree tilt.
+* The King Beetle Amulet is the first amulet that is a dropped from a [[Mobs|mob]], the second being the [[Shell Amulet]] that is dropped by [[Stump Snail]].
+* This is the only amulet in the game to not be guaranteed to drop from its source.
+* All rewards from King Beetle will automatically be added into the player's inventory if they receive a King Beetle Amulet.
+
+==References==
+<references/>
+
+{{Items}}
+[[Category:Amulet]]
+[[Category:Accessories]]
+[[zh-tw:甲蟲王護符]]

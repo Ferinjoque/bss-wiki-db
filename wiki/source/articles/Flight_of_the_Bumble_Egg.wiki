@@ -1,0 +1,23 @@
+{{Unobtainable}}[[File:Flight_of_the_Bumble_Egg.png|thumb]]
+{{Redirect|For more information about this item, visit the [[w:c:roblox:Catalog:Flight of the Bumble Egg|Official Roblox Wiki]].}}
+
+The '''Flight of the Bumble Egg''' is a cosmetic hat that could have been obtained by completing the quest from [[Egg Hunt Info]], which was available during the [[Egg Hunt 2019]] event. Since it is a Roblox hat, players can wear it on their avatar for display.
+
+The quest required {{Cost|Marshmallow Bee|3}}, which could have be obtained by any NPC on the map (except [[Onett]] and [[Honey Bee (NPC)|Honey Bee]]), and through the (now expired) [[Codes|code]], “Marshmallow”. When the player had 3 marshmallow bees in their inventory, they could turn it in to the Egg Hunt Info for the Flight of the Bumble Egg. Receiving the Flight of the Bumble Egg also rewarded an [[Badges#Unobtainable|event badge]] exclusive for the Egg Hunt.
+==Gallery==
+
+<gallery>
+FlightofBumbleNPC.png|The [[Egg Hunt Info]] with the Flight of the Bumble Egg on top.
+FlightBumbleEggTexture.png|The Flight of the Bumble Egg's texture.
+Honey Wreath.png|The Flight of the Bumble Egg on the [[Honey Wreath]].
+Egg_Hunt_2019_Egg.png|The Flight of the Bumble Egg featured on its respective event badge.
+</gallery>
+==Trivia==
+
+*Like the [[Swarming Egg of the Hive]] and [[How to Program BASIC]], the Flight of the Bumble Egg ''does not give any special boosts.''
+*The Flight of the Bumble Egg is used in [[Black Bear]]’s [[Honey Wreath]]'s decorations (once the player completes his quest).
+*The name is a reference to the piece "[https://www.youtube.com/watch?v=xZO5KTJTwhE&t=2s Flight of the Bumblebee]" written by Russian composer Nikolai Rimsky-Korsakov.
+
+[[Category:Events]]
+[[Category:Egg Hunt 2019]]
+[[Category:Items]]

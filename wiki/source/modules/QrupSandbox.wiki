@@ -1,0 +1,283 @@
+local p = {}
+
+local data = mw.loadData('Module:QrupSandbox/data')
+local getArgs = require('Dev:Arguments').getArgs
+local tabber = require('Module:Tabber')._main
+local colorTemplate = require('Module:Color template')
+local resolve = require('Module:RQValue').ModifiedResolve
+-- local costTemplate = require('Module:Cost template')
+
+local TemplateBeequip = require('Module:QrupSandbox/TemplateBeequip')
+local generateGeneralTemplate = TemplateBeequip.generateGeneralTemplate
+local generateTableRow = TemplateBeequip.generateTableRow
+
+local GeneralTables = require('Module:QrupSandbox/GeneralTables')
+local generateGeneralInfotable = GeneralTables.generateGeneralInfotable 
+local generatePotentialInfotable = GeneralTables.generatePotentialInfotable 
+
+local ProbabilityTables = require('Module:QrupSandbox/ProbabilityTables')
+local generateProbabilityTabbers = ProbabilityTables.generateProbabilityTabbers
+
+local WaxedProbabilityTables = require('Module:QrupSandbox/WaxedProbabilityTables')
+local generateWaxedProbabilityTabbers = WaxedProbabilityTables.generateWaxedProbabilityTabbers
+
+local utility = require('Module:Utility')
+local spairs = utility.spairs 
+local idpairs = function(t)
+	local __sortFunc = function(t, a, b) 
+		return t[a].NumberId < t[b].NumberId
+	end
+	return spairs(t, __sortFunc)
+end
+local roundInterval = utility.roundWithInterval
+
+local parseBeequipData = require('Module:QrupSandbox/BeequipParser').parseBeequipData
+
+local function GetGeneralTemplate(args)
+	local beequipName = args[2] or args["beequipName"]
+	local beequip = parseBeequipData(data[beequipName])
+	return generateGeneralTemplate(beequip)
+end
+
+local function GetTableRow(args)
+	local beequipName = args[2] or args["beequipName"]
+	local beequip = parseBeequipData(data[beequipName])
+	local methods = args[3] or args["methods"]
+	return generateTableRow(beequip, methods)
+end
+
+local function GetGeneralInfotable(args)
+	local beequipName = args[2] or args["beequipName"]
+	local beequip = parseBeequipData(data[beequipName])
+	return generateGeneralInfotable(beequip)
+end
+
+local function GetPotentialInfotable(args)
+	local beequipName = args[2] or args["beequipName"]
+	local quality = args[3] or args["quality"] or 1
+	local isCaustic = args[4] or args["isCaustic"] or false
+	local beequip = parseBeequipData(data[beequipName])
+	return generatePotentialInfotable(beequip, quality, isCaustic)
+end
+
+local function GetPotentialInfotables(args)
+	local beequipName = args[2] or args["beequipName"]
+	local beequip = parseBeequipData(data[beequipName])
+	
+	local tabs = {}
+	for quality = 0, 1, 0.1 do
+		local potential = roundInterval(quality * 5, 0.5)
+		tabs[#tabs + 1] = potential .. " ★"
+		
+		local subtabs = {}
+		subtabs[#subtabs + 1] = "Non-Caustic"
+		subtabs[#subtabs + 1] = generatePotentialInfotable(beequip, quality, false)
+		subtabs[#subtabs + 1] = "Caustic"
+		subtabs[#subtabs + 1] = generatePotentialInfotable(beequip, quality, true)
+		tabs[#tabs + 1] = tabber(subtabs)
+	end
+	
+	return [[''Note that the probabilities shown may differ greatly from the exact probabilities in game, as there is no way to view a beequip's true potential in-game ― the player can only see a beequip's potential rounded to the nearest 1 ★ (or 0.5 ★ in Dapper Bear's Shop).''
+]] .. tabber(tabs)
+end
+
+local function GetProbabilityTables(args)
+	local beequipName = args[2] or args["beequipName"]
+	local useTableInterval = args[3] or args["useTableInterval"] or true
+	local beequip = parseBeequipData(data[beequipName])
+	return generateProbabilityTabbers(beequip, useTableInterval)
+end
+
+local function GetWaxedProbabilityTabbers(args)
+	local beequipName = args[2] or args["beequipName"]
+	local quality = args[3] or args["quality"] or 0.5
+	local useTableInterval = args[4] or args["useTableInterval"] or true
+	local beequip = parseBeequipData(data[beequipName])
+	return generateWaxedProbabilityTabbers(beequip, quality, useTableInterval)
+end
+
+local function GetFullWaxedProbabilityTabbers(args)
+	local beequipName = args[2] or args["beequipName"]
+	local useTableInterval = args[3] or args["useTableInterval"] or true
+	local beequip = parseBeequipData(data[beequipName])
+	
+	local tabs = {}
+	for quality = 0, 1, 0.1 do
+		local potential = roundInterval(quality * 5, 0.5)
+		tabs[#tabs + 1] = potential .. " ★"
+		tabs[#tabs + 1] = generateWaxedProbabilityTabbers(beequip, quality, useTableInterval)
+	end
+	
+	return [[''This section makes use of a number of assumptions in order to make the calculations managable. As such, the probabilities shown may differ greatly from the exact probabilities.
+	
+Note that the probabilities shown may differ greatly from the exact probabilities, as there is no way to view a beequip's true potential in-game ― the player can only see a beequip's potential rounded to the nearest 1 ★ (or 0.5 ★ in Dapper Bear's Shop).''
+]] .. tabber(tabs)
+end
+
+local function GetAllGeneralTemplates(args)
+	local ret = {
+		'<span class="mw-customtoggle-testAll wds-button wds-issecondary">Show/hide table</span><br>',
+		'{| class="wikitable mw-collapsible mw-collapsed" id="mw-customcollapsible-testAll"',
+		'! Beequip',
+		'! Template',	
+	}
+
+	for beequipName, beequipData in spairs(data) do
+		local beequip = parseBeequipData(beequipData)
+		ret[#ret + 1] = '|-' 
+		ret[#ret + 1] = '| ' .. beequipName
+		ret[#ret + 1] = '| ' .. generateGeneralTemplate(beequip) 
+	end
+	
+	ret[#ret + 1] = '|}'
+	return table.concat(ret, '\n')
+end
+
+local function GetAllGeneralInfotables(args)
+	local ret = {
+		'<span class="mw-customtoggle-testAll wds-button wds-issecondary">Show/hide table</span><br>',
+		'<table class="wikitable mw-collapsible mw-collapsed" id="mw-customcollapsible-testAll">',
+		'<tr>',
+		'<th>Beequip</th>',
+		'<th>Infotable</th>',
+		'</tr>'
+	}
+
+	for beequipName, beequipData in spairs(data) do
+		local beequip = parseBeequipData(beequipData)
+		ret[#ret + 1] = '<tr>' 
+		ret[#ret + 1] = '<td>' .. beequipName .. '</td>'
+		ret[#ret + 1] = '<td>\n' .. generateGeneralInfotable(beequip) .. '\n</td>'
+		ret[#ret + 1] = '</tr>' 
+	end
+	
+	ret[#ret + 1] = '</table>'
+	return table.concat(ret, '\n')
+end
+
+local function GetAllPotentialInfotables(args)
+	local ret = {}
+
+	for beequipName, _ in spairs(data) do
+		ret[#ret + 1] = '== ' .. beequipName .. ' =='
+		ret[#ret + 1] = GetPotentialInfotables({"", beequipName})
+	end
+	
+	return table.concat(ret, '\n')
+end
+
+local function GetAllProbabilityTables(args)
+	local ret = {}
+
+	for beequipName, beequipData in spairs(data) do
+		ret[#ret + 1] = '== ' .. beequipName .. ' =='
+		local beequip = parseBeequipData(beequipData)
+		ret[#ret + 1] = generateProbabilityTabbers(beequip, true)
+	end
+	
+	return table.concat(ret, '\n')
+end
+
+local function GetAllCompleteProbabilityTables(args)
+	local ret = {}
+
+	for beequipName, beequipData in spairs(data) do
+		ret[#ret + 1] = '== ' .. beequipName .. ' =='
+		local beequip = parseBeequipData(beequipData)
+		ret[#ret + 1] = generateProbabilityTabbers(beequip, false)
+	end
+	
+	return table.concat(ret, '\n')
+end
+
+local function GetAllFullWaxedProbabilityTabbers(args)
+	local ret = {}
+
+	for beequipName, _ in spairs(data) do
+		ret[#ret + 1] = '== ' .. beequipName .. ' =='
+		ret[#ret + 1] = GetFullWaxedProbabilityTabbers({'', beequipName, true})
+	end
+	
+	return table.concat(ret, '\n')
+end
+
+local function GetAllCompleteFullWaxedProbabilityTabbers(args)
+	local ret = {}
+
+	for beequipName, _ in spairs(data) do
+		ret[#ret + 1] = '== ' .. beequipName .. ' =='
+		ret[#ret + 1] = GetFullWaxedProbabilityTabbers({'', beequipName, false})
+	end
+	
+	return table.concat(ret, '\n')
+end
+
+local noVar = {
+	GetAllGeneralTemplates = GetAllGeneralTemplates,
+	GetAllGeneralInfotables = GetAllGeneralInfotables,
+	GetAllPotentialInfotables = GetAllPotentialInfotables,
+	GetAllProbabilityTables = GetAllProbabilityTables,
+	GetAllCompleteProbabilityTables = GetAllCompleteProbabilityTables,
+	GetAllFullWaxedProbabilityTabbers = GetAllFullWaxedProbabilityTabbers,
+	GetAllCompleteFullWaxedProbabilityTabbers = GetAllCompleteFullWaxedProbabilityTabbers
+}
+
+local withVar = {
+	GetGeneralTemplate = GetGeneralTemplate,
+	GetTableRow = GetTableRow,
+	GetGeneralInfotable = GetGeneralInfotable,
+	GetPotentialInfotable = GetPotentialInfotable,
+	GetPotentialInfotables = GetPotentialInfotables,
+	GetProbabilityTables = GetProbabilityTables,
+	GetWaxedProbabilityTabbers = GetWaxedProbabilityTabbers,
+	GetFullWaxedProbabilityTabbers = GetFullWaxedProbabilityTabbers
+}
+
+function p.main(frame)
+	local args = getArgs(frame, {
+		removeBlanks = true, 
+	})
+	return p._main(args)
+end
+
+function p._main(args)
+	-- requests that don't take a variable
+	local request = args[1] or args["request"]
+	if (request == nil) then return error("request invalid") end
+	if (noVar[request]) then
+		return noVar[request](args)
+	end
+	
+	-- requests that do take a variable
+	local beequipName = args[2] or args["beequipName"]
+	if (beequipName == nil) then return error("missing variables") end
+	if (data[beequipName] == nil) then
+		return error("amulet name not found")
+	end
+	if (withVar[request]) then
+		return withVar[request](args)
+	end
+	
+	return error("request invalid")
+end
+
+function p.sandbox()
+	-- GetAllGeneralTemplates({})
+	return GetAllGeneralInfotables({})
+	--return GetAllPotentialInfotables({})
+	--local beequip = parseBeequipData(data["Autumn Sunhat"])
+	--return generateGeneralInfotable(beequip)
+	
+	--local beequip = parseBeequipData(data["Autumn Sunhat"])
+	--mw.logObject(beequip)
+	--return generateGeneralTemplate(beequip)
+	--return generateGeneralInfotable(beequip)
+--[[
+	for beequipName, beequipData in spairs(data) do
+		local beequip = parseBeequipData(beequipData)
+		mw.logObject(beequip)
+	end
+	]]--
+end
+
+return p

@@ -1,0 +1,97 @@
+{{Datamined|Cog Amulet's possible stats and relevant information. |December 19th, 2024}}
+{{Assumption|
+* The quality of the amulet increases linearly. The formula for calculating the quality of the amulet is unknown, so this can't be confirmed.
+* All tiers of the amulet have the same quality scaling, even if it is impossible to obtain the tier with said quality.}}
+{{tocright}}
+The '''Cog Amulet''' is an amulet that can be obtained from the [[Robo Bear Challenge]]. In order to obtain one, the player must beat certain rounds during the Robo Bear Challenge. The more rounds the player beats, the higher the tier of the Cog Amulet. 
+
+The amulets grant buffs to the owner and always increase [[capacity]] and [[System Page#Attack|attack]] as they go up a tier. Higher tier amulets grant more and better buffs. 
+
+The quality of the amulet increases linearly with the number of total cogs the player collected during the challenge until 1000 cogs,<ref>[https://discord.com/channels/427553293862961153/676148494276362260/1053607248351465482] Discord message from Onett.</ref> where its quality is maxed.
+
+== Requirement(s) ==
+The requirements are based on what round was completed during a challenge.
+{| class="sortable article-table"
+!Requirement(s)
+!Amulet
+!Detail
+|-
+|Round 5+
+|[[File:BronzeCogAmulet.png|40px]] Bronze Cog Amulet
+|
+|-
+|Round 10+
+|[[File:SilverCogAmulet.png|40px]] Silver Cog Amulet
+|
+|-
+|Round 15+
+|[[File:GoldCogAmulet.png|40px]] Gold Cog Amulet
+|Access to purchasing {{Cost|Glitched Drive}}
+|-
+|Round 20+
+|[[File:DiamondCogAmulet.png|40px]] Diamond Cog Amulet
+|Access to crafting a [[File:Digital Bee.png|40px]] [[Digital Bee]]
+|-
+|Round 25
+|[[File:SupremeCogAmulet.png|40px]] Supreme Cog Amulet
+|Challenge completion and obtaining the {{Cost|Robo Cub|||0}} skin (only available through this method once)
+|}
+
+== Possible Buffs ==
+{{Redirect|For more information on how amulets generate, see [[Amulet#Generation]].}}
+
+{{Tabber
+|Bronze Cog Amulet
+|
+[[File:BronzeCogAmulet.png|thumb|right|The icon for the Bronze Cog Amulet.]]
+{{#invoke:Amulet Stats|main|GetAmuletGeneralTable|Bronze Cog Amulet}}
+
+The tables below give the percentage of a certain stat on the amulet having strength within a specific range, at a few quality milestones. To see the percentage of a certain stat having a specific strength value, see [[Cog Amulet/Probability#Bronze Cog Amulet|the designated subpage]].
+
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Bronze Cog Amulet|true}}
+|Silver Cog Amulet
+|
+[[File:SilverCogAmulet.png|thumb|right|The icon for the Silver Cog Amulet.]]
+{{#invoke:Amulet Stats|main|GetAmuletGeneralTable|Silver Cog Amulet}}
+
+The tables below give the percentage of a certain stat on the amulet having strength within a specific range, at a few quality milestones. To see the percentage of a certain stat having a specific strength value, see [[Cog Amulet/Probability#Silver Cog Amulet|the designated subpage]].
+
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Silver Cog Amulet|true}}
+|Gold Cog Amulet
+|
+[[File:GoldCogAmulet.png|thumb|right|The icon for the Gold Cog Amulet.]]
+{{#invoke:Amulet Stats|main|GetAmuletGeneralTable|Gold Cog Amulet}}
+
+The tables below give the percentage of a certain stat on the amulet having strength within a specific range, at a few quality milestones. To see the percentage of a certain stat having a specific strength value, see [[Cog Amulet/Probability#Gold Cog Amulet|the designated subpage]].
+
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Gold Cog Amulet|true}}
+|Diamond Cog Amulet
+|
+[[File:DiamondCogAmulet.png|thumb|right|The icon for the Diamond Cog Amulet.]]
+{{#invoke:Amulet Stats|main|GetAmuletGeneralTable|Diamond Cog Amulet}}
+
+The tables below give the percentage of a certain stat on the amulet having strength within a specific range, at a few quality milestones. To see the percentage of a certain stat having a specific strength value, see [[Cog Amulet/Probability#Diamond Cog Amulet|the designated subpage]].
+
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Diamond Cog Amulet|true}}
+|Supreme Cog Amulet
+|
+[[File:SupremeCogAmulet.png|thumb|right|The icon for the Supreme Cog Amulet.]]
+{{#invoke:Amulet Stats|main|GetAmuletGeneralTable|Supreme Cog Amulet}}
+
+The tables below give the percentage of a certain stat on the amulet having strength within a specific range, at a few quality milestones. To see the percentage of a certain stat having a specific strength value, see [[Cog Amulet/Probability#Supreme Cog Amulet|the designated subpage]].
+
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Supreme Cog Amulet|true}}
+}}
+
+== Trivia ==
+
+* The Cog Amulet is the only amulet that unlocks items in a [[Shops|shop]].
+* The Cog Amulet is the only amulet to boost [[Nectar]].
+** It is also the only amulet to boost Super-Crit Power, Event Bee Ability Pollen, Mark Ability Pollen, [[Flame#Flame Pollen|Flame Pollen]], and [[Bubble#Bubble Pollen|Bubble Pollen]].
+
+== References ==
+<references/>
+{{Items}}
+[[Category:Amulet]]
+[[Category:Robo Bear Challenge]]
+[[Category:Accessories]]

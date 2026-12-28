@@ -1,0 +1,185 @@
+local p = {}
+
+local utility = require('Module:Utility')
+local round = function (num)
+	return utility.roundToDigit(num, -2)
+end
+
+local data = {
+    ["Dandelion Field"] = {
+        ["Sunflower Field"] = 1,
+        ["Mushroom Field"] = 1,
+        ["Clover Field"] = 1,
+        ["Blue Flower Field"] = 0.5,
+        ["Spider Field"] = 0.25
+    },
+    ["Sunflower Field"] = {
+        ["Coconut Field"] = 2,
+        ["Dandelion Field"] = 1,
+        ["Rose Field"] = 1,
+        ["Mushroom Field"] = 1,
+        ["Clover Field"] = 0.25
+    },
+    ["Mushroom Field"] = {
+        ["Strawberry Field"] = 1,
+        ["Spider Field"] = 1,
+        ["Sunflower Field"] = 0.25,
+        ["Dandelion Field"] = 0.25
+    },
+    ["Clover Field"] = {
+        ["Dandelion Field"] = 1,
+        ["Blue Flower Field"] = 1,
+        ["Bamboo Field"] = 1,
+        ["Spider Field"] = 0.25,
+        ["Pineapple Patch"] = 0.125
+    },
+    ["Blue Flower Field"] = {
+        ["Bamboo Field"] = 2,
+        ["Clover Field"] = 2,
+        ["Dandelion Field"] = 1,
+        ["Spider Field"] = 0.125
+    },
+    ["Bamboo Field"] = {
+        ["Spider Field"] = 1,
+        ["Pineapple Patch"] = 1,
+        ["Blue Flower Field"] = 1,
+        ["Strawberry Field"] = 0.25,
+        ["Stump Field"] = 0.125
+    },
+    ["Spider Field"] = {
+        ["Bamboo Field"] = 1,
+        ["Strawberry Field"] = 1,
+        ["Mushroom Field"] = 1,
+        ["Cactus Field"] = 0.5,
+        ["Dandelion Field"] = 0.5
+    },
+    ["Pineapple Patch"] = {
+        ["Stump Field"] = 1,
+        ["Bamboo Field"] = 1,
+        ["Mountain Top Field"] = 1,
+        ["Clover Field"] = 1
+    },
+    ["Stump Field"] = {
+        ["Pineapple Patch"] = 1,
+        ["Clover Field"] = 1,
+        ["Mountain Top Field"] = 0.5
+    },
+    ["Strawberry Field"] = {
+        ["Cactus Field"] = 1,
+        ["Spider Field"] = 1,
+        ["Rose Field"] = 0.5,
+        ["Sunflower Field"] = 0.5,
+        ["Mushroom Field"] = 0.5,
+        ["Dandelion Field"] = 0.5
+    },
+    ["Cactus Field"] = {
+        ["Pumpkin Patch"] = 1,
+        ["Pine Tree Forest"] = 1,
+        ["Strawberry Field"] = 1,
+        ["Mountain Top Field"] = 0.25
+    },
+    ["Pumpkin Patch"] = {
+        ["Mountain Top Field"] = 0.5,
+        ["Pine Tree Forest"] = 1,
+        ["Cactus Field"] = 1
+    },
+    ["Pine Tree Forest"] = {
+        ["Rose Field"] = 1,
+        ["Pumpkin Patch"] = 1,
+        ["Cactus Field"] = 0.5,
+        ["Mountain Top Field"] = 0.25
+    },
+    ["Mountain Top Field"] = {
+        ["Stump Field"] = 1,
+        ["Clover Field"] = 1,
+        ["Pine Tree Forest"] = 1,
+        ["Coconut Field"] = 0.5,
+        ["Cactus Field"] = 0.25,
+        ["Pepper Patch"] = 0.25
+    },
+    ["Ant Field"] = {
+        ["Dandelion Field"] = 1,
+        ["Clover Field"] = 1
+    },
+    ["Rose Field"] = {
+        ["Sunflower Field"] = 1,
+        ["Pine Tree Forest"] = 1,
+        ["Coconut Field"] = 1,
+        ["Mushroom Field"] = 0.5
+    },
+    ["Coconut Field"] = {
+        ["Pepper Patch"] = 1,
+        ["Sunflower Field"] = 1,
+        ["Rose Field"] = 0.5,
+        ["Dandelion Field"] = 0.5
+    },
+    ["Pepper Patch"] = {
+        ["Coconut Field"] = 1,
+        ["Sunflower Field"] = 0.5,
+        ["Rose Field"] = 0.25
+    }
+}
+
+local sortOrder = {
+	"Dandelion Field",
+	"Sunflower Field",
+	"Mushroom Field",
+	"Blue Flower Field",
+	"Clover Field",
+	"Bamboo Field",
+	"Spider Field",
+	"Strawberry Field",
+	"Pineapple Patch",
+	"Stump Field",
+	"Cactus Field",
+	"Pumpkin Patch",
+	"Pine Tree Forest",
+	"Rose Field",
+	"Mountain Top Field",
+	"Coconut Field",
+	"Pepper Patch",
+	"Ant Field",
+}
+
+for field1, fieldData in pairs(data) do
+    for field2, _ in pairs(data) do
+        if (field1 ~= field2 and field2 ~= "Ant Field" and not fieldData[field2]) then
+            fieldData[field2] = 0.125
+        end
+    end
+end
+
+function p.GetTable(args)
+	local ret = {[[<span class="mw-customtoggle-RainCall wds-button wds-issecondary">Show/hide table</span><br>
+{| class="article-table mw-collapsible mw-collapsed" id="mw-customcollapsible-RainCall"
+!rowspan="2" | Field the token is on
+!colspan="]] .. #sortOrder .. [[" | Probability of cloud spawning
+|-
+]]}
+
+	for _, field in ipairs(sortOrder) do
+		ret[#ret + 1] = "! " .. field
+	end
+	
+	for _, tokenField in ipairs(sortOrder) do
+		ret[#ret + 1] = "|-"
+		ret[#ret + 1] = "! " .. tokenField
+		
+		local sumWeight = 0
+		for _, summonField in ipairs(sortOrder) do
+			sumWeight = sumWeight + (data[tokenField][summonField] or 0)
+		end
+		for _, summonField in ipairs(sortOrder) do
+			local weight = data[tokenField][summonField] or 0
+			if (weight == 0) then ret[#ret + 1] = "| -"
+			elseif (weight > 0.125) then ret[#ret + 1] = "| '''" .. round(weight / sumWeight * 100) .. "%'''"
+			else ret[#ret + 1] = "| " .. round(weight / sumWeight * 100) .. "%"
+			end
+		end
+	end
+	
+	ret[#ret + 1] = "|}"
+	return table.concat(ret, '\n')
+end
+
+return p

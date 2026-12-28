@@ -1,0 +1,8 @@
+{{MessageBox
+|class = assumption
+|image = PhotonBee Gifted.png
+|header = This content contains assumptions.
+|text = Though the precise details may be inaccurate, most information comes from great testing and supported assumptions.
+|comment = {{#if:{{{1|}}}|Assumptions made: {{{1|}}}|}}
+|id = {{{id|assumption}}}
+}}<noinclude>{{Documentation}}[[Category:Notice Templates]]</noinclude>

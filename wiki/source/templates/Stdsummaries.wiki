@@ -1,0 +1,28 @@
+(common summary reasons)
+1. Housekeeping
+-- Cleanup
+-- Spelling/grammar fixes
+-- Factual correction
+-- Formatting
+-- Improving wikicoding
+-- Corrected template usage
+2. Content
+-- Added image(s)
+-- Updated with new information
+-- Expanded or rewritten
+-- Replaced duplicate image(s)
+3. Removal/Reversion
+-- Reverted vandalism, test, or vanity edit(s)
+-- Removed fanon or unspeculated content
+-- Removed libel/slander
+-- Removed material not relating to the topic
+-- Removed unnecessary categories
+-- Violation of Editing Guidelines
+4. Categories
+-- Added category
+-- Modified category
+-- Alphabetized categories
+5. Others
+-- Redirect Link
+-- Added Deletion Warning
+-- Added template(s)

@@ -1,0 +1,7 @@
+{{MessageBox
+|class = stub
+|image = Stubborn Bee.png
+|header = This article is a [[:Category:Article stubs|stub]].
+|text = {{{1|You can help {{SITENAME}} by '''[{{fullurl:{{FULLPAGENAME}}|action=edit}} expanding or improving]''' existing text.}}}
+|id = {{{id|stub}}}
+}}<noinclude>{{Documentation}}[[Category:Notice Templates]]</noinclude><includeonly>{{#ifeq:{{NAMESPACE}}|{{ns:0}}|[[Category:Article stubs]]}}</includeonly>

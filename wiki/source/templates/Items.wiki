@@ -1,0 +1,17 @@
+{{clear}}
+{| class="mw-collapsible autocollapse" style="margin:auto; background:#000; font-size: 10pt; border:5px solid #56CB5A; width: 100%; {{roundy|20px}}"  
+! colspan="2" style="padding-bottom: 1px; background:#FFEB7C; color:#000; {{roundy|15px}} padding: 2px 15px;" | Items
+|-
+
+| colspan="2" | {{Inventory}}
+|-
+| colspan="2" | {{Tools}}
+|-
+| colspan="2" | {{Accessories}}
+|-
+| colspan="2" | {{Beequips}}
+|-
+| colspan="2" | {{Planters}}
+|}<noinclude>[[Category:Templates]]
+[[Category:Templates_used_on_any_main_page]]
+</noinclude>

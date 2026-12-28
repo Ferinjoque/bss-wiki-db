@@ -1,0 +1,2 @@
+This subcategory houses all [[:Category:NPC|NPCs]] that require a {{Cost|Translator|||0}} from [[Science Bear]] to interact with.
+[[Category:NPC]]

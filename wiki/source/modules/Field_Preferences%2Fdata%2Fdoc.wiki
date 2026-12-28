@@ -1,0 +1,2 @@
+This module contains the data used for [[Module:Field Preferences]]. It can be loaded into a module through:<br>
+<code> <tableName> = mw.loadData('Module:Field Preferences/data')</code>

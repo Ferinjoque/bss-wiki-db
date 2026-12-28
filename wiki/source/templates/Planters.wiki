@@ -1,0 +1,19 @@
+{{clear}}
+<templatestyles src="Template:Items/styles.css" />
+{| class="mw-collapsible mw-collapsed NavTable"
+! colspan="2" class="NavTitle" | Planters
+|-
+
+<!--ONE-TIME USE-->
+
+! class="NavCategory" | One-time Use
+| class="NavLinks NavLinksBasicOdd" | '''{{ILink|Paper Planter}} • {{ILink|Ticket Planter}} • {{ILink|Sticker Planter}} • {{ILink|Festive Planter}}'''
+|-
+
+<!--PERMANENT-->
+
+! class="NavCategory" | Permanent
+| class="NavLinks NavLinksBasicEven" | '''{{ILink|Plastic Planter}} • {{ILink|Candy Planter}} • {{ILink|Red Clay Planter}} • {{ILink|Blue Clay Planter}} • {{ILink|Tacky Planter}} • {{ILink|Pesticide Planter}} • {{ILink|Petal Planter}} • {{ILink|Heat-Treated Planter}} • {{ILink|Hydroponic Planter}} • {{ILink|The Planter Of Plenty}}'''
+|}<noinclude>[[Category:Templates]]
+[[Category:Templates used on any main page]]
+</noinclude>

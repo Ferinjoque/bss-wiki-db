@@ -1,0 +1,47 @@
+{| align=center
+|-
+|
+|style="text-align:center"|{{{fieldwidth|47}}}
+|-
+|{{{fieldlength|10}}}
+|style="background:white; width:{{#expr:{{{fieldwidth|47}}}*6}}px; height:{{#expr:{{{fieldlength|10}}}*6}}px; text-align:center"|Field Area = {{#expr:{{{fieldwidth|25}}}*{{{fieldwidth|47}}}}} Flowers
+|-
+|}
+<br />
+<table class="wikitable" align=center width=75% style="text-align:center">
+<tr>
+<th>''[[Pollen]] Count''
+<th style="background:rgba(255,0,0,0.4)">Red
+<th style="background:rgba(0, 81, 214,0.4)">Blue
+<th style="background:rgba(255,255,255,0.4)">White
+<th>Total (size)
+</tr>
+<tr>
+<th>Small
+<td style="background:rgba(255,0,0,0.25)">{{{redsmall|0}}}
+<td style="background:rgba(0, 81, 214,0.25)">{{{bluesmall|0}}}
+<td style="background:rgba(255,255,255,0.25)">{{{whitesmall|0}}}
+<td>{{#expr:{{{redsmall|0}}}+{{{bluesmall|0}}}+{{{whitesmall|0}}}}} ({{#expr:({{{redsmall|10}}}+{{{bluesmall|10}}}+{{{whitesmall|10}}})/{{{fieldwidth|10}}}/{{{fieldwidth|3}}}*100}}%)
+</tr>
+<tr>
+<th>Medium
+<td style="background:rgba(255,0,0,0.25)">{{{redmedium|0}}}
+<td style="background:rgba(0, 81, 214,0.25)">{{{bluemedium|0}}}
+<td style="background:rgba(255,255,255,0.25)">{{{whitemedium|0}}}
+<td>{{#expr:{{{redmedium|0}}}+{{{bluemedium|0}}}+{{{whitemedium|0}}}}} ({{#expr:({{{redmedium|0}}}+{{{bluemedium|0}}}+{{{whitemedium|0}}})/{{{fieldwidth|10}}}/{{{fieldwidth|3}}}*100}}%)
+</tr>
+<tr>
+<th>Large
+<td style="background:rgba(255,0,0,0.25)">{{{redlarge|0}}}
+<td style="background:rgba(0, 81, 214,0.25)">{{{bluelarge|0}}}
+<td style="background:rgba(255,255,255,0.25)">{{{whitelarge|0}}}
+<td>{{#expr:{{{redlarge|0}}}+{{{bluelarge|0}}}+{{{whitelarge|0}}}}} ({{#expr:({{{redlarge|0}}}+{{{bluelarge|0}}}+{{{whitelarge|0}}})/{{{fieldwidth|10}}}/{{{fieldwidth|3}}}*100}}%)
+</tr>
+<tr>
+<th>Total (color)
+<td style="background:rgba(255,0,0,0.25)">{{#expr:{{{redsmall|0}}}+{{{redmedium|0}}}+{{{redlarge|0}}}}}
+<td style="background:rgba(0, 81, 214,0.25)">{{#expr:{{{bluesmall|0}}}+{{{bluemedium|0}}}+{{{bluelarge|0}}}}}
+<td style="background:rgba(255,255,255,0.25)">{{#expr:{{{whitesmall|0}}}+{{{whitemedium|0}}}+{{{whitelarge|0}}}}}
+<td>{{#expr:{{{redsmall|0}}}+{{{redmedium|0}}}+{{{redlarge|0}}}+{{{bluesmall|0}}}+{{{bluemedium|0}}}+{{{bluelarge|0}}}+{{{whitesmall|0}}}+{{{whitemedium|0}}}+{{{whitelarge|0}}}}}
+</tr>
+</table>

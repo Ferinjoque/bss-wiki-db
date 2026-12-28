@@ -1,0 +1,16 @@
+The tables below give the percentage of a certain stat having a specific strength value, at as many quality milestones as possible. Due to the size of the tables affecting readability, it has been moved to a separate subpage.
+
+== Bronze Shell Amulet ==
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Bronze Shell Amulet|false}}
+
+== Silver Shell Amulet ==
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Silver Shell Amulet|false}}
+
+== Gold Shell Amulet ==
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Gold Shell Amulet|false}}
+
+== Diamond Shell Amulet ==
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Diamond Shell Amulet|false}}
+
+== Supreme Shell Amulet ==
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Supreme Shell Amulet|false}}

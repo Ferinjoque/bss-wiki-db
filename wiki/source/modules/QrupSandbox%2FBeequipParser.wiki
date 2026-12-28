@@ -1,0 +1,320 @@
+local p = {}
+
+local statParser = require('Module:StatParser')
+local getTagFromRaw = statParser.getTagFromRaw
+local getOp = statParser.getOp
+
+local utility = require('Module:Utility')
+local roundInterval = utility.roundWithInterval
+
+local ModifiedResolve = require('Module:RQValue').ModifiedResolve
+local resolve = function(stat, quality, rng, oldRNG)
+	local errorMargin = 1E-6
+	local function equal(x1, x2)
+		return math.abs(x1 - x2) < errorMargin
+	end
+	local editRounded = function(block)
+		if (block.resolution and block.roundedMin) then
+			if (equal(block.roundedMin, block.minValue - block.resolution * 0.5)) then
+				block.roundedMin = block.roundedMin + block.resolution
+			end
+			if (equal(block.roundedMax, block.maxValue + block.resolution * 0.5)) then
+				block.roundedMax = block.roundedMax - block.resolution
+			end
+		end
+	end
+	
+	local rq = ModifiedResolve(stat, quality, rng, oldRNG)
+	if (rq.chance) then editRounded(rq.chance) end
+	if (rq.value) then editRounded(rq.value) end
+	return rq
+end
+
+-- Helper functions
+local function getMinMax(stat, oldRNG)
+	local default = (getOp(stat) == "Mul" and 1) or 0 
+	local minBase, maxBase
+	if (stat.Base) then
+		local rq = resolve(stat.Base, 0.5, nil, oldRNG).value
+		minBase = rq.roundedMin or rq.minValue or rq.value
+		maxBase = rq.roundedMax or rq.maxValue or rq.value
+		
+		if (stat.Base.Chance ~= 1) then 
+			minBase = math.min(minBase, default)
+			maxBase = math.max(maxBase, default)
+		end
+	else
+		minBase, maxBase = default, default
+		if ((stat.Type == "Hive") and (stat.Op == "Mul")) then maxBase = maxBase - 1 end
+	end
+	
+	local minUpg, maxUpg
+	if (stat.Upgrade) then
+		local rq = resolve(stat.Upgrade.Value, 0.5, nil, oldRNG).value
+		minUpg = rq.roundedMin or rq.minValue or rq.value
+		maxUpg = rq.roundedMax or rq.maxValue or rq.value
+	else
+		minUpg, maxUpg = 0, 0
+	end
+	local maxCnt = (stat.Upgrade and stat.Upgrade.Max) or 20
+
+	return minBase, maxBase + maxUpg * maxCnt
+end
+
+-- beequip parser
+function p.parseBeequipData(raw)
+	-- starting data
+	local beequip = {
+		BeequipName = raw.DisplayName,
+		Description = raw.Description,
+		EquipLimit = raw.EquipLimit,
+		Beesmas = raw.Beesmas,
+		OldRNG = raw.OldRNG,
+		Requirements = raw.Requirements,
+		Modifiers = {},
+		HiveBonuses = {},
+		Abilities = {}
+	}
+	
+	-- keep count of new mods
+	local numberId = 0
+	
+	-- parse modifiers
+	local i = 1
+	local modifiers = raw.Modifiers
+	local parsedMods = beequip.Modifiers
+	while (modifiers and modifiers[i]) do
+		local mod = modifiers[i]
+		i = i + 1
+		
+		local tag = getTagFromRaw(mod, 'Bee')
+		local value = mod.Value or 0
+		local chance = mod.Chance or 1
+		local resolution = mod.Resolution or ((type(value) == "table") and value.Resolution)
+
+		if (not parsedMods[tag]) then
+			parsedMods[tag] = {
+				Type = "Bee",
+				Id = mod.Stat,
+				Params = mod.Params,
+				Base = {
+					Value = value,
+					Chance = chance,
+					Resolution = resolution
+				},
+				NumberId = numberId
+			}
+			numberId = numberId + 1
+		else 
+			parsedMods[tag].Base = {
+				Value = value,
+				Chance = chance,
+				Resolution = resolution
+			}
+		end
+	end
+	
+	-- parse hive bonuses
+	local i = 1
+	local hivebonus = raw.HiveBonuses
+	local parsedHive = beequip.HiveBonuses
+	while (hivebonus and hivebonus[i]) do
+		local hive = hivebonus[i]
+		i = i + 1
+		
+		local tag = getTagFromRaw(hive, 'Hive')
+		local value = hive.Value or 0
+		local chance = hive.Chance or 1
+		local resolution = hive.Resolution or ((type(value) == "table") and value.Resolution)
+
+		if (not parsedHive[tag]) then
+			parsedHive[tag] = {
+				Type = "Hive",
+				Id = hive.Type,
+				Params = hive.Params,
+				Op = hive.Op,
+				Base = {
+					Value = value,
+					Chance = chance,
+					Resolution = resolution,
+				},
+				NumberId = numberId
+			}
+			numberId = numberId + 1
+		else
+			parsedHive[tag].Base = {
+				Value = value,
+				Chance = chance,
+				Resolution = resolution,
+			}
+		end
+	end
+	
+	-- parse abilities
+	local i = 1
+	local abilities = raw.Abilities
+	local parsedAbilities = beequip.Abilities
+	while (abilities and abilities[i]) do
+		local ability = abilities[i]
+		i = i + 1
+		
+		local chance = ability.Chance or 1
+		local id, abilityType, tag
+		
+		if (ability.Name) then
+			id = ability.Name
+			abilityType = "Ability"
+		elseif (ability.PoolId) then
+			id = ability.PoolId
+			abilityType = "AbilityPool"
+		end
+		tag = getTagFromRaw(ability, abilityType)
+
+		if (not parsedAbilities[tag]) then
+			parsedAbilities[tag] = {
+				Type = abilityType,
+				Id = id,
+				Base = {
+					Chance = chance,
+					Value = 1
+				},
+				NumberId = numberId
+			}
+			numberId = numberId + 1
+		else
+			parsedAbilities[tag].Base = {
+				Chance = chance,
+				Value = 1
+			}
+		end
+	end
+	
+	-- parse upgrades
+	local i = 1
+	local upgrades = raw.Upgrades
+	-- parsedMods, parsedHive, parsedAbilities are in the same scope
+	while (upgrades and upgrades[i]) do
+		local upgrade = upgrades[i]
+		i = i + 1
+
+		local tag = getTagFromRaw(upgrade, 'Upgrade')
+		local value = upgrade.Value
+		local chance = upgrade.Chance or 1
+		local max = upgrade.Max or 20
+		local caustic = upgrade.CausticOnly or false
+		local resolution = upgrade.Resolution or ((type(value) == "table") and value.Resolution)
+
+		if (upgrade.BeeStat) then
+			local id = upgrade.BeeStat
+
+	 		if (not parsedMods[tag]) then
+				parsedMods[tag] = {
+					Type = "Bee",
+					Id = id,
+					Upgrade = {
+						Value = value,
+						Chance = chance,
+						Max = max,
+						CausticOnly = caustic,
+						Resolution = resolution
+					},
+					NumberId = numberId
+				}
+				numberId = numberId + 1
+			else 
+				parsedMods[tag].Upgrade = {
+					Value = value,
+					Chance = chance,
+					Max = max,
+					CausticOnly = caustic,
+					Resolution = resolution
+				}
+			end
+		elseif (upgrade.HiveBonusStat) then
+			local id = upgrade.HiveBonusStat
+
+	 		if (not parsedHive[tag]) then
+				parsedHive[tag] = {
+					Type = "Hive",
+					Id = id,
+					Params = upgrade.Params,
+					Op = upgrade.Op,
+					Upgrade = {
+						Value = value,
+						Chance = chance,
+						Max = max,
+						CausticOnly = caustic,
+						Resolution = resolution
+					},
+					NumberId = numberId
+				}
+				numberId = numberId + 1
+			else
+				parsedHive[tag].Upgrade = {
+					Value = value,
+					Chance = chance,
+					Max = max,
+					CausticOnly = caustic,
+					Resolution = resolution
+				}
+			end
+		elseif (upgrade.BeeAbility) then
+			local id = upgrade.BeeAbility
+			if (not parsedAbilities[tag]) then
+				parsedAbilities[tag] = {
+					Type = "Ability",
+					Id = id,
+					Upgrade = {
+						Value = 1,
+						Chance = chance,
+						Max = 1,
+						CausticOnly = caustic
+					},
+					NumberId = numberId
+				}
+				numberId = numberId + 1
+			else
+				parsedAbilities[tag].Upgrade = {
+					Value = 1,
+					Chance = chance,
+					Max = 1,
+					CausticOnly = caustic
+				}
+			end
+		elseif (upgrade.BeeAbilityPoolId) then
+			local id = upgrade.BeeAbilityPoolId
+			if (not parsedAbilities[tag]) then
+				parsedAbilities[tag] = {
+					Type = "AbilityPool",
+					Id = id,
+					Upgrade = {
+						Value = 1,
+						Chance = chance,
+						Max = 1,
+						CausticOnly = caustic
+					},
+					NumberId = numberId
+				}
+				numberId = numberId + 1
+			else
+				parsedAbilities[tag].Upgrade = {
+					Value = 1,
+					Chance = chance,
+					Max = 1,
+					CausticOnly = caustic
+				}
+			end
+		end
+	end
+	
+	for _, stat in pairs(beequip.Modifiers) do
+		stat.minVal, stat.maxVal = getMinMax(stat, beequip.OldRNG)
+	end
+	for _, stat in pairs(beequip.HiveBonuses) do
+		stat.minVal, stat.maxVal = getMinMax(stat, beequip.OldRNG)
+	end
+	
+	return beequip
+end
+
+return p

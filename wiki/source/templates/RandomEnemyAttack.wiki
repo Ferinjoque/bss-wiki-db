@@ -1,0 +1,12 @@
+{{#switch:{{{Attack}}}
+|Charge= <!--Charge attack -->
+{{#switch:{{{Direction}}}
+|1={{#ifeq:{{{Line}}}|1||mw-customtoggle-{{#expr:{{{Line}}}-1}}1 mw-customtoggle-{{#expr:{{{Line}}}-1}}2 mw-customtoggle-{{#expr:{{{Line}}}-1}}3 mw-customtoggle-{{#expr:{{{Line}}}-1}}4 mw-customtoggle-{{#expr:{{{Line}}}-1}}5 mw-customtoggle-{{#expr:{{{Line}}}-1}}6}} mw-customtoggle-{{{Line}}}1 mw-customtoggle-{{{Line}}}2 mw-customtoggle-{{{Line}}}3 mw-customtoggle-{{{Line}}}4 mw-customtoggle-{{{Line}}}5 mw-customtoggle-{{{Line}}}6 {{#ifeq:{{{Line}}}|6||mw-customtoggle-{{#expr:{{{Line}}}+1}}1 mw-customtoggle-{{#expr:{{{Line}}}+1}}2 mw-customtoggle-{{#expr:{{{Line}}}+1}}3 mw-customtoggle-{{#expr:{{{Line}}}+1}}4 mw-customtoggle-{{#expr:{{{Line}}}+1}}5 mw-customtoggle-{{#expr:{{{Line}}}+1}}6}}
+
+|2={{#ifeq:{{{Line}}}|1||mw-customtoggle-1{{#expr:{{{Line}}}-1}} mw-customtoggle-2{{#expr:{{{Line}}}-1}} mw-customtoggle-3{{#expr:{{{Line}}}-1}} mw-customtoggle-4{{#expr:{{{Line}}}-1}} mw-customtoggle-5{{#expr:{{{Line}}}-1}} mw-customtoggle-6{{#expr:{{{Line}}}-1}}}} mw-customtoggle-1{{{Line}}} mw-customtoggle-2{{{Line}}} mw-customtoggle-3{{{Line}}} mw-customtoggle-4{{{Line}}} mw-customtoggle-5{{{Line}}} mw-customtoggle-6{{{Line}}} {{#ifeq:{{{Line}}}|6||mw-customtoggle-1{{#expr:{{{Line}}}+1}} mw-customtoggle-2{{#expr:{{{Line}}}+1}} mw-customtoggle-3{{#expr:{{{Line}}}+1}} mw-customtoggle-4{{#expr:{{{Line}}}+1}} mw-customtoggle-5{{#expr:{{{Line}}}+1}} mw-customtoggle-6{{#expr:{{{Line}}}+1}}}}
+}}
+|
+|Swipe= <!--Swipe attack -->
+|Barrage= <!--Barrage attack -->
+|Rain= <!-- Rain attack -->
+}}

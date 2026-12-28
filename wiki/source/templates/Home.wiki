@@ -1,0 +1,11 @@
+{| class="box" cellspacing="0" style="border: 2px  solid #337800" width="100%"
+| class="box-header-core" style="colspan: 2; color:#FFFFFF; padding:4px 10px 9px 10px; font-size:25px; font-weight:bold; background-color:{{{bg_color|#337800}}}; line-height:16px"| '''{{{title|Title}}}'''
+|-
+| class="box-content" style="text-align:left; padding:5px 10px;"|{{{text|Text goes here}}}
+|-
+|}
+
+<noinclude>
+[[Category:Templates]]
+[[Category:Templates_used_on_any_main_page]]
+</noinclude>

@@ -1,0 +1,187 @@
+[[File:GiftedHive.jpeg|thumb|250px|A bee can be identified as gifted if there is a yellow hexagon around its [[Hive Slot|hive slot]].]]
+[[File:A8E60B10-CD9D-4117-A06B-B8C81BEA15A3.jpeg|thumb|250px|A bee becoming gifted when fed its favorite treat, star treat, gingerbread bear, or an aged gingerbread bear.]]
+'''Gifted bees''' are a special type of [[Bees|bee]] with improved [[stats]] (x1.5 more collection, convert rate, and attack) and a buff called a "Gifted Hive Bonus." It improves the performance of the player and/or their bees, similar to [[badges]].
+
+Every time the player uses a {{Cost|Royal Jelly|4=0}} or hatches an [[egg]], they have a 0.4% (1 in 250) chance to get a gifted bee. Similarly, feeding a bee its favorite [[Treats|treat]] has a chance for it to turn gifted, though this only happens with a 0.0125% (1 in 8,000) chance for [[Bees/Rare|Rare bees]], 0.01% (1 in 10,000) chance for [[Bees/Epic|Epic bees]], 0.0083% (1 in 12,000) chance for [[Bees/Common|Common]] and [[Bees/Legendary|Legendary bees]], and 0.00417% (1 in 24,000) chance for [[Bees/Mythic|Mythic bees]] per favorite treat. Feeding a bee a {{Cost|Gingerbread Bear|4=0}} also has a 1% (1/100) chance of turning it into its gifted version. Feeding a bee an {{Cost|Aged Gingerbread Bear|4=0}} has a 1.1% (~1/91) chance of turning it into its gifted version.
+
+{{Cost|Star Treat}} will always turn the chosen bee into its gifted version. This is the only method that can turn [[Bees/Event|Event bees]] like [[Bear Bee]] and [[Tabby Bee]] into a gifted bee (excluding gingerbread bears). If the player feeds a {{Cost|Star Treat|4=0}} to an already gifted bee, the bee will only gain the bond and no extra benefits. {{Cost|Star Egg|4=0}} will always hatch into a non-event gifted bee that is not already found in the [[hive]] unless the player already has all non-Event bees in their gifted forms, in which case it hatches into a random non-Event gifted bee instead. {{Cost|Star Jelly|4=0}} will always turn the chosen bee into a random non-Event gifted bee, using the same odds as a royal jelly (except for a Gifted [[Basic Bee]]).
+
+A gifted bee's UI upon obtaining will cycle through colors, with text saying, "⭐ Your [type] Bee Transformed Into A Gifted [type] Bee!⭐" and play the following sound:
+
+[[File:giftsong.ogg]]
+
+On top of the [[Noob Shop]], there is a chamber called the [[Star Hall]]. There, the player can generate [[Star Amulet]]s and claim royal jellies depending on the number of gifted bees they currently have, as well as giving them Haste+ for 1 minute.
+
+You can tell what gifted bees you have by looking at the "⭐" icon in the bee menu. There is no star if the gifted variant hasn't been discovered yet, a faded star if it's been discovered but isn't in your hive, and a black star if you have it currently in your hive. This can help track what bees are needed for [[Star Amulet]] progress.
+
+==Effects==
+*The bee is equipped with a new color scheme, unique to each type of bee, stained wings, and a star on its back and sides. The hive icon doesn't change color.
+*x1.5 [[Stats#Gather Amount|gather amount]].
+*x1.5 [[System Page#Convert Rate|convert rate]].
+*x1.5 [[Stats#Attack|attack]].
+*Applies a Hive Bonus specific to that bee (see below list for details).
+*Improved certain [[Passive Abilities#Bee Passives|passive abilities]].
+*New ability token - [[Ability Tokens#Inspire|'''[Inspire]''']]: Doubles pollen gained for 5 seconds, Stacks up to 50 times, giving up to a x51 bonus.
+*Able to generate [⭐ Gifted Ability] Tokens if the bee has one.
+*A glowing gold hexagon around its hive slot (as seen in the picture above).
+*Able to claim an additional royal jelly from the [[Free Royal Jelly Dispenser|Royal Jelly Dispenser]] in the Star Hall per gifted bee in the hive.
+
+==List of Hive Bonuses==
+'''Note: Duplicated bees do not cause gifted bonuses to stack. However, similar gifted bonuses from different gifted bee types DO stack.'''
+
+{| class="wikitable mw-collapsible mw-collapsed" style="text-align:center" data-expandtext="Click or Tap to expand" data-collapsetext="Click or Tap to hide" width="100%"
+|+ style="background-color:#337800; color:white; font-size:125%;"|List of Hive Bonuses'' '' 
+|-
+!Bee
+!Hive Bonus
+|-
+|[[File:BasicBee Gifted.png|45px]][[Basic Bee]]
+|x1.2 [[System Page#Pollen|Pollen]] (previously +20% Pollen)
+|-
+|[[File:BomberBee Gifted.png|45px]][[Bomber Bee]]
+| 1.1x Bomb Pollen
+|-
+|[[File:BraveBee Gifted.png|45px]][[Brave Bee]]
+| +1 [[System Page#Bee Attack|Bee Attack]]
+|-
+|[[File:BumbleBee Gifted.png|45px]][[Bumble Bee]]
+|x1.1 [[System Page#Capacity Multiplier|Capacity]] (previously +25% [[System Page#Blue Bomb Pollen|Blue Bomb Pollen]])
+|-
+|[[File:CoolBee Gifted.png|45px]][[Cool Bee]]
+| 1.1x Blue Pollen
+|-
+|[[File:HastyBee Gifted.png|45px]][[Hasty Bee]]
+| +15% [[System Page#Movespeed|Player Movespeed]]
+|-
+|[[File:LookerBee Gifted.png|45px]][[Looker Bee]]
+| +25% [[System Page#Critical Power|Critical Power]] (previously +50% Critical Power)
+|-
+|[[File:RadBee Gifted.png|45px]][[Rad Bee]]
+| 1.1x Red Pollen
+|-
+|[[File:RascalBee Gifted.png|45px]][[Rascal Bee]]
+| x1.25 [[System Page#Red Bomb Pollen|Red Bomb Pollen]] (previously +30% Red Bomb Pollen)
+|-
+|[[File:StubbornBee Gifted.png|45px]][[Stubborn Bee]]
+| +15% Ability Token Lifespan
+|-
+|[[File:BubbleBee Gifted.png|45px]][[Bubble Bee]]
+| 1.25x Bubble Pollen
+|-
+|[[File:BuckoBee Gifted.png|45px]][[Bucko Bee]]
+| +20% Blue [[Field Capacity]] (previously +10% Blue Pollen)
+|-
+|[[File:CommanderBee Gifted.png|45px]][[Commander Bee]]
+| +3% [[System Page#Critical Chance|Critical Chance]] (previously +5% Critical Chance)
+|-
+|[[File:DemoBee Gifted.png|45px]][[Demo Bee]]
+| x1.25 [[System Page#Buzz Bomb Pollen|Buzz Bomb Pollen]] (previously +30% Buzz Bomb Pollen)
+|-
+|[[File:ExhaustedBee Gifted.png|45px]][[Exhausted Bee]]
+| +20% White Field Capacity (previously +25% Buzz Bomb Pollen)
+|-
+|[[File:FireBee Gifted.png|45px]][[Fire Bee]]
+| 1.25x Flame Pollen
+|-
+|[[File:FrostyBee Gifted.png|45px]][[Frosty Bee]]
+| x1.25 [[System Page#Blue Bomb Pollen|Blue Bomb Pollen]] (previously +30% Blue Bomb Pollen)
+|-
+|[[File:HoneyBee Gifted.png|45px]][[Honey Bee]]
+| x1.5 [[System Page#Honey From Tokens|Honey From Tokens]] (previously x2 {{Cost|Honey|}} From Tokens)
+|-
+|[[File:RageBee Gifted.png|45px]][[Rage Bee]]
+| +10% Bee Attack
+|-
+|[[File:RileyBee Gifted.png|45px]][[Riley Bee]]
+| +20% Red Field Capacity (previously +10% Red Pollen)
+|-
+|[[File:ShockedBee Gifted.png|45px]][[Shocked Bee]]
+| 1.1x White Pollen
+|-
+|[[File:BabyBee Gifted.png|45px]][[Baby Bee]]
+| +25% [[System Page#Loot Luck|Loot Luck]] (previously +20% Loot Luck)
+|-
+|[[File:CarpenterBee Gifted.png|45px]][[Carpenter Bee]]
+| x1.25 [[System Page#Tool Pollen|Tool Pollen]] (previously +25% Tool Pollen)
+|-
+|[[File:DemonBee Gifted.png|45px]][[Demon Bee]]
+| +20% Instant Bomb Conversion
+|-
+|[[File:DiamondBee Gifted.png|45px]][[Diamond Bee]]
+| x1.2 [[System Page#Convert Rate|Convert Rate]] (previously +100% Convert Rate)
+|-
+|[[File:LionBee Gifted.png|45px]][[Lion Bee]]
+| +5% Gifted Bee Pollen (previously +2 Colorless Bee Attack)
+|-
+|[[File:MusicBee Gifted.png|45px]][[Music Bee]]
+| +25% [[System Page#Bee Gather Pollen|Bee Gather Pollen]]
+|-
+|[[File:NinjaBee Gifted.png|45px]][[Ninja Bee]]
+| +5% [[Stats#Speed|Bee Movespeed]]
+|-
+|[[File:ShyBee Gifted.png|45px]][[Shy Bee]]
+| +5% Bee Ability Pollen (previously +10% Red Pollen)
+|-
+|[[File:Buoyant Bee Gifted.png|45px]][[Buoyant Bee]]
+|x1.2 Capacity (previously x1.25 Capacity)
+|-
+|[[File:FuzzyBee Gifted.png|45px]][[Fuzzy Bee]]
+|x1.1 [[Ability Tokens#Bomb|Bomb]] Power
+|-
+|[[File:PreciseBee Gifted.png|45px]][[Precise Bee]]
+| +3% [[System Page#Super-Crit Chance|Super-Crit Chance]]
+|-
+|[[File:SpicyBee Gifted.png|45px]][[Spicy Bee]]
+| +25% [[Passive Abilities#Gathering Flames|Flame]] Duration
+|-
+|[[File:TadpoleBee Gifted.png|45px]][[Tadpole Bee]]
+| +25% Bubble Duration
+|-
+|[[File:VectorBee Gifted.png|45px]][[Vector Bee]]
+| +15% [[Ability Tokens#Mark|Mark]] Duration
+|-
+|[[File:BearBee Gifted.png|45px]][[Bear Bee]]
+| +10% Pollen (previously +5% Pollen), Enhanced "[[Ability Tokens#Bear Morph|Bear Morph]]"
+|-
+|[[File:CobaltBee Gifted.png|45px]][[Cobalt Bee]]
+| +15% Instant Blue Conversion
+|-
+|[[File:CrimsonBee Gifted.png|45px]][[Crimson Bee]]
+| +15% Instant Red Conversion
+|-
+|[[File:DigitalBee Gifted.png|45px]][[Digital Bee]]
+| +1% Ability Duplication Chance
+|-
+|[[File:FestiveBee Gifted.png|45px]][[Festive Bee]]
+| 1.25x Convert Rate At Hive, Enhanced "Festive Gift"
+|-
+|[[File:GummyBee Gifted.png|45px]][[Gummy Bee]]
+| +5% [[System Page#Honey Per Pollen|Honey Per Pollen]], Enhanced "[[Ability Tokens#Glob|Glob]]"
+|-
+|[[File:PhotonBee Gifted.png|45px]][[Photon Bee]]
+| +5% [[System Page#Instant Conversion|Instant Conversion]], Enhanced "[[Ability Tokens#Beamstorm|Beamstorm]]"
+|-
+|[[File:PuppyBee Gifted.png|45px]][[Puppy Bee]]
+| +20% [[System Page#Bond From Treats|Bond From Treats]]
+|-
+|[[File:TabbyBee Gifted.png|45px]][[Tabby Bee]]
+| +50% Critical Power, Enhanced "[[Ability Tokens#Scratch|Scratch]]" and "Tabby Blessing" 
+|-
+|[[File:ViciousBee Gifted.png|45px]][[Vicious Bee]]
+| -15% Monster Respawn Time, +1 Level of accuracy on Impale ability
+|-
+|[[File:WindyBee Gifted.png|45px]][[Windy Bee]]
+| +15% [[System Page#Instant White Conversion|Instant White Conversion]], x2 Boosts From [[Clouds]]
+|}
+
+==Trivia==
+*Since [[Bear Bee]] is now purchasable from the [[Robux Shop]], players who purchased a Bear Bee from the game launch event had their Bear Bee turned into a [[First Edition Bee|First Edition]] gifted Bear Bee.
+**Therefore, this makes Bear Bee the only [[Bees/Event|Event bee]] that can be gifted without the use of a {{Cost|Star Treat|||0}} or {{Cost|Gingerbread Bear}}.
+*Multiple gifted bees of the same type do ''NOT'' stack their hive bonus multiple times, nor do they count towards the number of gifted bee types in the hive. However, they will still have improved stats over their normal version.
+*<span style="color:red">'''Using a royal jelly or a non-gifted egg on a gifted bee will almost certainly make the bee LOSE ITS GIFTED STATUS. The chance of the new bee being gifted is 1/250.'''</span>
+*Windy Bee is the only bee to give two different gifted hive bonuses.
+*Tadpole Bee used to give two different gifted hive bonuses before the 2024-05-23 update.
+
+[[Category:Mechanics]]
+[[Category:Bees]]
+[[zh-tw:優秀蜂]]

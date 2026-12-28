@@ -1,0 +1,164 @@
+==2021==
+{{RemovedContent}}
+{{Tabber
+|Bundles|{{{!}} class{{=}}"article-table"
+{{!}}-
+!Bundle
+!Price
+!Gives
+{{!}}-
+{{!}}[[File:Honeysuckle.png|50px|center]]<div style{{=}}"text-align: center;">Honeysuckle Bundle
+{{!}}{{Cost|Snowflake|33}}<br>
+{{Cost|Gingerbread Bear|3}}
+{{!}}{{Cost|Honeysuckle|150}}<br>
+{{Cost|Oil|15}}<br>
+1 Honey Bee Jelly
+{{!}}-
+{{!}}[[File:Purple Potion.png|50px|center]]<div style{{=}}"text-align: center;">Extract Bundle
+{{!}}{{Cost|Snowflake|150}}<br>
+{{Cost|Gingerbread Bear|5}}
+{{!}}{{Cost|Purple Potion|1}}<br>
+{{Cost|Red Extract|15}}<br>
+{{Cost|Blue Extract|15}}
+{{!}}-
+{{!}}[[File:White Balloon.png|50px|center]]<div style{{=}}"text-align: center;">Balloon Bundle
+{{!}}{{Cost|Snowflake|333}}
+{{!}} {{Cost|White Balloon|3}}<br>
+{{Cost|Red Balloon|3}}<br>
+{{Cost|Pink Balloon|3}}<br>
+{{Cost|Magic Bean|3}}
+{{!}}-
+{{!}}[[File:Night Bell.png|50px|center]]<div style{{=}}"text-align: center;">Night Bundle 
+{{!}}{{Cost|Snowflake|1000}}
+{{!}}{{Cost|Night Bell|1}}<br>
+{{Cost|Stinger|25}}<br>
+{{Cost|Moon Charm|25}}<br>
+{{Cost|Glitter|5}}<br>
+1 [[Royal Jelly#Specific Bee Jelly Variants|Exhausted Bee Jelly]]
+{{!}}-
+{{!}}[[File:Snowglobe.png|50px|center]]<div style{{=}}"text-align: center;">Beequip Bundle
+{{!}}{{Cost|Snowflake|75}}<br>
+{{Cost|Gingerbread Bear|15}}
+{{!}}{{Cost|Snowglobe|1}}<br>
+{{Cost|Toy Drum|1}}<br>
+{{Cost|Poinsettia|1}}<br>
+{{Cost|Icicles|1}}<br>
+{{Cost|Beesmas Top|1}}
+{{!}}-
+{{!}}[[File:Loaded Dice.png|50px|center]]<div style{{=}}"text-align: center;">Loaded Bundle
+{{!}}{{Cost|Gingerbread Bear|25}}
+{{!}}{{Cost|Loaded Dice|5}}<br>
+{{Cost|Glue|15}}<br>
+{{Cost|Micro-Converter|15}}
+{{!}}-
+{{!}}[[File:Festive Bean.png|50px|center]]<div style{{=}}"text-align: center;">Bean Bundle
+{{!}}{{Cost|Snowflake|2500}}
+{{!}}{{Cost|Festive Bean|1}}<br>
+{{Cost|Magic Bean|10}}<br>
+{{Cost|Jelly Beans|50}}
+{{!}}-
+{{!}}[[File:Electric Candle.png|50px|center]]<div style{{=}}"text-align: center;">Waxy Bundle
+{{!}}{{Cost|Snowflake|1500}}<br>
+{{Cost|Gingerbread Bear|15}}
+{{!}}{{Cost|Electric Candle|1}}<br>
+{{Cost|Soft Wax|25}}<br>
+{{Cost|Hard Wax|10}}<br>
+{{Cost|Enzymes|10}}<br>
+{{Cost|Caustic Wax|3}}
+{{!}}-
+{{!}}[[File:Beesmas Tree Hat.png|50px|center]]<div style{{=}}"text-align: center;">Festive Bundle
+{{!}}{{Cost|Snowflake|5000}}<br>
+{{Cost|Gingerbread Bear|100}}
+{{!}}{{Cost|Beesmas Tree Hat|1}}<br>
+{{Cost|Festive Bean|5}}<br>
+{{Cost|Ticket Planter|10}}
+{{!}}-
+{{!}}[[File:Gifted Mythic Egg.png|50px|center]]<div style{{=}}"text-align: center;">Merry Mondo Bundle
+{{!}}{{Cost|Snowflake|25000}}<br>
+{{Cost|Gingerbread Bear|250}}
+{{!}}{{Cost|Gifted Mythic Egg|1}}<br>
+{{Cost|Snow Tiara|1}}<br>
+{{Cost|Turpentine|1}}<br>
+{{Cost|Festive Planter|10}}<br>
+{{Cost|Purple Potion|100}}
+{{!}}}
+|Eggs & Jellies|{{{!}} class{{=}}"article-table"
+! colspan{{=}}"4" style{{=}}"text-align:center" {{!}}'''Eggs'''
+{{!}}-
+!Egg
+!Price
+!Description
+{{!}}-
+{{!}}[[File:Silver_Egg.png|50px|center]]<div style{{=}}"text-align: center;">{{Color|Silver Egg}}
+{{!}}{{Cost|Snowflake|30}}<br>
+{{Cost|Gingerbread Bear|3}}
+{{!}}Hatches into a Rare, [[Bees/Epic|Epic]], [[Bees/Legendary|Legendary]], or [[Bees/Mythic|Mythic Bee]]!
+{{!}}-
+{{!}}[[File:Gold_Egg.png|50px|center]]<div style{{=}}"text-align: center;">{{Color|Gold Egg}}
+{{!}}{{Cost|Snowflake|40}}<br>
+{{Cost|Gingerbread Bear|4}}
+{{!}}Hatches into an Epic, Legendary, or Mythic Bee!
+{{!}}-
+{{!}}[[File:Diamond_Egg.png|50px|center]]<div style{{=}}"text-align: center;">{{Color|Diamond Egg}}
+{{!}}{{Cost|Snowflake|150}}<br>
+{{Cost|Gingerbread Bear|15}} 
+{{!}}Always hatches into a Legendary or Mythic Bee!
+{{!}}-
+{{!}}[[File:Mythic_Egg.png|50px|center]]<div style{{=}}"text-align: center;">{{Color|Mythic Egg}}
+{{!}}{{Cost|Snowflake|500}}<br>
+{{Cost|Gingerbread Bear|100}} 
+{{!}}Always hatches into a random Mythic bee!
+{{!}}}
+{{{!}} class{{=}}"article-table"
+! colspan{{=}}"4" style{{=}}"text-align:center" {{!}}'''Jellies'''
+{{!}}-
+!Jelly
+!Price
+!Description
+{{!}}-
+{{!}}[[File:Royal Jelly.png|50px|center]]<div style{{=}}"text-align: center;">{{Color|Royal Jelly}}
+{{!}}{{Cost|Snowflake|10}}
+{{!}}Transforms a bee into a special bee!
+{{!}}-
+{{!}}[[File:Star Jelly.png|50px|center]]<div style{{=}}"text-align: center;">{{Color|Star Jelly}}
+{{!}}{{Cost|Snowflake|500}}
+{{!}}Transforms a bee into a random [[Gifted Bee|gifted bee]]!
+{{!}}}
+|Other|{{{!}} class{{=}}"article-table"
+{{!}}-
+!Item
+!Price
+!Description
+{{!}}-
+{{!}}[[File:Present.png|50px|center]]<div style{{=}}"text-align: center;">{{Color|Present}}
+{{!}}{{Cost|Snowflake|250}}<br>
+{{Cost|Gingerbread Bear|10}}
+{{!}}A festively wrapped gift. Exchange it with an NPC for prizes!
+{{!}}-
+{{!}}[[File:Reindeer Antlers.png|50px|center]]<div style{{=}}"text-align: center;">{{Color|Reindeer Antlers|Puppy's Reindeer Antlers}}
+{{!}}{{!}}{{Cost|Snowflake|7500}}<br>
+{{Cost|Gingerbread Bear|150}}
+{{!}} A magical Beequip that enhances Puppy Bee's "Fetch" and teaches it "Focus"!
+{{!}}-
+{{!}}[[File:Super Smoothie.png|50px|center]]<div style{{=}}"text-align: center;">50 {{Color|Super Smoothie|Super Smoothies}}
+{{!}}{{Cost|Gingerbread Bear|500}}
+{{!}}50 Super Smoothies! Grants many boosts for 20 minutes!
+{{!}}-
+{{!}}[[File:Festive Planter.png|50px|center]]<div style{{=}}"text-align: center;">{{Color|Festive Planter}}
+{{!}}{{Cost|Snowflake|100}}
+{{Cost|Gingerbread Bear|10}}
+{{!}}Grows in about 4 hours of playtime. Grants many rewards and [[Nectar]] boosts!
+{{!}}-
+{{!}}[[File:Ticket Planter.png|50px|center]]<div style{{=}}"text-align: center;">{{Color|Ticket Planter}}
+{{!}}{{Cost|Snowflake|100}}
+{{!}}Grows in ~2 hours of playtime. Grants at least 10 [[Ticket]]s and spawns a [[Puffshroom]]!
+{{!}}-
+{{!}}[[File:Atomic Treat.png|50px|center]]<div style{{=}}"text-align: center;">{{Color|Atomic Treat}} 
+{{!}}{{!}}{{Cost|Snowflake|1000}}
+{{!}}Grants a bee a random [[Mutation]]!
+{{!}}-
+{{!}}[[File:Star Treat.png|50px|center]]<div style{{=}}"text-align: center;">{{Color|Star Treat}}
+{{!}}{{!}}{{Cost|Snowflake|10000}}
+{{!}}Turns a bee into a Gifted Bee!
+{{!}}}
+}}

@@ -1,0 +1,17 @@
+{{clear}}
+{| class="mw-collapsible mw-collapsed" style="margin:auto; background:#fafafa; font-size: 10pt; border:5px solid #56CB5A; width: 100%; {{roundy|20px}}"  
+! colspan="2" style="padding-bottom: 1px; background:#FFEB7C; color:#000; {{roundy|15px}} padding: 2px 15px;" | Liked by and Disliked by
+|-
+
+<!--LIKED BY-->
+
+! style="background:#56CB5A; color:#ffffff; border-radius:15px 0px 0px 0px;" | Liked by
+| style="background:#A2FC97; padding:5px; border-radius:0px 15px 0px 0px;" | '''[[File:Basic Bee.png|35px|link=Basic Bee]] [[Basic Bee]] • [[File:Bomber Bee.png|35px|link=Bomber Bee]] [[Bomber Bee]]  • [[File:Brave Bee.png|35px|link=Brave Bee]] [[Brave Bee]] • [[File:Bumble Bee.png|35px|link=Bumble Bee]] [[Bumble Bee]] • [[File:Cool Bee.png|35px|link=Cool Bee]] [[Cool Bee]] • [[File:Hasty Bee.png|35px|link=Hasty Bee]] [[Hasty Bee]] • [[File:Looker Bee.png|35px|link=Looker Bee]] [[Looker Bee]] • [[File:Rad Bee.png|35px|link=Rad Bee]] [[Rad Bee]] • [[File:Rascal Bee.png|35px|link=Rascal Bee]] [[Rascal Bee]] • [[File:Stubborn Bee.png|35px|link=Stubborn Bee]] [[Stubborn Bee]]'''
+|-
+
+<!--DISLIKED BY-->
+
+! style="background:#56CB5A; color:#ffffff; border-radius:0px 0px 0px 15px;" | Disliked by
+| style="background:#ffc17f; padding:5px; border-radius:0px 0px 15px 0px;" | '''[[File:Bear Bee.png|35px|link=Bear Bee]] [[Bear Bee]] • [[File:Cobalt Bee.png|35px|link=Cobalt Bee]] [[Cobalt Bee]] • [[File:Crimson Bee.png|35px|link=Crimson Bee]] [[Crimson Bee]] • [[File:Festive_BeeFixed.png|35px|link=Festive Bee]] [[Festive Bee]] • [[File:Gummy Bee.png|35px|link=Gummy Bee]] [[Gummy Bee]] • [[File:Photon Bee.png|35px|link=Photon Bee]] [[Photon Bee]] • [[File:Puppy Bee.png|35px|link=Puppy Bee]] [[Puppy Bee]] • [[File:Tabby Bee.png|35px|link=Tabby Bee]] [[Tabby Bee]] • [[File:Vicious Bee.png|35px|link=Vicious Bee]] [[Vicious Bee]] • [[File:Windy Bee.png|35px|link=Windy Bee]] [[Windy Bee]]'''
+|}<noinclude>[[Category:Templates]]
+</noinclude>

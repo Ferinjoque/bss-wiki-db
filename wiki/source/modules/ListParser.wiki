@@ -1,0 +1,20 @@
+-- DECLARATIONS
+local p = {}
+
+-- libraries
+local getArgs = require('Dev:Arguments').getArgs
+local util = require('Module:Utility')
+
+-- MAIN FUNCTIONS
+function p.getList(listString, separator)
+    if (type(listString) ~= "string" or type(separator) ~= "string") then return {} end
+   	return util.split(listString, separator)
+end
+
+function p.getListFromPage(pageName, separator)
+	local title = mw.title.new(pageName)
+	local content = title:getContent()
+	return p.getList(content, separator)
+end
+
+return p

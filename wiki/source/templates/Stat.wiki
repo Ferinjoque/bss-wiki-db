@@ -1,0 +1,384 @@
+{| style="font-size:1.5vh; color:#000; width:100%; background:#fff; padding: 15px 0; border:none; color:#000; border-left:15px {{#switch:{{{color}}}|blue=\#2fa0fc|red=\#af2136|#Default=\#000}} solid"
+|-
+|style="width:100%; text-align:center"|
+{{PAGENAME}} has a base pollen collection of '''{{{pollen|16}}} {{I|{{#switch:{{{color}}}|blue=blueboost|red=redboost|#Default=WhiteFlowerSprite}}}}''' in '''{{{pollentime|4}}} seconds'''. 
+
+That's equivalent to {{#expr:{{{pollen|16}}}/{{{pollentime|4}}} round 5}} {{I|{{#switch:{{{color}}}|blue=blueboost|red=redboost|#Default=WhiteFlowerSprite}}}} per second. 
+
+('''{{#expr:2*{{{pollen|16}}}}} {{I|{{#switch:{{{color}}}|blue=blueboost|red=redboost|#Default=WhiteFlowerSprite}}}}''' in '''{{{pollentime|4}}} seconds''' with x2 Bee Pollen gamepass)
+|}
+<br />
+<table class=wikitable style="text-align:center; width:80%;" align="center">
+<tr>
+<th colspan=5> {{texttip|Pollen Collection|Without in-game accessories.}}
+</tr>
+<tr>
+<td rowspan=2>Flower Tier
+<td colspan={{#switch:{{{color}}}|blue|red=2|#Default=1}} {{#switch:{{{color}}}|blue|red= |#Default=rowspan=2}}>Bee Pollen
+<td colspan=2>with Critical Hit
+</tr>
+<tr>
+{{#switch:{{{color}}}|blue|red=
+<td>Base Value
+|#Default= }}
+{{#switch:{{{color}}}|blue|red=<td>{{#switch:{{{color|blue}}}|blue=Blue|red=Red}} Flower|#Default= }}
+<td>without Melody
+<td>with Melody
+</tr>
+<tr>
+<td>Single
+<td>{{{pollen|16}}}
+{{#switch:{{{color}}}|blue|red=
+<td>{{#expr:{{{pollen|16}}}+({{{pollen|16}}}*.5)}}
+|#Default= }}
+<td>{{#expr:{{{pollen|16}}}*2}}
+<td>{{#expr:{{{pollen|16}}}*3}}
+</tr>
+<tr>
+<td>Double
+<td>{{#expr:{{{pollen|16}}}*2}}
+{{#switch:{{{color}}}|blue|red=
+<td>{{#expr:({{{pollen|16}}}*2)+({{{pollen|16}}}*.5*2)}}
+|#Default= }}
+<td>{{#expr:{{{pollen|16}}}*4}}
+<td>{{#expr:{{{pollen|16}}}*6}}
+</tr>
+<tr>
+<td>Triple
+<td>{{#expr:{{{pollen|16}}}*3}}
+{{#switch:{{{color}}}|blue|red=
+<td>{{#expr:({{{pollen|16}}}*3)+({{{pollen|16}}}*.5*3)}}
+|#Default= }}
+<td>{{#expr:{{{pollen|16}}}*6}}
+<td>{{#expr:{{{pollen|16}}}*9}}
+</tr>
+<tr>
+<td>Large
+<td>{{#expr:{{{pollen|16}}}*4}}
+{{#switch:{{{color}}}|blue|red=
+<td>{{#expr:({{{pollen|16}}}*4)+({{{pollen|16}}}*.5*4)}}
+|#Default= }}
+<td>{{#expr:{{{pollen|16}}}*8}}
+<td>{{#expr:{{{pollen|16}}}*12}}
+</tr>
+<tr>
+<td>Star
+<td>{{#expr:{{{pollen|16}}}*5}}
+{{#switch:{{{color}}}|blue|red=
+<td>{{#expr:({{{pollen|16}}}*5)+({{{pollen|16}}}*.5*5)}}
+|#Default= }}
+<td>{{#expr:{{{pollen|16}}}*10}}
+<td>{{#expr:{{{pollen|16}}}*15}}
+</tr>
+</table>
+{{#switch:{{{color}}}|red|blue=
+<table class=wikitable style="text-align:center; width:80%" align="center">
+<tr>
+<th colspan=3>{{texttip|Pollen Collection with Boost Tokens|Data applies on a small flower without any in-game accessories.}}
+</tr>
+<tr>
+<td>Boost Tokens ({{I|redboost}} or {{I|blueboost}})
+<td>Percentage Bonus
+<td>Collected Pollen
+</tr>
+<tr>
+<td>1
+<td>15%
+<td>{{#expr:+ {{{pollen|16}}} + {{{pollen|16}}}*(.15*1)}}
+</tr>
+<tr>
+<td>2
+<td>30%
+<td>{{#expr:+ {{{pollen|16}}} + {{{pollen|16}}}*(.15*2)}}
+</tr>
+<tr>
+<td>3
+<td>45%
+<td>{{#expr:+ {{{pollen|16}}} + {{{pollen|16}}}*(.15*3)}}
+</tr>
+<tr>
+<td>4
+<td>60%
+<td>{{#expr:+ {{{pollen|16}}} + {{{pollen|16}}}*(.15*4)}}
+</tr>
+<tr>
+<td>5
+<td>75%
+<td>{{#expr:+ {{{pollen|16}}} + {{{pollen|16}}}*(.15*5)}}
+</tr>
+<tr>
+<td>6
+<td>90%
+<td>{{#expr:+ {{{pollen|16}}} + {{{pollen|16}}}*(.15*6)}}
+</tr>
+<tr>
+<td>7
+<td>105%
+<td>{{#expr:+ {{{pollen|16}}} + {{{pollen|16}}}*(.15*7)}}
+</tr>
+<tr>
+<td>8
+<td>120%
+<td>{{#expr:+ {{{pollen|16}}} + {{{pollen|16}}}*(.15*8)}}
+</tr>
+<tr>
+<td>9
+<td>135%
+<td>{{#expr:+ {{{pollen|16}}} + {{{pollen|16}}}*(.15*9)}}
+</tr>
+<tr>
+<td>10
+<td>150%
+<td>{{#expr:+ {{{pollen|16}}} + {{{pollen|16}}}*(.15*10)}}
+</tr>
+</table>
+|#Default= }}
+<br />
+{| style="font-size:1.5vh; color:#000; width:100%; background:linear-gradient(to left, #FFB75E, #ED8F03); padding: 15px 0; border:none; color:#fff; border-left:15px #fff solid"
+|-
+|style="width:100%; text-align:center"|
+{{PAGENAME}} can make '''{{{honey|16}}} {{I|honey}}''' in '''{{{honeytime|4}}} second{{#switch:{{{honeytime|4}}}|1 =|s}}'''!
+
+{{#switch:{{{honeytime|4}}}|1 =|That's equivalent to '''{{#expr:{{{honey|16}}}/{{{honeytime|4}}} round 5}} {{I|honey}} per second'''.}}
+
+('''{{{honey|16}}} {{I|honey}} in {{#expr:{{{honeytime|4}}}/2}} second{{#switch:{{#expr:{{{honeytime|4}}}/2}}|1 =|s}}''' with x2 Honeymaking Speed)
+|-
+|}
+<br />
+{| class=wikitable style="text-align:center; width:75%" align="center"
+!Honey Collection with {{texttip|Science Enhancement|Without any in-game accessories.}}
+|-
+|{{#tag:tabber|
+Levels 1-8=
+<table class=wikitable style="text-align:center;" align="center">
+<tr>
+<th>''Science Enhancement''
+<th>Production Rate
+<th>Number of Produced Honey
+</tr>
+<tr>
+<td>1
+<td>{{#expr:25*1}}%
+<td>{{#expr:{{{honey|16}}} + {{{honey|16}}}*(.25*1)}}
+</tr>
+<tr>
+<td>2
+<td>{{#expr:25*2}}%
+<td>{{#expr:{{{honey|16}}} + {{{honey|16}}}*(.25*2)}}
+</tr>
+<tr>
+<td>3
+<td>{{#expr:25*3}}%
+<td>{{#expr:{{{honey|16}}} + {{{honey|16}}}*(.25*3)}}
+</tr>
+<tr>
+<td>4
+<td>{{#expr:25*4}}%
+<td>{{#expr:{{{honey|16}}} + {{{honey|16}}}*(.25*4)}}
+</tr>
+<tr>
+<td>5
+<td>{{#expr:25*5}}%
+<td>{{#expr:{{{honey|16}}} + {{{honey|16}}}*(.25*5)}}
+</tr>
+<tr>
+<td>6
+<td>{{#expr:25*6}}%
+<td>{{#expr:{{{honey|16}}} + {{{honey|16}}}*(.25*6)}}
+</tr>
+<tr>
+<td>7
+<td>{{#expr:25*7}}%
+<td>{{#expr:{{{honey|16}}} + {{{honey|16}}}*(.25*7)}}
+</tr>
+<tr>
+<td>8
+<td>{{#expr:25*8}}%
+<td>{{#expr:{{{honey|16}}} + {{{honey|16}}}*(.25*8)}}
+</tr>
+</table>
+{{!}}-{{!}}
+Levels 9-16=
+<table class=wikitable style="text-align:center;" align="center">
+<tr>
+<th>''Science Enhancement''
+<th>Production Rate
+<th>Number of Produced Honey
+</tr>
+<tr>
+<td>9
+<td>{{#expr:25*9}}%
+<td>{{#expr:{{{honey|16}}} + {{{honey|16}}}*(.25*9)}}
+</tr>
+<tr>
+<td>10
+<td>{{#expr:25*10}}%
+<td>{{#expr:{{{honey|16}}} + {{{honey|16}}}*(.25*10)}}
+</tr>
+<tr>
+<td>11
+<td>{{#expr:25*11}}%
+<td>{{#expr:{{{honey|16}}} + {{{honey|16}}}*(.25*11)}}
+</tr>
+<tr>
+<td>12
+<td>{{#expr:25*12}}%
+<td>{{#expr:{{{honey|16}}} + {{{honey|16}}}*(.25*12)}}
+</tr>
+<tr>
+<td>13
+<td>{{#expr:25*13}}%
+<td>{{#expr:{{{honey|16}}} + {{{honey|16}}}*(.25*13)}}
+</tr>
+<tr>
+<td>14
+<td>{{#expr:25*14}}%
+<td>{{#expr:{{{honey|16}}} + {{{honey|16}}}*(.25*14)}}
+</tr>
+<tr>
+<td>15
+<td>{{#expr:25*15}}%
+<td>{{#expr:{{{honey|16}}} + {{{honey|16}}}*(.25*15)}}
+</tr>
+<tr>
+<td>16
+<td>{{#expr:25*16}}%
+<td>{{#expr:{{{honey|16}}} + {{{honey|16}}}*(.25*16)}}
+</tr>
+</table>
+{{!}}-{{!}}
+Levels 17-24=
+<table class=wikitable style="text-align:center;" align="center">
+<tr>
+<th>''Science Enhancement''
+<th>Production Rate
+<th>Number of Produced Honey
+</tr>
+<tr>
+<td>17
+<td>{{#expr:25*17}}%
+<td>{{#expr:{{{honey|16}}} + {{{honey|16}}}*(.25*17)}}
+</tr>
+<tr>
+<td>18
+<td>{{#expr:25*18}}%
+<td>{{#expr:{{{honey|16}}} + {{{honey|16}}}*(.25*18)}}
+</tr>
+<tr>
+<td>19
+<td>{{#expr:25*19}}%
+<td>{{#expr:{{{honey|16}}} + {{{honey|16}}}*(.25*19)}}
+</tr>
+<tr>
+<td>20
+<td>{{#expr:25*20}}%
+<td>{{#expr:{{{honey|16}}} + {{{honey|16}}}*(.25*20)}}
+</tr>
+<tr>
+<td>21
+<td>{{#expr:25*21}}%
+<td>{{#expr:{{{honey|16}}} + {{{honey|16}}}*(.25*21)}}
+</tr>
+<tr>
+<td>22
+<td>{{#expr:25*22}}%
+<td>{{#expr:{{{honey|16}}} + {{{honey|16}}}*(.25*22)}}
+</tr>
+<tr>
+<td>23
+<td>{{#expr:25*23}}%
+<td>{{#expr:{{{honey|16}}} + {{{honey|16}}}*(.25*23)}}
+</tr>
+<tr>
+<td>24
+<td>{{#expr:25*24}}%
+<td>{{#expr:{{{honey|16}}} + {{{honey|16}}}*(.25*24)}}
+</tr>
+</table>
+{{!}}-{{!}}
+Levels 25-31=
+<table class=wikitable style="text-align:center;" align="center">
+<tr>
+<th>''Science Enhancement''
+<th>Production Rate
+<th>Number of Produced Honey
+</tr>
+<tr>
+<td>25
+<td>{{#expr:25*25}}%
+<td>{{#expr:{{{honey|16}}} + {{{honey|16}}}*(.25*25)}}
+</tr>
+<tr>
+<td>26
+<td>{{#expr:25*26}}%
+<td>{{#expr:{{{honey|16}}} + {{{honey|16}}}*(.25*26)}}
+</tr>
+<tr>
+<td>27
+<td>{{#expr:25*27}}%
+<td>{{#expr:{{{honey|16}}} + {{{honey|16}}}*(.25*27)}}
+</tr>
+<tr>
+<td>28
+<td>{{#expr:25*28}}%
+<td>{{#expr:{{{honey|16}}} + {{{honey|16}}}*(.25*28)}}
+</tr>
+<tr>
+<td>29
+<td>{{#expr:25*29}}%
+<td>{{#expr:{{{honey|16}}} + {{{honey|16}}}*(.25*29)}}
+</tr>
+<tr>
+<td>30
+<td>{{#expr:25*30}}%
+<td>{{#expr:{{{honey|16}}} + {{{honey|16}}}*(.25*30)}}
+</tr>
+<tr>
+<td>31
+<td>{{#expr:25*31}}%
+<td>{{#expr:{{{honey|16}}} + {{{honey|16}}}*(.25*31)}}
+</tr>
+</table>
+}}
+|-
+|}
+<br />
+{{#switch:{{{rarity}}}|event= |#Default=
+<table class=wikitable style="text-align:center; width:70%" align="center">
+<tr>
+<td colspan=3>{{I|egg}} Egg and Jelly Probability {{I|rj}}
+<tr>
+<td>Item
+<td>Base Probability
+<td>Probability of getting a particular {{{rarity}}} bee.
+<tr>
+<td style="text-align:left; padding:5px 0 5px 25px;">{{I|egg}}[[Egg#Basic Egg|Basic Egg]]
+<td>{{#switch:{{{rarity}}}|common=87|rare=10|epic=2.5|legendary=0.5|mythic=0|#Default=1}}%
+<td>{{#expr:{{#switch:{{{rarity}}}|common=87|rare=10|epic=2.5|legendary=0.5|mythic=0|#Default=1}}/{{#switch:{{{rarity}}}|common=1|rare=9|epic=11|legendary=8|mythic=6|#Default=1}} round 5}}%
+<tr>
+<td style="text-align:left; padding:5px 0 5px 25px;">{{I|s-egg}}[[Egg#Silver Egg|Silver Egg]]
+<td>{{#switch:{{{rarity}}}|common=0|rare=64.9|epic=30|legendary=5|mythic=0.1|#Default=1}}%
+<td>{{#expr:{{#switch:{{{rarity}}}|common=0|rare=64.9|epic=30|legendary=5|mythic=0.1|#Default=1}}/{{#switch:{{{rarity}}}|common=1|rare=9|epic=11|legendary=8|mythic=6|#Default=1}} round 5}}%
+<tr>
+<td style="text-align:left; padding:5px 0 5px 25px;">{{I|goldenegg}}[[Egg#Gold Egg|Gold Egg]]
+<td>{{#switch:{{{rarity}}}|common=0|rare=0|epic=79|legendary=20|mythic=1|#Default=1}}%
+<td>{{#expr:{{#switch:{{{rarity}}}|common=0|rare=0|epic=79|legendary=20|mythic=1|#Default=1}}/{{#switch:{{{rarity}}}|common=1|rare=9|epic=11|legendary=8|mythic=6|#Default=1}} round 5}}%
+<tr>
+<td style="text-align:left; padding:5px 0 5px 25px;">{{I|d-egg}}[[Egg#Diamond Egg|Diamond Egg]]
+<td>{{#switch:{{{rarity}}}|common=0|rare=0|epic=0|legendary=95|mythic=5|#Default=1}}%
+<td>{{#expr:{{#switch:{{{rarity}}}|common=0|rare=0|epic=0|legendary=95|mythic=5|#Default=1}}/{{#switch:{{{rarity}}}|common=1|rare=9|epic=11|legendary=8|mythic=6|#Default=1}} round 5}}%
+<tr>
+<td style="text-align:left; padding:5px 0 5px 25px;">{{I|m-egg}}[[Egg#Mythic Egg|Mythic Egg]]
+<td>{{#switch:{{{rarity}}}|common=0|rare=0|epic=0|legendary=0|mythic=100|#Default=1}}%
+<td>{{#expr:{{#switch:{{{rarity}}}|common=0|rare=0|epic=0|legendary=0|mythic=100|#Default=1}}/{{#switch:{{{rarity}}}|common=1|rare=9|epic=11|legendary=8|mythic=6|#Default=1}} round 5}}%
+<tr>
+<td style="text-align:left; padding:5px 0 5px 25px;">{{I|rj}}[[Royal Jelly]]
+<td>{{#switch:{{{rarity}}}|common=0|rare=70|epic=27|legendary=3|mythic=0.004|#Default=1}}%
+<td>{{#expr:{{#switch:{{{rarity}}}|common=0|rare=70|epic=27|legendary=3|mythic=0.004|#Default=1}}/{{#switch:{{{rarity}}}|common=1|rare=9|epic=11|legendary=8|mythic=6|#Default=1}} round 5}}%
+</tr>
+</table>}}
+<noinclude>
+{{Documentation}}
+[[Category:Templates]]
+[[Category:Templates used on any main page]]
+</noinclude>

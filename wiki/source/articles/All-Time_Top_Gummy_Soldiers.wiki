@@ -1,0 +1,19 @@
+{{DailyCheck}}
+''(Leaderboard as of 2026-07-31)''
+
+{{LB
+|name1=PollenMarks|amount1=488.11 qd
+|name2=FragileSilence|amount2=431.74 qd
+|name3=roblox_user_494351377|amount3=422.51 qd
+|name4=Onett|amount4=412.37 qd
+|name5=MLds_hsk|amount5=404.95 qd
+|name6=XDweXDY_Alt|amount6=386.49 qd
+|name7=BBBB_Ayaan|amount7=343.01 qd
+|name8=velol1|amount8=262.57 qd
+|name9=WhiteHiveKing|amount9=241.75 qd
+|name10=MaqqtyXleotaran|amount10=220.28 qd}}
+
+The '''All-Time Top Gummy Soldiers''' is one of the {{WikiVariables|LeaderboardCount}} [[leaderboards]] in the game, and is only viewable via the Global Leaderboards menu in the [[System Page]]. This leaderboard shows how much [[Goo]] players have collected over time. It shows 10 leaderboard positions at a time. The player can scroll down the leaderboard to see more players, all the way to the 100th place. Only legitimate players appear on the leaderboards for lengths of time (hackers/exploiters will be removed).
+
+{{MapNav}}
+[[Category:Leaderboards]]

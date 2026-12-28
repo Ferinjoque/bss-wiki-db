@@ -1,0 +1,16 @@
+The tables below give the percentage of a certain stat having a specific strength value, at as many quality milestones as possible. Due to the size of the tables affecting readability, it has been moved to a separate subpage.
+
+== Bronze Ant Amulet ==
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Bronze Ant Amulet|false}}
+
+== Silver Ant Amulet ==
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Silver Ant Amulet|false}}
+
+== Gold Ant Amulet ==
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Gold Ant Amulet|false}}
+
+== Diamond Ant Amulet ==
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Diamond Ant Amulet|false}}
+
+== Supreme Ant Amulet ==
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Supreme Ant Amulet|false}}

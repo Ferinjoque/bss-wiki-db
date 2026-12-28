@@ -1,0 +1,213 @@
+local RandomBias = require('Module:RandomBias')
+local averageValue = RandomBias.averageValue
+local rqAverageValue = function(rq, resolution)
+	if (rq.randomBias) then
+		return averageValue(rq.minValue, rq.maxValue, rq.biasValue, rq.influence, rq.resolution or resolution or 0.0001)
+	else
+		return rq.roundedValue or rq.value
+	end
+end
+
+local ModifiedResolve = require('Module:RQValue').ModifiedResolve
+local resolve = function(stat, quality, rng, oldRNG)
+	local errorMargin = 1E-6
+	local function equal(x1, x2)
+		return math.abs(x1 - x2) < errorMargin
+	end
+	local editRounded = function(block)
+		if (block.resolution and block.roundedMin) then
+			if (equal(block.roundedMin, block.minValue - block.resolution * 0.5)) then
+				block.roundedMin = block.roundedMin + block.resolution
+			end
+			if (equal(block.roundedMax, block.maxValue + block.resolution * 0.5)) then
+				block.roundedMax = block.roundedMax - block.resolution
+			end
+		end
+	end
+	
+	local rq = ModifiedResolve(stat, quality, rng, oldRNG)
+	if (rq.chance) then editRounded(rq.chance) end
+	if (rq.value) then editRounded(rq.value) end
+	return rq
+end
+
+local statParser = require('Module:StatParser')
+local getName = statParser.getName
+local getDesc = statParser.getDesc
+
+local tabber = require('Module:Tabber')._main
+
+local defaultPrecision = -5
+local utility = require('Module:Utility')
+local spairs = utility.spairs
+local idpairs = function(t)
+	local __sortFunc = function(t, a, b) 
+		return t[a].NumberId < t[b].NumberId
+	end
+	return spairs(t, __sortFunc)
+end
+
+local StatTables = require('Module:QrupSandbox/WaxedProbabilityTables/Stat')
+local generateWaxedProbabilityTabber_Stat_NonCaustic = StatTables.generateWaxedProbabilityTabber_Stat_NonCaustic
+local generateWaxedProbabilityTable_Stat_Caustic = StatTables.generateWaxedProbabilityTable_Stat_Caustic
+
+local AbilityTables = require('Module:QrupSandbox/WaxedProbabilityTables/Ability')
+local generateWaxedProbabilityTable_Ability_NonCaustic = AbilityTables.generateWaxedProbabilityTable_Ability_NonCaustic
+local generateWaxedProbabilityTable_Ability_Caustic  = AbilityTables.generateWaxedProbabilityTable_Ability_Caustic 
+
+local function getAllWeights(beequip, quality, isCaustic)
+	local ret = {}
+	local hasRandomBias = false
+	local baseHasRandomBias = false
+	local minWeight, maxWeight, averageWeight = 0, 0, 0
+	local addWeights = function(tbl)
+		if (next(tbl) == nil) then return end
+		for tag, stat in pairs(tbl) do
+			if (stat.Base) then
+				local base = stat.Base
+				local rq = resolve(base, quality, nil, beequip.OldRNG).chance
+				if (rq and rq.randomBias) then baseHasRandomBias = true end
+			end
+			if (stat.Upgrade and ((not stat.Upgrade.CausticOnly) or isCaustic)) then
+				local upg = stat.Upgrade
+				local rq = resolve(upg.Chance, quality, nil, beequip.OldRNG).value
+				if (rq.randomBias) then
+					hasRandomBias = true
+					local avg = rqAverageValue(rq)
+					ret[tag] = {rq.roundedMin or rq.minValue, rq.roundedMax or rq.maxValue, avg}
+					minWeight = minWeight + ret[tag][1]
+					maxWeight = maxWeight + ret[tag][2]
+					averageWeight = averageWeight + avg
+				else
+					ret[tag] = rq.roundedValue or rq.value
+					minWeight = minWeight + ret[tag]
+					maxWeight = maxWeight + ret[tag]
+					averageWeight = averageWeight + ret[tag]
+				end
+			end
+		end
+	end
+	
+	addWeights(beequip.Modifiers)
+	addWeights(beequip.HiveBonuses)
+	addWeights(beequip.Abilities)
+	
+	ret.baseHasRandomBias = baseHasRandomBias
+	if (hasRandomBias) then
+		ret.hasRandomBias = true
+		ret.minWeight = minWeight
+		ret.maxWeight = maxWeight
+		ret.averageWeight = averageWeight
+	else
+		ret.hasRandomBias = false
+		ret.sumWeight = minWeight
+	end
+	return ret
+end
+
+local function generateWaxedProbabilityTabbers(beequip, quality, useTableInterval)
+	if (useTableInterval == nil) then useTableInterval = true end
+	
+	local tabs = {}
+	local causWeights = getAllWeights(beequip, quality, true)
+	local notCausWeights = getAllWeights(beequip, quality, false)
+	
+	local function generateStatTabber(tbl)
+		if (next(tbl) == nil) then return "" end
+		
+		local modTabs = {}
+		for tag, stat in idpairs(tbl) do
+			if (stat.Upgrade) then
+				if (stat.Upgrade.CausticOnly) then
+					local statTable = generateWaxedProbabilityTable_Stat_Caustic(stat, quality, causWeights, beequip.OldRNG, useTableInterval)
+					modTabs[#modTabs + 1] = getDesc(stat, false)
+					modTabs[#modTabs + 1] = statTable
+					mw.log(statTable)
+				else 
+					local statTabber = generateWaxedProbabilityTabber_Stat_NonCaustic(stat, quality, causWeights, notCausWeights, beequip.OldRNG, useTableInterval)
+					modTabs[#modTabs + 1] = getDesc(stat, false)
+					modTabs[#modTabs + 1] = statTabber
+					mw.log(statTabber)
+				end
+			end
+		end
+		if (next(modTabs) == nil) then return "" end
+		return tabber(modTabs)
+	end
+	
+	local function generateAbilityTabber(tbl)
+		if (next(tbl) == nil) then return "" end
+		
+		local abilityTabs = {}
+		for tag, stat in idpairs(tbl) do
+			if (stat.Upgrade) then
+				local abilityTable
+				if (stat.Upgrade.CausticOnly) then
+					abilityTable = generateWaxedProbabilityTable_Ability_Caustic(stat, quality, causWeights, beequip.OldRNG, useTableInterval)
+				else
+					abilityTable = generateWaxedProbabilityTable_Ability_NonCaustic(stat, quality, causWeights, nonCausWeights, beequip.OldRNG, useTableInterval)
+				end
+				abilityTabs[#abilityTabs + 1] = getName(stat, false)
+				abilityTabs[#abilityTabs + 1] = abilityTable
+			end
+		end
+		if (next(abilityTabs) == nil) then return "" end
+		return tabber(abilityTabs)
+	end
+
+	local modTabber = generateStatTabber(beequip.Modifiers)
+	if (modTabber ~= "") then
+		tabs[#tabs + 1] = "Bee Stats"
+		tabs[#tabs + 1] = modTabber
+	end
+	
+	local hiveTabber = generateStatTabber(beequip.HiveBonuses)
+	if (hiveTabber ~= "") then
+		tabs[#tabs + 1] = "Hive Bonuses"
+		tabs[#tabs + 1] = hiveTabber
+	end
+
+	local abilityTabber = generateAbilityTabber(beequip.Abilities)
+	if (abilityTabber ~= "") then
+		tabs[#tabs + 1] = "Abilities"
+		tabs[#tabs + 1] = abilityTabber
+	end
+
+	local toggleId = "Beequip-" .. string.gsub(beequip.BeequipName,"%s+","") .. "-WaxedProbabilityTabbers"
+	return [[''Results are rounded to the 3rd-5th decimal digits. Note that the precise percentages may be off due to floating point errors.''<br/>
+<span class="mw-customtoggle-]] .. toggleId .. [[ wds-button wds-issecondary">Show/hide tables</span><br>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-]] .. toggleId .. [[">
+]] .. tabber(tabs) ..[[
+</div>]]
+end
+
+local function sandbox()
+	-- reminder to check uic
+	local parse = require('Module:QrupSandbox/BeequipParser').parseBeequipData
+	local quality = 0.5
+	local data = mw.loadData('Module:QrupSandbox/data')
+	--local beequip = parse(data["Bandage"])
+	local beequip = parse(data["Pink Eraser"])
+	
+	return generateWaxedProbabilityTabbers(beequip, quality, true)
+--[[
+	local solve = require('Module:QrupSandbox/WaxedProbabilityTables/Solve').solveProbabilities
+	local causWeights = getAllWeights(beequip, quality, true)
+	local notCausWeights = getAllWeights(beequip, quality, false)
+
+
+	for tag, stat in idpairs(beequip.Modifiers) do
+		if (stat.Upgrade) then
+			local solution = solve(stat, quality, 3, causWeights, notCausWeights, beequip.OldRNG)
+			--mw.logObject(solution)
+		end
+	end
+	
+	return solve(stat, quality, cntCaus, causWeights, notCausWeights, oldRNG)
+]]--
+end
+
+return {
+	sandbox = sandbox,
+	generateWaxedProbabilityTabbers = generateWaxedProbabilityTabbers
+}

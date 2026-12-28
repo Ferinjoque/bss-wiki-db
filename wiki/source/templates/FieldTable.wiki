@@ -1,0 +1,62 @@
+<includeonly>
+{| class="article-table"
+!Flowers
+! colspan="2"|{{Hover|White|Weight: {{{white|0}}}}}
+! colspan="2"|{{Hover|Red|Weight: {{{red|0}}}}}
+! colspan="2"|{{Hover|Blue|Weight: {{{blue|0}}}}}
+! colspan="2"|Total
+|-
+!{{Hover|Single|Bias: {{{single|0}}}}}
+|{{#expr: ( {{{white|0}}} / ( {{{white|0}}} + {{{red|0}}} + {{{blue|0}}} )) * ( {{{single|0}}} / ( {{{single|0}}} + {{{double|0}}} + {{{triple|0}}} ))  * {{{flowers}}} round 0 }}
+|{{#expr: ( {{{white|0}}} / ( {{{white|0}}} + {{{red|0}}} + {{{blue|0}}} ) ) * ( {{{single|0}}} / ( {{{single|0}}} + {{{double|0}}} + {{{triple|0}}} ) ) * 100 round 2 }}%
+|{{#expr: ( {{{red|0}}} / ( {{{white|0}}} + {{{red|0}}} + {{{blue|0}}} ) ) * ( {{{single|0}}} / ( {{{single|0}}} + {{{double|0}}} + {{{triple|0}}} ) ) * {{{flowers}}} round 0 }}
+|{{#expr: ( {{{red|0}}} / ( {{{white|0}}} + {{{red|0}}} + {{{blue|0}}} ) ) * ( {{{single|0}}} / ( {{{single|0}}} + {{{double|0}}} + {{{triple|0}}} ) ) * 100 round 2 }}%
+|{{#expr: ( {{{blue|0}}} / ( {{{white|0}}} + {{{red|0}}} + {{{blue|0}}} ) ) * ( {{{single|0}}} / ( {{{single|0}}} + {{{double|0}}} + {{{triple|0}}} ) ) * {{{flowers}}} round 0 }}
+|{{#expr: ( {{{blue|0}}} / ( {{{white|0}}} + {{{red|0}}} + {{{blue|0}}} ) ) * ( {{{single|0}}} / ( {{{single|0}}} + {{{double|0}}} + {{{triple|0}}} ) ) * 100 round 2 }}%
+|'''{{#expr: ({{{single|0}}} / ( {{{single|0}}} + {{{double|0}}} + {{{triple|0}}} ) ) * {{{flowers}}} round 0 }}'''
+|'''{{#expr: ({{{single|0}}} / ( {{{single|0}}} + {{{double|0}}} + {{{triple|0}}} ) ) * 100 round 2 }}%'''
+|-
+!{{Hover|Double|Weight: {{{double|0}}}}}
+|{{#expr: ( {{{white|0}}} / ( {{{white|0}}} + {{{red|0}}} + {{{blue|0}}} )) * ( {{{double|0}}} / ( {{{single|0}}} + {{{double|0}}} + {{{triple|0}}} ))  * {{{flowers}}} round 0 }}
+|{{#expr: ( {{{white|0}}} / ( {{{white|0}}} + {{{red|0}}} + {{{blue|0}}} ) ) * ( {{{double|0}}} / ( {{{single|0}}} + {{{double|0}}} + {{{triple|0}}} ) ) * 100 round 2 }}%
+|{{#expr: ( {{{red|0}}} / ( {{{white|0}}} + {{{red|0}}} + {{{blue|0}}} ) ) * ( {{{double|0}}} / ( {{{single|0}}} + {{{double|0}}} + {{{triple|0}}} ) ) * {{{flowers}}} round 0 }}
+|{{#expr: ( {{{red|0}}} / ( {{{white|0}}} + {{{red|0}}} + {{{blue|0}}} ) ) * ( {{{double|0}}} / ( {{{single|0}}} + {{{double|0}}} + {{{triple|0}}} ) ) * 100 round 2 }}%
+|{{#expr: ( {{{blue|0}}} / ( {{{white|0}}} + {{{red|0}}} + {{{blue|0}}} ) ) * ( {{{double|0}}} / ( {{{single|0}}} + {{{double|0}}} + {{{triple|0}}} ) ) * {{{flowers}}} round 0 }}
+|{{#expr: ( {{{blue|0}}} / ( {{{white|0}}} + {{{red|0}}} + {{{blue|0}}} ) ) * ( {{{double|0}}} / ( {{{single|0}}} + {{{double|0}}} + {{{triple|0}}} ) ) * 100 round 2 }}%
+|'''{{#expr: ({{{double|0}}} / ( {{{single|0}}} + {{{double|0}}} + {{{triple|0}}} ) ) * {{{flowers}}} round 0 }}'''
+|'''{{#expr: ({{{double|0}}} / ( {{{single|0}}} + {{{double|0}}} + {{{triple|0}}} ) ) * 100 round 2 }}%'''
+|-
+!{{Hover|Triple|Weight: {{{triple|0}}}}}
+|{{#expr: ( {{{white|0}}} / ( {{{white|0}}} + {{{red|0}}} + {{{blue|0}}} )) * ( {{{triple|0}}} / ( {{{single|0}}} + {{{double|0}}} + {{{triple|0}}} ))  * {{{flowers}}} round 0 }}
+|{{#expr: ( {{{white|0}}} / ( {{{white|0}}} + {{{red|0}}} + {{{blue|0}}} ) ) * ( {{{triple|0}}} / ( {{{single|0}}} + {{{double|0}}} + {{{triple|0}}} ) ) * 100 round 2 }}%
+|{{#expr: ( {{{red|0}}} / ( {{{white|0}}} + {{{red|0}}} + {{{blue|0}}} ) ) * ( {{{triple|0}}} / ( {{{single|0}}} + {{{double|0}}} + {{{triple|0}}} ) ) * {{{flowers}}} round 0 }}
+|{{#expr: ( {{{red|0}}} / ( {{{white|0}}} + {{{red|0}}} + {{{blue|0}}} ) ) * ( {{{triple|0}}} / ( {{{single|0}}} + {{{double|0}}} + {{{triple|0}}} ) ) * 100 round 2 }}%
+|{{#expr: ( {{{blue|0}}} / ( {{{white|0}}} + {{{red|0}}} + {{{blue|0}}} ) ) * ( {{{triple|0}}} / ( {{{single|0}}} + {{{double|0}}} + {{{triple|0}}} ) ) * {{{flowers}}} round 0 }}
+|{{#expr: ( {{{blue|0}}} / ( {{{white|0}}} + {{{red|0}}} + {{{blue|0}}} ) ) * ( {{{triple|0}}} / ( {{{single|0}}} + {{{double|0}}} + {{{triple|0}}} ) ) * 100 round 2 }}%
+|'''{{#expr: ({{{triple|0}}} / ( {{{single|0}}} + {{{double|0}}} + {{{triple|0}}} ) ) * {{{flowers}}} round 0 }}'''
+|'''{{#expr: ({{{triple|0}}} / ( {{{single|0}}} + {{{double|0}}} + {{{triple|0}}} ) ) * 100 round 2 }}%'''
+|-
+!Total
+|'''{{#expr: ( {{{white|0}}} / ( {{{white|0}}} + {{{red|0}}} + {{{blue|0}}} ))  * {{{flowers}}} round 0 }}'''
+|'''{{#expr: ( {{{white|0}}} / ( {{{white|0}}} + {{{red|0}}} + {{{blue|0}}} ))  * 100 round 2 }}%'''
+|'''{{#expr: ( {{{red|0}}} / ( {{{white|0}}} + {{{red|0}}} + {{{blue|0}}} ))  * {{{flowers}}} round 0 }}'''
+|'''{{#expr: ( {{{red|0}}} / ( {{{white|0}}} + {{{red|0}}} + {{{blue|0}}} ))  * 100 round 2 }}%'''
+|'''{{#expr: ( {{{blue|0}}} / ( {{{white|0}}} + {{{red|0}}} + {{{blue|0}}} ))  * {{{flowers}}} round 0 }}'''
+|'''{{#expr: ( {{{blue|0}}} / ( {{{white|0}}} + {{{red|0}}} + {{{blue|0}}} ))  * 100 round 2 }}%'''
+|'''{{{flowers}}}'''
+|'''100%'''
+|}
+'''<u>Note:</u> flower counts within the table may vary due to rounding. Additionally, in game, all flowers are randomly generated and may not precisely align with the percentages.'''</includeonly><noinclude>
+
+This template automatically calculates field flower percentages and totals. The sum does not have to add up to 1.
+
+Example (Cactus Field for reference):<br>
+<code><nowiki>{{ FieldTable | flowers =  594 | white = 0.05 | red = 0.333 | blue = 0.333 | single = 0 | double = 0.5 | triple = 0.5 }}</nowiki></code>
+
+Output:
+{{ FieldTable | flowers =  594 | white = 0.05 | red = 0.333 | blue = 0.333 | double = 0.5 | triple = 0.5 }}
+
+You can also skip parameters if their value is 0.
+[[Category:Templates]]
+[[Category:Templates used on any main page]]
+</noinclude>

@@ -1,0 +1,62 @@
+local p = {}
+
+function p.randomBias(minVal, maxVal, bias, influence, rng)
+	if (type(rng) ~= "function") then rng = math.random end
+	
+	local rngVal = rng() * (maxVal - minVal) + minVal
+	local rngInfluence = rng() * influence
+	
+	return rngVal * (1 - rngInfluence) + bias * rngInfluence
+end
+
+function p.probabilityOfLessOrEqualX(minVal, maxVal, bias, influence, X)
+	if (X < minVal) then
+		return 0
+	elseif (X > maxVal) then
+		return 1
+	elseif (influence == 0) then
+		return (X - minVal) / (maxVal - minVal)
+	else
+		local divisor = influence*(maxVal-minVal)
+		if (X <= minVal + influence * (bias - minVal)) then
+			local mult = X - minVal
+			if (X ~= bias) then
+				-- avoiding nan
+				mult = mult + (bias - X) * math.log((bias-X) / (bias-minVal))
+			end
+			return mult / divisor
+		elseif (X >= maxVal - influence * (maxVal - bias)) then
+			local mult = maxVal - X
+			if (X ~= bias) then
+				--avoiding nan
+				mult = mult + (bias - X) * math.log((maxVal - bias) / (X - bias))
+			end
+			return 1 - mult / divisor
+		else
+			local add1 = (bias - minVal) / (maxVal - minVal)
+			local add2 = (bias-X) / divisor * math.log(1-influence)
+			return add1 + add2
+		end
+	end
+end
+
+function p.probabilityOfBetweenXAndY(minVal, maxVal, bias, influence, X, Y)
+	return p.probabilityOfLessOrEqualX(minVal, maxVal, bias, influence, Y) - p.probabilityOfLessOrEqualX(minVal, maxVal, bias, influence, X)
+end
+
+function p.probabilityOfExactlyX(minVal, maxVal, bias, influence, X, interval)
+	return p.probabilityOfBetweenXAndY(minVal, maxVal, bias, influence, X - 0.5 * interval, X + 0.5 * interval)
+end
+
+function p.averageValue(minVal, maxVal, bias, influence, interval)
+	local ret = 0
+	-- should be ceil and floor but im expanding the bounds to avoid floating point errors (there's a catch later)
+	local L, R = math.floor(minVal / interval), math.ceil(maxVal / interval) 
+	for i = L, R, 1 do
+		local value = i * interval
+		ret = ret + value * math.max(0, p.probabilityOfExactlyX(minVal, maxVal, bias, influence, value, interval))
+	end
+	return ret
+end
+
+return p

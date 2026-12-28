@@ -1,0 +1,118 @@
+/* Unfortunately, due to restraints on mobile, new colors must be added here as classes. There are a few basic preset colors for casual uses, but you must add new colors as a class. Contact [[User:TsunamiTheWindyBee]] if you have any issues.*/
+
+
+/* Container styles */
+.ibuffTemplateBase-bg {
+	display: inline-block;
+	position: relative;
+	height: 40px;
+	width: 40px;
+}
+
+.ibuffTemplateBase-img {
+	top: 0;
+	position: absolute;
+	display: inline-block;
+	height: 40px;
+
+}
+
+.ibuffTemplateBase-img img {
+	width: 100%;
+	max-width: 100%;
+}
+
+/* Custom Colors */
+
+.ibuffTemplate-retro {
+	background-color: #BCB654;
+}
+
+
+
+
+
+
+
+/* BASE COLORS */
+
+.ibuffTemplate-red {
+	background-color: red;
+}
+
+.ibuffTemplate-orange {
+	background-color: orange;
+}
+
+.ibuffTemplate-yellow {
+	background-color: yellow;
+}
+
+.ibuffTemplate-lime {
+	background-color: lime;
+}
+
+.ibuffTemplate-chartreuse {
+	background-color: chartreuse;
+}
+
+.ibuffTemplate-green {
+	background-color: green;
+}
+
+.ibuffTemplate-cyan {
+	background-color: cyan;
+}
+
+.ibuffTemplate-skyblue {
+	background-color: skyblue;
+}
+
+.ibuffTemplate-blue {
+	background-color: blue;
+}
+
+.ibuffTemplate-indigo {
+	background-color: indigo;
+}
+
+.ibuffTemplate-purple {
+	background-color: purple;
+}
+
+.ibuffTemplate-magenta {
+	background-color: magenta;
+}
+
+.ibuffTemplate-pink {
+	background-color: pink;
+}
+
+.ibuffTemplate-tan {
+	background-color: tan;
+}
+
+.ibuffTemplate-brown {
+	background-color: brown;
+}
+
+.ibuffTemplate-white {
+	background-color: white;
+}
+/* grey/gray */
+
+.ibuffTemplate-lightgrey, .ibufftemplate-lightgray {
+	background-color: lightgrey;
+}
+
+.ibuffTemplate-grey, .ibuffTemplate-gray {
+	background-color: grey;
+}
+
+.ibuffTemplate-darkgrey, .ibufftemplate-darkgray {
+	background-color: darkgrey;
+}
+
+.ibuffTemplate-black {
+	background-color: black;
+}

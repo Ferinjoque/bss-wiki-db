@@ -1,0 +1,43 @@
+{{Leaderboard Check}}
+
+''(Leaderboard as of 2026-07-31)''
+{{LB
+|name1=condtive|amount1=0.375 Seconds|
+|name2=Iambla1|amount2=0.625 Seconds|
+|name3=WillydaleBSS|amount3=0.75 Seconds|
+|name4=StickBug_General|amount4=0.875 Seconds|
+|name5=A_h3y2|amount5=1 Second|
+|name6=precisebyte|amount6=1.125 Seconds|
+|name7=pavelskibrawlh|amount7=1.125 Seconds|
+|name8=AbilityTokenLifespan|amount8=1.25 Seconds|
+|name9=DebugMarks|amount9=1.375 Seconds|
+|name10=Damon86Lol96|amount10=1.375 Seconds|}}
+
+The '''Fastest Crab Slayers''' is one of the {{WikiVariables|LeaderboardCount}} [[leaderboards]] in the game. This leaderboard shows the least time in which the player has defeated the [[Coconut Crab]]. It shows 10 leaderboard positions at one time. The player can scroll down the leaderboard to see more players, all the way to the 100th place.
+
+If the player has never defeated the Coconut Crab the pad will prompt, "You haven't defeated the Coconut Crab".
+
+==Location==
+It is located past the [[Windy Bee Gate]] inside the [[Coconut Cave]]. The player will need to defeat the Coconut Crab to enter the Cave and see their score.
+
+==Achievements==
+* Pepega90 was the first user to defeat the Coconut Crab in 30 seconds or less.
+* Pepega90 was the first user to defeat the Coconut Crab in 25 seconds or less.
+* McProsephYouTube was the first user to defeat the Coconut Crab in 20 seconds or less.
+* Miracle_Mike was the first user to defeat the Coconut Crab in 15 seconds or less.
+* e_IoI was the first user to defeat the Coconut Crab in 10 seconds or less.
+* HavingFun2228 was the first user to defeat the Coconut Crab in 5 seconds or less.
+* buhloonx2 was the first user to defeat the Coconut Crab in 2 seconds or less.
+* condtive was the first user to defeat the Coconut Crab in 1 second or less.
+* condtive was the first user to defeat the Coconut Crab in 0.5 seconds or less.
+
+==Trivia==
+*This is the first and only [[:Category:Leaderboards|leaderboard]] to rank by time (time before defeated).
+**This leaderboard, the [[Highest Snowbear Level]] leaderboard, and the [[Top Stick Bug Fighters]] leaderboard are the only three leaderboards to rank "[[:Category:Bosses|bosses]]".
+**This is the only leaderboard for the shortest amount of time to accomplish a goal.
+*This leaderboard is currently updated and has been repolished.
+*Onett accidentally put Coconut Crab's Health to only 20 and fixed it later, in the duration of the oversight, many players were able to reach faster times than usual. The leaderboard was later reset in June 2024.
+
+{{MapNav}}
+[[Category:Leaderboards]]
+[[Category:Locations]]

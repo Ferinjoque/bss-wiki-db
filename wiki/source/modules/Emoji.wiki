@@ -1,0 +1,15 @@
+--[[
+p = {}
+
+local emojiReference = {
+	Chick = "🐣",
+	Cry = "😢",
+	Bear = "🐻",
+	Rain = "🌧",
+	Cloud = "☁️",
+	Coconut = "🥥",
+	Relaxed = "😌",
+	Meteor = "☄️",
+	Sleeping = "😴"
+}
+--]]

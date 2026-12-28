@@ -1,0 +1,32 @@
+<includeonly>
+<infobox layout="stacked">
+  <title source="title">
+    <default>{{PAGENAME}}</default>
+  </title>
+  <image source="image">
+    <caption source="caption"/>
+  </image>
+  <group>
+  	<header>Information</header>
+  	   <data source="cost">
+      <label>Cost(s)</label>
+    </data>
+  	<data source="usage">
+      <label>Usage</label>
+    </data>
+    <data source="requirement">
+      <label>Requirement(s)</label>
+    </data>
+    <data source="cooldown">
+      <label>Cooldown</label>
+    </data>
+    <data source="location">
+      <label>Location</label>
+    </data>
+  </group>
+</infobox>{{#ifeq:{{NAMESPACE}}|{{ns:0}}|[[Category:Machines]]}}
+</includeonly>
+<noinclude>{{Documentation}}
+[[Category:Templates]]
+[[Category:Templates_used_on_any_main_page]]
+</noinclude>

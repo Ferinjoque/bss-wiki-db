@@ -1,0 +1,52 @@
+{{Field
+|image = Hub Field.png
+|fieldcolor = Assorted
+|bees = 20
+|nectar = Comforting
+|flowercount = 697 flowers
+}}
+{{Redirect|Not to be confused with the [[Hive Hub]].}}
+
+The '''Hub Field''' is a [[field]] that was added in the [[Updates#2024-01-12|2024-01-12 update]] and is located in the trading portal beyond the [[Ant Gate]] inside the [[Hive Hub]].
+
+This field contains 697 [[flowers]]. They are white, blue, and red, in single, double, and triple sizes.
+
+When planting a sprout using a {{Cost|Magic Bean|4=1}} on the Hub Field, there is a rare chance of it spawning a [[Sprout|Sticker Sprout]]. A Sticker Sprout is also guaranteed to spawn every 3 hours, granted there is no sprout occupying the field.
+
+All pollen collected in this field will [[Instant Conversion|instantly convert]] to [[honey]].
+
+This field can spawn [[Blueberry]], [[Honey]], [[Pineapple]], [[Strawberry]], [[Sunflower Seed]], [[Treats|Treat]], and [[Magic Bean]] tokens.
+
+Only through the use of glitches, this field grants Comforting [[Nectar]] when a [[planter]] is planted here.
+{{FieldTable | flowers = 697 | white = 0.333 | red = 0.333 | blue = 0.333 | single = 0.25 | double = 0.5 | triple = 0.25}}
+
+== Obtaining Boosts ==
+*Using [[Glitter]] will add 100% Hub Field pollen onto the current boost for 15 minutes if the boost isn't already maxed out.
+
+=== Outdated Ways ===
+*Redeeming expired [[codes]]:
+**BeequipTradeReboot (gave x4 Hub Field Boost and x15 Hub Field Winds + other stuff).
+**6irthday (gave x6 Hub Field Boost + other stuff).
+
+==Gallery==
+<gallery>
+Hivesticker hub field stamp.png|The Hub Field's associated [[Sticker#Stickers|field stamp]] and [[Field Boost|boost icon]].
+</gallery>
+==Trivia==
+*This, the [[Ant Field]], and the [[Stump Field]] are the only fields that the player can collect pollen from while not directly standing on the flowers. 
+**This and the Stump Field are also the only non-quadrilateral fields in the game.
+*This, the [[Ant Field]], and the Stump Field are the only fields where [[Wild Windy Bee]] cannot spawn in nor fly to.
+*This, the [[Coconut Field]], the [[Pepper Patch]], the Ant Field, the Stump Field, and the [[Retro Swarm Challenge|Brick Fields]] are the only fields that were added after the game's first release.
+*This, the [[Mountain Top Field]], Ant Field, and the Coconut Field are the only fields that can't be given a field boost by [[Field Booster|field boosters]].
+*This field is one of three fields with no decorations in it, indicating what field it is. The other fields to do this are the Ant Field, the Mountain Top Field, and the Brick Fields.
+**This field gets its name from the place it is located in, the [[Hive Hub]].
+*The Hub Field and the Brick Fields are the only field in the entire game without a truly unique field boost icon. Instead, the Hub Field’s icon is reused from its associated [[Sticker#Stickers|field stamp]].
+*The player cannot use many types of consumable items while on this field, such as [[sprinklers]], [[stinger]]s, [[Cloud Vial|cloud vials]], [[balloon]]s, [[snowflake]]s, [[planter]]s, [[whirligig]]s, [[Night Bell|night bells]] or any kind of [[:Category:Dice|dice]].
+**As such, this is the only field in the game where [[Sprinklers]] are completely disabled.
+**The player can still use [[Glitter]], [[Jelly Beans]], and [[Box-O-Frogs]] on this field.
+*This is the only field that instantly converts your collected pollen into honey (the Ant Field does not instantly convert your honey by itself, and it happens instead because of the [[Buffs & Debuffs#From Areas|Ant Challenge Buff]]).
+* 5 minutes before a natural '''Sticker Sprout''' spawns, the following message will be displayed: [🌱 A Sticker Sprout is about to spawn in Public Server Hive Hubs… 🌱 ]
+* The Hub Field spawns the most colors of [[Bloom]] petals out of all fields. The only colors that the Hub Field can't spawn are yellow and merigold. 
+[[Category:Fields]]
+[[Category:Locations]]
+[[Category:Hive Hub]]

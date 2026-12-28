@@ -1,0 +1,15 @@
+<includeonly><div style="-moz-column-count:{{{1}}}; -webkit-column-count:{{{1}}}; column-count:{{{1}}}">{{{2}}}</div></includeonly><noinclude>
+<pre>
+###########
+# Columns #
+##################################
+# Usage:                         #
+#  {{Columns|num|text}}          #
+#                                #
+# Puts (text) into (num) columns #
+# although this may not work in  #
+# all browsers.                  #
+##################################
+</pre></noinclude><noinclude>
+
+[[Category:Templates|{{PAGENAME}}]]</noinclude>

@@ -1,0 +1,16 @@
+The tables below give the percentage of a certain stat having a specific strength value, at as many quality milestones as possible. Due to the size of the tables affecting readability, it has been moved to a separate subpage.
+
+== Bronze Cog Amulet ==
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Bronze Cog Amulet|false}}
+
+== Silver Cog Amulet ==
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Silver Cog Amulet|false}}
+
+== Gold Cog Amulet ==
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Gold Cog Amulet|false}}
+
+== Diamond Cog Amulet ==
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Diamond Cog Amulet|false}}
+
+== Supreme Cog Amulet ==
+{{#invoke:Amulet Stats|main|GetAmuletProbabilityTabber|Supreme Cog Amulet|false}}
