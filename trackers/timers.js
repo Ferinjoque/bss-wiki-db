@@ -2,18 +2,23 @@
 const TIMERS = [
   ["Bosses", [["king", "King Beetle", 1440, "mob"], ["tunnel", "Tunnel Bear", 2880, "mob"], ["crab", "Coconut Crab", 2160, "mob"], ["snail", "Stump Snail", 5760, "mob"], ["stickbug", "Free Stick Bug", 2160], ["mondo", "Mondo Chick", 60, "hour"]]],
   ["Mobs", [["werewolf", "Werewolf", 60, "mob"], ["spider", "Spider", 30, "mob"], ["mantis", "Mantis", 20, "mob"], ["scorpion", "Scorpions", 20, "mob"]]],
-  ["Every hour or so", [["wind", "Wind Shrine", 60], ["printer", "Sticker Printer", 60], ["treat", "Treat Dispenser", 60], ["honeyd", "Honey Dispenser", 60], ["clock", "Wealth Clock", 60], ["redb", "Red Field Booster", 45], ["blueb", "Blue Field Booster", 45], ["fieldb", "Field Booster", 45]]],
+  ["Every hour or so", [["wind", "Wind Shrine", 60], ["printer", "Sticker Printer", 60], ["treat", "Treat Dispenser", 60], ["honeyd", "Honey Dispenser", 60], ["clock", "Wealth Clock", 60], ["redb", "Red Field Booster", 45], ["blueb", "Blue Field Booster", 45], ["fieldb", "Field Booster", 45], ["stack", "Sticker Stack", 60, "boost"]]],
   ["A few times a day", [["ant", "Free Ant Pass", 120], ["memory", "Memory Match", 120], ["mega", "Mega Memory Match", 240], ["night", "Night Memory Match", 480], ["extreme", "Extreme Memory Match", 480], ["blueberry", "Blueberry Dispenser", 240], ["strawberry", "Strawberry Dispenser", 240], ["coconut", "Coconut Dispenser", 240], ["storm", "Honeystorm", 240]]],
-  ["Once a day", [["robo", "Free Robo Pass", 1320], ["jelly", "Free Royal Jelly", 1320], ["glue", "Glue Dispenser", 1320], ["meteor", "Mythic Meteor Shower", 1320]]],
+  ["Once a day", [["sprout", "Special Sprout Summoner", 960], ["robo", "Free Robo Pass", 1320], ["jelly", "Free Royal Jelly", 1320], ["glue", "Glue Dispenser", 1320], ["meteor", "Mythic Meteor Shower", 1320]]],
+  ["Dapper Bear's Shop", [["dapper1", "Dapper's beequip slot 1", 120, "shop"], ["dapper2", "Dapper's beequip slots 2 and 3", 240, "shop"]]],
   ["Beesmas", [["wreath", "Honey Wreath", 30], ["stockings", "Stockings", 60], ["feast", "Beesmas Feast", 90], ["snowbear", "Snowbear Summoner", 90], ["snow", "Snow Machine", 120], ["cake", "Robo Party Cake", 180], ["candles", "Honeyday Candles", 240], ["samovar", "Samovar", 360], ["lid", "Onett's Lid Art", 480], ["beacon", "Gummy Beacon", 480]]],
 ];
 const ALL_TIMERS = TIMERS.flatMap(([group, list]) => list.map(([id, name, min, kind]) => ({ id, name, min, kind, group })));
 // Each Beesmas machine appears once its quest is finished in the Beesmas tracker.
 const MACHINE_QUEST = { wreath: "black", stockings: "brown", feast: "polar", snowbear: "panda", snow: "bucko", candles: "riley", samovar: "dapper", lid: "onett", cake: "robo", beacon: "gummy" };
-const wait = (s, x) => x.min * 6e4 * (x.kind === "mob" && s.vicious ? .85 : 1);
+// The wiki gives no cooldown for the Sticker Stack, so its timer is the boost, which grows 10 seconds per sticker.
+const wait = (s, x) => x.kind === "boost" ? Math.min(3600, 900 + store.stickers.count * 10) * 1e3 : x.min * 6e4 * (x.kind === "mob" && s.vicious ? .85 : 1);
+// The shop restocks at fixed times counted from midnight UTC, whenever you visit.
+const doneUntil = (s, x, t) => x.kind === "shop" ? (Math.floor(t / wait(s, x)) + 1) * wait(s, x) : t + wait(s, x);
 const backAt = (s, x, t) => x.kind === "hour" ? Math.floor(t / 36e5 + 1) * 36e5 : s.back[x.id] || 0;
 const long = m => m < 60 ? `${m} min` : m % 1440 === 0 ? `${m / 1440} day${m > 1440 ? "s" : ""}` : m % 60 === 0 ? `${m / 60} h` : span(m * 6e4);
 const every = m => m === 60 ? "Every hour" : m === 1440 ? "Every day" : `Every ${long(m)}`;
+const rhythm = (s, x) => x.kind === "boost" ? `Boost lasts ${span(wait(s, x))}` : x.kind === "shop" ? `Restocks ${every(x.min).toLowerCase()}` : every(Math.round(wait(s, x) / 6e4));
 const dayClock = (at, t) => `${new Date(at).toDateString() === new Date(t).toDateString() ? "" : new Date(at).toLocaleDateString("en", { weekday: "short" }) + " "}${clock(at)}`;
 let setting = null;
 const timers = {
@@ -31,7 +36,7 @@ const timers = {
     const groups = Map.groupBy(ready, x => x.group);
     const locked = Object.entries(MACHINE_QUEST).filter(([, q]) => !store.beesmas.done.includes(q)).length;
     return `<section class="now"><div class="head"><div><h1>${ready.length ? `${ready.length} thing${ready.length === 1 ? "" : "s"} ready` : "Nothing ready yet"}</h1><p class="sub">Press Done after you use one in the game.</p></div></div>
-      <div class="split"><div><h2>Ready</h2>${[...groups].map(([g, xs]) => `<h3 class="when">${g}</h3><ul class="panel rows">${xs.map(x => `<li class="tick"><span class="what"><b>${x.name}</b><small>${every(Math.round(wait(s, x) / 6e4))}</small></span>
+      <div class="split"><div><h2>Ready</h2>${[...groups].map(([g, xs]) => `<h3 class="when">${g}</h3><ul class="panel rows">${xs.map(x => `<li class="tick"><span class="what"><b>${x.name}</b><small>${rhythm(s, x)}</small></span>
           ${setting === x.id ? `<span class="btns"><input class="wide" id="left" data-enter="setleft" aria-label="Time left, like 1:20" placeholder="1:20"><button data-act="setleft" data-id="${x.id}">Set</button></span>`
             : `<span class="btns"><button class="link" data-act="setting" data-id="${x.id}">Set time left</button><button class="main" data-act="done" data-id="${x.id}">Done</button></span>`}</li>`).join("")}</ul>`).join("") || `<p class="sub">Everything you track is on cooldown.</p>`}
         ${locked ? `<p class="sub note">${locked} Beesmas machine${locked === 1 ? "" : "s"} will show up as you finish quests in Beesmas.</p>` : ""}</div>
@@ -43,7 +48,7 @@ const timers = {
   },
   act(s, d, t, change) {
     const x = ALL_TIMERS.find(y => y.id === d.id);
-    if (d.act === "done") change(`${x.name} is back in ${span(wait(s, x))}.`, () => { s.back[x.id] = t + wait(s, x); });
+    if (d.act === "done") change(`${x.name} is back in ${span(doneUntil(s, x, t) - t)}.`, () => { s.back[x.id] = doneUntil(s, x, t); });
     if (d.act === "now") change(`${x.name} is ready.`, () => { s.back[x.id] = t; });
     if (d.act === "setting") { setting = x.id; change("", () => {}); $("left").focus(); }
     if (d.act === "setleft") {
