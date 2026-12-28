@@ -48,6 +48,14 @@ The first command lists the combos you already have the bees for, and the second
 
 Git ignores `my-*.txt`, `my-*.md` and the `guides` folder. I keep my hive, inventory and plan there, and yours will stay on your computer too.
 
+## Planter tracker
+
+![Three planters growing in honeycomb cells, with wax goals below](docs/planters.png)
+
+Open `planters.html` in your browser. It picks which planter goes in which field to collect every guaranteed Caustic and Swirled Wax, times the growth, and plans the week around the cooldowns. It covers the six planters from Plastic to Pesticide, and you can turn off the ones you don't own.
+
+Press Planted when you place one in the game. When it is ready, harvest it and press what you got, and the next planter to place appears. Your progress is saved in that browser only.
+
 ## Commands
 
 | Command | What it does |
@@ -70,6 +78,7 @@ Put `uv run` in front of each one. The first full `bss sync` on a new clone take
 | `wiki/text` | Articles as Markdown, with their tables as JSON next to them |
 | `wiki/source` | Original wikitext of articles, templates, categories and Lua modules |
 | `wiki/index.json` | Revision, last edit and categories of every page |
+| `planters.html` | The planter tracker, in one file |
 | `sources/mixante` | Where each bee of a hive combo sits, from mixante's site |
 | `sources/guides` | Text copies of three blue hive guides |
 | `GUIDES.md` | Community guides, with their authors and links |
@@ -84,6 +93,6 @@ Thanks to mixante, whose [hive combo site](https://hive-combos.mixante.workers.d
 
 The guides in [GUIDES.md](GUIDES.md) belong to the authors named there. The three copies in `sources/guides` are shared with their permission, and the MIT licence does not cover them.
 
-The code is under the [MIT licence](LICENSE).
+The code is under the [MIT licence](LICENSE). The tracker includes the Nunito font, which has its own [SIL Open Font License](https://github.com/googlefonts/nunito/blob/main/OFL.txt).
 
 Bee Swarm Simulator is made by Onett. This is a fan project with no connection to Onett or Roblox.
