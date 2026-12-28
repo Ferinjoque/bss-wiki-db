@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.cache/
+.pytest_cache/
+*.sqlite
+*.sqlite-*
+# Notes about your own account
+my-*.txt
+my-*.md
+guides/
