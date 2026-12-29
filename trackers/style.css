@@ -29,7 +29,7 @@ svg { display: block; }
 /* shell, shared by every tracker */
 .top { background: var(--honey); border-bottom: 3px solid var(--honey-deep); }
 .top .wrap { display: flex; align-items: center; gap: 28px; min-height: 60px; }
-.brand { display: flex; align-items: center; gap: 10px; font-size: 20px; font-weight: 900; }
+.brand { display: flex; align-items: center; gap: 10px; font-size: 20px; font-weight: 900; line-height: 1.1; } .brand small { display: block; font-size: 12.5px; font-weight: 700; }
 .top nav { display: flex; gap: 4px; }
 .top nav a { color: inherit; text-decoration: none; font-weight: 800; padding: 10px 16px; border-radius: 10px; }
 @media (hover: hover) { .top nav a:not([aria-current]):hover { background: var(--honey-light); } }
@@ -329,6 +329,7 @@ svg text { font: 900 84px Nunito, sans-serif; fill: var(--ink); }
   .scroll td::before { content: attr(data-label); display: block; margin-bottom: 4px; font-size: 14px; font-weight: 800; color: var(--ink-soft); }
   .spot { min-width: 0; flex: 1 1 130px; } .chips .spot, .chips .tog { flex: none; }
 }
+@media (max-width: 400px) { .goal .sub { font-size: 14px; } .goal .count { gap: 4px; } }
 @media (max-width: 380px) {
   .week > li { grid-template-columns: minmax(0, 1fr); }
   .egg { max-width: 100%; min-width: 0; justify-content: space-between; } .egg select { min-width: 0; flex: 1 1 0; } .tick .btns .link { padding-inline: 5px; }

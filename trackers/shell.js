@@ -99,7 +99,7 @@ function draw(kind = "", way = 0) {
   }
   shown = n.join();
   const all = n.reduce((x, y) => x + y, 0);
-  document.title = (all ? `(${all}) ` : "") + tracker.name;
+  document.title = (all ? `(${all}) ` : "") + `${tracker.name}, Hive Almanac for Bee Swarm Simulator`;
   motion.run(old, kind, way);
   if (el?.matches(".tog")) motion.pop(el, "::before");
 }

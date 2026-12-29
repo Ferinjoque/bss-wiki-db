@@ -2,11 +2,11 @@
 
 <img src="docs/logo.svg" width="84" alt="">
 
-# Bee Swarm trackers and wiki search
+# Hive Almanac
 
-Know what to plant, what is ready and which wax to use next in Bee Swarm Simulator.
+Trackers and wiki search for Bee Swarm Simulator. Know what to plant, what is ready and which wax to use next.
 
-[![Open the trackers](https://img.shields.io/badge/open%20the%20trackers-fbbc24?style=for-the-badge)](https://ferinjoque.github.io/bss-wiki-db/)
+[![Open Hive Almanac](https://img.shields.io/badge/open%20Hive%20Almanac-fbbc24?style=for-the-badge)](https://ferinjoque.github.io/bss-wiki-db/)
 
 [![Site](https://github.com/Ferinjoque/bss-wiki-db/actions/workflows/pages.yml/badge.svg)](https://github.com/Ferinjoque/bss-wiki-db/actions/workflows/pages.yml)
 [![Last commit](https://img.shields.io/github/last-commit/Ferinjoque/bss-wiki-db)](https://github.com/Ferinjoque/bss-wiki-db/commits/main)
