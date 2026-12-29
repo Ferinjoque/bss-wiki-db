@@ -20,6 +20,7 @@ const long = m => m < 60 ? `${m} min` : m % 1440 === 0 ? `${m / 1440} day${m > 1
 const every = m => m === 60 ? "Every hour" : m === 1440 ? "Every day" : `Every ${long(m)}`;
 const rhythm = (s, x) => x.kind === "boost" ? `Boost lasts ${span(wait(s, x))}` : x.kind === "shop" ? `Restocks ${every(x.min).toLowerCase()}` : every(Math.round(wait(s, x) / 6e4));
 const dayClock = (at, t) => `${new Date(at).toDateString() === new Date(t).toDateString() ? "" : new Date(at).toLocaleDateString("en", { weekday: "short" }) + " "}${clock(at)}`;
+const TIMER_VIEWS = [["all", "Timers"], ["pick", "Choose what to track"]];
 let setting = null;
 const timers = {
   id: "timers", name: "Timers", key: "bss-timers",
@@ -35,17 +36,21 @@ const timers = {
   view(s, t) {
     const list = this.list(s), ready = list.filter(x => backAt(s, x, t) <= t), waiting = list.filter(x => backAt(s, x, t) > t).sort((a, b) => backAt(s, a, t) - backAt(s, b, t));
     const groups = groupBy(ready, x => x.group);
+    // Two columns of about the same height, sized by what is tracked so nothing changes sides when it is done.
+    const sides = [[], []], size = [0, 0];
+    groupBy(list, x => x.group).forEach((xs, g) => { const i = size[1] < size[0] ? 1 : 0; size[i] += xs.length + 1; if (groups.has(g)) sides[i].push([g, groups.get(g)]); });
     const locked = Object.entries(MACHINE_QUEST).filter(([, q]) => !store.beesmas.done.includes(q)).length;
-    return `<section class="now"><div class="head"><div><h1>${ready.length ? `${ready.length} thing${ready.length === 1 ? "" : "s"} ready` : "Nothing ready yet"}</h1><p class="sub">Press Done after you use one in the game. Set time is for one that is already on cooldown.</p></div></div>
-      <div class="split"><div><h2>Ready</h2>${[...groups].map(([g, xs]) => `<h3 class="when">${g}</h3><ul class="panel rows">${xs.map(x => `<li class="tick"><span class="what"><b>${x.name}</b><small>${rhythm(s, x)}</small></span>
+    const now = viewOf("timers", TIMER_VIEWS);
+    const row = x => `<li class="tick"><span class="what"><b>${x.name}</b><small>${rhythm(s, x)}</small></span>
           ${setting === x.id ? `<span class="btns"><input class="wide" id="left" data-enter="setleft" aria-label="Time left, like 1:20" placeholder="1:20"><button data-act="setleft" data-id="${x.id}">Set</button><button class="link" data-act="setting">Cancel</button></span>`
-            : `<span class="btns"><button class="link" data-act="setting" data-id="${x.id}">Set time</button><button class="main" data-act="done" data-id="${x.id}">Done</button></span>`}</li>`).join("")}</ul>`).join("") || `<p class="sub">Everything you track is on cooldown.</p>`}
-        ${locked ? `<p class="sub note">${locked} Beesmas machine${locked === 1 ? "" : "s"} will show up as you finish quests in Beesmas.</p>` : ""}</div>
-      <div class="stay"><h2>Coming back</h2><ul class="panel rows first">${waiting.map(x => `<li class="tick"><span class="what"><b>${x.name}</b><small>${x.kind === "hour" ? "On the hour" : `Around ${dayClock(backAt(s, x, t), t)}`}</small></span>
-          <span class="btns"><b class="time" data-left="${backAt(s, x, t)}">${span(backAt(s, x, t) - t)}</b>${x.kind === "hour" ? "" : `<button class="link" data-act="now" data-id="${x.id}">Ready now</button>`}</span></li>`).join("") || `<li class="sub">Nothing is on cooldown.</li>`}</ul></div></div></section>
-    <div class="more"><details data-keep="pick"><summary>Choose what to track</summary>
-      <div class="owned"><label><input type="checkbox" data-vicious="1"${s.vicious ? " checked" : ""}>I have a Gifted Vicious Bee, mobs return 15% faster</label></div>
-      ${TIMERS.map(([g, xs]) => `<h3 class="when">${g}</h3><div class="owned">${xs.map(([id, name]) => `<label><input type="checkbox" data-track="${id}"${s.hide.includes(id) ? "" : " checked"}>${name}</label>`).join("")}</div>`).join("")}</details></div>`;
+            : `<span class="btns"><button class="link" data-act="setting" data-id="${x.id}">Set time</button><button data-act="done" data-id="${x.id}">Done</button></span>`}</li>`;
+    return `<section class="now"><div class="head"><div><h1>${ready.length ? `${ready.length} thing${ready.length === 1 ? "" : "s"} ready` : "Nothing ready yet"}</h1><p class="sub">${now === "all" ? "Press Done after you use one in the game. Set time is for one that is already on cooldown." : "Tick what you use in the game. The rest stays off your list and out of the count."}</p></div>${tabs("timers", TIMER_VIEWS, "Show")}</div>
+      ${now === "pick" ? `<div class="owned"><label><input type="checkbox" data-vicious="1"${s.vicious ? " checked" : ""}>I have a Gifted Vicious Bee, mobs return 15% faster</label></div>
+      ${TIMERS.map(([g, xs]) => `<h3 class="when">${g}</h3><div class="owned">${xs.map(([id, name]) => `<label><input type="checkbox" data-track="${id}"${s.hide.includes(id) ? "" : " checked"}>${name}</label>`).join("")}</div>`).join("")}` : `
+      ${groups.size ? `<div class="groups">${sides.map(side => `<div>${side.map(([g, xs]) => `<h3 class="when">${g}</h3><ul class="panel rows">${xs.map(row).join("")}</ul>`).join("")}</div>`).join("")}</div>` : ""}
+      ${waiting.length ? `<h2${groups.size ? ' class="next"' : ""}>Coming back</h2><ul class="soon">${waiting.map(x => `<li class="panel"><span class="what"><b>${x.name}</b><small>${x.kind === "hour" ? "On the hour" : `Around ${dayClock(backAt(s, x, t), t)}`}</small></span>
+          <span class="btns"><b class="time" data-left="${backAt(s, x, t)}">${span(backAt(s, x, t) - t)}</b>${x.kind === "hour" ? "" : `<button class="link" data-act="now" data-id="${x.id}">Ready now</button>`}</span></li>`).join("")}</ul>` : ""}
+      ${locked ? `<p class="sub note">${locked} Beesmas machine${locked === 1 ? "" : "s"} will show up as you finish quests in Beesmas.</p>` : ""}`}</section>`;
   },
   act(s, d, t, change) {
     const x = ALL_TIMERS.find(y => y.id === d.id);

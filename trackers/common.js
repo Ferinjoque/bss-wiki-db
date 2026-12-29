@@ -21,3 +21,16 @@ function settle(name, key, list, id) {
   const at = x => pinned[name].order.get(id(x)) ?? 1e6;
   return [...list].sort((a, b) => at(a) - at(b));
 }
+
+// Views inside a tab, and pages of a long list. shell.js handles their buttons.
+const views = {}, pages = {};
+const viewOf = (name, list) => list.some(([id]) => id === views[name]) ? views[name] : list[0][0];
+const tabs = (name, list, label) => `<div class="seg" role="group" aria-label="${label}">${list.map(([id, text]) => `<button data-act="view" data-k="${name}" data-v="${id}" aria-pressed="${viewOf(name, list) === id}">${text}</button>`).join("")}</div>`;
+// Returns the rows to show and the buttons to move. A new key, like another search, starts at the first page.
+function pager(name, key, list, size) {
+  if (pages[name]?.key !== key) pages[name] = { key, at: 0 };
+  const p = pages[name], last = Math.max(0, Math.ceil(list.length / size) - 1), from = (p.at = Math.min(p.at, last)) * size;
+  const move = (n, text, off) => `<button data-act="page" data-k="${name}" data-n="${n}"${off ? ' aria-disabled="true"' : ""}>${text}</button>`;
+  return [list.slice(from, from + size), last ? `<nav class="pager" aria-label="Pages">${move(-1, "Previous", !p.at)}<span aria-live="polite">${from + 1} to ${Math.min(list.length, from + size)} of ${list.length}</span>${move(1, "Next", p.at === last)}</nav>` : ""];
+}
+const fold = (id, title, text, body) => `<details class="panel fold" data-keep="${id}"><summary><span class="what"><b>${title}</b><small>${text}</small></span></summary>${body}</details>`;

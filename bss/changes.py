@@ -1,5 +1,7 @@
 """Say what an edit to the wiki changed in the game, from two versions of the article text."""
+import datetime
 import difflib
+import json
 import re
 import subprocess
 import urllib.parse
@@ -10,6 +12,12 @@ FOLDER = "wiki/text/articles"
 SKIP = {"trivia", "gallery", "see also", "references", "navigation", "dialogue", "history"}
 GONE = ("goes bye bye", "has been removed from the game", "unobtainable or inaccessible", "can no longer be obtained or accessed")
 LONGEST = 220
+OUT = fetch.ROOT / "trackers" / "news-data.js"
+# Pages about the wiki itself or the sounds and faces in the game.
+ASIDE = {"Bee Swarm Simulator Wiki", "System Page", "Emoticons", "Items", "Mechanics", "Coconut Belt"}
+NOTICE = re.compile(r"This piece of content|catching up to the game|To be confirmed|\bTBA\b|\.ogg|not confirmed|★|new Potential|no longer lists|Grid View|^Probabilities|may be displayed as"
+                    r"|^(audio|tips|outdated ways|beesmas 20(1\d|2[0-5])): ", re.I)
+MOST = 8
 
 
 def git(*args, text=None):
@@ -101,7 +109,11 @@ def compare(old, new, everything=False):
             continue
         name = tidy(cells[0], 60) or "row"
         if key not in rows0:
-            rest = [tidy(c) for c in cells[1:] if plain(c) not in ("", "tba", "none")]
+            # A bare number says nothing without the name of its column.
+            named = [f"{header[i].lower()} {c}" if i < len(header) and re.fullmatch(r"[\d.,]+", c) else c for i, c in enumerate(cells)]
+            rest = [tidy(c) for c in named[1:] if plain(c) not in ("", "tba", "none")]
+            if header and re.fullmatch(r"\d+", name):
+                name = f"{header[0].lower()} {name}"
             out += [f"{where(key[0])}new {name}, {' | '.join(rest)}"] if rest else []
             continue
         before = rows0[key][1]
@@ -129,13 +141,87 @@ def compare(old, new, everything=False):
     return list(dict.fromkeys(out))
 
 
+def title_of(name):
+    return urllib.parse.unquote(name.rsplit("/", 1)[1][:-3]).replace("_", " ")
+
+
+def worth_telling(line):
+    """False for spelling fixes and rewordings, which keep the same numbers and names."""
+    if line.startswith("no longer") or NOTICE.search(line) or line.endswith(("-> empty", "-> No", ":")):
+        return False
+    told = re.fullmatch(r"(.*) \(was: (.*)\)", line)
+    if told:
+        # A long sentence is cut short, so its end cannot be compared.
+        a, b = (x.split(": ", 1)[-1].removesuffix(" ...") for x in told.groups())
+        return not any(x.endswith(" ...") for x in told.groups()) and sorted(re.findall(r"\d[\d,.]*", a)) != sorted(re.findall(r"\d[\d,.]*", b))
+    turned = re.search(r": ~?([\d.]+)(%?) -> ~?([\d.]+)\2$", line)
+    if turned and abs(float(turned[1]) - float(turned[3])) < 0.01 * float(turned[1]):
+        return False
+    parts = re.search(r"added (.*); removed (.*)$", line)
+    # A percent sign or a letter alone is a typing fix.
+    letters = lambda s: re.sub(r"[^a-z0-9]", "", re.sub(r"s\b", "", s.lower()))
+    return not (parts and difflib.SequenceMatcher(None, letters(parts[1]), letters(parts[2])).ratio() > 0.97
+                and re.findall(r"\d+", parts[1]) == re.findall(r"\d+", parts[2]))
+
+
+def news(old, new):
+    """[tag, lines, how many were cut] for one page, or None when a player would not care."""
+    found = compare(old, new)
+    tag = "back" if "Marked as back in the game" in found else "gone" if "Marked as removed from the game" in found else "" if old else "new"
+    lines = [x for x in found if not x.startswith("Marked as") and worth_telling(x)]
+    # Tables show what changed better than sentences do.
+    lines.sort(key=lambda x: not re.search(r" -> |: new |added |removed ", x))
+    return [tag, lines[:MOST], max(0, len(lines) - MOST)] if tag or lines else None
+
+
+def days():
+    """(day, commit before it, last commit of it) for every day with a new snapshot."""
+    if git("rev-parse", "--is-shallow-repository").strip() == "true":
+        raise SystemExit("this copy of the project has no history")
+    log = [x.split() for x in git("log", "--reverse", "--format=%H %cs", "--", FOLDER).splitlines()]
+    out = []
+    for (before, _), (commit, day) in zip(log, log[1:]):
+        out = [*out[:-1], (day, out[-1][1], commit)] if out and out[-1][0] == day else [*out, (day, before, commit)]
+    if log and git("status", "--porcelain", "--", FOLDER).strip():
+        day = datetime.date.today().isoformat()
+        out = [*out[:-1], (day, out[-1][1], None)] if out and out[-1][0] == day else [*out, (day, log[-1][0], None)]
+    return out
+
+
+def write():
+    """Refresh the News tab, keeping the stored copy where there is no history to read."""
+    try:
+        found = []
+        for day, before, after in days():
+            names = git("diff", "--name-only", "--diff-filter=AM", "-z", before, *([after] if after else []), "--", FOLDER).split("\0")
+            if not after:
+                names += git("ls-files", "--others", "--exclude-standard", "-z", "--", FOLDER).split("\0")
+            known, pages = set(git("ls-tree", "--name-only", "-z", before, FOLDER + "/").split("\0")), []
+            for name in sorted({n for n in names if n.endswith(".md")}):
+                old = git("show", f"{before}:{name}") if name in known else ""
+                new = git("show", f"{after}:{name}") if after else (fetch.ROOT / name).read_text(encoding="utf-8")
+                told = None if title_of(name) in ASIDE else news(old, new)
+                if told:
+                    pages.append([title_of(name), *told])
+            if pages:
+                found.append([day, pages])
+    except (SystemExit, OSError) as e:
+        print(f"warning: news not updated, keeping the stored copy ({e})")
+        return
+    if not found:
+        return
+    lines = ",\n".join(f"  [{json.dumps(d)}, [\n" + ",\n".join("    " + json.dumps(p, ensure_ascii=False) for p in pages) + "\n  ]]" for d, pages in reversed(found))
+    fetch.write(OUT, "// Made by bss/changes.py from the wiki's history, CC BY-SA. Edits here are overwritten.\n"
+                     f"// Each page is [title, tag, lines, how many more].\nconst NEWS = [\n{lines}\n];\n")
+
+
 def report(since=None, everything=False):
     base = starting_point(since)
     names = [n for n in git("diff", "--name-only", "-z", base, "--", FOLDER).split("\0") if n.endswith(".md")]
     fresh = [n for n in git("ls-files", "--others", "--exclude-standard", "-z", "--", FOLDER).split("\0") if n.endswith(".md")]
     shown, quiet = [], []
     for name in sorted(set(names + fresh)):
-        title = urllib.parse.unquote(name.rsplit("/", 1)[1][:-3]).replace("_", " ")
+        title = title_of(name)
         path = fetch.ROOT / name
         if not path.exists():
             shown.append((title, ["The page was deleted"]))

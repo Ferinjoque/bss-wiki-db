@@ -126,6 +126,11 @@ def cmd_sql(con, a):
         yield " | ".join(str(v) for v in r)
 
 
+def write_trackers():
+    beequips.write()
+    changes.write()
+
+
 def main():
     for stream in (sys.stdout, sys.stderr):
         stream.reconfigure(encoding="utf-8", errors="replace")
@@ -166,10 +171,10 @@ def main():
     if a.cmd == "sync":
         fetch.fetch_combo_site() if a.combos else fetch.sync(a.full)
         db.build()
-        beequips.write()
+        write_trackers()
     elif a.cmd == "build":
         db.build()
-        beequips.write()
+        write_trackers()
     elif a.cmd == "changes":
         for line in cmd_changes(a):
             print(line)

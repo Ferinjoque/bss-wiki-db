@@ -14,7 +14,7 @@ These are the steps I follow with my own hive. They work for any color, because 
 
 **Combos.** The report compares the bees you own with the bees each combo needs. It can't see where they sit, which mutations they have, or whether two combos want the same slot. `bss import` can, if you have drawn your hive in [HiveUtils](https://hiveutils.github.io/) or [BSS Combo Util](https://github.com/volligator/beeswarm-combo-util) and give it the code. Check the drawing with `uv run bss combos "name"` before you move anything.
 
-**Beequips.** Each stat shows its place between the lowest and highest value the game can roll, waxes included. A fresh beequip with no wax sits low, so compare it with others you own. The Beequips tab of the trackers tells you how often a reroll would beat it.
+**Beequips.** Each stat shows its place between the lowest and highest value the game can roll, waxes included. A fresh beequip with no wax sits low, so compare it with others you own. The Beequips tab of the trackers tells you how often a reroll would beat it and which wax to use next.
 
 **Goals.** Your items pay for the goals in the order you wrote them, so what the first one uses is gone for the second. When a goal would be cheaper or already paid if it went first, the report says so under it. The last lines add everything up and list the ingredients you would need to blend what is missing. Anything you get from a quest or a drop takes its share off that list.
 

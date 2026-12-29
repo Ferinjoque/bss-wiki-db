@@ -75,6 +75,12 @@ function limits(s, wax) {
 }
 const always = s => s.base?.c === 1;
 
+// The fewest upgrades that explain each value, so a stat at its cap is left out of the next wax.
+const upgradesUsed = (eq, mine) => eq.stats.map((s, i) => {
+  const step = s.up ? most(s.up.v) * scaleOf(s) : 0;
+  return step ? Math.min(s.up.max, Math.max(0, Math.ceil((mine[i] - limits(s, { soft: 0, hard: 0, caustic: 0 })[1]) / step - 0.01))) : 0;
+});
+
 // Compares one beequip with rerolls of the same stars and waxes. Each stat that counts is ranked
 // among the rerolls, and the ranks are averaged, so a rare 1% weighs as much as a big common number.
 function judge(eq, mine, stars, wax, counts, full = true) {
@@ -88,11 +94,7 @@ function judge(eq, mine, stars, wax, counts, full = true) {
   const out = { own, scores, worse: worse(own), better: better(own) };
   if (!full) return out;
   out.stars = [0, 1, 2, 3, 4, 5].map(k => k === stars ? out.better : many(k, 1500).filter(r => score(r) > own + 1e-9).length / 1500);
-  // The fewest upgrades that explain each value, so a stat at its cap is left out of the next wax.
-  const used = eq.stats.map((s, i) => {
-    const step = s.up ? most(s.up.v) * scaleOf(s) : 0;
-    return step ? Math.min(s.up.max, Math.max(0, Math.ceil((mine[i] - limits(s, { soft: 0, hard: 0, caustic: 0 })[1]) / step - 0.01))) : 0;
-  });
+  const used = upgradesUsed(eq, mine);
   out.next = Object.fromEntries(Object.entries(WAXES).map(([kind, w]) => {
     let sum = 0;
     for (let i = 0; i < 1500; i++) {
@@ -104,4 +106,4 @@ function judge(eq, mine, stars, wax, counts, full = true) {
   }));
   return out;
 }
-if (typeof module !== "undefined") module.exports = { dice, rollValue, rollOne, addPoints, limits, judge, always };
+if (typeof module !== "undefined") module.exports = { dice, rollValue, rollOne, addPoints, limits, judge, always, scaleOf, seenIn, upgradesUsed };

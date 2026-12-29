@@ -42,7 +42,7 @@ const crafting = {
         <svg viewBox="-2 -2 324 284" role="img" aria-label="${Math.floor(p * 100)}% ready"><path class="edge" d="${HEX}" transform="translate(0 4)"/><path class="fill" d="${HEX}"/><path class="base" d="${HEX}"/>
           <path class="ring" d="${HEX}" pathLength="1"${p >= 1 ? "" : ` stroke-dasharray="1" stroke-dashoffset="${1 - p}"`}/><text x="160" y="166" text-anchor="middle">${Math.floor(p * 100)}%</text></svg>
         <div><h2>${g}</h2>${GEAR[g].note ? `<p class="sub">Also needs ${GEAR[g].note}.</p>` : ""}
-          ${m.length ? `<p class="miss">${m.map(([i, n]) => `<span>${short(n - haveOf(s, i))} ${i}</span>`).join("")}</p>` : `<button class="main" data-act="craft" data-id="${g}">Crafted it</button>`}</div></li>`; }).join("")}</ul></section>
+          ${m.length && s.goals.length === 1 ? `<p class="miss">${m.length} of ${costs(g).length} items to go.</p>` : m.length ? `<p class="miss">${m.map(([i, n]) => `<span>${short(n - haveOf(s, i))} ${i}</span>`).join("")}</p>` : `<button class="main" data-act="craft" data-id="${g}">Crafted it</button>`}</div></li>`; }).join("")}</ul></section>
     <section><div class="head"><h2>What you have</h2><p class="sub">Honey takes short numbers, like 1.7T.</p></div>
       <ul class="panel rows bag">${items.map(([i, n]) => { const h = haveOf(s, i), k = SHARED[i]; return `<li class="${h >= n ? "enough" : ""}"><span class="what"><b>${i}</b><small>${h >= n ? "Enough" : `${short(n - h)} more`}</small></span>
         <span class="meter ${k || "soft"}"><i style="transform:scaleX(${Math.min(1, h / n)})"></i></span>

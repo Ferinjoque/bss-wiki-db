@@ -185,7 +185,7 @@ function weekView(s, t) {
 function spotsView(s, t) {
   const spot = j => {
     const growing = s.plots.some(p => p && p.planter === j.planter && p.field === j.field), ready = isReady(s, j, t);
-    const text = growing ? "Growing" : ready ? "Ready" : `Back ${until(s.wait[j.id] - t)}`;
+    const text = growing ? "Planted" : ready ? "Ready" : `Back ${until(s.wait[j.id] - t)}`;
     return `<button class="spot ${j.wax}${ready ? "" : " wait"}" data-act="spot" data-id="${j.id}"${growing ? " disabled" : ""}>${j.field}<small>${text}</small></button>`;
   };
   return Object.keys(PLANTERS).filter(p => s.owned.includes(p)).map(p => `<tr><th scope="row"><span>${pot(p, 34)}${p}</span></th>${[["caustic", "Caustic Wax"], ["swirled", "Swirled Wax"], ["other", "Loaded Dice"]].map(([k, name]) =>
@@ -193,12 +193,13 @@ function spotsView(s, t) {
 }
 let choosing = null, planted = [], chosen = {};
 
+const PLANTER_VIEWS = [["week", "Week"], ["drops", "Monthly drops"], ["own", "My planters"]];
 const planters = {
   id: "planters", name: "Planters", key: "bss-planters", fresh, read: readBackup,
   leave() { choosing = null; chosen = {}; },
   badge: (s, t) => s.plots.filter(p => p && t >= p.ready).length,
   view(s, t) {
-    const [title, help] = headline(s, t), picks = suggest(s, t, s.pace), just = planted; planted = [];
+    const [title, help] = headline(s, t), picks = suggest(s, t, s.pace), now = viewOf("planters", PLANTER_VIEWS), just = planted; planted = [];
     const seg = (v, text) => `<button data-act="pace" data-v="${v}" aria-pressed="${s.pace === v}">${text}</button>`;
     return `<section class="now"><div class="head"><div><h1>${title}</h1><p class="sub">${help}</p></div>
         ${s.plots.every(Boolean) ? "" : `<div class="back" role="group" aria-label="When you will be back"><span>I'll be back</span><div class="seg">${seg("day", "In a few hours")}${seg("night", "Tomorrow")}</div></div>`}</div>
@@ -208,11 +209,9 @@ const planters = {
       return `<div class="goal ${k}">${wax(k, 40)}<div><b>${name}</b><br><span class="sub">${goal} for ${use}</span></div>
         <div class="count"><button data-act="less" data-k="${k}" aria-label="One less ${name}">−</button><input type="number" min="0" data-stock="${k}" aria-label="${name} you have" value="${have}"><button data-act="more" data-k="${k}" aria-label="One more ${name}">+</button></div>
         <div class="meter"><i style="transform:scaleX(${Math.min(1, have / goal)})"></i></div></div>`; }).join("")}</div></section>
-    <section><div class="head"><h2>Your week</h2></div><ol class="week">${weekView(s, t)}</ol></section>
-    <section><div class="head"><h2>Guaranteed drops</h2><p class="sub">Press one you already collected this month.</p></div>
-      <div class="scroll"><table><thead><tr><th>Planter</th><th><span>${wax("caustic", 22)}Caustic Wax</span></th><th><span>${wax("swirled", 22)}Swirled Wax</span></th><th><span>${wax("other", 22)}Loaded Dice</span></th></tr></thead><tbody>${spotsView(s, t)}</tbody></table></div></section>
-    <div class="more"><details data-keep="own"><summary>My planters</summary><div class="owned">${Object.keys(PLANTERS).map(p =>
-        `<label><input type="checkbox" data-own="${p}"${s.owned.includes(p) ? " checked" : ""}>${pot(p, 28)}${p}</label>`).join("")}</div></details></div>`;
+    <section><div class="head">${tabs("planters", PLANTER_VIEWS, "Show")}<p class="sub">${{ week: "What to plant if you harvest on time.", drops: "Each spot gives its drop once a month. Press one you already collected.", own: "The plan only uses the ones you tick." }[now]}</p></div>
+      ${now === "week" ? `<ol class="week" tabindex="0" aria-label="Your week">${weekView(s, t)}</ol>` : now === "drops" ? `<div class="scroll"><table><thead><tr><th>Planter</th><th><span>${wax("caustic", 22)}Caustic Wax</span></th><th><span>${wax("swirled", 22)}Swirled Wax</span></th><th><span>${wax("other", 22)}Loaded Dice</span></th></tr></thead><tbody>${spotsView(s, t)}</tbody></table></div>` : `<div class="owned">${Object.keys(PLANTERS).map(p =>
+        `<label><input type="checkbox" data-own="${p}"${s.owned.includes(p) ? " checked" : ""}>${pot(p, 28)}${p}</label>`).join("")}</div>`}</section>`;
   },
   act(s, d, t, change) {
     const i = +d.i, p = s.plots[i], j = JOBS.find(x => x.id === d.id), name = f => fullName(f);

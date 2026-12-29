@@ -311,8 +311,9 @@ def test_stored_beequip_data_matches_the_wiki(tmp_path, monkeypatch):
 
 
 @pytest.mark.skipif(not shutil.which("node"), reason="needs Node")
-def test_beequip_judge():
-    done = subprocess.run(["node", "--test", "tests/judge.test.cjs"], cwd=fetch.ROOT, capture_output=True, encoding="utf-8")
+@pytest.mark.parametrize("file", ["judge", "wax-plan"])
+def test_beequip_judge(file):
+    done = subprocess.run(["node", "--test", f"tests/{file}.test.cjs"], cwd=fetch.ROOT, capture_output=True, encoding="utf-8")
     assert done.returncode == 0, done.stdout
 
 
@@ -343,7 +344,9 @@ def test_changes_between_two_versions():
     assert changes.compare(OLD, OLD) == []
 
 
-def test_changes_compares_the_right_snapshots(tmp_path, monkeypatch, capsys):
+@pytest.fixture
+def snapshots(tmp_path, monkeypatch):
+    """(page, commit): one article in a repository of its own, and a way to save it on a given day."""
     page = tmp_path / changes.FOLDER / "Elf_Cap.md"
     page.parent.mkdir(parents=True)
     monkeypatch.setattr(fetch, "ROOT", tmp_path)
@@ -351,10 +354,15 @@ def test_changes_compares_the_right_snapshots(tmp_path, monkeypatch, capsys):
     def commit(text, day):
         page.write_text(text, encoding="utf-8")
         monkeypatch.setenv("GIT_COMMITTER_DATE", f"{day}T12:00:00")
-        for args in (["add", "."], ["-c", "user.name=a", "-c", "user.email=a@b.c", "commit", "-qm", "x", "--no-gpg-sign"]):
+        for args in (["add", "wiki"], ["-c", "user.name=a", "-c", "user.email=a@b.c", "commit", "-qm", "x", "--no-gpg-sign"]):
             subprocess.run(["git", *args], cwd=tmp_path, check=True)
 
     subprocess.run(["git", "init", "-q"], cwd=tmp_path, check=True)
+    return page, commit
+
+
+def test_changes_compares_the_right_snapshots(snapshots, monkeypatch, capsys):
+    page, commit = snapshots
     commit("Costs 1 Oil.", "2026-12-01")
     with pytest.raises(SystemExit, match="only one snapshot"):
         list(changes.report())
@@ -367,6 +375,43 @@ def test_changes_compares_the_right_snapshots(tmp_path, monkeypatch, capsys):
     (page.parent / "New_Hat.md").write_text("A hat of tin.", encoding="utf-8")
     out = run(monkeypatch, capsys, "changes")
     assert "Free for all." in out and "## New Hat" in out and "A hat of tin." in out
+
+
+def test_news_leaves_out_rewording():
+    table = "## Drops\n\n| Level | Reward |\n| --- | --- |\n| 3 | {} |\n\n{}\n"
+    tell = lambda a, b: changes.news(table.format(*a), table.format(*b))
+    plain = ("1 Oil", "Costs 5 Glue in the shop.")
+    assert tell(plain, ("4 Oils", plain[1])) == ["", ["Drops: 3, reward: 1 Oil -> 4 Oils"], 0]
+    assert tell(plain, (plain[0], "Costs 9 Glue in the shop.")) == ["", ["Drops: Costs 9 Glue in the shop. (was: Costs 5 Glue in the shop.)"], 0]
+    assert tell(plain, (plain[0], "It costs 5 Glue in the shop.")) is None
+    assert tell(plain, ("TBA", plain[1])) is None
+    assert tell(("+5 Blue Pollen / 1 Oil", ""), ("+5% Blue Pollen / 1 Oil", "")) is None
+    assert changes.news(OLD, OLD.split("\n\n", 1)[1])[0] == "back"
+    assert changes.news("", table.format("1 Oil", ""))[0] == "new"
+
+
+def test_news_groups_a_day_and_survives_no_history(snapshots, tmp_path, monkeypatch, capsys):
+    page, commit = snapshots
+    out = tmp_path / "news.js"
+    monkeypatch.setattr(changes, "OUT", out)
+    out.write_text("kept", encoding="utf-8")
+    commit("Costs 1 Oil.", "2026-12-01")
+    changes.write()
+    assert out.read_text(encoding="utf-8") == "kept"
+    commit("Costs 2 Oils.", "2026-12-10")
+    commit("Costs 3 Oils.", "2026-12-10")
+    commit("Costs 7 Oils.", "2026-12-20")
+    changes.write()
+    told = out.read_text(encoding="utf-8")
+    assert told.index("2026-12-20") < told.index("2026-12-10") and "2026-12-01" not in told
+    assert "Costs 3 Oils. (was: Costs 1 Oil.)" in told and "Costs 2 Oils" not in told
+    page.write_text("Costs 9 Oils.", encoding="utf-8")
+    changes.write()
+    assert "Costs 9 Oils. (was: Costs 7 Oils.)" in out.read_text(encoding="utf-8")
+    monkeypatch.setattr(fetch, "ROOT", tmp_path / "wiki" / "nowhere")
+    before = out.read_text(encoding="utf-8")
+    changes.write()
+    assert out.read_text(encoding="utf-8") == before and "keeping the stored copy" in capsys.readouterr().out
 
 
 def test_goals_share_one_budget(con, tmp_path):
