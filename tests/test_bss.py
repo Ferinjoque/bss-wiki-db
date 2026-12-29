@@ -229,7 +229,7 @@ def test_report_works_for_any_hive(con, tmp_path):
     assert "Gifted Rad Bee opens 1: Trio" in out
     assert "convert amount% 45, possible 20 to 70, 50% of the way" in out and "convert amount 10," in out
     assert "no stat called 'luck%'" in out
-    assert "The Red Hat: still 300B Honey\n" in out and "Slot: you can afford it" in out and "Moon: no price" in out
+    assert "The Red Hat: still 300B Honey\n" in out and "Slot: still 1T honey\n  - Before the goals above it, you can afford it" in out and "Moon: no price" in out
 
 
 def test_hive_bonus_and_split_rows_have_their_own_range(con):
@@ -244,7 +244,7 @@ def test_goal_shows_the_quests_written_in_the_article(con):
     con.execute("insert into sections(title, body) values('The Red Hat', "
                 "'It requires the player to complete 150 Gifted Bucko Bee quests for it to be unlocked.')")
     assert list(player.goals(con, ["red hat"], player.amounts("3T honey, 10 oil"))) == [
-        ("The Red Hat", {}, "Needs 150 Gifted Bucko Bee quests completed")]
+        ("The Red Hat", {}, "Needs 150 Gifted Bucko Bee quests completed", {})]
 
 
 def test_start_never_overwrites(tmp_path):
@@ -367,6 +367,18 @@ def test_changes_compares_the_right_snapshots(tmp_path, monkeypatch, capsys):
     (page.parent / "New_Hat.md").write_text("A hat of tin.", encoding="utf-8")
     out = run(monkeypatch, capsys, "changes")
     assert "Free for all." in out and "## New Hat" in out and "A hat of tin." in out
+
+
+def test_goals_share_one_budget(con, tmp_path):
+    rows = [["Result", "Ingredients"], ["Oil", "[Royal Jelly] 10 Royal Jellies / 1,050 Sunflower Seeds"]]
+    con.execute("insert into tables(title,section,rows) values('Blender','Crafting',?)", (json.dumps(rows),))
+    for name, text in {"hive.txt": "1 rad bee", "items.txt": "3T honey\n12 oil\n30 royal jelly",
+                       "goals.txt": "red hat\nSlot: 2T honey, 7 oils"}.items():
+        (tmp_path / name).write_text(text)
+    out = "\n".join(player.report(con, [], tmp_path))
+    assert "The Red Hat: you can afford it" in out and "Slot: still 1T honey, 5 oils" in out
+    assert "All of them together: 1T honey, 5 oils." in out
+    assert "collect 5,250 Sunflower Seeds, 20 Royal Jellies." in out
 
 
 KNOWN = {b + " Bee" for b in layout.BEES}

@@ -85,20 +85,49 @@ def quest_gate(con, name):
     return ""
 
 
+def recipes(con):
+    """What the Blender needs for one of each item."""
+    found = {}
+    for r in con.execute("select rows from tables where title='Blender' and section='Crafting'"):
+        for row in json.loads(r["rows"])[1:]:
+            parts = re.sub(r"\[[^\]]*\]", "", row[1]).replace(" / ", ";")
+            found[item_key(row[0])] = list(priced(parts))
+    return found
+
+
+def blend(book, need, left):
+    """Ingredients still to collect if the Blender makes everything it can. Ingredients are not blended themselves."""
+    total, names = Counter(), {}
+    for item, n in need.items():
+        for part, each in book.get(item_key(item), ()):
+            total[item_key(part)] += each * n
+            names.setdefault(item_key(part), part)
+    return Counter({names[k]: n - left[k] for k, n in total.items() if n > left[k]})
+
+
 def goals(con, wanted, have):
-    """(name, missing items, unknown) for each line of goals.txt."""
-    known = prices(con)
+    """(name, missing items, quests, missing items if it went first) for each line of goals.txt.
+
+    Goals are paid in order, so an item set aside for one is not offered to the next. `have` ends with what is left.
+    """
+    known, start = prices(con), Counter(have)
     for line in wanted:
         name, _, price = line.partition(":")
         if not price:
             close = difflib.get_close_matches(name.lower().removeprefix("the "), known, 1, 0.8)
             if not close:
-                yield name, None, ""
+                yield name, None, "", None
                 continue
             name, price = known[close[0]]
-        need = {i: n - have[item_key(i)] for i, n in priced(price) if have[item_key(i)] < n}
+        need = {}
+        first = {i: n - start[item_key(i)] for i, n in priced(price) if start[item_key(i)] < n}
+        for item, n in priced(price):
+            used = min(n, have[item_key(item)])
+            have[item_key(item)] -= used
+            if used < n:
+                need[item] = need.get(item, 0) + n - used
         extra = re.search(r"\(([^)]*)\)", price)
-        yield name, need, extra[1] if extra else quest_gate(con, name)
+        yield name, need, extra[1] if extra else quest_gate(con, name), first
 
 
 def ranges(con):
@@ -154,6 +183,10 @@ def bee_facts(con):
 
 def count(n, word):
     return f"{n} {word}" + ("" if n == 1 else "s")
+
+
+def costs(items):
+    return ", ".join(f"{short(n)} {i}" for i, n in Counter(items).most_common())
 
 
 def listed(counter):
@@ -214,13 +247,23 @@ def report(con, everything, folder=FOLDER):
     wanted = lines(folder / "goals.txt")
     if wanted:
         have = sum((amounts(x) for x in lines(folder / "items.txt")), Counter())
-        yield "\n# Goals\n"
-        for name, need, extra in goals(con, wanted, have):
+        yield "\n# Goals\n\nPaid in this order. What one goal uses is gone for the next.\n"
+        total, names = Counter(), {}
+        for name, need, extra, first in goals(con, wanted, have):
             if need is None:
                 yield f"- {name}: no price on the wiki, write one after a colon"
             elif need:
                 yield f"- {name}: still {', '.join(f'{short(n)} {i}' for i, n in need.items())}"
             else:
                 yield f"- {name}: you can afford it"
+            if need != first:
+                yield "  - Before the goals above it, " + (f"still {costs(first)}" if first else "you can afford it")
             if extra:
                 yield f"  - {extra}"
+            for item, n in (need or {}).items():
+                total[names.setdefault(item_key(item), item)] += n
+        if total:
+            yield f"\nAll of them together: {costs(total)}."
+            collect = blend(recipes(con), total, have)
+            if collect:
+                yield f"\nTo blend those, you would still collect {costs(collect)}."

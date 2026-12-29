@@ -72,6 +72,8 @@ Fill in what you know and run `uv run bss report`. It works for any color and si
 - Gummy Boots: still 78 Glue
 ```
 
+Goals are paid in order, and the last lines add up what all of them need and what that means in Blender ingredients.
+
 It also lists the bees left to gift, the combos you can already make, the bees that would open more of them, and where each beequip falls between the worst and best roll. Prices and ranges come from the wiki, so a sync updates them. [Reviewing a hive](docs/reviewing-a-hive.md) explains how to turn the report into a plan.
 
 Git ignores the `my` folder, so your account never ends up in a commit. To review a friend's hive, put their files in another folder and add `--folder`.

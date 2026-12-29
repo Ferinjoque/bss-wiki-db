@@ -16,7 +16,7 @@ These are the steps I follow with my own hive. They work for any color, because 
 
 **Beequips.** Each stat shows its place between the lowest and highest value the game can roll, waxes included. A fresh beequip with no wax sits low, so compare it with others you own. The Beequips tab of the trackers tells you how often a reroll would beat it.
 
-**Goals.** The missing amounts are per goal. Two goals that need the same item both show the full gap, so pay for them in order.
+**Goals.** Your items pay for the goals in the order you wrote them, so what the first one uses is gone for the second. When a goal would be cheaper or already paid if it went first, the report says so under it. The last lines add everything up and list the ingredients you would need to blend what is missing. Anything you get from a quest or a drop takes its share off that list.
 
 ## Before you replace a bee
 
