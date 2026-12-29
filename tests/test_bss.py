@@ -8,7 +8,7 @@ from urllib.parse import quote
 
 import pytest
 
-from bss import beequips, changes, cli, combos, db, fetch, guides, layout, player, render
+from bss import beequips, changes, check, cli, combos, db, fetch, guides, layout, player, render
 
 KNOWN = {"Lion Bee", "Vector Bee", "Diamond Bee", "Basic Bee", "Baby Bee", "Stubborn Bee", "Demo Bee"}
 HEAD = '{| class="x"\n!Name\n!Image\n!Bees Required\n!Mutation\n!Reward\n!Bonus\n'
@@ -429,3 +429,12 @@ def test_import_keeps_the_hive_that_was_there(tmp_path):
     layout.save(hive, path)
     assert (tmp_path / "hive-old-1.txt").read_text() == "first" and (tmp_path / "hive-old-2.txt").exists()
     assert combos.read_hive(path.read_text(), KNOWN) == (Counter({("Cool Bee", True): 1}), [])
+
+
+def test_tracker_prices_match_the_wiki_and_a_change_is_noticed():
+    costs = check.tracker_costs(check.CRAFTING.read_text(encoding="utf-8"))
+    assert len(costs) == 7 and costs["Tide Popper"]["Honey"] == 25 * 10**11
+    wiki = player.amounts("2 oils, 5 glue")
+    assert list(check.differences({"Oil": 2, "Glue": 5}, wiki)) == []
+    assert list(check.differences({"Oil": 3}, wiki)) == [
+        "glue is 0 in the tracker and 5 on the wiki", "oil is 3 in the tracker and 2 on the wiki"]

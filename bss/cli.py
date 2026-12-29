@@ -3,7 +3,7 @@ import re
 import sys
 from pathlib import Path
 
-from bss import beequips, changes, combos, db, fetch, guides, layout, player
+from bss import beequips, changes, check, combos, db, fetch, guides, layout, player
 
 
 def find_page(con, name):
@@ -117,6 +117,10 @@ def cmd_import(con, a):
         yield "\nSaved in my/hive.txt." + (f" The one before is {old.name}." if old else "")
 
 
+def cmd_check(con, a):
+    yield from check.report(con, list(load_combos(con)))
+
+
 def cmd_sql(con, a):
     for r in con.execute(a.query):
         yield " | ".join(str(v) for v in r)
@@ -153,6 +157,7 @@ def main():
     s = sub.add_parser("import", help="read a hive code from HiveUtils or BSS Combo Util and list its active combos")
     s.add_argument("code", help="the code in quotes, or a file that has it")
     s.add_argument("--save", action="store_true", help="write the bees to my/hive.txt")
+    sub.add_parser("check", help="list the numbers that two sources disagree on")
     sub.add_parser("guides", help="download the text of the guides in GUIDES.md")
     s = sub.add_parser("sql", help="run a read-only query")
     s.add_argument("query")
