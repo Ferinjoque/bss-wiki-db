@@ -28,7 +28,7 @@ const stickers = {
     const egg = x => look.egg || x.best;
     const cut = look.all ? rows : rows.slice(0, 40), secs = Math.min(3600, 900 + s.count * 10);
     const seg = (k, v, text) => `<button data-act="look" data-k="${k}" data-v="${v}" aria-pressed="${look[k] === v}">${text}</button>`;
-    return `<section class="now"><div class="head"><div><h1>${free.length ? `Stack ${free.length === 1 ? "this one" : `these ${free.length}`} now` : "Find new stickers to stack"}</h1><p class="sub">Each kind works once and its bonus stays. The menu in the game only offers the ones you have not stacked.</p></div></div>
+    return `<section class="now"><div class="head"><div><h1>${free.length ? `Stack ${free.length === 1 ? "this one" : `these ${free.length}`} now` : "Find new stickers to stack"}</h1><p class="sub">Each kind works once and its bonus stays. ${free.length ? "Press one once it is on the stack." : "The menu in the game only offers the ones you have not stacked."}</p></div></div>
       ${free.length ? `<div class="chips">${free.map(x => `<button class="spot ${TINT[x.type]}" data-act="stack" data-id="${x.name}">${x.name}<small>${x.boost}</small></button>`).join("")}</div>` : `<p>Mark the stickers you own below and they show up here.</p>`}
       <div class="goals two gap"><div class="goal soft"><div><b>Stickers stacked</b><br><span class="sub">Boost lasts ${Math.floor(secs / 60)}:${String(secs % 60).padStart(2, "0")}</span></div>
         <div class="count"><input class="wide" type="number" min="${put.size}" data-count="1" aria-label="Stickers stacked" value="${s.count}"><span class="of">of 150</span></div><div class="meter"><i style="transform:scaleX(${Math.min(1, s.count / 150)})"></i></div></div></div></section>

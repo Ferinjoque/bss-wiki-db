@@ -30,15 +30,16 @@ const timers = {
     return { v: 1, back: Object.fromEntries(ids.filter(i => Number.isFinite(s.back[i])).map(i => [i, s.back[i]])), hide: s.hide.filter(i => ids.includes(i)), vicious: !!s.vicious };
   },
   list: s => ALL_TIMERS.filter(x => !s.hide.includes(x.id) && (!MACHINE_QUEST[x.id] || store.beesmas.done.includes(MACHINE_QUEST[x.id]))),
+  leave() { setting = null; },
   badge(s, t) { return this.list(s).filter(x => x.kind !== "hour" && s.back[x.id] && s.back[x.id] <= t).length; },
   view(s, t) {
     const list = this.list(s), ready = list.filter(x => backAt(s, x, t) <= t), waiting = list.filter(x => backAt(s, x, t) > t).sort((a, b) => backAt(s, a, t) - backAt(s, b, t));
-    const groups = Map.groupBy(ready, x => x.group);
+    const groups = groupBy(ready, x => x.group);
     const locked = Object.entries(MACHINE_QUEST).filter(([, q]) => !store.beesmas.done.includes(q)).length;
-    return `<section class="now"><div class="head"><div><h1>${ready.length ? `${ready.length} thing${ready.length === 1 ? "" : "s"} ready` : "Nothing ready yet"}</h1><p class="sub">Press Done after you use one in the game.</p></div></div>
+    return `<section class="now"><div class="head"><div><h1>${ready.length ? `${ready.length} thing${ready.length === 1 ? "" : "s"} ready` : "Nothing ready yet"}</h1><p class="sub">Press Done after you use one in the game. Set time is for one that is already on cooldown.</p></div></div>
       <div class="split"><div><h2>Ready</h2>${[...groups].map(([g, xs]) => `<h3 class="when">${g}</h3><ul class="panel rows">${xs.map(x => `<li class="tick"><span class="what"><b>${x.name}</b><small>${rhythm(s, x)}</small></span>
-          ${setting === x.id ? `<span class="btns"><input class="wide" id="left" data-enter="setleft" aria-label="Time left, like 1:20" placeholder="1:20"><button data-act="setleft" data-id="${x.id}">Set</button></span>`
-            : `<span class="btns"><button class="link" data-act="setting" data-id="${x.id}">Set time left</button><button class="main" data-act="done" data-id="${x.id}">Done</button></span>`}</li>`).join("")}</ul>`).join("") || `<p class="sub">Everything you track is on cooldown.</p>`}
+          ${setting === x.id ? `<span class="btns"><input class="wide" id="left" data-enter="setleft" aria-label="Time left, like 1:20" placeholder="1:20"><button data-act="setleft" data-id="${x.id}">Set</button><button class="link" data-act="setting">Cancel</button></span>`
+            : `<span class="btns"><button class="link" data-act="setting" data-id="${x.id}">Set time</button><button class="main" data-act="done" data-id="${x.id}">Done</button></span>`}</li>`).join("")}</ul>`).join("") || `<p class="sub">Everything you track is on cooldown.</p>`}
         ${locked ? `<p class="sub note">${locked} Beesmas machine${locked === 1 ? "" : "s"} will show up as you finish quests in Beesmas.</p>` : ""}</div>
       <div class="stay"><h2>Coming back</h2><ul class="panel rows first">${waiting.map(x => `<li class="tick"><span class="what"><b>${x.name}</b><small>${x.kind === "hour" ? "On the hour" : `Around ${dayClock(backAt(s, x, t), t)}`}</small></span>
           <span class="btns"><b class="time" data-left="${backAt(s, x, t)}">${span(backAt(s, x, t) - t)}</b>${x.kind === "hour" ? "" : `<button class="link" data-act="now" data-id="${x.id}">Ready now</button>`}</span></li>`).join("") || `<li class="sub">Nothing is on cooldown.</li>`}</ul></div></div></section>
@@ -50,12 +51,12 @@ const timers = {
     const x = ALL_TIMERS.find(y => y.id === d.id);
     if (d.act === "done") change(`${x.name} is back in ${span(doneUntil(s, x, t) - t)}.`, () => { s.back[x.id] = doneUntil(s, x, t); });
     if (d.act === "now") change(`${x.name} is ready.`, () => { s.back[x.id] = t; });
-    if (d.act === "setting") { setting = x.id; change("", () => {}); $("left").focus(); }
+    if (d.act === "setting") { setting = x?.id ?? null; change("", () => {}); $("left")?.focus(); }
     if (d.act === "setleft") {
-      const m = $("left").value.trim().match(/^(?:(\d{1,3}):)?(\d{1,4})$/), min = m ? (+m[1] || 0) * 60 + +m[2] : 0;
+      const text = $("left").value.trim(), m = text.match(/^(?:(\d{1,3}):)?(\d{1,4})$/), min = m ? (+m[1] || 0) * 60 + +m[2] : 0;
       setting = null;
       if (min && min <= x.min) change(`${x.name} is back in ${span(min * 6e4)}.`, () => { s.back[x.id] = t + min * 6e4; });
-      else { change("", () => {}); toast(`Write the time like 1:20, up to ${long(x.min)}.`); }
+      else { change("", () => {}); if (text) toast(`Write the time like 1:20, up to ${long(x.min)}.`); }
     }
   },
   input(s, el, change) {

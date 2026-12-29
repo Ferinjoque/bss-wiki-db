@@ -160,8 +160,8 @@ function plotView(s, p, i, pick, t, fresh) {
     line = `<p class="sub">${pick.planter} Planter, about ${about(hours(pick.planter, pick.field))}</p>`;
     acts = `<button class="main" data-act="plant" data-i="${i}" data-id="${pick.id}">Planted</button>
       <div class="pair"><button class="link" data-act="skip" data-id="${pick.id}">Suggest another</button><button class="link" data-act="choose" data-i="${i}" aria-expanded="${choosing === i}">Choose myself</button></div>
-      ${choosing === i ? `<div class="pick"><select aria-label="Planter" id="sp">${options(s.owned.filter(x => !s.plots.some(q => q?.planter === x)), pick.planter, x => x + " Planter")}</select>
-      <select aria-label="Field" id="sf">${options(Object.keys(NECTAR).filter(x => !s.plots.some(q => q?.field === x)), pick.field, fullName)}</select>${btn("custom", "Planted this one")}</div>` : ""}`;
+      ${choosing === i ? `<div class="pick"><select aria-label="Planter" id="sp">${options(s.owned.filter(x => !s.plots.some(q => q?.planter === x)), chosen.sp || pick.planter, x => x + " Planter")}</select>
+      <select aria-label="Field" id="sf">${options(Object.keys(NECTAR).filter(x => !s.plots.some(q => q?.field === x)), chosen.sf || pick.field, fullName)}</select>${btn("custom", "Planted this one")}</div>` : ""}`;
   } else if (!done) {
     line = `<p class="big" data-left="${p.ready}">${span(p.ready - t)}</p><p class="sub">${p.planter} Planter, ready around ${clock(p.ready)}</p>`;
     acts = `<div class="pair">${btn("grown", "It's ready now", "link")}${btn("early", "Picked up early", "link")}</div>`;
@@ -175,7 +175,7 @@ function plotView(s, p, i, pick, t, fresh) {
     <span class="drop">${wax(j.wax, 22, maybe)}${j.drop}</span><div class="acts">${acts}</div></li>`;
 }
 function weekView(s, t) {
-  const byDay = Map.groupBy(forecast(s, t), r => new Date(r.at).toDateString());
+  const byDay = groupBy(forecast(s, t), r => new Date(r.at).toDateString());
   return [...byDay].slice(0, 7).map(([key, rounds]) => {
     const name = key === new Date(t).toDateString() ? "Today" : new Date(key).toLocaleDateString("en", { weekday: "short", day: "numeric", month: "short" });
     return `<li><h3>${name}</h3>${rounds.map(r => `<div><p class="when">${{ now: "Now", day: "Daytime", night: "Overnight" }[r.pace]}</p><ul>${r.picks.map(j =>
@@ -188,13 +188,14 @@ function spotsView(s, t) {
     const text = growing ? "Growing" : ready ? "Ready" : `Back ${until(s.wait[j.id] - t)}`;
     return `<button class="spot ${j.wax}${ready ? "" : " wait"}" data-act="spot" data-id="${j.id}"${growing ? " disabled" : ""}>${j.field}<small>${text}</small></button>`;
   };
-  return Object.keys(PLANTERS).filter(p => s.owned.includes(p)).map(p => `<tr><th scope="row"><span>${pot(p, 34)}${p}</span></th>${["caustic", "swirled", "other"].map(k =>
-    `<td><div class="spots">${JOBS.filter(j => j.planter === p && j.wax === k).map(spot).join("")}</div></td>`).join("")}</tr>`).join("");
+  return Object.keys(PLANTERS).filter(p => s.owned.includes(p)).map(p => `<tr><th scope="row"><span>${pot(p, 34)}${p}</span></th>${[["caustic", "Caustic Wax"], ["swirled", "Swirled Wax"], ["other", "Loaded Dice"]].map(([k, name]) =>
+    `<td data-label="${name}"><div class="spots">${JOBS.filter(j => j.planter === p && j.wax === k).map(spot).join("")}</div></td>`).join("")}</tr>`).join("");
 }
-let choosing = null, planted = [];
+let choosing = null, planted = [], chosen = {};
 
 const planters = {
   id: "planters", name: "Planters", key: "bss-planters", fresh, read: readBackup,
+  leave() { choosing = null; chosen = {}; },
   badge: (s, t) => s.plots.filter(p => p && t >= p.ready).length,
   view(s, t) {
     const [title, help] = headline(s, t), picks = suggest(s, t, s.pace), just = planted; planted = [];
@@ -215,11 +216,11 @@ const planters = {
   },
   act(s, d, t, change) {
     const i = +d.i, p = s.plots[i], j = JOBS.find(x => x.id === d.id), name = f => fullName(f);
-    const put = (planter, f) => change(`${planter} planted in ${name(f)}.`, () => { plant(s, i, planter, f, t); planted = [i]; choosing = null; });
+    const put = (planter, f) => change(`${planter} planted in ${name(f)}.`, () => { plant(s, i, planter, f, t); planted = [i]; choosing = null; chosen = {}; });
     ({
       pace: () => change("", () => { s.pace = d.v; s.skip = []; }),
       skip: () => change("", () => { s.skip.push(d.id); choosing = null; }),
-      choose: () => { choosing = choosing === i ? null : i; change("", () => {}); },
+      choose: () => { chosen = {}; choosing = choosing === i ? null : i; change("", () => {}); },
       plant: () => put(...d.id.split("|")),
       custom: () => { const a = document.getElementById("sp").value, f = document.getElementById("sf").value; if (a && f) put(a, f); },
       grown: () => change(`${name(p.field)} is ready.`, () => { p.ready = t; }),
@@ -236,6 +237,7 @@ const planters = {
   },
   input(s, el, change) {
     const { stock, own } = el.dataset;
+    if (el.id === "sp" || el.id === "sf") chosen[el.id] = el.value;
     if (stock) change("", () => { s.stock[stock][0] = Math.max(0, Math.floor(+el.value) || 0); });
     if (own) change("", () => { s.owned = Object.keys(PLANTERS).filter(p => p === own ? el.checked : s.owned.includes(p)); });
   },
