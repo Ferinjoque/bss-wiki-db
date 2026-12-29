@@ -204,7 +204,10 @@ def con():
         con.executemany("insert into facts values(1,?,'Bee',?,?)", [(bee, "color", color), (bee, "rarity", rarity)])
     con.execute("insert into facts values(1,'The Red Hat','Accessory','cost','2T Honey, 10 Oils')")
     rows = [["Stat", "", "", "", "", "", "Range"], ["+Convert Amount%", "100%", "", "1", "", "20", "+20% - +70%"],
-            ["+Convert Amount", "100%", "", "1", "", "20", "+5 - +10"]]
+            ["+Convert Amount", "100%", "", "1", "", "20", "+5 - +10"],
+            ["+Energy%", "100%", "", "-", "-", "-", "+25% - +35%"], ["+Energy%", "-", "-", "1", "", "20", "0% - +40%"],
+            ["Hive Bonus", "", "", "", "", "", ""], ["+Convert Amount%", "-", "-", "1", "", "5", "0% - +5%"],
+            ["+Capacity%", "-", "-", "1", "", "10", "0% - +10%"]]
     con.execute("insert into tables(title,section,rows) values('Pinecone','Possible Stats > General',?)", (json.dumps(rows),))
     return con
 
@@ -223,6 +226,21 @@ def test_report_works_for_any_hive(con, tmp_path):
     assert "convert amount% 45, possible 20 to 70, 50% of the way" in out and "convert amount 10," in out
     assert "no stat called 'luck%'" in out
     assert "The Red Hat: still 300B Honey\n" in out and "Slot: you can afford it" in out and "Moon: no price" in out
+
+
+def test_hive_bonus_and_split_rows_have_their_own_range(con):
+    [(_, rows, problems)] = player.beequips(
+        con, ["pinecone: convert amount 45%, hive bonus convert amount 2%, energy 30%, capacity 4%"])
+    assert problems == []
+    assert rows == [("convert amount%", 45, 20, 70), ("hive bonus convert amount%", 2, 0, 5),
+                    ("energy%", 30, 25, 75), ("hive bonus capacity%", 4, 0, 10)]
+
+
+def test_goal_shows_the_quests_written_in_the_article(con):
+    con.execute("insert into sections(title, body) values('The Red Hat', "
+                "'It requires the player to complete 150 Gifted Bucko Bee quests for it to be unlocked.')")
+    assert list(player.goals(con, ["red hat"], player.amounts("3T honey, 10 oil"))) == [
+        ("The Red Hat", {}, "Needs 150 Gifted Bucko Bee quests completed")]
 
 
 def test_start_never_overwrites(tmp_path):

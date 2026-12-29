@@ -14,6 +14,7 @@ UNITS = {"k": 1e3, "m": 1e6, "b": 1e9, "t": 1e12, "q": 1e15, "thousand": 1e3, "m
          "billion": 1e9, "trillion": 1e12, "quadrillion": 1e15}
 AMOUNT = re.compile(r"(?<![\w.])(\d[\d,]*(?:\.\d+)?)\s*(thousand|million|billion|trillion|quadrillion|[kmbtq])?"
                     r"(?![\w-])\s*([A-Za-z0-9][A-Za-z0-9' -]*)?", re.I)
+QUESTS = re.compile(r"\bcompleted?\b[^.\n]*?(\d+ Gifted \w+ Bee) quests")
 
 
 def start(folder=FOLDER):
@@ -75,6 +76,15 @@ def prices(con):
     return found
 
 
+def quest_gate(con, name):
+    """Quests the article asks for before the item can be bought."""
+    for r in con.execute("select body from sections where title=? collate nocase", (name,)):
+        m = QUESTS.search(r["body"])
+        if m:
+            return f"Needs {m[1]} quests completed"
+    return ""
+
+
 def goals(con, wanted, have):
     """(name, missing items, unknown) for each line of goals.txt."""
     known = prices(con)
@@ -88,18 +98,26 @@ def goals(con, wanted, have):
             name, price = known[close[0]]
         need = {i: n - have[item_key(i)] for i, n in priced(price) if have[item_key(i)] < n}
         extra = re.search(r"\(([^)]*)\)", price)
-        yield name, need, extra[1] if extra else ""
+        yield name, need, extra[1] if extra else quest_gate(con, name)
 
 
 def ranges(con):
-    """Lowest and highest value of each beequip stat, waxes included."""
+    """Lowest and highest value of each beequip stat, waxes included.
+
+    A hive bonus can share its name with a bee stat, so its key starts with 'hive bonus'.
+    """
     found = {}
     for r in con.execute("select title, rows from tables where section like 'Possible Stats > General%'"):
+        stats, group = found.setdefault(r["title"], {}), ""
         for row in json.loads(r["rows"]):
+            if not any(row[1:]):
+                group = "hive bonus " if row[0] == "Hive Bonus" else ""
             values = re.findall(r"-?\d+(?:\.\d+)?", row[-1].replace(",", ""))
             if len(row) == 7 and len(values) == 2:
-                stat = row[0].split(" / ")[0].strip().lstrip("+x-").lower()
-                found.setdefault(r["title"], {})[stat] = tuple(map(float, values))
+                stat = group + row[0].split(" / ")[0].strip().lstrip("+x-").lower()
+                # Some tables give the first roll and the waxes in separate rows.
+                low, high = stats.get(stat, (0, 0))
+                stats[stat] = (low + float(values[0]), high + float(values[1]))
     return found
 
 
@@ -117,6 +135,8 @@ def beequips(con, owned):
         for stat in filter(None, (s.strip() for s in stats.split(","))):
             m = re.fullmatch(r"(.+?)\s*[+x]?\s*(-?\d+(?:\.\d+)?)\s*(%?)", stat)
             key = m[1].lower().strip("+: ") + m[3] if m else stat
+            if key not in known[title] and f"hive bonus {key}" in known[title]:
+                key = f"hive bonus {key}"
             if not m or key not in known[title]:
                 problems.append(f"no stat called {key!r}, it has {', '.join(known[title])}")
                 continue
