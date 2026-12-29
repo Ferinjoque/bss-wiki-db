@@ -1,4 +1,3 @@
-{{RemovedContent}}
 {{Machine
 | image=Beesmas Feast2.png
 | caption=The Beesmas Feast after completing [[Polar Bear|Polar Bear's]] Beesmas [[Quests|quest]]

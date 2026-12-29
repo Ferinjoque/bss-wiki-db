@@ -866,7 +866,7 @@ Great job bud! Here's some [Royal Jelly]. And, as a bonus: [milestone reward]! Y
 {{Cost|Honey|3000000}}<br>
 {{Cost|Ticket|10}}<br>
 {{Cost|Star Jelly|1}}<br>
-1 [[Slot Swapper]]<br>
+{{Cost|Slot-Swapper|1}}<br>
 {{Cost|Gingerbread Bear|1}}<br>
 Access to the [[Stockings]]
 |}
@@ -875,14 +875,23 @@ Access to the [[Stockings]]
 !Dialogue
 |-
 |Brown Bear's Stockings
-|
-''Initial dialogue not yet documented.''
+|Hey there bud! Merry Beesmas! <!--
+-->I've been working overtime to try to put together something special for you beekeepers... <!--
+-->But I'm falling a bit behind, heh. <!--
+-->See, those hooks are made for Stockings, and that's just what we'll do. <!--
+-->Help me stuff those Stockings, and a [Star Jelly] I'll give to you. <!--
+-->Here's what we'll need: <!--
+-->Collect 1,000,000 pollen from the Clover Field... <!--
+-->Collect 500 Ability Tokens... <!--
+-->Collect 250 Tokens from Sprouts... <!--
+-->Collect 25 [Bitterberries]... <!--
+-->Collect 5 [Field Dice]... <!--
+-->And collect 5 [Micro-Converters]!
 
 
 ''- During -''
 
-''Not yet documented.''
-
+N/A
 
 ''- Completion -''
 
@@ -1149,6 +1158,7 @@ NOTE: The dialogue for Brown Bear does not match up with the requirements. The r
 </tabber>
 
 {{clear}}
+
 == Other Quests ==
 <tabber>
 |-|Bee Swarm Fall 2024 Quest=

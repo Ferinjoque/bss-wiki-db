@@ -71,6 +71,10 @@ Bubble Duration affects how long bubbles last before they disappear. The base du
 
 - Gifted Tadpole bee grants +25% Bubble Duration
 
+### Bubblegum Grenades
+
+If a player has the Bubblegum Grenades hive combo active, bubbles that are popped over a patch of goo will lob a Buzz Bomb, and deal damage to any nearby enemies. Regular bubbles affected by this will turn purple when coming into contact with goo, while golden bubbles will turn pink.
+
 ### Other Improvements
 
 Certain upgrades from the Robo Bear Challenge can be used to improve bubbles.
@@ -90,6 +94,10 @@ A golden bubble in a field.
 Multiple golden bubbles in the Pumpkin Patch.
 
 Bubble Bloat buff icon.
+
+Purple bubbles created from the Bubblegum Grenades hive combo.
+
+Pink bubbles created from the Bubblegum Grenades hive combo.
 
 ## Trivia
 

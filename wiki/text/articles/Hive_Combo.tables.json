@@ -1301,18 +1301,18 @@
 [
 "Little Legion",
 "[Little Legion]",
-"Hasty, Brave, Stubborn, Bomber",
-"",
-"",
-""
+"Hasty Bee / Brave Bee / Stubborn Bee / Bomber Bee",
+"No",
+"5 Stingers",
+"+1 Bee Attack"
 ],
 [
 "Bet It All On Boosts",
 "[Bet It All On Boosts]",
-"Honey, Hasty, Riley, Bucko",
-"",
-"",
-""
+"Gifted Honey / Gifted Hasty Bee / Gifted Riley Bee / Gifted Bucko Bee",
+"Ability Rate",
+"1 Atomic Treat",
+"+3 Max Color Boost Stacks / x0.5 Color Boost Duration"
 ],
 [
 "Distraction",
@@ -1360,7 +1360,7 @@
 "Fire, Demon, Demon, Fuzzy",
 "",
 "",
-""
+"Popping Fuzz Bombs lob Inferno (up to 10 Fire Bees summoned by this at a time)"
 ],
 [
 "Buzzble Buddies",
@@ -1368,7 +1368,7 @@
 "Bubble, Demo, Demo, Bubble",
 "",
 "",
-""
+"Bubbles have a 5% chance to lob Buzz Bomb+"
 ],
 [
 "Bounce Brigade",
@@ -1384,15 +1384,15 @@
 "Brave, Demo, Demo, Brave",
 "",
 "",
-""
+"Brave Bee lobs Buzz Bomb+ when Gathering"
 ],
 [
 "Detonation Marks",
 "[Detonation Marks]",
 "Carpenter, Honey, Bomber, Demo",
-"",
-"",
-""
+"No",
+"5 Micro-Converters",
+"Marks lob Buzz Bomb when first activated"
 ],
 [
 "Frog's Farewell",
@@ -1400,7 +1400,7 @@
 "Bomber, Tadpole, Tadpole, Tadpole",
 "",
 "",
-""
+"+10% Bubble Pollen / +10% Bomb Pollen / Frogs lob Blue Bomb+ when they despawn / Gifted Frogs have a 5% chance to lob Inspire when they despawn"
 ],
 [
 "Colors Of The World Unite",
@@ -1408,7 +1408,7 @@
 "Lion, Crimson, Cobalt, Demo",
 "",
 "",
-""
+"Red and Blue Pulse each lob a Colorless Pulse / +25% Pulse Pollen / +25% Instant Pulse Conversion"
 ],
 [
 "Tis The Season",
@@ -1461,39 +1461,39 @@
 [
 "Instant Gratification",
 "[Instant Gratification]",
-"Precise, Honey, Demon, Vector",
-"",
-"",
-""
+"Gifted Precise Bee / Gifted Honey Bee / Gifted Demon Bee / Gifted Vector Bee",
+"Instant Conversion",
+"1 Caustic Wax",
+"+10% White Pollen / +10% Unique Instant Conversion / +10% Honey From Instant Conversion"
 ],
 [
 "I Want My Honey And I Want It Now",
 "[I Want My Honey And I Want It Now]",
-"Diamond, Honey, Gummy, Stubborn",
-"Gifted and convert amount",
+"Gifted Diamond Bee / Gifted Honey Bee / Gifted Gummy Bee / Gifted Stubborn Bee",
+"Convert Rate",
 "3 Enzymes",
 "10% Honey From Tokens / x1.2 Convert Rate"
 ],
 [
 "Bubblegum Grenades",
 "[Bubblegum Grenades]",
-"Gummy, Bubble, Demo, Stubborn",
-"Only the Stubborn Bee needs to be gifted",
-"",
+"Gummy Bee / Bubble Bee / Demo Bee / Gifted Stubborn Bee",
+"No",
+"1 Glue",
 "+5% Honey Per Goo / Bubbles popped over Goo are empowered. They consume the Goo to collect more pollen, lob a Buzz Bomb+, and deal damage to nearby enemies."
 ],
 [
 "Reaction Time",
 "[Reaction Time]",
-"Bucko, Looker, Hasty, Stubborn",
-"Gifted",
-"",
+"Gifted Bucko Bee / Gifted Looker Bee / Gifted Hasty Bee / Gifted Stubborn Bee",
+"No",
+"10 Whirligigs",
 "x1.25 Capacity / x0.5 Ability Token Lifespan"
 ],
 [
 "Normies",
 "[Normies]",
-"Brave Bee, Bumble Bee, Bomber Bee, Stubborn Bee, Hasty Bee",
+"Brave Bee / Bumble Bee / Bomber Bee / Stubborn Bee / Hasty Bee",
 "No",
 "5 Field Dice",
 "+10% Pollen / +10% Capacity"
@@ -1501,7 +1501,7 @@
 [
 "Rare Squad",
 "[Rare Squad]",
-"Brave Bee, Cool Bee, Stubborn Bee, Rad Bee, Looker Bee",
+"Brave Bee / Cool Bee / Stubborn Bee / Rad Bee / Looker Bee",
 "No",
 "1 Star Jelly",
 "+20% Rare Bee Pollen"
@@ -1509,7 +1509,7 @@
 [
 "Epic Squad",
 "[Epic Squad]",
-"Bubble Bee, Riley Bee, Honey Bee, Bucko Bee, Fire Bee",
+"Bubble Bee / Riley Bee / Honey Bee / Bucko Bee / Fire Bee",
 "No",
 "1 Star Jelly",
 "+20% Epic Bee Pollen"
@@ -1517,7 +1517,7 @@
 [
 "Legendary Squad",
 "[Legendary Squad]",
-"Music Bee, Lion Bee, Baby Bee, Ninja Bee, Carpenter Bee",
+"Music Bee / Lion Bee / Baby Bee / Ninja Bee / Carpenter Bee",
 "No",
 "1 Star Jelly",
 "+20% Legendary Bee Pollen"
@@ -1525,7 +1525,7 @@
 [
 "Basic Squad",
 "[Basic Squad]",
-"5 Basic Bee",
+"5 Basic Bees",
 "No",
 "1 Star Jelly",
 "+20% Basic Bee Pollen"
@@ -1533,71 +1533,71 @@
 [
 "Epic Winners",
 "[Epic Winners]",
-"Frosty Bee, Commander Bee, Honey Bee, Exhausted Bee, Rage Bee",
-"Gifted",
+"Gifted Frosty Bee / Gifted Commander Bee / Gifted Honey Bee / Gifted Exhausted Bee / Gifted Rage Bee",
+"No",
 "1 Star Jelly",
 "Epic Bees have a 5% chance to lob Inspire when gathering"
 ],
 [
 "Fighter Jet",
 "[Fighter Jet]",
-"2 Vector Bee, Spicy Bee, Carpenter Bee, Commander Bee",
-"Gifted and Movespeed",
+"2 Gifted Vector Bees / Gifted Precise Bee / Gifted Carpenter Bee / Gifted Commander Bee",
+"Movespeed",
 "1 White Balloon",
-"+10% White Pollen / +10% White Field Capacity + 10% Unique Instant Conversion Triangulates lob Buzz Bomb+"
+"+10% White Pollen / +10% White Field Capacity / + 10% Unique Instant Conversion / Triangulates lob Buzz Bomb+"
 ],
 [
 "Leader's Wish",
 "[Leader s Wish]",
-"Carpenter Bee, Bucko Bee, Commander Bee, Riley Bee, Lion Bee",
-"Gifted",
+"Gifted Carpenter Bee / Gifted Bucko Bee / Gifted Commander Bee / Gifted Riley Bee / Gifted Lion Bee",
+"No",
 "3 Glues",
 "x1.2 Tool Pollen / Every 40th Collector Swing spawns a Shooting Star"
 ],
 [
 "Rock Star",
 "[Rock Star]",
-"Vector Bee, Spicy Bee, 3 Music Bee",
-"Gifted and Critical Chance",
+"Gifted Vector Bee / Gifted Spicy Bee / 3 Gifted Music Bees",
+"Critical Chance",
 "1 Star Jelly",
 "Melody grants +25% Super-Crit Power / Melody has a 50% chance to spawn a Shooting Star"
 ],
 [
 "Walk On The Wild Side",
 "[Walk On The Wild Side]",
-"Spicy Bee, Lion Bee, Vicious Bee, Ninja Bee, Music Bee",
-"Gifted",
+"Gifted Spicy Bee / Gifted Lion Bee / Gifted Vicious Bee / Gifted Ninja Bee / Gifted Music Bee",
+"No",
 "1 Caustic Wax",
-"x1.2 Capacity / Haste grants x1.05 Pollen per Stack x0.5 Haste Duration"
+"x1.2 Capacity / Haste grants x1.05 Pollen per Stack / x0.5 Haste Duration"
 ],
 [
 "Flower Power",
 "[Flower Power]",
-"2 Fuzzy Bee, 2 Shy Bee, Baby Bee",
-"Gifted",
+"2 Gifted Fuzzy Bees / 2 Gifted Shy Bees / Gifted Baby Bee",
+"No",
 "3 Bloom Shakers",
 "Blooms may summon a Shooting Star. Chance increases with Bloom Level."
 ],
 [
 "Pentamarks",
 "[Pentamarks]",
-"Stubborn Bee, 2 Vector Bees, Basic Bee, Hasty Bee",
-"Gifted and Gather Amount",
+"Gifted Stubborn Bee / 2 Gifted Vector Bees / Gifted Basic Bee / Gifted Hasty Bee",
+"Gather Amount",
 "1 Loaded Dice",
 "+5% Mark Ability Pollen / Catching 5 or more Marks in a Triangulate spawns a Shooting Star"
 ],
 [
 "Forever Young",
 "[Forever Young]",
-"Diamon Bee, 3 Basic Bees, Baby Bee",
-"Gifted and Ability Rate",
+"Gifted Diamond Bee / 3 Gifted Basic Bees / Gifted Baby Bee",
+"Ability Rate",
 "1 Swirled Wax",
-"Gifted Basic Bee with Ability Rate Mutations lob Inspire when gathering / x0.75 Pollen x0.75 Inspire Duration x0.75 Lob Size"
+"Gifted Basic Bee with Ability Rate Mutations lob Inspire when gathering / x0.75 Pollen / x0.75 Inspire Duration / x0.75 Lob Size"
 ],
 [
 "Blitzkrieg Pop",
 "[Blitzkrieg Pop]",
-"Precise Bee, Demo Bee, Ninja Bee, Tadpole Bee, Hasty Bee",
+"Precise Bee / Demo Bee / Ninja Bee / Tadpole Bee / Hasty Bee",
 "Movespeed",
 "1 Black Balloon",
 "Haste lobs Buzz Bomb / Haste spawns a Bubble on the Field"
@@ -1605,15 +1605,15 @@
 [
 "Bleached Boosters",
 "[Bleached Boosters]",
-"Bomber Bee, Lion Bee, Baby Bee, Fuzzy Bee, Carpenter Bee",
-"Gifted",
+"Gifted Bomber Bee / Gifted Lion Bee / Gifted Baby Bee / Gifted Fuzzy Bee / Gifted Carpenter Bee",
+"No",
 "1 Tropical Drink",
-"x1.05 White Pollen / x1.05 Bomb Pollen x1.05 Coconut Field Pollen"
+"x1.05 White Pollen / x1.05 Bomb Pollen / x1.05 Coconut Field Pollen"
 ],
 [
 "Myth-O-Logy",
 "[Myth-O-Logy]",
-"Tadpole Bee, Precise Bee, Fuzzy Bee, Buoyant Bee, Spicy Bee, Vector Bee",
+"Tadpole Bee / Precise Bee / Fuzzy Bee / Buoyant Bee / Spicy Bee / Vector Bee",
 "No",
 "1 Super Smoothie",
 "x1.1 Capacity / Mythic Bees have a 5% chance to lob copies of their ability when spawning an Ability Token"
@@ -1629,7 +1629,7 @@
 [
 "True Blue",
 "[True Blue]",
-"Frosty Bee, Bucko Bee, Bubble Bee, Diamond Bee, Cool Bee, Ninja Bee",
+"Frosty Bee / Bucko Bee / Bubble Bee / Diamond Bee / Cool Bee / Ninja Bee",
 "No",
 "3 Blue Extracts",
 "+10% Blue Pollen / +10% Blue Bomb Pollen / +10% Blue Field Capacity"

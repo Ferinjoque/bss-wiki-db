@@ -1,6 +1,3 @@
-| [7-Pronged Cog] | This piece of content is unobtainable or inaccessible. / This content can no longer be obtained or accessed but still exists in the game. This content may still be subject to updates, so feel free to edit below. |
-| --- | --- |
-
 Single Mitten
 
 [Single Mitten]
@@ -526,17 +523,14 @@ Show/hide tables
 
 ## Ways to Obtain
 
-There are currently no ways to obtain a Single Mitten without trading.
-
-There are currently no ways to obtain a Single Mitten without trading.
+- As a drop from the Rhino Beetle.
+- As a drop from the Stockings.
 
 ### Outdated Ways
 
-- As a drop from a level 5 Snowbear.
+- As a drop from a level 5 Snowbear during Beesmas 2020 & 2021.
 - From purchasing the Snowey Starter Pack.
 - As a reward from the Soft Gift Box.
-- As a drop from the Rhino Beetle.
-- As a drop from the Stockings.
 
 ## Gallery
 

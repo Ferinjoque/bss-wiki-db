@@ -318,8 +318,9 @@ Please add your opinion on what to do here instead of modifying the name of this
 |}
 
 ==Sounds==
-[[File:PetalCollect.wav|Petal collection sound]]
-[[File:BloomSpawn.wav|Bloom Spawn]]
+[[File:PetalCollect.wav|Petal collection]]
+[[File:BloomSpawn.wav|Bloom spawn]]
+[[File:PetalSwish.ogg|Petal scatter]]
 
 == Gallery ==
 <gallery>

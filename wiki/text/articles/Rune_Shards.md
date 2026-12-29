@@ -18,6 +18,7 @@ Rune Shards are consumable items released in the 12-26-26 Update. They are used 
 - Opening the Mythic Gift Box awards 3 Rune Shards.
 - Opening the Corrugated Gift Box awards 3 Rune Shards.
 - Completing Robo Bear's Beesmas 2026 Quest awards 4 Rune Shards.
+- Completing Gummy Bear's Beesmas 2026 Quest awards 10 Rune Shards.
 - Purchasing the "Runes of Ruins" offer from Bee Bear's Catalog during Beesmas 2026 awards 10 Rune Shards.
 - By donating Slot-Swappers to the Wind Shrine.
 

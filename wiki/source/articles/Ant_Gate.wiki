@@ -5,6 +5,7 @@
 * [[Flying Ant]]
 * [[Giant Ant]]
 * [[Fire Ant]]
+* [[Escaped Ant]]
 |shops = 
 * [[Ant Pass Dispenser]]
 * [[Stinger Shop]]

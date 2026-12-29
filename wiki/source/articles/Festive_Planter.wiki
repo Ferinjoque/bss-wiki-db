@@ -84,6 +84,8 @@ When claimed, the planter gives up to 80 tokens worth of items. If the planter w
 
 == Ways to Obtain==
 *By purchasing a {{Cost|Festive Planter|||0}} from [[Bee Bear's Catalog]].
+*purchasing the Wonderful Turpentine from [[Bee Bear's Catalog]] gives 10 {{Cost|Festive Planter|||0}}s.
+*completing [[Onett]]'s "Onett's Yard Art on the Lid" quest gives 1  {{Cost|Festive Planter|||0}}
 
 ===Outdated Ways===
 {| class="mw-collapsible mw-collapsed article-table"

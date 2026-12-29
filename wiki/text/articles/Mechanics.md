@@ -23,6 +23,7 @@ These are mechanics that are related only to the player such as their ability to
 - Badges
 - Battle Points
 - Capacity
+- Codes
 - Blender
 - Cub Buddies
 - Loot Luck

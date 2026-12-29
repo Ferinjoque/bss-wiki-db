@@ -1,6 +1,3 @@
-| [7-Pronged Cog] | This piece of content is unobtainable or inaccessible. / This content can no longer be obtained or accessed but still exists in the game. This content may still be subject to updates, so feel free to edit below. |
-| --- | --- |
-
 Elf Cap
 
 [Elf Cap]
@@ -476,13 +473,12 @@ Note that this stat may be displayed as its rounded value in-game. It is not rou
 
 ## Ways to Obtain
 
-There are currently no ways to obtain an Elf Cap without trading.
+- As a drop from a ladybug.
+- As a drop from the Stockings.
 
 ### Outdated Ways
 
 - From the Ruby Gift Box.
-- As a drop from a ladybug.
-- As a drop from the Stockings.
 - As a reward from completing Bee Bear's second quest during Beesmas 2020.
 
 ## Gallery

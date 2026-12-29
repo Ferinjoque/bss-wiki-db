@@ -594,7 +594,7 @@ Here it is: your [Star Treat]! Feed it to any bee and it will immediately become
 !Dialogue
 |-
 |Ready For The Red Drive?
-|Hold on a second, what's that you've got? Is that a [White Drive]!? Hmm, so I was right... Yesterday while I was putting some Scorpions in their place [sic] I found a [Red Drive] just like yours in the Rose Field. These must be the key to activating that Robo Bear. But I don't trust that thing, not one bit... My panda-senses are telling me it'll be our TOUGHEST foe yet. Before we power it on, I'll need to TEST your MIGHT. Can you bonk over 100 ants in 5 minutes? Can you whoop the Stick Bug for over 1,000,000 points?? Are you hard enough to survive getting flung by the Windy Bee??? If not, you aren't ready for this [Red Drive].
+|Hold on a second, what's that you've got? Is that a [White Drive]!? Hmm, so I was right... Yesterday while I was putting some Scorpions in their place ''[sic]'' I found a [Red Drive] just like yours in the Rose Field. These must be the key to activating that Robo Bear. But I don't trust that thing, not one bit... My panda-senses are telling me it'll be our TOUGHEST foe yet. Before we power it on, I'll need to TEST your MIGHT. Can you bonk over 100 ants in 5 minutes? Can you whoop the Stick Bug for over 1,000,000 points?? Are you hard enough to survive getting flung by the Windy Bee??? If not, you aren't ready for this [Red Drive].
 ''-During-''
 
 N/A

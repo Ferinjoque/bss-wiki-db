@@ -278,7 +278,7 @@ Ways to obtain a Choose-A-Mythic Egg:
 
 ### Star Egg
 
-The Star Egg is a type of egg that hatches into any type of gifted bee that is not already in the player's hive, aside from gifted Event bees. If the player already has all the different types of gifted bees in their hive besides gifted event bees, the egg will hatch into a random type of gifted bee instead. All bees have the same chance to hatch from a Star Egg; except for Mythic bees, which are each 100,000 times less likely to hatch than any other bee. If only the Mythic bees remain, they are all have same chance to hatch.
+The Star Egg is a type of egg that hatches into any type of gifted bee that is not already in the player's hive, aside from gifted Event bees. If the player already has all the different types of gifted bees in their hive besides gifted event bees, the egg will hatch into a random type of gifted bee instead. All bees have the same chance to hatch from a Star Egg; except for Mythic bees, which are each 100,000 times less likely to hatch than any other bee. If only the Mythic bees remain, they will each have the same chance to hatch.
 
 Ways to obtain a Star Egg:
 

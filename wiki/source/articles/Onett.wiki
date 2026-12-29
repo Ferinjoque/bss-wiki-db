@@ -284,15 +284,6 @@ Oh boy oh boy oh boy! Now I can finish up this [Ornament]. ...(Snip snip snip)..
 -->Thanks again to this community for your incredible, unwavering dedication. <!--
 -->Happy Honeydays!
 {{!}}}
-|Christmas day 2026|18=This cant be a dream right.
-I mean, it's just crazy. So much of what I wanted to do, with the help of AI, I'm doing it.
-And so I'm finding myself even more clearly face to face with what my role is as a designer... or so it seams...
-In a world every gesture can be fleshed into "completion", what does it mean to be an artist?
-That's whats's been on my mind as I've been working on this. My Yard art.
-Creativity and labor. Identity in ever more minute gesture.
-The human element... er... right? The soul so to say. It's real. right?
-Right? But what is it.
-What is it that AI can't do? That's what I need to find out complete this piece.
 }}
 
 == Beesmas Quest - Onett's Yard Art on the Lid ==
@@ -311,7 +302,12 @@ What is it that AI can't do? That's what I need to find out complete this piece.
 * Earn the Hive Combo Hotshot Badge.
 * Obtain a Shining Star, Black Star, or Cyan Star [[Sticker]] to give to Onett.
 {{!}}
-TBA
+{{Cost|Honey|500000000}}
+{{Cost|Ticket Voucher|1}}
+{{Cost|Festive Planter|1}}
+{{Cost|Slot-Swapper|5}}
+{{Cost|Super Smoothie|1}}
+{{Cost|Snowflake|50}}
 {{!}}}
 {{{!}}class{{=}}"article-table mw-collapsible mw-collapsed"
 !Dialogue

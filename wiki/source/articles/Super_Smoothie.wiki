@@ -31,6 +31,7 @@ The {{Color|Super Smoothie}} is a [[Crafting|craftable]] [[:Category:Inventory|i
 ** [[Dapper Bear]]'s "More Than Myth" (#15) gives {{Cost|Super Smoothie|1|4=1}} and other items.
 ** [[Science Bear]]'s "Corrupting The Glitched Drive" gives {{Cost|Super Smoothie|1|4=0}} and other items.
 * Buying 50 of them from [[Bee Bear's Catalog|Bee Bear Catalog]] Shop for {{Cost|Gingerbread Bear|500}}
+* As a rare drop from a [[Festive Planter]]
 
 ===Outdated Ways===
 {| class="mw-collapsible mw-collapsed article-table"

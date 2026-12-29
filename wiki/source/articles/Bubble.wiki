@@ -65,6 +65,9 @@ The only way to increase the Golden Bubble pollen besides [[Field Boost]] is wit
 
 * Gifted Tadpole bee grants +25% Bubble Duration
 
+=== Bubblegum Grenades ===
+If a player has the Bubblegum Grenades [[Hive Combos|hive combo]] active, bubbles that are popped over a patch of [[Goo|goo]] will lob a [[Ability_Tokens#Bomb|Buzz Bomb]], and deal damage to any nearby enemies. Regular bubbles affected by this will turn purple when coming into contact with goo, while golden bubbles will turn pink.
+
 === Other Improvements ===
 Certain upgrades from the Robo Bear Challenge can be used to improve bubbles.
 
@@ -79,6 +82,8 @@ Bubbles.png|Two bubbles in the Spider Field.
 GoldenBubble.png|A golden bubble in a field.
 GoldenBubbles1.png|Multiple golden bubbles in the Pumpkin Patch.
 Bubblebloat.png|Bubble Bloat buff icon.
+BubblegumGrenades1.jpeg|Purple bubbles created from the Bubblegum Grenades hive combo.
+BubblegumGrenades2.jpeg|Pink bubbles created from the Bubblegum Grenades hive combo.
 </gallery>
 
 ==Trivia==

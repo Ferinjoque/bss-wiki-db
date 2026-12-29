@@ -792,7 +792,7 @@ The player's total favor can also be estimated from the third message the shrine
 [[File:Galentine Wind Shrine.png|thumb|250px|The Galentine Shrine's appearance.]]
 [[File:GalentinesHeart.png|thumb|The Blessing icon.]]
 
-The Galentine Shrine can be obtained after the player completes [[Spirit Bear]]'s Beesmas 2020, 2021, 2022, 2024 and 2025 quests. It is the Wind Shrine decorated specifically for Galentine’s Day. There are five hearts, a large red bow on the top, and a smaller white bow between two hearts. The Wind Shrine's two 'pillars' are also coated in pink paint.
+The Galentine Shrine can be obtained after the player completes [[Spirit Bear]]'s Beesmas 2020, 2021, 2022, 2024, 2025 and 2026 quests. It is the Wind Shrine decorated specifically for Galentine’s Day. There are five hearts, a large red bow on the top, and a smaller white bow between two hearts. The Wind Shrine's two 'pillars' are also coated in pink paint.
 
 If the player donates {{Cost|Strawberry}}, there is a chance for the player to receive several rewards and the [[Buffs & Debuffs#From Areas|Galentine's Blessing buff]] which lasts for 2 days. The odds for a successful donation starts at 1% at {{Cost|Strawberry|1}}, and scales linearly with the number of {{Cost|Strawberry}} donated in that single donation, up to 50,000 where it is guaranteed.<ref>[https://discord.com/channels/427553293862961153/676148494276362260/804918158388363305] Onett's message on Discord.</ref> The player can only receive the rewards once.
 
@@ -876,3 +876,4 @@ What's come over you and your swarm? Could it be love?<br>
 {{MapNav}}
 [[Category:Locations]]
 [[Category:Machines]]
+[[Category:35 Bee Zone]]

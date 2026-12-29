@@ -25,3 +25,7 @@ Note that the prices below assume you are paying the max price for treats.
 | 100,000,000 | 1,000,000,000,000 |
 | 1,000,000,000 | 10,000,000,000,000 |
 | 10,000,000,000 | 100,000,000,000,000 |
+
+## Tips
+
+The Treat Shop is a common, reliable method of leveling bees in bulk, commonly seen towards and past level 12 due to high level enemies such as the Coconut Crab. For early game players the prices are quite steep, so fruits would be a better alternative. It can be a good way to complete the treat requirements for early game mother bear quests leading up to the Star Egg.

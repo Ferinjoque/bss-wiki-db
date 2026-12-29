@@ -1,4 +1,3 @@
-{{Unobtainable}}
 {{Beequip}}
 An {{Color|Elf Cap}} is a [[Bond|level]] 3 [[:Category:Beesmas|Beesmas]] [[beequip]]. It has an equip limit of two. There is no color requirement. 
 __TOC__
@@ -12,16 +11,15 @@ For smaller ranges, see [[/Probability|the linked subpage]].
 
 {{#invoke:Beequip Stats|main|GetProbabilityTables|Elf Cap|true}}
 == Ways to Obtain ==
-'''There are currently no ways to obtain an {{Cost|Elf Cap|||0}} without trading.'''
-
+<!--'''There are currently no ways to obtain an {{Cost|Elf Cap|||0}} without trading.'''-->
+* As a drop from a [[ladybug]].
+* As a drop from the [[Stockings]].
 ===Outdated Ways===
 {| class="mw-collapsible mw-collapsed article-table"
 |+
 |-
 |
 * From the [[Gift Boxes|Ruby Gift Box]].
-* As a drop from a [[ladybug]].
-* As a drop from the [[Stockings]].
 *As a reward from completing [[Bee Bear|Bee Bear's]] second quest during Beesmas 2020.
 |}
 == Gallery ==

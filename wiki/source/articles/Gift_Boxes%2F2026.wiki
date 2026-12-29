@@ -137,7 +137,7 @@
 {{Cost|Festive Wreath|1}}<br>
 {{Cost|Festive Bean|1}}<br>
 {{Cost|Oil|10}}<br>
-{{Cost|Snowflake|10}}
+{{Cost|Snowflake|100}}
 |-
 |[[File:Corrugated Gift Box.png|center|200px]]
 <br>

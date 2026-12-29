@@ -1,6 +1,6 @@
 {{Stub}}
-[[File:Hive Combo.png|thumb|A hive combo.]]
-A '''Hive Combo''' is a special consecutive arrangement of three or more [[bees]] that grants hive bonuses while active in the player's [[hive]]. All discovered hive combos can be accessed at the top of the bee menu. Certain combos require bees to be [[Gifted Bee|gifted]] or [[Mutation|mutated]], though hive combos aren't gifted specific, which means you can get a certain hive combo with gifted bees even when not required. Bees cannot be in more than one hive combo at once. In total, there are 204 hive combos.
+[[File:Hive Combo.png|thumb|The "Prairie Dogs" hive combo.]]
+A '''Hive Combo''' is a special consecutive arrangement of three or more [[bees]] that grants hive bonuses while active in the player's [[hive]]. All discovered hive combos can be accessed at the top of the bee menu. Certain combos require bees to be [[Gifted Bee|gifted]] or [[Mutation|mutated]], though hive combos aren't gifted specific, meaning hive combos that don't need gifted bees can still be obtained using gifted bees. A bee cannot be in more than one hive combo at once. In total, there are 204 hive combos.
 
 Combos will only provide their buffs while active, so removing a combo will remove its hive bonus.
 
@@ -1145,17 +1145,17 @@ Combos cannot overlap. This means one bee cannot be reused for multiple combos. 
 |-
 |Little Legion
 |[[File:Little Legion.png|thumb|center|100px]]
-|Hasty, Brave, Stubborn, Bomber
-|
-|
-|
+|Hasty Bee<br>Brave Bee<br>Stubborn Bee<br>Bomber Bee
+|No
+|{{Cost|Stinger|5}}
+| +1 Bee Attack
 |-
 |Bet It All On Boosts
 |[[File:Bet It All On Boosts.png|thumb|center|100px]]
-|Honey, Hasty, Riley, Bucko
-|
-|
-|
+|Gifted Honey<br>Gifted Hasty Bee<br>Gifted Riley Bee<br>Gifted Bucko Bee
+|Ability Rate
+|{{Cost|Atomic Treat|1}}
+| +3 Max Color Boost Stacks<br>x0.5 Color Boost Duration
 |-
 |Distraction
 |[[File:Distraction.png|thumb|center|100px]]
@@ -1197,14 +1197,14 @@ Combos cannot overlap. This means one bee cannot be reused for multiple combos. 
 |Fire, Demon, Demon, Fuzzy
 |
 |
-|
+|Popping Fuzz Bombs lob Inferno (up to 10 Fire Bees summoned by this at a time)
 |-
 |Buzzble Buddies
 |[[File:Buzzble Buddies.png|thumb|center|100px]]
 |Bubble, Demo, Demo, Bubble
 |
 |
-|
+|Bubbles have a 5% chance to lob Buzz Bomb+
 |-
 |Bounce Brigade
 |[[File:Bounce Brigade.png|thumb|center|100px]]
@@ -1219,28 +1219,36 @@ Combos cannot overlap. This means one bee cannot be reused for multiple combos. 
 |Brave, Demo, Demo, Brave
 |
 |
-|
+|Brave Bee lobs Buzz Bomb+ when Gathering
 |-
 |Detonation Marks
 |[[File:Detonation Marks.png|thumb|center|100px]]
 |Carpenter, Honey, Bomber, Demo
-|
-|
-|
+|No
+|{{Cost|Micro-Converter|5}}
+|Marks lob Buzz Bomb when first activated
 |-
 |Frog's Farewell
 |[[File:Frog s Farewell.png|thumb|center|100px]]
 |Bomber, Tadpole, Tadpole, Tadpole
 |
 |
-|
+| +10% Bubble Pollen
++10% Bomb Pollen
+
+Frogs lob Blue Bomb+ when they despawn
+
+Gifted Frogs have a 5% chance to lob Inspire when they despawn
 |-
 |Colors Of The World Unite
 |[[File:Colors Of The World Unite.png|thumb|center|100px]]
 |Lion, Crimson, Cobalt, Demo
 |
 |
-|
+|Red and Blue Pulse each lob a Colorless Pulse
++25% Pulse Pollen
+
++25% Instant Pulse Conversion
 |-
 |Tis The Season
 |[[File:Tis The Season.png|thumb|center|100px]]
@@ -1287,187 +1295,157 @@ Combos cannot overlap. This means one bee cannot be reused for multiple combos. 
 |-
 |Instant Gratification
 |[[File:Instant Gratification.png|thumb|center|100px]]
-|Precise, Honey, Demon, Vector
-|
-|
-|
+|Gifted Precise Bee<br>Gifted Honey Bee<br>Gifted Demon Bee<br>Gifted Vector Bee
+|Instant Conversion
+|{{Cost|Caustic Wax|1}}
+| +10% White Pollen<br>+10% Unique Instant Conversion<br>+10% Honey From Instant Conversion
 |-
 |I Want My Honey And I Want It Now
 |[[File:I Want My Honey And I Want It Now.png|thumb|center|100px]]
-|Diamond, Honey, Gummy, Stubborn
-|Gifted and convert amount
+|Gifted Diamond Bee<br>Gifted Honey Bee<br>Gifted Gummy Bee<br>Gifted Stubborn Bee
+|Convert Rate
 ||{{Cost|Enzymes|3}}
-|10% Honey From Tokens
-x1.2 Convert Rate
+|10% Honey From Tokens<br>x1.2 Convert Rate
 |-
 |Bubblegum Grenades
 |[[File:Bubblegum Grenades.png|thumb|center|100px]]
-|Gummy, Bubble, Demo, Stubborn
-|Only the Stubborn Bee needs to be gifted
-|
-| +5% Honey Per Goo
-Bubbles popped over Goo are empowered. They consume the Goo to collect more pollen, lob a Buzz Bomb+, and deal damage to nearby enemies.<!-- I think we should make a separate page for the gooey bubbles? --><!-- Bubbles & goo page exist too -->
+|Gummy Bee<br>Bubble Bee<br>Demo Bee<br>Gifted Stubborn Bee
+|No
+|{{Cost|Glue|1}}
+| +5% Honey Per Goo<br>Bubbles popped over Goo are empowered. They consume the Goo to collect more pollen, lob a Buzz Bomb+, and deal damage to nearby enemies.
 |-
 |Reaction Time
 |[[File:Reaction Time.png|thumb|center|100px]]
-|Bucko, Looker, Hasty, Stubborn
-|Gifted
-|
-|x1.25 Capacity
-x0.5 Ability Token Lifespan
+|Gifted Bucko Bee<br>Gifted Looker Bee<br>Gifted Hasty Bee<br>Gifted Stubborn Bee
+|No
+|{{Cost|Whirligig|10}}
+|x1.25 Capacity<br>x0.5 Ability Token Lifespan
 |-
 |Normies
 |[[File:Normies.png|thumb|center|100px]]
-|Brave Bee, Bumble Bee, Bomber Bee, Stubborn Bee, Hasty Bee
+|Brave Bee<br>Bumble Bee<br>Bomber Bee<br>Stubborn Bee<br>Hasty Bee
 |No
 |{{Cost|Field Dice|5}}
-| +10% Pollen
-+10% Capacity
+| +10% Pollen<br>+10% Capacity
 |-
 |Rare Squad
 |[[File:Rare Squad.png|thumb|center|100px]]
-|Brave Bee, Cool Bee, Stubborn Bee, Rad Bee, Looker Bee
+|Brave Bee<br>Cool Bee<br>Stubborn Bee<br>Rad Bee<br>Looker Bee
 |No
 |{{Cost|Star Jelly|1}}
 | +20% Rare Bee Pollen
 |-
 |Epic Squad
 |[[File:Epic Squad.png|thumb|center|100px]]
-|Bubble Bee, Riley Bee, Honey Bee, Bucko Bee, Fire Bee
+|Bubble Bee<br>Riley Bee<br>Honey Bee<br>Bucko Bee<br>Fire Bee
 |No
 |{{Cost|Star Jelly|1}}
 | +20% Epic Bee Pollen
 |-
 |Legendary Squad
 |[[File:Legendary Squad.png|thumb|center|100px]]
-|Music Bee, Lion Bee, Baby Bee, Ninja Bee, Carpenter Bee
+|Music Bee<br>Lion Bee<br>Baby Bee<br>Ninja Bee<br>Carpenter Bee
 |No
 |{{Cost|Star Jelly|1}}
 | +20% Legendary Bee Pollen
 |-
 |Basic Squad
 |[[File:Basic Squad.png|thumb|center|100px]]
-|5 Basic Bee
+|5 Basic Bees
 |No
 |{{Cost|Star Jelly|1}}
 | +20% Basic Bee Pollen
 |-
 |Epic Winners
 |[[File:Epic Winners.png|thumb|center|100px]]
-|Frosty Bee, Commander Bee, Honey Bee, Exhausted Bee, Rage Bee
-|Gifted
+|Gifted Frosty Bee<br>Gifted Commander Bee<br>Gifted Honey Bee<br>Gifted Exhausted Bee<br>Gifted Rage Bee
+|No
 |{{Cost|Star Jelly|1}}
 |Epic Bees have a 5% chance to lob Inspire when gathering
 |-
 |Fighter Jet
 |[[File:Fighter Jet.png|thumb|center|100px]]
-|2 Vector Bee, Spicy Bee, Carpenter Bee, Commander Bee
-|Gifted and Movespeed
+|2 Gifted Vector Bees<br>Gifted Precise Bee<br>Gifted Carpenter Bee<br>Gifted Commander Bee
+|Movespeed
 |{{Cost|White Balloon|1}}
-| +10% White Pollen
-+10% White Field Capacity
-+ 10% Unique Instant Conversion
-Triangulates lob Buzz Bomb+
+| +10% White Pollen<br>+10% White Field Capacity<br>+ 10% Unique Instant Conversion<br>Triangulates lob Buzz Bomb+
 |-
 |Leader's Wish
 |[[File:Leader s Wish.png|thumb|center|100px]]
-|Carpenter Bee, Bucko Bee, Commander Bee, Riley Bee, Lion Bee
-|Gifted
+|Gifted Carpenter Bee<br>Gifted Bucko Bee<br>Gifted Commander Bee<br>Gifted Riley Bee<br>Gifted Lion Bee
+|No
 |{{Cost|Glue|3}}
-|x1.2 Tool Pollen
-Every 40th Collector Swing spawns a Shooting Star
+|x1.2 Tool Pollen<br>Every 40th Collector Swing spawns a Shooting Star
 |-
 |Rock Star
 |[[File:Rock Star.png|thumb|center|100px]]
-|Vector Bee, Spicy Bee, 3 Music Bee
-|Gifted and Critical Chance
+|Gifted Vector Bee<br>Gifted Spicy Bee<br>3 Gifted Music Bees
+|Critical Chance
 |{{Cost|Star Jelly|1}}
-|Melody grants +25% Super-Crit Power
-Melody has a 50% chance to spawn a Shooting Star
+|Melody grants +25% Super-Crit Power<br>Melody has a 50% chance to spawn a Shooting Star
 |-
 |Walk On The Wild Side
 |[[File:Walk On The Wild Side.png|thumb|center|100px]]
-|Spicy Bee, Lion Bee, Vicious Bee, Ninja Bee, Music Bee
-|Gifted
+|Gifted Spicy Bee<br>Gifted Lion Bee<br>Gifted Vicious Bee<br>Gifted Ninja Bee<br>Gifted Music Bee
+|No
 |{{Cost|Caustic Wax|1}}
-|x1.2 Capacity
-Haste grants x1.05 Pollen per Stack
-x0.5 Haste Duration
+|x1.2 Capacity<br>Haste grants x1.05 Pollen per Stack<br>x0.5 Haste Duration
 |-
 |Flower Power
 |[[File:Flower Power.png|thumb|center|100px]]
-|2 Fuzzy Bee, 2 Shy Bee, Baby Bee
-|Gifted
+|2 Gifted Fuzzy Bees<br>2 Gifted Shy Bees<br>Gifted Baby Bee
+|No
 |{{Cost|Bloom Shaker|3}}
 |Blooms may summon a Shooting Star. Chance increases with Bloom Level.
 |-
 |Pentamarks
 |[[File:Pentamarks.png|thumb|center|100px]]
-|Stubborn Bee, 2 Vector Bees, Basic Bee, Hasty Bee
-|Gifted and Gather Amount
+|Gifted Stubborn Bee<br>2 Gifted Vector Bees<br>Gifted Basic Bee<br>Gifted Hasty Bee
+|Gather Amount
 |{{Cost|Loaded Dice|1}}
-| +5% Mark Ability Pollen
-Catching 5 or more Marks in a Triangulate spawns a Shooting Star
+| +5% Mark Ability Pollen<br>Catching 5 or more Marks in a Triangulate spawns a Shooting Star
 |-
 |Forever Young
 |[[File:Forever Young.png|thumb|center|100px]]
-|Diamon Bee, 3 Basic Bees, Baby Bee
-|Gifted and Ability Rate
+|Gifted Diamond Bee<br>3 Gifted Basic Bees<br>Gifted Baby Bee
+|Ability Rate
 |{{Cost|Swirled Wax|1}}
-|Gifted Basic Bee with Ability Rate Mutations lob Inspire when gathering
-x0.75 Pollen
-x0.75 Inspire Duration
-x0.75 Lob Size
+|Gifted Basic Bee with Ability Rate Mutations lob Inspire when gathering<br>x0.75 Pollen<br>x0.75 Inspire Duration<br>x0.75 Lob Size
 |-
 |Blitzkrieg Pop
 |[[File:Blitzkrieg Pop.png|thumb|center|100px]]
-|Precise Bee, Demo Bee, Ninja Bee, Tadpole Bee, Hasty Bee
+|Precise Bee<br>Demo Bee<br>Ninja Bee<br>Tadpole Bee<br>Hasty Bee
 |Movespeed
 |{{Cost|Black Balloon|1}}
-|Haste lobs Buzz Bomb
-Haste spawns a Bubble on the Field
+|Haste lobs Buzz Bomb<br>Haste spawns a Bubble on the Field
 |-
 |Bleached Boosters
 |[[File:Bleached Boosters.png|thumb|center|100px]]
-|Bomber Bee, Lion Bee, Baby Bee, Fuzzy Bee, Carpenter Bee
-|Gifted
+|Gifted Bomber Bee<br>Gifted Lion Bee<br>Gifted Baby Bee<br>Gifted Fuzzy Bee<br>Gifted Carpenter Bee
+|No
 |{{Cost|Tropical Drink|1}}
-|x1.05 White Pollen
-x1.05 Bomb Pollen
-x1.05 Coconut Field Pollen
+|x1.05 White Pollen<br>x1.05 Bomb Pollen<br>x1.05 Coconut Field Pollen
 |-
 |Myth-O-Logy
 |[[File:Myth-O-Logy.png|thumb|center|100px]]
-|Tadpole Bee, Precise Bee, Fuzzy Bee, Buoyant Bee, Spicy Bee, Vector Bee
+|Tadpole Bee<br>Precise Bee<br>Fuzzy Bee<br>Buoyant Bee<br>Spicy Bee<br>Vector Bee
 |No
 |{{Cost|Super Smoothie|1}}
-|x1.1 Capacity
-Mythic Bees have a 5% chance to lob copies of their ability when spawning an Ability Token
+|x1.1 Capacity<br>Mythic Bees have a 5% chance to lob copies of their ability when spawning an Ability Token
 |-
 |The Main Event
 |[[File:The Main Event.png|thumb|center|100px]]
-|Tabby Bee<br>
-Gummy Bee<br>
-Bear Bee<br>
-Festive Bee<br>
-Puppy Bee<br>
-Photon Bee
+|Tabby Bee<br>Gummy Bee<br>Bear Bee<br>Festive Bee<br>Puppy Bee<br>Photon Bee
 |No
 |{{Cost|Super Smoothie|1}}
-|x1.05 Event Bee Pollen<br>
-x1.05 Bee Gather Pollen<br>
-x1.05 Capacity<br>
-x1.05 Convert Rate
+|x1.05 Event Bee Pollen<br>x1.05 Bee Gather Pollen<br>x1.05 Capacity<br>x1.05 Convert Rate
 |-
 |True Blue
 |[[File:True Blue.png|thumb|center|100px]]
-|Frosty Bee, Bucko Bee, Bubble Bee, Diamond Bee, Cool Bee, Ninja Bee
+|Frosty Bee<br>Bucko Bee<br>Bubble Bee<br>Diamond Bee<br>Cool Bee<br>Ninja Bee
 | No
 |{{Cost|Blue Extract|3}}
-|
-+10% Blue Pollen<br>
-+10% Blue Bomb Pollen<br>
-+10% Blue Field Capacity
+| +10% Blue Pollen<br>+10% Blue Bomb Pollen<br>+10% Blue Field Capacity
 |}
 
 == Gallery ==
@@ -1477,6 +1455,7 @@ File:Another attempt to overlap combos.png|Another attempt to overlap combos. [[
 </gallery>
 == Trivia ==
 * The "Viscous Bee" hive combo is a play on the aforementioned latter name ([[Vicious Bee]]).
+* The "Getting Revenge" hive combo is a reference to a video created by silk.bss where [[Vector Bee]] and [[Precise Bee]] get revenge on [[Bucko Bee]] after they get kicked out of the [[Blue HQ]].
 * The "Basic Squad" hive combo is currently the only hive combo in the game where it requires you to get 5 of the same exact bee.
 * The "Squad" combos (including "Epic Winners") are the only hive combos to give a Star Jelly while having 5 of the same exact bee rarities.
 * The "Better Off Alone" combo is the combo that has the most bonuses.

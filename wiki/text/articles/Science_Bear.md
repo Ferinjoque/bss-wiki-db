@@ -202,7 +202,7 @@ Science Bear gives lots of information in his quest dialogues, so much that some
 
 | Requirements | Rewards |
 | --- | --- |
-| Collect 400,000 Pollen with the Pulsar. / Collect 150,000 Pollen with the Electro-Magnet. / Level up the Sunflower Beams 10 times. / Give a Bee a Mutation 5 times. / Discover a Hive Combo. / Chase 77 Fireflies. / Obtain one of the following Stickers to give to Science Bear / 2 Simple Sun Stickers / 2 Window Stickers / 1 Waxing Crescent Moon Sticker / 1 Lightning Sticker | 5,759,599 Honey / 10 Tickets / 1 Glue / 1 Slot-Swapper / [Neonberry] 10 Neonberries / 25 Snowflakes / Activates Beesmas Lights |
+| Collect 400,000 Pollen with the Pulsar. / Collect 150,000 Pollen with the Electro-Magnet. / Level up the Sunflower Beams 10 times. / Give a Bee a Mutation 5 times. / Discover a Hive Combo. / Chase 77 Fireflies. / Obtain one of the following Stickers to give to Science Bear: / 2 Simple Sun Stickers / 2 Window Stickers / 1 Waxing Crescent Moon Sticker / 1 Lightning Sticker / 1 Traffic Light Sticker | 5,759,599 Honey / 10 Tickets / 1 Glue / 1 Slot-Swapper / [Neonberry] 10 Neonberries / 25 Snowflakes / Activates Beesmas Lights |
 
 | Quest | Dialogue |
 | --- | --- |

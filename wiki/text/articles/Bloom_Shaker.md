@@ -23,7 +23,7 @@ A Bloom Shaker is an inventory item added in the 2025-12-25 update. When used, t
   - Completing Riley Bee's "Petals" quest rewards 1 Bloom Shaker and other items.
   - Completing Dapper Bear's 16th quest rewards 1 Bloom Shaker and other items.
 - There is a Bloom Shaker token on top of the Dapper Bear's Shop.
-- As a rare reward from Sunflower Beams and Bamboo Shoots.
+- As a rare reward from Anomalies.
 
 ### Outdated Ways
 

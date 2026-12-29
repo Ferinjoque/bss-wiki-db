@@ -50,10 +50,17 @@ This anomaly does not end when the player dies or leaves the field. Instead, it 
 | Rank 2 | 1 Slot-Swapper, 1 Oil, 3 Soft Waxes |
 | Rank 3 | 1 Slot-Swapper, 1 Oil, 1 Jelly Beans |
 | Rank 4 | 1 Slot-Swapper, 1 Oil, 1 Magic Bean |
-| Rank 5 | 1 Silver Egg |
+| Rank 5 | 1 Slot-Swapper, 1 Oil, 1 Silver Egg |
+| Rank 6 | 1 Slot-Swapper, 2 Oils, TBA |
+| Rank 7 | 1 Slot-Swapper, 2 Oils, TBA |
+| Rank 8 | 1 Slot-Swapper, 2 Oils, [Neonberry] 5 Neonberries |
 | Rank 9 | 1 Slot-Swapper, 2 Oils, 1 Swirled Wax |
-| Rank 10 | 1 Ticket Voucher |
-| Rank 15 | 1 Gifted Silver Egg |
+| Rank 10 | 1 Slot-Swapper, 2 Oils, 1 Ticket Voucher |
+| Rank 11 | 1 Slot-Swapper, 3 Oils, TBA |
+| Rank 12 | 1 Slot-Swapper, 3 Oils, 10 Soft Waxes |
+| Rank 13 | 1 Slot-Swapper, 3 Oils, [Neonberry] 5 Neonberries |
+| Rank 14 | 1 Slot-Swapper, 3 Oils, 1 Swirled Wax, 1 Bloom Shaker |
+| Rank 15 | 1 Slot-Swapper, 3 Oils, 1 Gifted Gold Egg, 1 Ticket Voucher |
 
 Note: Some Ranks are omitted because the data is unknown. If you have information, please let us know!
 
@@ -130,8 +137,19 @@ Once the Rosebud reaches a certain level, stronger variations of the brambles sp
 | --- | --- |
 | Rank 1 | 1 Slot-Swapper, 1 Red Extract, 1 Neonberry |
 | Rank 2 | 1 Slot-Swapper, 1 Red Extract, 3 Stingers |
-| Rank 5 | 1 Silver Egg |
-| Rank 10 | 1 Ticket Voucher |
+| Rank 3 | 1 Slot-Swapper, 1 Red Extract, TBA |
+| Rank 4 | 1 Slot-Swapper, 1 Red Extract, TBA |
+| Rank 5 | 1 Slot-Swapper, 1 Red Extract, 1 Silver Egg |
+| Rank 6 | 1 Slot-Swapper, 2 Red Extracts, TBA |
+| Rank 7 | 1 Slot-Swapper, 2 Red Extracts, 1 Star Jelly |
+| Rank 8 | 1 Slot-Swapper, 2 Red Extracts, TBA |
+| Rank 9 | 1 Slot-Swapper, 2 Red Extracts, 1 Purple Potion |
+| Rank 10 | 1 Slot-Swapper, 2 Red Extracts, 1 Ticket Voucher |
+| Rank 11 | 1 Slot-Swapper, 3 Red Extracts, 1 Bloom Shaker |
+| Rank 12 | 1 Slot-Swapper, 3 Red Extracts, 10 Stingers |
+| Rank 13 | 1 Slot-Swapper, 3 Red Extracts, [Neonberry] 5 Neonberries |
+| Rank 14 | 1 Slot-Swapper, 3 Red Extracts, 1 Purple Potion, 1 Bloom Shaker |
+| Rank 15 | 1 Slot-Swapper, 3 Red Extracts, 1 Gifted Gold Egg, 1 Ticket Voucher |
 
 Note: Some Ranks are omitted because the data is unknown. If you have information, please let us know!
 

@@ -342,11 +342,11 @@ Every known milestone is listed below. Bolded quest numbers are special mileston
 
 | Requirements | Rewards |
 | --- | --- |
-| Collect 1,000,000 Pollen from the Clover Field. / Collect 500 Ability Tokens. / Collect 250 Tokens from Sprouts. / Collect 25 Bitterberries. / Collect 5 Field Dice. / Collect 5 Micro-Converters. | 3,000,000 Honey / 10 Tickets / 1 Star Jelly / 1 Slot Swapper / 1 Gingerbread Bear / Access to the Stockings |
+| Collect 1,000,000 Pollen from the Clover Field. / Collect 500 Ability Tokens. / Collect 250 Tokens from Sprouts. / Collect 25 Bitterberries. / Collect 5 Field Dice. / Collect 5 Micro-Converters. | 3,000,000 Honey / 10 Tickets / 1 Star Jelly / 1 Slot-Swapper / 1 Gingerbread Bear / Access to the Stockings |
 
 | Quest | Dialogue |
 | --- | --- |
-| Brown Bear's Stockings | Initial dialogue not yet documented. / - During - / Not yet documented. / - Completion - / That's all we need. Let's stuff those Stockings! ...(crump crump)... And now let's hang em up! Alright! Now that's a cozy fireplace! There's a little bit of everything in those Stockings. Now that they're up there, you can use them once every hour. You'll get 3 surprises each time, and you never know what they'll be! But 1 will almost always be a Beequip for your bees to enjoy. Thanks for the help bud! Happy Honeydays! |
+| Brown Bear's Stockings | Hey there bud! Merry Beesmas! I've been working overtime to try to put together something special for you beekeepers... But I'm falling a bit behind, heh. See, those hooks are made for Stockings, and that's just what we'll do. Help me stuff those Stockings, and a [Star Jelly] I'll give to you. Here's what we'll need: Collect 1,000,000 pollen from the Clover Field... Collect 500 Ability Tokens... Collect 250 Tokens from Sprouts... Collect 25 [Bitterberries]... Collect 5 [Field Dice]... And collect 5 [Micro-Converters]! / - During - / N/A / - Completion - / That's all we need. Let's stuff those Stockings! ...(crump crump)... And now let's hang em up! Alright! Now that's a cozy fireplace! There's a little bit of everything in those Stockings. Now that they're up there, you can use them once every hour. You'll get 3 surprises each time, and you never know what they'll be! But 1 will almost always be a Beequip for your bees to enjoy. Thanks for the help bud! Happy Honeydays! |
 
 **2025**
 

@@ -136,33 +136,13 @@ Dialogue
 
 Hello! It's me, the developer of Bee Swarm Simulator. Here to wish you a Merry Beesmas! If you've been good this year, that is. Hehehe 😈 I'm dressed as Krampus, the scarier Santa who carries naughty kids down to the underworld. But don't worry. The only place I'll trap anyone is in this never ending bee game! Thank you all so much for such a remarkable year of honeymaking. This has been an [sic] crazy, record breaking year for the platform as a whole! Many of my friends have made huge hits, which have reached more players than we ever thought possible. I'm incredibly proud of them, and of you [sic] the players, for manifesting such cool, living little worlds! We have something special going on here! To thank you for playing during this time of year, I'd like to give a few gifts: A [Present] you can exchange with an NPC of your choice for a helpful Ornament, A [Star Jelly] which can transform a bee into a random powerful "Gifted" Bee, Some other smaller doodads... And the [🎁 Honeyday Event Buff]! Which grants x2 Pollen and Convert Rate for 48 hours. Talk to Bee Bear to get the Beesmas festivities started. This is the perfect time of year to make progress on your hive! Thanks again to this community for your incredible, unwavering dedication. Happy Honeydays!
 
-**Christmas day 2026**
-
-This cant be a dream right.
-
-I mean, it's just crazy. So much of what I wanted to do, with the help of AI, I'm doing it.
-
-And so I'm finding myself even more clearly face to face with what my role is as a designer... or so it seams...
-
-In a world every gesture can be fleshed into "completion", what does it mean to be an artist?
-
-That's whats's been on my mind as I've been working on this. My Yard art.
-
-Creativity and labor. Identity in ever more minute gesture.
-
-The human element... er... right? The soul so to say. It's real. right?
-
-Right? But what is it.
-
-What is it that AI can't do? That's what I need to find out complete this piece.
-
 ## Beesmas Quest - Onett's Yard Art on the Lid
 
 **2026**
 
 | Requirements | Rewards |
 | --- | --- |
-| Collect 100,000,000 Pollen from the Mountain Top Field. / Collect 250 Stacks of Inspire. / Catch 250 Lobs. / Activate 25 Anomalies. / Activate a Hive Combo in the Retro Swarm Challenge, then complete Round 10 or higher. / Earn the Hive Combo Hotshot Badge. / Obtain a Shining Star, Black Star, or Cyan Star Sticker to give to Onett. | TBA |
+| Collect 100,000,000 Pollen from the Mountain Top Field. / Collect 250 Stacks of Inspire. / Catch 250 Lobs. / Activate 25 Anomalies. / Activate a Hive Combo in the Retro Swarm Challenge, then complete Round 10 or higher. / Earn the Hive Combo Hotshot Badge. / Obtain a Shining Star, Black Star, or Cyan Star Sticker to give to Onett. | 500,000,000 Honey / 1 Ticket Voucher / 1 Festive Planter / 5 Slot-Swappers / 1 Super Smoothie / 50 Snowflakes |
 
 Dialogue
 

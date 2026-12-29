@@ -2,7 +2,7 @@ Ant Gate
 
 The Ant Gate
 
-- Mobs: Ant / Army Ant / Flying Ant / Giant Ant / Fire Ant
+- Mobs: Ant / Army Ant / Flying Ant / Giant Ant / Fire Ant / Escaped Ant
 
 - Shops: Ant Pass Dispenser / Stinger Shop
 

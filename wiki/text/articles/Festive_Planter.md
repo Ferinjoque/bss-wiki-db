@@ -169,6 +169,8 @@ Star Egg (Exceptionally Rare)
 ## Ways to Obtain
 
 - By purchasing a Festive Planter from Bee Bear's Catalog.
+- purchasing the Wonderful Turpentine from Bee Bear's Catalog gives 10 Festive Planters.
+- completing Onett's "Onett's Yard Art on the Lid" quest gives 1 Festive Planter
 
 ### Outdated Ways
 

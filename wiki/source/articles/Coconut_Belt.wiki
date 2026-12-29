@@ -74,8 +74,7 @@ CoconutBeltEquip.png|A player equipping a Coconut Belt.
 ** {{Cost|Neonberry|1710}}
 ** {{Cost|Royal Jelly|374160}} or {{Cost|Honey|{{Hover|374B|374,160,000,000}}}}
 ** {{Cost|Magic Bean|1170}} or {{Cost|Ticket|23400}}
-*The buff used to give between x1.1 to x1.5 Pollen and +1% to +50% Pollen, but it has been changed to only include between x1.2 to x2 Pollen. However, the passive description in-game remains unchanged.
-*Unique Instant Conversion buff actually starts at +25%, not +10% like it states in-game.
+*The buff used to give between x1.1 to x1.5 Pollen and +1% to +50% Pollen, but it has been changed to only include between x1.2 to x2 Pollen. 
 *The blue circle doesn't work properly and even if the player catches within it, the coconut will fall onto another player's field instead of staying.
 [[Category:Belts]]
 [[Category:Accessories]]

@@ -17,7 +17,7 @@ There are 3 Sunflower Beams that will illuminate in the Sunflower Field. Two of 
 - Search Phase: The Red Beams will search for a player slowly and randomly throughout Sunflower Field.
 - Locked-In Phase: If the Red Beams detects the player, they will follow the player slowly.
 - Quick Search Phase: After a while whether they have managed to detect a player or not. They will go into a phase where they will swiftly search the Sunflower Field, dealing massive damage along the way. During this phase, they will not lock in any players that are struck by the beams.
-- Fourth Beam: After leveling up the beams to 13, a fourth beam gets released. Slowly following any player nearby.
+- Fourth Beam: After leveling up the beams to 12, a fourth beam gets released. Slowly following any player nearby.
 
 ## Rewards
 
@@ -35,6 +35,10 @@ Slot-Swappers
 
 Bloom Shakers
 
+Swirled Wax (Very Rare)
+
+Ticket Vouchers (Extremely Rare)
+
 ## Rank rewards
 
 After obtaining Hive Combo Hotshot, a Ranked mode is unlocked available for the player who unlocked it. It increases every completion. These are the rewards of each rank.
@@ -42,10 +46,10 @@ After obtaining Hive Combo Hotshot, a Ranked mode is unlocked available for the 
 | Rank | Rewards |
 | --- | --- |
 | 1 | TBA |
-| 2 | 1 Slot-Swapper / 1 Oil 3 Soft Waxes |
-| 3 | 1 Slot-Swapper 1 Oil / 3 Jelly beans |
-| 4 | 1 Slot-Swapper 1 Oil / 1 Magic Bean |
-| 5 | 1 Slot-Swapper 1 Oil / 1 Silver egg |
+| 2 | 1 Slot-Swapper, 1 Oil, 3 Soft Waxes |
+| 3 | 1 Slot-Swapper, 1 Oil, 3 Jelly Beans |
+| 4 | 1 Slot-Swapper, 1 Oil, 1 Magic Bean |
+| 5 | 1 Slot-Swapper, 1 Oil, 1 Silver Egg |
 
 ## Gallery
 

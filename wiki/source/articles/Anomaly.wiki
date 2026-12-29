@@ -12,7 +12,7 @@ Upon completion of an anomaly, rewards spawn individually for all players who co
 
 '''Beemas 2026-27 Onett Quest Note:'''
 
-Part of Onett's Beemas Quest requires: "Activate 25 Anomalies" which can '''<u>ONLY</u>''' be done by activating the permanent runes that have a cooldown of 2-hours or by using Rune Shards. In order to access the permanent runes in [[Bamboo Field|Bamboo]], [[Sunflower Field|Sunflower]], and [[Rose Field|Rose]], you must tier up your Hive Combo Badge to Cadet, Hotshot and Ace respectuvely. <small><i>Note: Activating the runes that appear ever so often do not count towards the progress of said quest.</i></small>
+Part of Onett's Beesmas Quest requires: "Activate 25 Anomalies" which can '''<u>ONLY</u>''' be done by activating the permanent runes that have a cooldown of 2-hours or by using Rune Shards. In order to access the permanent runes in [[Bamboo Field|Bamboo]], [[Sunflower Field|Sunflower]], and [[Rose Field|Rose]], you must tier up your Hive Combo Badge to Cadet, Hotshot and Ace respectively. <small><i>Note: Activating the runes that appear ever so often do not count towards the progress of said quest.</i></small>
 
 === Runes ===
 <small>Full article: [[Rune]]</small>
@@ -52,16 +52,37 @@ This anomaly does not end when the player dies or leaves the field. Instead, it 
 | {{Cost|Slot-Swapper|1}}, {{Cost|Oil|1}}, {{Cost|Magic Bean|1}}
 |-
 | Rank 5
-| {{Cost|Silver Egg|1}}
+| {{Cost|Slot-Swapper|1}}, {{Cost|Oil|1}}, {{Cost|Silver Egg|1}}
+|-
+| Rank 6
+| {{Cost|Slot-Swapper|1}}, {{Cost|Oil|2}}, TBA
+|-
+| Rank 7
+| {{Cost|Slot-Swapper|1}}, {{Cost|Oil|2}}, TBA
+|-
+| Rank 8
+| {{Cost|Slot-Swapper|1}}, {{Cost|Oil|2}}, {{Cost|Neonberry|5}}
 |-
 | Rank 9
 | {{Cost|Slot-Swapper|1}}, {{Cost|Oil|2}}, {{Cost|Swirled Wax|1}}
 |-
 | Rank 10
-| {{Cost|Ticket Voucher|1}}
+| {{Cost|Slot-Swapper|1}}, {{Cost|Oil|2}}, {{Cost|Ticket Voucher|1}}
+|-
+| Rank 11
+| {{Cost|Slot-Swapper|1}}, {{Cost|Oil|3}}, TBA
+|-
+| Rank 12
+| {{Cost|Slot-Swapper|1}}, {{Cost|Oil|3}}, {{Cost|Soft Wax|10}}
+|-
+| Rank 13
+| {{Cost|Slot-Swapper|1}}, {{Cost|Oil|3}}, {{Cost|Neonberry|5}}
+|-
+| Rank 14
+| {{Cost|Slot-Swapper|1}}, {{Cost|Oil|3}}, {{Cost|Swirled Wax|1}}, {{Cost|Bloom Shaker|1}}
 |-
 | Rank 15
-| {{Cost|Gifted Silver Egg|1}}
+| {{Cost|Slot-Swapper|1}}, {{Cost|Oil|3}}, {{Cost|Gifted Gold Egg|1}}, {{Cost|Ticket Voucher|1}}
 |}
 <small><i>Note: Some Ranks are omitted because the data is unknown. If you have information, please let us know!</i></small>
 
@@ -169,11 +190,44 @@ Once the Rosebud reaches a certain level, stronger variations of the brambles sp
 | Rank 2
 | {{Cost|Slot-Swapper|1}}, {{Cost|Red Extract|1}}, {{Cost|Stinger|3}}
 |-
+| Rank 3
+| {{Cost|Slot-Swapper|1}}, {{Cost|Red Extract|1}}, TBA
+|-
+| Rank 4
+| {{Cost|Slot-Swapper|1}}, {{Cost|Red Extract|1}}, TBA
+|-
 | Rank 5
-| {{Cost|Silver Egg|1}}
+| {{Cost|Slot-Swapper|1}}, {{Cost|Red Extract|1}}, {{Cost|Silver Egg|1}}
+|-
+| Rank 6
+| {{Cost|Slot-Swapper|1}}, {{Cost|Red Extract|2}}, TBA
+|-
+| Rank 7
+| {{Cost|Slot-Swapper|1}}, {{Cost|Red Extract|2}}, {{Cost|Star Jelly|1}}
+|-
+| Rank 8
+| {{Cost|Slot-Swapper|1}}, {{Cost|Red Extract|2}}, TBA
+|-
+| Rank 9
+| {{Cost|Slot-Swapper|1}}, {{Cost|Red Extract|2}}, {{Cost|Purple Potion|1}}
 |-
 | Rank 10
-| {{Cost|Ticket Voucher|1}}
+| {{Cost|Slot-Swapper|1}}, {{Cost|Red Extract|2}}, {{Cost|Ticket Voucher|1}}
+|-
+| Rank 11
+| {{Cost|Slot-Swapper|1}}, {{Cost|Red Extract|3}}, {{Cost|Bloom Shaker|1}}
+|-
+| Rank 12
+| {{Cost|Slot-Swapper|1}}, {{Cost|Red Extract|3}}, {{Cost|Stinger|10}}
+|-
+| Rank 13
+| {{Cost|Slot-Swapper|1}}, {{Cost|Red Extract|3}}, {{Cost|Neonberry|5}}
+|-
+| Rank 14
+| {{Cost|Slot-Swapper|1}}, {{Cost|Red Extract|3}}, {{Cost|Purple Potion|1}}, {{Cost|Bloom Shaker|1}}
+|-
+| Rank 15
+| {{Cost|Slot-Swapper|1}}, {{Cost|Red Extract|3}}, {{Cost|Gifted Gold Egg|1}}, {{Cost|Ticket Voucher|1}}
 |}
 
 <small><i>Note: Some Ranks are omitted because the data is unknown. If you have information, please let us know!</i></small>

@@ -318,11 +318,11 @@
     "Machines"
    ],
    "file": "articles/Coconut_Dispenser",
-   "html_revid": 435919,
+   "html_revid": 452397,
    "ns": 0,
-   "revid": 435919,
-   "source_revid": 435919,
-   "timestamp": "2025-08-07T09:13:35Z",
+   "revid": 452397,
+   "source_revid": 452397,
+   "timestamp": "2026-12-28T23:30:19Z",
    "title": "Coconut Dispenser",
    "uses": [
     "Module:Color template",
@@ -486,17 +486,18 @@
   },
   "112977": {
    "categories": [
+    "35 Bee Zone",
     "Locations",
     "Machines",
     "Pages that use a deprecated format of the math tags",
     "Recent Update"
    ],
    "file": "articles/Wind_Shrine",
-   "html_revid": 452084,
+   "html_revid": 452353,
    "ns": 0,
-   "revid": 452084,
-   "source_revid": 452084,
-   "timestamp": "2026-12-27T03:33:34Z",
+   "revid": 452353,
+   "source_revid": 452353,
+   "timestamp": "2026-12-28T16:35:19Z",
    "title": "Wind Shrine",
    "uses": [
     "Module:Color template",
@@ -744,11 +745,11 @@
     "Removed Content"
    ],
    "file": "articles/Spirit_Bear",
-   "html_revid": 452239,
+   "html_revid": 452334,
    "ns": 0,
-   "revid": 452239,
-   "source_revid": 452239,
-   "timestamp": "2026-12-27T22:32:17Z",
+   "revid": 452334,
+   "source_revid": 452334,
+   "timestamp": "2026-12-28T05:25:09Z",
    "title": "Spirit Bear",
    "uses": [
     "Module:Color template",
@@ -1412,11 +1413,11 @@
     "Starter Zone"
    ],
    "file": "articles/Treat_Shop",
-   "html_revid": 450394,
+   "html_revid": 452394,
    "ns": 0,
-   "revid": 450394,
-   "source_revid": 450394,
-   "timestamp": "2026-11-21T15:41:23Z",
+   "revid": 452394,
+   "source_revid": 452394,
+   "timestamp": "2026-12-28T23:00:55Z",
    "title": "Treat Shop",
    "uses": [
     "Module:Color template",
@@ -1442,11 +1443,11 @@
     "Locations"
    ],
    "file": "articles/Ant_Gate",
-   "html_revid": 451042,
+   "html_revid": 452373,
    "ns": 0,
-   "revid": 451042,
-   "source_revid": 451042,
-   "timestamp": "2026-12-22T02:48:43Z",
+   "revid": 452373,
+   "source_revid": 452373,
+   "timestamp": "2026-12-28T19:06:08Z",
    "title": "Ant Gate",
    "uses": [
     "Module:Color template",
@@ -4422,11 +4423,11 @@
     "Items"
    ],
    "file": "articles/Super_Smoothie",
-   "html_revid": 448673,
+   "html_revid": 452335,
    "ns": 0,
-   "revid": 448673,
-   "source_revid": 448673,
-   "timestamp": "2026-08-15T01:41:08Z",
+   "revid": 452335,
+   "source_revid": 452335,
+   "timestamp": "2026-12-28T06:06:10Z",
    "title": "Super Smoothie",
    "uses": [
     "Module:Color template",
@@ -5790,14 +5791,15 @@
   },
   "197": {
    "categories": [
-    "Locations"
+    "Locations",
+    "Starter Zone"
    ],
    "file": "articles/Hive",
-   "html_revid": 448386,
+   "html_revid": 452357,
    "ns": 0,
-   "revid": 448386,
-   "source_revid": 448386,
-   "timestamp": "2026-07-12T16:42:08Z",
+   "revid": 452357,
+   "source_revid": 452357,
+   "timestamp": "2026-12-28T16:48:36Z",
    "title": "Hive",
    "uses": [
     "Module:Color template",
@@ -6338,28 +6340,23 @@
     "Beesmas",
     "Mini Bosses",
     "Mobs",
-    "Multiplayer Bosses",
-    "Removed Content"
+    "Multiplayer Bosses"
    ],
    "file": "articles/Snowbear",
-   "html_revid": 449364,
+   "html_revid": 452359,
    "ns": 0,
-   "revid": 449364,
-   "source_revid": 449364,
-   "timestamp": "2026-09-07T23:44:41Z",
+   "revid": 452359,
+   "source_revid": 452359,
+   "timestamp": "2026-12-28T16:55:48Z",
    "title": "Snowbear",
    "uses": [
     "Module:Color template",
     "Module:Cost template",
     "Module:Item data",
     "Module:Item image",
-    "Module:Mbox",
     "Module:Tabber",
     "Template:Cost",
-    "Template:MessageBox",
-    "Template:MessageBox/styles.css",
     "Template:Mob",
-    "Template:RemovedContent",
     "Template:Tabber"
    ]
   },
@@ -6414,15 +6411,14 @@
     "Beequips",
     "Beesmas",
     "Inventory",
-    "Items",
-    "Unobtainable"
+    "Items"
    ],
    "file": "articles/Elf_Cap",
-   "html_revid": 448265,
+   "html_revid": 452326,
    "ns": 0,
-   "revid": 448265,
-   "source_revid": 448265,
-   "timestamp": "2026-07-12T15:54:13Z",
+   "revid": 452326,
+   "source_revid": 452326,
+   "timestamp": "2026-12-28T05:03:17Z",
    "title": "Elf Cap",
    "uses": [
     "Module:Beequip Stats",
@@ -6434,9 +6430,7 @@
     "Module:Beequip Stats/TemplateBeequip",
     "Module:Beequip Stats/data",
     "Module:Color template",
-    "Module:Cost template",
     "Module:Item data",
-    "Module:Item image",
     "Module:RQValue",
     "Module:RandomBias",
     "Module:StatParser",
@@ -6455,7 +6449,6 @@
     "Template:Beequips",
     "Template:Clear",
     "Template:Color",
-    "Template:Cost",
     "Template:ILink",
     "Template:Inventory",
     "Template:Items",
@@ -6463,8 +6456,7 @@
     "Template:Planters",
     "Template:Roundy",
     "Template:Tabber",
-    "Template:Tools",
-    "Template:Unobtainable"
+    "Template:Tools"
    ]
   },
   "205049": {
@@ -6472,15 +6464,14 @@
     "Beequips",
     "Beesmas",
     "Inventory",
-    "Items",
-    "Unobtainable"
+    "Items"
    ],
    "file": "articles/Single_Mitten",
-   "html_revid": 448278,
+   "html_revid": 452328,
    "ns": 0,
-   "revid": 448278,
-   "source_revid": 448278,
-   "timestamp": "2026-07-12T15:57:21Z",
+   "revid": 452328,
+   "source_revid": 452328,
+   "timestamp": "2026-12-28T05:08:43Z",
    "title": "Single Mitten",
    "uses": [
     "Module:Beequip Stats",
@@ -6492,9 +6483,7 @@
     "Module:Beequip Stats/TemplateBeequip",
     "Module:Beequip Stats/data",
     "Module:Color template",
-    "Module:Cost template",
     "Module:Item data",
-    "Module:Item image",
     "Module:RQValue",
     "Module:RandomBias",
     "Module:StatParser",
@@ -6513,7 +6502,6 @@
     "Template:Beequips",
     "Template:Clear",
     "Template:Color",
-    "Template:Cost",
     "Template:ILink",
     "Template:Inventory",
     "Template:Items",
@@ -6521,8 +6509,7 @@
     "Template:Planters",
     "Template:Roundy",
     "Template:Tabber",
-    "Template:Tools",
-    "Template:Unobtainable"
+    "Template:Tools"
    ]
   },
   "205050": {
@@ -7417,31 +7404,26 @@
     "Beesmas",
     "Beesmas Decorations",
     "Locations",
-    "Machines",
-    "Removed Content"
+    "Machines"
    ],
    "file": "articles/Beesmas_Feast",
-   "html_revid": 451134,
+   "html_revid": 452362,
    "ns": 0,
-   "revid": 451134,
-   "source_revid": 451134,
-   "timestamp": "2026-12-24T23:28:23Z",
+   "revid": 452362,
+   "source_revid": 452362,
+   "timestamp": "2026-12-28T17:12:20Z",
    "title": "Beesmas Feast",
    "uses": [
     "Module:Color template",
     "Module:Cost template",
     "Module:Item data",
     "Module:Item image",
-    "Module:Mbox",
     "Module:Sanitize",
     "Module:Tabber",
     "Template:Cost",
     "Template:Machine",
-    "Template:MessageBox",
-    "Template:MessageBox/styles.css",
     "Template:Notification",
-    "Template:Notification/styles.css",
-    "Template:RemovedContent"
+    "Template:Notification/styles.css"
    ]
   },
   "205083": {
@@ -9561,11 +9543,11 @@
     "Planter"
    ],
    "file": "articles/Festive_Planter",
-   "html_revid": 452305,
+   "html_revid": 452347,
    "ns": 0,
-   "revid": 452305,
-   "source_revid": 452305,
-   "timestamp": "2026-12-28T02:29:28Z",
+   "revid": 452347,
+   "source_revid": 452347,
+   "timestamp": "2026-12-28T13:44:49Z",
    "title": "Festive Planter",
    "uses": [
     "Module:Color template",
@@ -12259,11 +12241,11 @@
     "Mechanics"
    ],
    "file": "articles/Bubble",
-   "html_revid": 447604,
+   "html_revid": 452332,
    "ns": 0,
-   "revid": 447604,
-   "source_revid": 447604,
-   "timestamp": "2026-06-01T06:28:20Z",
+   "revid": 452332,
+   "source_revid": 452332,
+   "timestamp": "2026-12-28T05:14:25Z",
    "title": "Bubble",
    "uses": [
     "Template:Clear",
@@ -12342,11 +12324,11 @@
     "Mechanics"
    ],
    "file": "articles/Sticker",
-   "html_revid": 452209,
+   "html_revid": 452346,
    "ns": 0,
-   "revid": 452209,
-   "source_revid": 452209,
-   "timestamp": "2026-12-27T19:51:33Z",
+   "revid": 452346,
+   "source_revid": 452346,
+   "timestamp": "2026-12-28T13:16:38Z",
    "title": "Sticker",
    "uses": [
     "Module:Color template",
@@ -13978,11 +13960,11 @@
     "Items"
    ],
    "file": "articles/Coconut_Belt",
-   "html_revid": 452253,
+   "html_revid": 452349,
    "ns": 0,
-   "revid": 452253,
-   "source_revid": 452253,
-   "timestamp": "2026-12-27T23:27:06Z",
+   "revid": 452349,
+   "source_revid": 452349,
+   "timestamp": "2026-12-28T14:55:40Z",
    "title": "Coconut Belt",
    "uses": [
     "Module:Color template",
@@ -15133,11 +15115,11 @@
     "Nectar Vials"
    ],
    "file": "articles/Nectar_Shower_Vial",
-   "html_revid": 444880,
+   "html_revid": 452337,
    "ns": 0,
-   "revid": 444880,
-   "source_revid": 444880,
-   "timestamp": "2026-03-03T19:06:40Z",
+   "revid": 452337,
+   "source_revid": 452337,
+   "timestamp": "2026-12-28T08:48:38Z",
    "title": "Nectar Shower Vial",
    "uses": [
     "Module:Color template",
@@ -16266,11 +16248,11 @@
     "Recent Update"
    ],
    "file": "articles/Bloom",
-   "html_revid": 448699,
+   "html_revid": 452361,
    "ns": 0,
-   "revid": 448699,
-   "source_revid": 448699,
-   "timestamp": "2026-08-18T00:12:03Z",
+   "revid": 452361,
+   "source_revid": 452361,
+   "timestamp": "2026-12-28T17:04:34Z",
    "title": "Bloom",
    "uses": [
     "Module:Color template",
@@ -16298,11 +16280,11 @@
     "Recent Update"
    ],
    "file": "articles/Bloom_Shaker",
-   "html_revid": 452283,
+   "html_revid": 452365,
    "ns": 0,
-   "revid": 452283,
-   "source_revid": 452283,
-   "timestamp": "2026-12-28T00:26:35Z",
+   "revid": 452365,
+   "source_revid": 452365,
+   "timestamp": "2026-12-28T17:23:50Z",
    "title": "Bloom Shaker",
    "uses": [
     "Module:Color template",
@@ -16417,22 +16399,28 @@
    "title": "Template:NPCNav"
   },
   "222764": {
-   "categories": [],
+   "categories": [
+    "Removed Content"
+   ],
    "file": "articles/Bee_Bear's_Catalog%2F2025",
-   "html_revid": 447518,
+   "html_revid": 452339,
    "ns": 0,
-   "revid": 447518,
-   "source_revid": 447518,
-   "timestamp": "2026-05-30T21:52:37Z",
+   "revid": 452339,
+   "source_revid": 452339,
+   "timestamp": "2026-12-28T10:31:08Z",
    "title": "Bee Bear's Catalog/2025",
    "uses": [
     "Module:Color template",
     "Module:Cost template",
     "Module:Item data",
     "Module:Item image",
+    "Module:Mbox",
     "Module:Tabber",
     "Template:Color",
     "Template:Cost",
+    "Template:MessageBox",
+    "Template:MessageBox/styles.css",
+    "Template:RemovedContent",
     "Template:Tabber"
    ]
   },
@@ -19237,11 +19225,11 @@
     "Mechanics"
    ],
    "file": "articles/Hive_Combo",
-   "html_revid": 452316,
+   "html_revid": 452376,
    "ns": 0,
-   "revid": 452316,
-   "source_revid": 452316,
-   "timestamp": "2026-12-28T03:06:14Z",
+   "revid": 452376,
+   "source_revid": 452376,
+   "timestamp": "2026-12-28T19:19:24Z",
    "title": "Hive Combo",
    "uses": [
     "Module:Color template",
@@ -19262,11 +19250,11 @@
     "Mobs"
    ],
    "file": "articles/Escaped_Ant",
-   "html_revid": 452166,
+   "html_revid": 452364,
    "ns": 0,
-   "revid": 452166,
-   "source_revid": 452166,
-   "timestamp": "2026-12-27T15:44:16Z",
+   "revid": 452364,
+   "source_revid": 452364,
+   "timestamp": "2026-12-28T17:16:11Z",
    "title": "Escaped Ant",
    "uses": [
     "Module:Color template",
@@ -19350,11 +19338,11 @@
     "Recent Update"
    ],
    "file": "articles/Anomaly",
-   "html_revid": 452325,
+   "html_revid": 452351,
    "ns": 0,
-   "revid": 452308,
-   "source_revid": 452308,
-   "timestamp": "2026-12-28T02:38:33Z",
+   "revid": 452351,
+   "source_revid": 452351,
+   "timestamp": "2026-12-28T16:01:33Z",
    "title": "Anomaly",
    "uses": [
     "Module:Color template",
@@ -19379,11 +19367,11 @@
     "Items"
    ],
    "file": "articles/Rune_Shards",
-   "html_revid": 452261,
+   "html_revid": 452378,
    "ns": 0,
-   "revid": 452261,
-   "source_revid": 452261,
-   "timestamp": "2026-12-28T00:07:24Z",
+   "revid": 452378,
+   "source_revid": 452378,
+   "timestamp": "2026-12-28T20:08:13Z",
    "title": "Rune Shards",
    "uses": [
     "Module:Color template",
@@ -19422,11 +19410,11 @@
     "Recent Update"
    ],
    "file": "articles/Sunflower_Beams",
-   "html_revid": 452323,
+   "html_revid": 452390,
    "ns": 0,
-   "revid": 452323,
-   "source_revid": 452323,
-   "timestamp": "2026-12-28T03:50:42Z",
+   "revid": 452390,
+   "source_revid": 452390,
+   "timestamp": "2026-12-28T21:02:02Z",
    "title": "Sunflower Beams",
    "uses": [
     "Module:Color template",
@@ -19450,11 +19438,11 @@
     "Locations"
    ],
    "file": "articles/Gift_Boxes%2F2026",
-   "html_revid": 452167,
+   "html_revid": 452379,
    "ns": 0,
-   "revid": 452167,
-   "source_revid": 452167,
-   "timestamp": "2026-12-27T15:45:07Z",
+   "revid": 452379,
+   "source_revid": 452379,
+   "timestamp": "2026-12-28T20:10:22Z",
    "title": "Gift Boxes/2026",
    "uses": [
     "Module:Color template",
@@ -19485,11 +19473,11 @@
     "Recent Update"
    ],
    "file": "articles/Rune",
-   "html_revid": 452256,
+   "html_revid": 452377,
    "ns": 0,
-   "revid": 452256,
-   "source_revid": 452256,
-   "timestamp": "2026-12-27T23:46:14Z",
+   "revid": 452377,
+   "source_revid": 452377,
+   "timestamp": "2026-12-28T19:42:37Z",
    "title": "Rune",
    "uses": [
     "Module:Mbox",
@@ -19521,18 +19509,25 @@
   },
   "224541": {
    "categories": [
+    "15 Bee Zone",
     "Anomalies",
     "Recent Update"
    ],
    "file": "articles/Rosebud_Brambles",
-   "html_revid": 451792,
+   "html_revid": 452355,
    "ns": 0,
-   "revid": 451792,
-   "source_revid": 451792,
-   "timestamp": "2026-12-26T23:05:46Z",
+   "revid": 452355,
+   "source_revid": 452355,
+   "timestamp": "2026-12-28T16:46:16Z",
    "title": "Rosebud Brambles",
    "uses": [
+    "Module:Color template",
+    "Module:Cost template",
+    "Module:Item data",
+    "Module:Item image",
     "Module:Mbox",
+    "Module:Tabber",
+    "Template:Cost",
     "Template:MessageBox",
     "Template:MessageBox/styles.css",
     "Template:Update"
@@ -19558,6 +19553,26 @@
    "timestamp": "2026-12-27T19:06:57Z",
    "title": "Lobs",
    "uses": []
+  },
+  "224602": {
+   "categories": [],
+   "file": "articles/Bee_Bear's_Catalog%2F2026",
+   "html_revid": 452343,
+   "ns": 0,
+   "revid": 452343,
+   "source_revid": 452343,
+   "timestamp": "2026-12-28T10:59:03Z",
+   "title": "Bee Bear's Catalog/2026",
+   "uses": [
+    "Module:Color template",
+    "Module:Cost template",
+    "Module:Item data",
+    "Module:Item image",
+    "Module:Tabber",
+    "Template:Color",
+    "Template:Cost",
+    "Template:Tabber"
+   ]
   },
   "22485": {
    "file": "categories/Gliding_Tools",
@@ -20284,11 +20299,11 @@
     "Removed Content"
    ],
    "file": "articles/Science_Bear",
-   "html_revid": 452312,
+   "html_revid": 452384,
    "ns": 0,
-   "revid": 452312,
-   "source_revid": 452312,
-   "timestamp": "2026-12-28T02:57:04Z",
+   "revid": 452384,
+   "source_revid": 452384,
+   "timestamp": "2026-12-28T20:44:40Z",
    "title": "Science Bear",
    "uses": [
     "Module:Color template",
@@ -20697,11 +20712,11 @@
     "Starter Zone"
    ],
    "file": "articles/Brown_Bear",
-   "html_revid": 451532,
+   "html_revid": 452391,
    "ns": 0,
-   "revid": 451532,
-   "source_revid": 451532,
-   "timestamp": "2026-12-25T20:52:56Z",
+   "revid": 452391,
+   "source_revid": 452391,
+   "timestamp": "2026-12-28T21:05:05Z",
    "title": "Brown Bear",
    "uses": [
     "Module:Color template",
@@ -20757,11 +20772,11 @@
     "Removed Content"
    ],
    "file": "articles/Panda_Bear",
-   "html_revid": 451537,
+   "html_revid": 452374,
    "ns": 0,
-   "revid": 451537,
-   "source_revid": 451537,
-   "timestamp": "2026-12-25T21:21:50Z",
+   "revid": 452374,
+   "source_revid": 452374,
+   "timestamp": "2026-12-28T19:12:12Z",
    "title": "Panda Bear",
    "uses": [
     "Module:Color template",
@@ -22157,9 +22172,9 @@
   "40238": {
    "file": "templates/Inventory",
    "ns": 10,
-   "revid": 452225,
-   "source_revid": 452225,
-   "timestamp": "2026-12-27T21:19:57Z",
+   "revid": 452360,
+   "source_revid": 452360,
+   "timestamp": "2026-12-28T17:01:57Z",
    "title": "Template:Inventory"
   },
   "40239": {
@@ -23971,11 +23986,11 @@
     "Items"
    ],
    "file": "articles/Egg",
-   "html_revid": 452188,
+   "html_revid": 452342,
    "ns": 0,
-   "revid": 452188,
-   "source_revid": 452188,
-   "timestamp": "2026-12-27T18:06:23Z",
+   "revid": 452342,
+   "source_revid": 452342,
+   "timestamp": "2026-12-28T10:42:42Z",
    "title": "Egg",
    "uses": [
     "Module:Color template",
@@ -24329,11 +24344,11 @@
     "Removed Content"
    ],
    "file": "articles/Onett",
-   "html_revid": 452181,
+   "html_revid": 452393,
    "ns": 0,
-   "revid": 452181,
-   "source_revid": 452181,
-   "timestamp": "2026-12-27T17:11:55Z",
+   "revid": 452393,
+   "source_revid": 452393,
+   "timestamp": "2026-12-28T21:53:46Z",
    "title": "Onett",
    "uses": [
     "Module:Color template",
@@ -24361,11 +24376,11 @@
     "Mechanics"
    ],
    "file": "articles/Mechanics",
-   "html_revid": 452211,
+   "html_revid": 452358,
    "ns": 0,
-   "revid": 452211,
-   "source_revid": 452211,
-   "timestamp": "2026-12-27T19:53:55Z",
+   "revid": 452358,
+   "source_revid": 452358,
+   "timestamp": "2026-12-28T16:51:25Z",
    "title": "Mechanics",
    "uses": [
     "Module:Tabber",
@@ -24676,6 +24691,7 @@
   },
   "54235": {
    "categories": [
+    "Article stubs",
     "Beesmas",
     "Events",
     "Inventory",
@@ -24683,11 +24699,11 @@
     "Removed Content"
    ],
    "file": "articles/Present",
-   "html_revid": 451565,
+   "html_revid": 452344,
    "ns": 0,
-   "revid": 451565,
-   "source_revid": 451565,
-   "timestamp": "2026-12-25T23:29:29Z",
+   "revid": 452344,
+   "source_revid": 452344,
+   "timestamp": "2026-12-28T12:08:31Z",
    "title": "Present",
    "uses": [
     "Module:Color template",
@@ -24703,6 +24719,7 @@
     "Present/2024 (Summer)",
     "Present/2024 (Winter)",
     "Present/2025",
+    "Present/2026",
     "Template:Accessories",
     "Template:Beequips",
     "Template:Clear",
@@ -24722,6 +24739,7 @@
     "Template:Redirect/styles.css",
     "Template:RemovedContent",
     "Template:Roundy",
+    "Template:Stub",
     "Template:Tabber",
     "Template:Tools"
    ]
@@ -24805,11 +24823,11 @@
     "Removed Content"
    ],
    "file": "articles/Bubble_Bee_Man",
-   "html_revid": 451568,
+   "html_revid": 452372,
    "ns": 0,
-   "revid": 451568,
-   "source_revid": 451568,
-   "timestamp": "2026-12-26T00:36:28Z",
+   "revid": 452372,
+   "source_revid": 452372,
+   "timestamp": "2026-12-28T18:52:35Z",
    "title": "Bubble Bee Man",
    "uses": [
     "Module:Color template",
@@ -24825,6 +24843,8 @@
     "Template:MessageBox/styles.css",
     "Template:NonBearNPC",
     "Template:QuestNav",
+    "Template:Redirect",
+    "Template:Redirect/styles.css",
     "Template:RemovedContent"
    ]
   },
@@ -25544,14 +25564,15 @@
     "Blue",
     "Locations",
     "Machines",
+    "Starter Zone",
     "Transport"
    ],
    "file": "articles/Blue_Teleporter",
-   "html_revid": 448035,
+   "html_revid": 452356,
    "ns": 0,
-   "revid": 448035,
-   "source_revid": 448035,
-   "timestamp": "2026-06-15T23:33:21Z",
+   "revid": 452356,
+   "source_revid": 452356,
+   "timestamp": "2026-12-28T16:47:49Z",
    "title": "Blue Teleporter",
    "uses": [
     "Template:Clear",

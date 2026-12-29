@@ -32,6 +32,8 @@ This type of rune spawns via player intervention. The player must have a cadet o
 
 Runes come in all the different hive combo shapes that consist of 3 bees. Each anomaly has a certain set of hive combo shapes that it can use.
 
+It is not confirmed However you can change the rune shape.
+
 ## Minigames
 
 Minigames (Also known as Anomalies) can be unlocked with a rune, It requires you to have the hive combo shape in your hive in order to activate, this consists of 3 minigames

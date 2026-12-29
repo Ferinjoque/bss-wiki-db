@@ -19,14 +19,14 @@ Escaped Ants move in a path targeting the player with a slow speed, similar to [
 {| class="article-table"
 !Guaranteed Drops list
 |-
-|{{Cost|Honey|2400}} (?) (increased by [[System Page#Honey From Tokens|Honey From Tokens]])
+|{{Cost|Honey|2400}} (?) (increased by [[System Page#Honey From Tokens|Honey From Tokens]])<br>
+{{Cost|Neonberry|1-2}}
+
 |}
 {| class="article-table"
 !Possible Drops list
 |-
 |{{Cost|Whirligig|4=0}}
-{{Cost|Neonberry|4=0}}
-
 |}
 
 

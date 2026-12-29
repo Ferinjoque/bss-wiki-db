@@ -3,7 +3,7 @@
 [[File:Rune.png|thumb|A rune.]]
 '''Runes''' are markings that appear on walls of certain [[fields]] and start [[Anomaly|anomalies]]. They were added in the [[Updates|2026-12-25]] update. Once they appear, they can be activated by having certain [[Hive Combos|hive combos]].  They spawn every hour and disappear after being left alone for 15 minutes.
 
-Runes come in different shapes, and can only be activated if it matches one of the hive combos currently in the player's hive. If fulfilled, walking up to the rune will prompt a request to change the shape or start the anomaly.
+Runes come in different shapes, and can only be activated if it matches one of the hive combos currently in the player's hive. If fulfilled, walking up to the rune will prompt a request to change the shape or start the anomaly. 
 
 Runes can spawn in 3 different locations: on the wall next to the [[Sunflower Field]], on the wall next to the [[Bamboo Field]], and on the right wall of the [[Red HQ]] or sand textured wall next to the [[Rose Field]].
 
@@ -21,6 +21,7 @@ This type of rune spawns via player intervention. The player must have a '''cade
 == Shapes ==
 '''Runes''' come in all the different hive combo shapes that consist of '''3''' [[bees]]. Each anomaly has a certain set of hive combo shapes that it can use.
  <!-- Each anomaly has rune shapes that are exclusive to it. They need to be documented -->
+It is not confirmed However you can change the rune shape.
 == Minigames ==
 Minigames (Also known as [[Anomaly|Anomalies]]) can be unlocked with a rune, It requires you to have the hive combo shape in your hive in order to activate, this consists of 3 minigames 
 

@@ -1,4 +1,3 @@
-{{RemovedContent}}
 __NOTOC__
 {{Redirect|This article is about the gifts given to NPCs. Not to be confused with [[Ornament Presents]] and [[Gift Boxes]].}}
 {{Consumables
@@ -14,14 +13,15 @@ To give a present, the player needs to talk to an NPC of their choice. When inte
 
 <!-- To edit a previous year, place the year after the link (e.g. /2020)-->
 {{Tabber
-|2025|{{:Present/2025}}
-|2024 (Winter)|{{:Present/2024 (Winter)}}
-|2024 (Summer)|{{:Present/2024 (Summer)}}
-|2022|{{:Present/2022}}
-|2021|{{:Present/2021}}
-|2020|{{:Present/2020}}
-|2018|{{:Present/2018}}
-|2026}}
+|2026|{{/2026}}
+|2025|{{/2025}}
+|2024 (Winter)|{{/2024 (Winter)}}
+|2024 (Summer)|{{/2024 (Summer)}}
+|2022|{{/2022}}
+|2021|{{/2021}}
+|2020|{{/2020}}
+|2018|{{/2018}}
+}}
 
 ==Trivia == 
 *During Beesmas 2021, players who had given a present to [[Honey Bee (NPC)|Honey Bee]] before 2022-01-06 would be refunded with their present due to a bug with the Bag of Honey Ornament's boost.

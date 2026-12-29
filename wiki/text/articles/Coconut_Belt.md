@@ -109,8 +109,7 @@ A player equipping a Coconut Belt.
   - [Neonberry] 1,710 Neonberries
   - [Royal Jelly] 374,160 Royal Jellies or 374B Honey
   - 1,170 Magic Beans or 23,400 Tickets
-- The buff used to give between x1.1 to x1.5 Pollen and +1% to +50% Pollen, but it has been changed to only include between x1.2 to x2 Pollen. However, the passive description in-game remains unchanged.
-- Unique Instant Conversion buff actually starts at +25%, not +10% like it states in-game.
+- The buff used to give between x1.1 to x1.5 Pollen and +1% to +50% Pollen, but it has been changed to only include between x1.2 to x2 Pollen.
 - The blue circle doesn't work properly and even if the player catches within it, the coconut will fall onto another player's field instead of staying.
 
 Items

@@ -41,6 +41,7 @@ Red Extracts, Blue Extracts, Glues, Oils, Tropical Drinks, Purple Potions, and E
   - Dapper Bear's "More Than Myth" (#15) gives 1 Super Smoothie and other items.
   - Science Bear's "Corrupting The Glitched Drive" gives 1 Super Smoothie and other items.
 - Buying 50 of them from Bee Bear Catalog Shop for 500 Gingerbread Bears
+- As a rare drop from a Festive Planter
 
 ### Outdated Ways
 

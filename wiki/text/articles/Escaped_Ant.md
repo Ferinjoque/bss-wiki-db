@@ -28,11 +28,11 @@ Guaranteed Drops list
 
 2,400 Honey (?) (increased by Honey From Tokens)
 
+[Neonberry] 1-2 Neonberries
+
 Possible Drops list
 
 Whirligig
-
-Neonberry
 
 ## Strategies
 

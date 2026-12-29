@@ -1,5 +1,7 @@
 Coconut Dispenser
 
+The Coconut Dispenser
+
 Information
 
 - Usage: Obtaining [Coconut] Coconuts
@@ -12,7 +14,13 @@ Information
 
 The Coconut Dispenser is a dispenser located on the right side of the Coconut Cave. The player will need to defeat the Coconut Crab to gain access to it, similar to the rest of the content in the Coconut Cave.
 
-The dispenser has a cooldown of 4 hours. When used, the player will receive a certain number of coconuts, based on the quality of their Coconut Badge. They will also be granted a x1 Coconut Field Boost. This remains static, meaning the Coconut Badge will not affect the field boost multiplier.
+## Usage
+
+This dispenser is primarily used as a secondary source of Coconuts as well as a reliable way to get a Field Boost on the Coconut Field without the use of Glitter.
+
+### Coconuts
+
+The dispenser has a cooldown of 4 hours. When used, the player will receive a certain number of coconuts, based on the quality of their Coconut Badge.
 
 | Badge Tier | Coconuts |
 | --- | --- |
@@ -23,7 +31,26 @@ The dispenser has a cooldown of 4 hours. When used, the player will receive a ce
 | [BCM] Master | 12 |
 | [BCG] Grandmaster | 15 |
 
-There is a secret entrance that leads to a tunnel that can be entered by jumping on top of the dispenser and into a small portion of the wall. Inside the tunnel, there are 3 tokens that grant 5 tickets, 5 jelly beans, and 1 enzyme each.
+### Field Boost
+
+After the player gets a Cadet+ coconut badge, they will be eligible for a coconut field boost.
+
+| Badge Tier | Coconuts | Coconut Field Boost |
+| --- | --- | --- |
+| Junior | 3 | None |
+| [BCC] Cadet | 5 | x1 |
+| [BCH] Hotshot | 7 | x1 |
+| [BCA] Ace | 10 | x1 |
+| [BCM] Master | 12 | x1 |
+| [BCG] Grandmaster | 15 | x1 |
+
+## Tokens
+
+There is also a secret entrance that leads to a tunnel that can be entered by jumping on top of the dispenser and into a small portion of the wall. Inside the tunnel, there are 3 tokens that grant 5 tickets, 5 jelly beans, and 1 enzyme each.
+
+## Gallery
+
+The Coconut Dispenser as seen in the Coconut Cave.
 
 ## Trivia
 
@@ -34,12 +61,3 @@ There is a secret entrance that leads to a tunnel that can be entered by jumping
 - This is the only dispenser that gives a different message after using: "Earn coconut badges to receive more coconuts!"
 - This and the Glue Dispenser are the only dispensers to give more items based on the rank of a badge.
 - The amount of field boost applied to the coconut field is shown in this chart:
-
-| Badge Tier | Coconuts | Coconut Field Boost |
-| --- | --- | --- |
-| Junior | 3 | None |
-| [BCC] Cadet | 5 | x1 |
-| [BCH] Hotshot | 7 | x1 |
-| [BCA] Ace | 10 | x1 |
-| [BCM] Master | 12 | x1 |
-| [BCG] Grandmaster | 15 | x1 |

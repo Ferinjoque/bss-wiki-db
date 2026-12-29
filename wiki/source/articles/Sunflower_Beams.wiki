@@ -9,12 +9,12 @@ There are 3 Sunflower Beams that will illuminate in the Sunflower Field. Two of 
 *Search Phase: The Red Beams will search for a player slowly and randomly throughout Sunflower Field.
 *Locked-In Phase: If the Red Beams detects the player, they will follow the player slowly.
 *Quick Search Phase: After a while whether they have managed to detect a player or not. They will go into a phase where they will swiftly search the Sunflower Field, dealing massive damage along the way. During this phase, they will not lock in any players that are struck by the beams.
-*Fourth Beam: After leveling up the beams to 13, a fourth beam gets released. Slowly following any player nearby.
+*Fourth Beam: After leveling up the beams to 12, a fourth beam gets released. Slowly following any player nearby.
 
 ==Rewards==
 {| class="article-table"
-|{{Cost|Bitterberry}}<br>{{Cost|Sunflower Seed}}<br>{{Cost|Oil}}<br>{{Cost|Glitter}}<br>{{Cost|Soft Wax}}<br>
-{{Cost|Slot-Swapper}}<br>{{Cost|Bloom Shaker}}
+!{{Cost|Bitterberry}}<br>{{Cost|Sunflower Seed}}<br>{{Cost|Oil}}<br>{{Cost|Glitter}}<br>{{Cost|Soft Wax}}<br>
+{{Cost|Slot-Swapper}}<br>{{Cost|Bloom Shaker}}<br>{{Cost|Swirled Wax|||0}} (Very Rare)<br>{{Cost|Ticket Voucher}} (Extremely Rare)
 |}
 
 == Rank rewards ==
@@ -27,21 +27,16 @@ After obtaining [[Badges|Hive Combo Hotshot]], a Ranked mode is unlocked availab
 |TBA
 |-
 |2
-|1 [[Slot-Swapper]]
-1 [[Oil]]
-3 [[Soft Wax|Soft Waxes]]
+|{{Cost|Slot-Swapper|1}}, {{Cost|Oil|1}}, {{Cost|Soft Wax|3}}
 |-
 |3
-|1 [[Slot-Swapper]] 1 [[Oil]]
-3 [[Jelly Beans|Jelly beans]]
+|{{Cost|Slot-Swapper|1}}, {{Cost|Oil|1}}, {{Cost|Jelly Beans|3}}
 |-
 |4
-|1 [[Slot-Swapper]] 1 [[Oil]] 
-1 [[Magic Bean]]
+|{{Cost|Slot-Swapper|1}}, {{Cost|Oil|1}}, {{Cost|Magic Bean|1}}
 |-
 |5
-|1 [[Slot-Swapper]] 1 [[Oil]]
-1 [[Egg|Silver egg]]
+|{{Cost|Slot-Swapper|1}}, {{Cost|Oil|1}}, {{Cost|Silver Egg|1}}
 |}
 
 == Gallery ==

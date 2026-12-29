@@ -1,7 +1,3 @@
-This piece of content goes bye bye.
-
-The following content has been removed from the game. The contents below may be archival, but feel free to edit below.
-
 Snowbear
 
 - Location: Spider Field
@@ -76,6 +72,22 @@ From level 10, every time the Snowbear levels up it gets +5,000 health.
   - Type 3 drop: Scattered Snowflakes: Can be collected for all players, these drop scales with the Snowbear's level. It has the same conditions and damage requirements as the Damage Rings.
 
 Guaranteed drops per kill of specific levels:
+
+**2026**
+
+| Reward | Level |
+| --- | --- |
+| 3 Soft Waxes | 3 |
+| 3 Ant Passes | 4 |
+| TBA | 5 |
+| TBA | 7 |
+| TBA | 10 |
+| TBA | 11 |
+| TBA | 13 |
+| TBA | 15 |
+| TBA | 17 |
+| TBA | 18 |
+| TBA | 20 |
 
 **2025**
 

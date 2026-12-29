@@ -20,14 +20,16 @@ When one is used, a message pops up saying
 
 - As a stack reward for adding certain stickers to the Sticker Stack:
   - The Offline Voucher rewards 1 Nectar Shower Vial.
-- Purchasing the Season's Sharing Bundle from Bee Bear's Catalog for 600 Snowflakes and 60 Gingerbread Bears grants 1 Nectar Shower Vial and other items.
-- Purchasing the Feelin' Festive Pack for 800 Robux grants 5 Nectar Shower Vials and other items.
+- Purchasing the Winter Princess Pack from Bee Bear's Catalog for 3,000 Snowflakes grants 1 Nectar Shower Vial and other items.
+- Purchasing the Merry Mythic Megabundle for 4,500 Robux grants 10 Nectar Shower Vials and other items.
 - Completing Spirit Bear's Galentine Shrine quest in Beesmas 2025 rewards 1 Nectar Shower Vial and other items.
 - Completing Dapper Bear's Sticker Style quest rewards 1 Nectar Shower Vial and other items.
 
 ### Outdated Ways
 
 - Purchasing the Royal Winter Wonder Haul (Expired April 30, 2025) for 4,500 Robux granted 10 Nectar Shower Vials and other items.
+- Purchasing the Feelin' Festive Pack (Expiry TBD) for 800 Robux grants 5 Nectar Shower Vials and other items.
+- Purchasing the Season's Sharing Bundle from Bee Bear's Catalog (Expiry TBD) for 600 Snowflakes and 60 Gingerbread Bears grants 1 Nectar Shower Vial and other items.
 - Completing Bee Bear's "Cheering Up Gloomy Cub (4/5): Material Things?" rewarded 3 Nectar Shower Vials.
 - Completing Bubble Bee Man's "BBM's Naughty List" during Winter Beesmas 2024 rewarded 7 Nectar Shower Vials.
 - Purchasing the Cyber Monday Mythic Pack for 1,000 Robux granted 5 Nectar Shower Vials and other items.

@@ -14,3 +14,4 @@ To activate the Blue Teleporter, the player must walk onto the white teleport pa
 [[Category:Locations]]
 [[Category:Machines]]
 [[Category:Blue]]
+[[Category:Starter Zone]]

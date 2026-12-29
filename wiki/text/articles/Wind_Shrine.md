@@ -312,7 +312,7 @@ The Galentine Shrine's appearance.
 
 The Blessing icon.
 
-The Galentine Shrine can be obtained after the player completes Spirit Bear's Beesmas 2020, 2021, 2022, 2024 and 2025 quests. It is the Wind Shrine decorated specifically for Galentine’s Day. There are five hearts, a large red bow on the top, and a smaller white bow between two hearts. The Wind Shrine's two 'pillars' are also coated in pink paint.
+The Galentine Shrine can be obtained after the player completes Spirit Bear's Beesmas 2020, 2021, 2022, 2024, 2025 and 2026 quests. It is the Wind Shrine decorated specifically for Galentine’s Day. There are five hearts, a large red bow on the top, and a smaller white bow between two hearts. The Wind Shrine's two 'pillars' are also coated in pink paint.
 
 If the player donates Strawberries, there is a chance for the player to receive several rewards and the Galentine's Blessing buff which lasts for 2 days. The odds for a successful donation starts at 1% at 1 Strawberry, and scales linearly with the number of Strawberries donated in that single donation, up to 50,000 where it is guaranteed.[1] The player can only receive the rewards once.
 

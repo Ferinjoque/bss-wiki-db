@@ -122,6 +122,8 @@ https://bee-swarm-simulator.fandom.com/wiki/File:PetalCollect.wav
 
 https://bee-swarm-simulator.fandom.com/wiki/File:BloomSpawn.wav
 
+https://bee-swarm-simulator.fandom.com/wiki/File:PetalSwish.ogg
+
 ## Gallery
 
 Petals' rarities based on fields.

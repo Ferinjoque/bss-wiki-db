@@ -458,9 +458,9 @@ Collecting excess Seeker Stickers will only give the same message as if the requ
 
 One of the following sounds can play when collecting a sticker:
 
-https://bee-swarm-simulator.fandom.com/wiki/File:Stickerspawn1_Audio.ogghttps://bee-swarm-simulator.fandom.com/wiki/File:Stickerspawn2_Audio.ogghttps://bee-swarm-simulator.fandom.com/wiki/File:Stickerspawn3_Audio.ogg
+http://bee-swarm-simulator.fandom.com/wiki/File:Stickerspawn1_Audio.ogghttp://bee-swarm-simulator.fandom.com/wiki/File:Stickerspawn2_Audio.ogghttp://bee-swarm-simulator.fandom.com/wiki/File:Stickerspawn3_Audio.ogg
 
-https://bee-swarm-simulator.fandom.com/wiki/File:Stickerspawn4_Audio.ogghttps://bee-swarm-simulator.fandom.com/wiki/File:Stickerspawn5_Audio.ogghttps://bee-swarm-simulator.fandom.com/wiki/File:Stickerspawn6_Audio.ogg
+http://bee-swarm-simulator.fandom.com/wiki/File:Stickerspawn4_Audio.ogghttp://bee-swarm-simulator.fandom.com/wiki/File:Stickerspawn5_Audio.ogghttp://bee-swarm-simulator.fandom.com/wiki/File:Stickerspawn6_Audio.ogg
 
 ### Hidden Stickers Locations
 
@@ -686,7 +686,7 @@ Obtaining a Bear Bee Offer Sticker by feeding Bear Bee a Star Treat.
   - When redeeming this voucher, this message will show up: / "Redeem the Voucher? This will allow Planters, the Blender, and the Gingerbread House to progress while offline (up to 24 hours at a time)."
   - Upon redeeming this voucher, this message in chat will show up: / [Planters, Blender, and Gingerbread House may progress offline!]
 - The existence of a Flying Windy Bee sticker is hinted through Spirit Bear's Beesmas 2024 present dialogue.
-- The username of a player will appear in a different font on their hive if that user has the Wavy Festive Hive Skin, Wavy Doodle Hive Skin, or Icy Crowned Hive Skin equipped.
+- The username of a player will appear in a different font on their hive if that user has the Wavy Festive Hive Skin, Wavy Doodle Hive Skin, Icy Crowned Hive Skin or Hex Trim Hive Skin equipped.
 - Although there are 291 stickable Stickers to stick in the Sticker Stack, only 289 appear in the Sticker Index when stuck; with the two hidden stickers being the Play Button and the Chat Gamer Icon stickers.
 - The Yellow Walking Wiggly Person Sticker can't spawn on the Mushroom Field. / Onett confirming it won't spawn in the Mushroom Field.
   - This is likely due to the stems possibly obstructing the selected flower.
