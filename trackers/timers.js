@@ -21,7 +21,7 @@ const every = m => m === 60 ? "Every hour" : m === 1440 ? "Every day" : `Every $
 const rhythm = (s, x) => x.kind === "boost" ? `Boost lasts ${span(wait(s, x))}` : x.kind === "shop" ? `Restocks ${every(x.min).toLowerCase()}` : every(Math.round(wait(s, x) / 6e4));
 const dayClock = (at, t) => `${new Date(at).toDateString() === new Date(t).toDateString() ? "" : new Date(at).toLocaleDateString("en", { weekday: "short" }) + " "}${clock(at)}`;
 const TIMER_VIEWS = [["all", "Timers"], ["pick", "Choose what to track"]];
-let setting = null;
+let setting = null, reminding = false;
 const timers = {
   id: "timers", name: "Timers", key: "bss-timers",
   fresh: () => ({ v: 1, back: {}, hide: ["werewolf", "spider", "mantis", "scorpion", "treat", "honeyd", "strawberry"], vicious: false }),
@@ -31,7 +31,7 @@ const timers = {
     return { v: 1, back: Object.fromEntries(ids.filter(i => Number.isFinite(s.back[i])).map(i => [i, s.back[i]])), hide: s.hide.filter(i => ids.includes(i)), vicious: !!s.vicious };
   },
   list: s => ALL_TIMERS.filter(x => !s.hide.includes(x.id) && (!MACHINE_QUEST[x.id] || store.beesmas.done.includes(MACHINE_QUEST[x.id]))),
-  leave() { setting = null; },
+  leave() { setting = null; reminding = false; },
   badge(s, t) { return this.list(s).filter(x => x.kind !== "hour" && s.back[x.id] && s.back[x.id] <= t).length; },
   view(s, t) {
     const list = this.list(s), ready = list.filter(x => backAt(s, x, t) <= t), waiting = list.filter(x => backAt(s, x, t) > t).sort((a, b) => backAt(s, a, t) - backAt(s, b, t));
@@ -47,15 +47,16 @@ const timers = {
     return `<section class="now"><div class="head"><div><h1>${ready.length ? `${ready.length} thing${ready.length === 1 ? "" : "s"} ready` : "Nothing ready yet"}</h1><p class="sub">${now === "all" ? "Press Done after you use one in the game. Set time is for one that is already on cooldown." : "Tick what you use in the game. The rest stays off your list and out of the count."}</p></div>${tabs("timers", TIMER_VIEWS, "Show")}</div>
       ${now === "pick" ? `<div class="owned"><label><input type="checkbox" data-vicious="1"${s.vicious ? " checked" : ""}>I have a Gifted Vicious Bee, mobs return 15% faster</label></div>
       ${TIMERS.map(([g, xs]) => `<h3 class="when">${g}</h3><div class="owned">${xs.map(([id, name]) => `<label><input type="checkbox" data-track="${id}"${s.hide.includes(id) ? "" : " checked"}>${name}</label>`).join("")}</div>`).join("")}` : `
-      ${groups.size ? `<div class="groups">${sides.map(side => `<div>${side.map(([g, xs]) => `<h3 class="when">${g}</h3><ul class="panel rows">${xs.map(row).join("")}</ul>`).join("")}</div>`).join("")}</div>` : ""}
-      ${waiting.length ? `<h2${groups.size ? ' class="next"' : ""}>Coming back</h2><ul class="soon">${waiting.map(x => `<li class="panel"><span class="what"><b>${x.name}</b><small>${x.kind === "hour" ? "On the hour" : `Around ${dayClock(backAt(s, x, t), t)}`}</small></span>
-          <span class="btns"><b class="time" data-left="${backAt(s, x, t)}">${span(backAt(s, x, t) - t)}</b>${x.kind === "hour" ? "" : `<button class="link" data-act="now" data-id="${x.id}">Ready now</button>`}</span></li>`).join("")}</ul>` : ""}
+      ${groups.size ? `<h2 class="sr">Ready</h2><div class="groups">${sides.map(side => `<div>${side.map(([g, xs]) => `<h3 class="when">${g}</h3><ul class="panel rows">${xs.map(row).join("")}</ul>`).join("")}</div>`).join("")}</div>` : ""}
+      ${waiting.length ? `<div class="head back-head${groups.size ? " next" : ""}"><h2>Coming back</h2><button class="tog" data-act="reminding" aria-pressed="${reminding}">Phone reminders</button></div>${reminding ? `<p class="sub">${REMIND_HELP}</p>` : ""}<ul class="soon">${waiting.map(x => `<li class="panel"><span class="what"><b>${x.name}</b><small>${x.kind === "hour" ? "On the hour" : `Around ${dayClock(backAt(s, x, t), t)}`}</small></span>
+          ${reminding && x.kind !== "hour" ? `<span class="btns">${remindButtons(`${x.name} is ready`, backAt(s, x, t))}</span></li>` : `<span class="btns"><b class="time" data-left="${backAt(s, x, t)}">${span(backAt(s, x, t) - t)}</b>${x.kind === "hour" ? "" : `<button class="link" data-act="now" data-id="${x.id}">Ready now</button>`}</span></li>`}`).join("")}</ul>` : ""}
       ${locked ? `<p class="sub note">${locked} Beesmas machine${locked === 1 ? "" : "s"} will show up as you finish quests in Beesmas.</p>` : ""}`}</section>`;
   },
   act(s, d, t, change) {
     const x = ALL_TIMERS.find(y => y.id === d.id);
     if (d.act === "done") change(`${x.name} is back in ${span(doneUntil(s, x, t) - t)}.`, () => { s.back[x.id] = doneUntil(s, x, t); });
     if (d.act === "now") change(`${x.name} is ready.`, () => { s.back[x.id] = t; });
+    if (d.act === "reminding") { reminding = !reminding; change("", () => {}); }
     if (d.act === "setting") { setting = x?.id ?? null; change("", () => {}); $("left")?.focus(); }
     if (d.act === "setleft") {
       const text = $("left").value.trim(), m = text.match(/^(?:(\d{1,3}):)?(\d{1,4})$/), min = m ? (+m[1] || 0) * 60 + +m[2] : 0;

@@ -31,11 +31,13 @@ Open [ferinjoque.github.io/bss-wiki-db](https://ferinjoque.github.io/bss-wiki-db
 | Tab | What it answers |
 | --- | --- |
 | Planters | Which planter goes in which field next, and when to harvest it |
-| Timers | What is ready to use, and when each boss, dispenser and booster comes back |
+| Timers | What is ready to use, when the rest comes back, and a calendar reminder for your phone |
 | Beesmas | Which quests, gift boxes and Presents of the 2026 winter event are left |
 | Stickers | Which of the 293 stickers you own, and which egg prints the ones you lack |
-| Crafting | What you still need for the seven most expensive items |
+| Crafting | What you still need for the seven most expensive items, and what you can spend without touching it |
 | Beequips | How often a reroll beats the beequip you have, and which wax to use next |
+| Robo Bear | What to buy, lock, reroll or save during a Robo Bear Challenge, and which bee to take, from the offers you see, your quest and your bees |
+| Luck | How your waxes and Puffshrooms compare with the real odds |
 | News | Which prices, rewards and items changed in the game |
 
 <table>
@@ -154,7 +156,7 @@ It gets four tools, which search, open an article, find combos and review the hi
 
 | Path | Content |
 | --- | --- |
-| `trackers` | The seven tabs, in plain HTML and JavaScript with no build step |
+| `trackers` | The nine tabs, in plain HTML and JavaScript with no build step |
 | `wiki/text` | Articles as Markdown, with their tables as JSON next to them |
 | `wiki/source` | Original wikitext of articles, templates, categories and Lua modules |
 | `wiki/index.json` | Revision, last edit and categories of every page |

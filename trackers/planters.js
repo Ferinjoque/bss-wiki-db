@@ -164,7 +164,8 @@ function plotView(s, p, i, pick, t, fresh) {
       <select aria-label="Field" id="sf">${options(Object.keys(NECTAR).filter(x => !s.plots.some(q => q?.field === x)), chosen.sf || pick.field, fullName)}</select>${btn("custom", "Planted this one")}</div>` : ""}`;
   } else if (!done) {
     line = `<p class="big" data-left="${p.ready}">${span(p.ready - t)}</p><p class="sub">${p.planter} Planter, ready around ${clock(p.ready)}</p>`;
-    acts = `<div class="pair">${btn("grown", "It's ready now", "link")}${btn("early", "Picked up early", "link")}</div>`;
+    acts = `<div class="pair">${btn("grown", "It's ready now", "link")}${btn("early", "Picked up early", "link")}</div><button class="link" data-act="nudge" data-i="${i}" aria-expanded="${nudging === i}">Remind me</button>
+      ${nudging === i ? `<div class="pick"><p class="btns middle">${remindButtons(`${fullName(p.field)} planter is ready`, p.ready)}</p><p class="sub">${REMIND_HELP}</p></div>` : ""}`;
   } else {
     line = `<p class="sub">${p.planter} Planter, fully grown</p>`;
     acts = j.days ? btn("yes", `Got the ${item}`, "main") + btn("no", `No ${item} this time`)
@@ -191,12 +192,12 @@ function spotsView(s, t) {
   return Object.keys(PLANTERS).filter(p => s.owned.includes(p)).map(p => `<tr><th scope="row"><span>${pot(p, 34)}${p}</span></th>${[["caustic", "Caustic Wax"], ["swirled", "Swirled Wax"], ["other", "Loaded Dice"]].map(([k, name]) =>
     `<td data-label="${name}"><div class="spots">${JOBS.filter(j => j.planter === p && j.wax === k).map(spot).join("")}</div></td>`).join("")}</tr>`).join("");
 }
-let choosing = null, planted = [], chosen = {};
+let choosing = null, nudging = null, planted = [], chosen = {};
 
 const PLANTER_VIEWS = [["week", "Week"], ["drops", "Monthly drops"], ["own", "My planters"]];
 const planters = {
   id: "planters", name: "Planters", key: "bss-planters", fresh, read: readBackup,
-  leave() { choosing = null; chosen = {}; },
+  leave() { choosing = null; nudging = null; chosen = {}; },
   badge: (s, t) => s.plots.filter(p => p && t >= p.ready).length,
   view(s, t) {
     const [title, help] = headline(s, t), picks = suggest(s, t, s.pace), now = viewOf("planters", PLANTER_VIEWS), just = planted; planted = [];
@@ -215,18 +216,20 @@ const planters = {
   },
   act(s, d, t, change) {
     const i = +d.i, p = s.plots[i], j = JOBS.find(x => x.id === d.id), name = f => fullName(f);
+    const count = got => luck.harvest(p.planter, currentJob(s, p.planter, p.field, t).drop === "Chance of Caustic Wax", got === "lucky");
     const put = (planter, f) => change(`${planter} planted in ${name(f)}.`, () => { plant(s, i, planter, f, t); planted = [i]; choosing = null; chosen = {}; });
     ({
       pace: () => change("", () => { s.pace = d.v; s.skip = []; }),
       skip: () => change("", () => { s.skip.push(d.id); choosing = null; }),
       choose: () => { chosen = {}; choosing = choosing === i ? null : i; change("", () => {}); },
+      nudge: () => { nudging = nudging === i ? null : i; change("", () => {}); },
       plant: () => put(...d.id.split("|")),
       custom: () => { const a = document.getElementById("sp").value, f = document.getElementById("sf").value; if (a && f) put(a, f); },
       grown: () => change(`${name(p.field)} is ready.`, () => { p.ready = t; }),
       early: () => change(`Removed from ${name(p.field)}.`, () => harvest(s, i, "early", t)),
-      yes: () => change(`${name(p.field)} harvested.`, () => harvest(s, i, "yes", t)),
-      lucky: () => change(`${name(p.field)} harvested, wax added.`, () => harvest(s, i, "lucky", t)),
-      no: () => change(`${name(p.field)} will come up again in 7 days.`, () => harvest(s, i, "no", t)),
+      yes: () => change(`${name(p.field)} harvested.`, () => { count("yes"); harvest(s, i, "yes", t); }),
+      lucky: () => change(`${name(p.field)} harvested, wax added.`, () => { count("lucky"); harvest(s, i, "lucky", t); }),
+      no: () => change(`${name(p.field)} will come up again in 7 days.`, () => { count("no"); harvest(s, i, "no", t); }),
       less: () => change("", () => { s.stock[d.k][0] = Math.max(0, s.stock[d.k][0] - 1); }),
       more: () => change("", () => { s.stock[d.k][0]++; }),
       spot: () => isReady(s, j, t)

@@ -3,7 +3,7 @@ import re
 import sys
 from pathlib import Path
 
-from bss import beequips, changes, check, combos, db, fetch, guides, layout, player
+from bss import beequips, changes, check, combos, db, fetch, guides, layout, player, robo
 
 
 def find_page(con, name):
@@ -128,6 +128,7 @@ def cmd_sql(con, a):
 
 def write_trackers():
     beequips.write()
+    robo.write()
     changes.write()
 
 

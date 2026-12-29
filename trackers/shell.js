@@ -2,7 +2,7 @@
 // in index.html and list it here. It needs: id, name, key, fresh(), read(text), badge(state, now),
 // view(state, now), act(state, data, now, change) and input(state, element, change).
 // leave() is optional and runs when the tab is left.
-const TRACKERS = [planters, timers, beesmas, stickers, crafting, beequips, news];
+const TRACKERS = [planters, timers, beesmas, stickers, crafting, beequips, robo, luck, news];
 const $ = id => document.getElementById(id), store = {};
 let tracker = TRACKERS[0], before = null, timer, shown = "", pressing = false, owed = false, leaving = false, typing = false, soon, written = "";
 
@@ -151,7 +151,8 @@ document.addEventListener("click", async e => {
     try { s = readAll($("backup").value); } catch { $("note").textContent = "This text is not a tracker backup."; return; }
     written = $("backup").value;
     change("Backup restored.", () => Object.assign(store, s));
-  } else if (d.act === "view") {
+  } else if (d.act === "calfile") saveEvent(d.name, +d.at);
+  else if (d.act === "view") {
     const all = [...button.parentElement.children], way = Math.sign(all.indexOf(button) - all.findIndex(x => x.ariaPressed === "true"));
     views[d.k] = d.v; draw("view", way);
   }

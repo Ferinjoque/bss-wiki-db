@@ -14,6 +14,18 @@ function groupBy(list, key) {
   list.forEach(x => { const k = key(x); if (groups.has(k)) groups.get(k).push(x); else groups.set(k, [x]); });
   return groups;
 }
+// A reminder is a calendar event, so the phone alerts even with this page closed.
+const stamp = at => new Date(at).toISOString().replace(/[-:]|\.\d+/g, "");
+const googleEvent = (name, at) => `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(name)}&dates=${stamp(at)}/${stamp(at + 6e5)}`;
+const fileEvent = (name, at, now) => ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Hive Almanac//EN", "BEGIN:VEVENT", `UID:${stamp(now)}-${name.replace(/\W+/g, "-")}@hive-almanac`, `DTSTAMP:${stamp(now)}`,
+  `DTSTART:${stamp(at)}`, `DTEND:${stamp(at + 6e5)}`, `SUMMARY:${name.replace(/[\\,;]/g, "\\$&")}`, "BEGIN:VALARM", "ACTION:DISPLAY", `DESCRIPTION:${name.replace(/[\\,;]/g, "\\$&")}`, "TRIGGER:PT0S", "END:VALARM", "END:VEVENT", "END:VCALENDAR", ""].join("\r\n");
+function saveEvent(name, at) {
+  const a = document.createElement("a"), url = URL.createObjectURL(new Blob([fileEvent(name, at, Date.now())], { type: "text/calendar" }));
+  a.href = url; a.download = `${name}.ics`; a.click();
+  setTimeout(() => URL.revokeObjectURL(url), 6e4);
+}
+const remindButtons = (name, at) => `<a class="button" href="${googleEvent(name, at).replace(/&/g, "&amp;")}" target="_blank" rel="noopener noreferrer" aria-label="${name}, add to Google Calendar">Google</a><button data-act="calfile" data-name="${name}" data-at="${at}" aria-label="${name}, save a calendar file">File</button>`;
+const REMIND_HELP = "Google opens your calendar and alerts at its usual notice, often 30 minutes early. File works with iPhone and other calendars, and alerts on time.";
 let pinned = {};
 // Keeps a sorted list in the order it had when its tab was opened, so nothing jumps away when pressed.
 function settle(name, key, list, id) {

@@ -88,9 +88,8 @@ const beequips = {
   badge: () => 0,
   view(s) {
     const b = s.list.find(x => x.id === s.open), r = b && verdict(b, true), c = b && check(b);
-    const say = r && advice(b, r);
     const add = `<div class="egg"><select id="add" aria-label="Beequip to add"><option value="">Choose a beequip</option>${options(Object.keys(BEEQUIPS), "")}</select><button class="main" data-act="add">Add</button></div>`;
-    const plan = b && viewOf("beequips", BEEQUIP_VIEWS) === "plan";
+    const plan = b && viewOf("beequips", BEEQUIP_VIEWS) === "plan", say = r && (plan && this.headline(s, b) || advice(b, r));
     return `<section class="now"><div class="head"><div data-part="say" aria-live="polite"><h1>${!b ? "Is your beequip any good?" : r && !c.empty.length ? say[0] : `Fill in your ${b.name}`}</h1>
         <p class="sub">${!b ? "Add one with the numbers the game shows. You get its odds against a reroll and the best wax to use next." : r && !c.empty.length ? `${b.name}, ${b.stars} star${b.stars === 1 ? "" : "s"}. A Swirled Wax gives a better one ${per100(r.better)} time${per100(r.better) === "1" ? "" : "s"} in 100.`
           : Object.keys(c.wrong).length ? "A number does not fit these waxes." : c.empty.length ? `${c.empty.length} number${c.empty.length === 1 ? "" : "s"} to go.${r ? " The odds use the ones you filled in." : ""}` : hold(b, c)[0]}</p></div>${add}</div>
@@ -125,6 +124,11 @@ const beequips = {
       <div class="owns">${Object.entries(WAX_NAMES).map(([k, name]) => `<label>${name}<input class="wide" type="number" min="0" max="9999" data-own="${k}" data-live="1" placeholder="0" value="${ownWax(k) || ""}"></label>`).join("")}</div>
       <div class="owned"><label><input type="checkbox" data-risk="1"${s.risk ? " checked" : ""}>Use Caustic, even if it destroys the beequip 75 times in 100</label></div>` : ""}</div>
       ${plan ? `<div class="stay" data-part="plan">${this.steps(s, b)}</div>` : `<div class="stay" data-part="odds">${r ? this.result(b, r, used) : `<div class="panel wait"><div>${hold(b, c).map(x => `<p>${x}</p>`).join("")}</div></div>`}</div>`}</div></section>`;
+  },
+  // The title of the plan view, so it never disagrees with the plan under it.
+  headline(s, b) {
+    const p = planFor(s, b);
+    return p && [p.met ? "Stop here, it has all you want" : p.act ? `Use a ${WAX_NAMES[p.act]} Wax next` : Object.keys(WAX_NAMES).some(k => ownWax(k) && (k !== "caustic" || s.risk)) ? "Keep your waxes" : "Add the waxes you own"];
   },
   steps(s, b) {
     const p = planFor(s, b), c = check(b), high = tooHigh(s, b).indexOf(true), wait = text => `<div class="panel wait"><div><p>${text}</p></div></div>`;
@@ -182,6 +186,7 @@ const beequips = {
       const own = d.k === "failed" ? "hard" : d.k === "broke" ? "caustic" : d.k;
       change(d.k === "broke" ? `${b.name} removed.` : d.k === "failed" ? "Hard Wax counted. The numbers stay the same." : `${WAX_NAMES[own]} Wax counted. Now type the new numbers.`, () => {
         setWax(own, ownWax(own) - 1);
+        if (own === "hard" || own === "caustic") luck.wax(own, d.k === own);
         if (d.k === "broke") { s.list = s.list.filter(x => x !== b); s.open = 0; }
         else if (d.k !== "swirled") b.wax[d.k]++;
       });

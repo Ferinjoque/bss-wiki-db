@@ -8,7 +8,7 @@ from urllib.parse import quote
 
 import pytest
 
-from bss import beequips, changes, check, cli, combos, db, fetch, guides, layout, player, render, server
+from bss import beequips, changes, check, cli, combos, db, fetch, guides, layout, player, render, robo, server
 
 KNOWN = {"Lion Bee", "Vector Bee", "Diamond Bee", "Basic Bee", "Baby Bee", "Stubborn Bee", "Demo Bee"}
 HEAD = '{| class="x"\n!Name\n!Image\n!Bees Required\n!Mutation\n!Reward\n!Bonus\n'
@@ -310,8 +310,16 @@ def test_stored_beequip_data_matches_the_wiki(tmp_path, monkeypatch):
     assert (tmp_path / "data.js").read_text(encoding="utf-8") == (fetch.ROOT / "trackers/beequips-data.js").read_text(encoding="utf-8")
 
 
+def test_stored_robo_bear_data_matches_the_wiki(tmp_path, monkeypatch):
+    monkeypatch.setattr(robo, "OUT", tmp_path / "data.js")
+    robo.write()
+    assert (tmp_path / "data.js").read_text(encoding="utf-8") == (fetch.ROOT / "trackers/robo-data.js").read_text(encoding="utf-8")
+    with pytest.raises(ValueError, match="no table of Rare"):
+        robo.read_upgrades([["Common Upgrades", [["Upgrade Name", "Cap", "Effects", ""], ["A", "1", "x", ""]]]])
+
+
 @pytest.mark.skipif(not shutil.which("node"), reason="needs Node")
-@pytest.mark.parametrize("file", ["judge", "wax-plan"])
+@pytest.mark.parametrize("file", ["judge", "wax-plan", "robo-luck"])
 def test_beequip_judge(file):
     done = subprocess.run(["node", "--test", f"tests/{file}.test.cjs"], cwd=fetch.ROOT, capture_output=True, encoding="utf-8")
     assert done.returncode == 0, done.stdout
