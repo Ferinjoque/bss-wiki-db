@@ -89,6 +89,8 @@ Put `uv run` in front of each one.
 | `bss search WORDS` | Searches every article and saved guide |
 | `bss show "Gift Boxes/2026"` | Prints one article or guide |
 | `bss recent` | Lists the articles edited last |
+| `bss changes` | Lists new rewards, prices and drops since the last snapshot |
+| `bss changes "3 days ago"` | The same since a date or a commit |
 | `bss combos "spicy bee"` | Finds combos by bee, name or bonus |
 | `bss combos --hive --missing 1` | Lists the combos your hive can make, and those one bee away |
 | `bss combos --shape "Blue Team Go!"` | Finds combos with the same shape |

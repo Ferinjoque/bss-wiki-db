@@ -6,7 +6,7 @@ from collections import Counter
 
 import pytest
 
-from bss import beequips, cli, combos, db, fetch, guides, player, render
+from bss import beequips, changes, cli, combos, db, fetch, guides, player, render
 
 KNOWN = {"Lion Bee", "Vector Bee", "Diamond Bee", "Basic Bee", "Baby Bee", "Stubborn Bee", "Demo Bee"}
 HEAD = '{| class="x"\n!Name\n!Image\n!Bees Required\n!Mutation\n!Reward\n!Bonus\n'
@@ -312,3 +312,56 @@ def test_stored_beequip_data_matches_the_wiki(tmp_path, monkeypatch):
 def test_beequip_judge():
     done = subprocess.run(["node", "--test", "tests/judge.test.cjs"], cwd=fetch.ROOT, capture_output=True, encoding="utf-8")
     assert done.returncode == 0, done.stdout
+
+
+OLD = """The following content has been removed from the game.
+
+## Drops
+
+| Level | Reward |
+| --- | --- |
+| 3 | 1 Oil / 1 Glue |
+| 4 | TBA |
+| 5 | Slot Swapper |
+
+- From a ladybug.
+
+## Trivia
+
+- Old joke.
+"""
+
+
+def test_changes_between_two_versions():
+    new = (OLD.split("\n\n", 1)[1].replace("1 Oil / 1 Glue", "[Glue] 1 Glue / 2 Oils").replace("TBA", "3 Ant Passes")
+           .replace("Slot Swapper", "Slot-Swapper").replace("| 5 |", "| 6 | |\n| 5 |").replace("Old joke", "New joke"))
+    assert changes.compare(OLD, new) == ["Marked as back in the game", "Drops: 3, reward: added 2 Oils; removed 1 Oil",
+                                         "Drops: 4, reward: TBA -> 3 Ant Passes"]
+    assert any("New joke" in x for x in changes.compare(OLD, new, everything=True))
+    assert changes.compare(OLD, OLD) == []
+
+
+def test_changes_compares_the_right_snapshots(tmp_path, monkeypatch, capsys):
+    page = tmp_path / changes.FOLDER / "Elf_Cap.md"
+    page.parent.mkdir(parents=True)
+    monkeypatch.setattr(fetch, "ROOT", tmp_path)
+
+    def commit(text, day):
+        page.write_text(text, encoding="utf-8")
+        monkeypatch.setenv("GIT_COMMITTER_DATE", f"{day}T12:00:00")
+        for args in (["add", "."], ["-c", "user.name=a", "-c", "user.email=a@b.c", "commit", "-qm", "x", "--no-gpg-sign"]):
+            subprocess.run(["git", *args], cwd=tmp_path, check=True)
+
+    subprocess.run(["git", "init", "-q"], cwd=tmp_path, check=True)
+    commit("Costs 1 Oil.", "2026-12-01")
+    with pytest.raises(SystemExit, match="only one snapshot"):
+        list(changes.report())
+    commit("Costs 2 Glue now.", "2026-12-10")
+    assert "Costs 2 Glue now." in "\n".join(changes.report())
+    commit("Sells for 9 Tickets.", "2026-12-20")
+    seen = "\n".join(changes.report("2026-12-05"))
+    assert "snapshot of 2026-12-01" in seen and "9 Tickets" in seen and "no longer says: Costs 1 Oil" in seen
+    page.write_text("Free for all.", encoding="utf-8")
+    (page.parent / "New_Hat.md").write_text("A hat of tin.", encoding="utf-8")
+    out = run(monkeypatch, capsys, "changes")
+    assert "Free for all." in out and "## New Hat" in out and "A hat of tin." in out

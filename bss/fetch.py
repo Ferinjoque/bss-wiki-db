@@ -220,5 +220,7 @@ def sync(full=False):
         names = sorted(pages[i]["title"] for i in ids if pages[i]["ns"] == 0)
         if old["pages"] and names:
             print(f"{label}: " + ", ".join(names))
+    if old["pages"] and (new or changed):
+        print("`bss changes` says what is different in them.")
     if removed:
         print("removed: " + ", ".join(sorted(p["title"] for p in removed)))

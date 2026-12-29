@@ -3,7 +3,7 @@ import re
 import sys
 from pathlib import Path
 
-from bss import beequips, combos, db, fetch, guides, player
+from bss import beequips, changes, combos, db, fetch, guides, player
 
 
 def find_page(con, name):
@@ -99,6 +99,11 @@ def cmd_report(con, a):
         print(line)
 
 
+def cmd_changes(a):
+    for line in changes.report(a.since, a.all):
+        print(line)
+
+
 def cmd_sql(con, a):
     for r in con.execute(a.query):
         print(" | ".join(str(v) for v in r))
@@ -120,6 +125,9 @@ def main():
     s.add_argument("title")
     s = sub.add_parser("recent", help="articles by last edit")
     s.add_argument("-n", "--limit", type=int, default=30)
+    s = sub.add_parser("changes", help="what is different in the articles since the last commit, or since a date")
+    s.add_argument("since", nargs="?", help='a commit or a date, like "3 days ago" or 2026-12-25')
+    s.add_argument("--all", action="store_true", help="every line, trivia included")
     s = sub.add_parser("combos", help="list hive combos, optionally against your own hive")
     s.add_argument("find", nargs="?", help="bee, combo name or bonus text")
     s.add_argument("--hive", nargs="?", const=player.FOLDER / "hive.txt",
@@ -140,6 +148,8 @@ def main():
     elif a.cmd == "build":
         db.build()
         beequips.write()
+    elif a.cmd == "changes":
+        cmd_changes(a)
     elif a.cmd == "guides":
         guides.fetch_all()
         db.build()
