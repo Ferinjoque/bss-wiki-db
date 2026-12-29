@@ -2,8 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bee Swarm trackers</title>
+<meta name="description" content="Planter, Beesmas, crafting, timer, sticker and beequip trackers for Bee Swarm Simulator. Free, no account.">
+<meta name="theme-color" content="#f5bc3c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 30'%3E%3Cpath d='M9.5 2h15L32 15l-7.5 13h-15L2 15z' fill='%23fdf36b' stroke='%23b9791c' stroke-width='3' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,6 +17,7 @@
   <nav id="nav" aria-label="Trackers"></nav>
 </div></header>
 <main class="wrap" id="view" tabindex="-1"></main>
+<footer class="wrap"><p class="foot">Made by Fernando Injoque with data from the <a href="https://bee-swarm-simulator.fandom.com">Bee Swarm Simulator Wiki</a> (<a href="https://www.fandom.com/licensing">CC BY-SA</a>) and <a href="https://bssmeta.org/guides/beesmas">bssmeta</a>. <a href="https://github.com/Ferinjoque/bss-wiki-db">Source and credits</a>. A fan project with no connection to Onett or Roblox.</p></footer>
 <div class="toast" id="toast" role="status"></div>
 <script src="common.js"></script>
 <script src="art.js"></script>
@@ -22,6 +28,9 @@
 <script src="timers.js"></script>
 <script src="stickers-data.js"></script>
 <script src="stickers.js"></script>
+<script src="beequips-data.js"></script>
+<script src="judge.js"></script>
+<script src="beequips.js"></script>
 <script src="shell.js"></script>
 </body>
 </html>

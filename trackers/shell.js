@@ -1,9 +1,9 @@
 // To add a tracker, write an object like the ones in planters.js or timers.js, load its file
 // in index.html and list it here. It needs: id, name, key, fresh(), read(text), badge(state, now),
 // view(state, now), act(state, data, now, change) and input(state, element, change).
-const TRACKERS = [planters, beesmas, crafting, timers, stickers];
+const TRACKERS = [planters, beesmas, crafting, timers, stickers, beequips];
 const $ = id => document.getElementById(id), store = {};
-let tracker = TRACKERS[0], before = null, timer, shown = "", pressing = false, owed = false;
+let tracker = TRACKERS[0], before = null, timer, shown = "", pressing = false, owed = false, leaving = false, soon;
 
 function load(tr) {
   try { const saved = localStorage.getItem(tr.key); store[tr.id] = saved ? tr.read(saved) : tr.fresh(); }
@@ -35,6 +35,8 @@ function change(text, fn) {
 const badges = t => TRACKERS.map(tr => tr.badge(store[tr.id], t));
 function draw() {
   if (pressing) { owed = true; return; }
+  if (leaving) { setTimeout(draw); return; }
+  clearTimeout(soon);
   const t = Date.now(), a = document.activeElement, n = badges(t);
   const mark = a?.dataset && Object.keys(a.dataset).length
     ? Object.entries(a.dataset).map(([k, v]) => `[data-${k.replace(/[A-Z]/g, c => "-" + c.toLowerCase())}="${CSS.escape(v)}"]`).join("") : null;
@@ -66,6 +68,20 @@ function draw() {
   const all = n.reduce((x, y) => x + y, 0);
   document.title = (all ? `(${all}) ` : "") + tracker.name;
 }
+// Redraws only the parts marked with data-part, so the box being typed in keeps its caret.
+function drawParts() {
+  const fresh = document.createElement("template");
+  fresh.innerHTML = tracker.view(store[tracker.id], Date.now());
+  document.querySelectorAll("#view [data-part]").forEach(el => {
+    const next = fresh.content.querySelector(`[data-part="${el.dataset.part}"]`);
+    if (next && next.outerHTML !== el.outerHTML) el.replaceWith(next);
+  });
+  document.querySelectorAll("#view input[data-live]").forEach(el => {
+    const wrong = fresh.content.getElementById(el.id)?.getAttribute("aria-invalid");
+    if (wrong) el.setAttribute("aria-invalid", wrong); else el.removeAttribute("aria-invalid");
+  });
+  $("backup").value = backup();
+}
 function route() {
   tracker = TRACKERS.find(tr => tr.id === location.hash.slice(1)) || TRACKERS[0];
   pinned = {}; draw(); scrollTo(0, 0);
@@ -96,8 +112,19 @@ document.addEventListener("click", async e => {
     change("Backup restored.", () => Object.assign(store, s));
   } else tracker.act(store[tracker.id], d, Date.now(), change);
 });
-document.addEventListener("change", e => { if (e.target.type !== "search") tracker.input(store[tracker.id], e.target, change); });
-document.addEventListener("input", e => { if (e.target.type === "search") tracker.input(store[tracker.id], e.target, change); });
+// The Tab key reports the change before it moves on, so the redraw waits for the next box to have the focus.
+document.addEventListener("change", e => {
+  if (e.target.type === "search") return;
+  leaving = e.target.matches("input:not([type=checkbox])");
+  try { tracker.input(store[tracker.id], e.target, change); } finally { leaving = false; }
+});
+document.addEventListener("input", e => {
+  if (e.target.type === "search") tracker.input(store[tracker.id], e.target, change);
+  if (e.target.dataset.live) {
+    clearTimeout(soon);
+    soon = setTimeout(() => { tracker.input(store[tracker.id], e.target, (_, fn) => { fn(); save(); drawParts(); }); }, 150);
+  }
+});
 document.addEventListener("keydown", e => { if (e.key === "Enter" && e.target.dataset?.enter) document.querySelector(`[data-act="${e.target.dataset.enter}"]`)?.click(); });
 addEventListener("hashchange", () => { toast(""); route(); });
 addEventListener("storage", e => { const tr = TRACKERS.find(x => x.key === e.key); if (tr) { load(tr); draw(); } });

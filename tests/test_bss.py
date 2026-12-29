@@ -1,10 +1,12 @@
 import json
+import shutil
 import sqlite3
+import subprocess
 from collections import Counter
 
 import pytest
 
-from bss import cli, combos, db, fetch, guides, player, render
+from bss import beequips, cli, combos, db, fetch, guides, player, render
 
 KNOWN = {"Lion Bee", "Vector Bee", "Diamond Bee", "Basic Bee", "Baby Bee", "Stubborn Bee", "Demo Bee"}
 HEAD = '{| class="x"\n!Name\n!Image\n!Bees Required\n!Mutation\n!Reward\n!Bonus\n'
@@ -266,3 +268,47 @@ def test_guides_are_listed_downloaded_and_searchable(fake_wiki, monkeypatch, cap
     assert "Red one" in run(monkeypatch, capsys, "search", "peppers")
     shown = run(monkeypatch, capsys, "show", "red one")
     assert "https://a.example/x" in shown and "By: Ann" in shown and "(saved " in shown and "no" not in shown.split("peppers")[1]
+
+
+LUA = """local data = {}
+--[[ data.Old = { Rarity = "x" } ]]
+data["Tin Hat"] = {
+    Rarity = 'Common', -- worn
+    OldRNG = true,
+    Modifiers = { { Stat = "ConvertMul", Value = { 1.1, 1.2 }, Resolution = 0.01, Chance = 1 } },
+    HiveBonuses = { { Type = "Goo", Op = "Add", Value = 0.01, Chance = { Linear = true, Value = { 0.1, 1 } } } },
+    Upgrades = {
+        { BeeStat = "ConvertMul", Max = 20, Value = { Value = { 0.01, 0.02 }, Bias = { 2, 1 }, Resolution = 0.01 } },
+        { HiveBonusStat = "Convert", Op = "Mul", Max = 1, Value = 1.01, CausticOnly = true, Chance = 0.5 },
+    }
+}
+for id, beequip in pairs(data) do os.exit() end"""
+SHOWN = [["Stat / Caustic Req.", "Base", "Base", "Upgrades", "Upgrades", "Upgrades", "Range"],
+         ["+Convert Amount%", "100%", "A random value between +10%-+20%", "1", "", "20", "+10% - +60%"],
+         ["Hive Bonus", "", "", "", "", "", ""], ["+Honey Per Goo%", "", "+1%", "-", "-", "-", "0% - +1%"],
+         ["xConvert Rate / Caustic Points Only", "-", "-", "0.5", "+0.01", "1", "x1 - x1.01"]]
+
+
+def test_beequip_data_is_read_without_running_it():
+    raw = beequips.read_module(LUA)
+    assert list(raw) == ["Tin Hat"] and raw["Tin Hat"]["Rarity"] == "Common"
+    amount, goo, rate = beequips.convert(raw["Tin Hat"], SHOWN)["stats"]
+    assert (amount["name"], amount["unit"], amount["less"], amount["base"]["v"]) == ("Convert Amount", "%", 1, [1.1, 1.2])
+    assert (goo["kind"], goo["base"]["c"]) == ("hive", {"l": True, "v": [0.1, 1]}) and "up" not in goo
+    assert (rate["start"], rate["up"]["v"], rate["up"]["caustic"]) == (1, 0.01, True)
+    with pytest.raises(ValueError, match="cannot read"):
+        beequips.read_module('data.X = { Value = @ }')
+    with pytest.raises(ValueError, match="starts at"):
+        beequips.convert(raw["Tin Hat"], [SHOWN[0], ["+Convert Amount%", "", "+30%", "", "", "", ""]] + SHOWN[2:])
+
+
+def test_stored_beequip_data_matches_the_wiki(tmp_path, monkeypatch):
+    monkeypatch.setattr(beequips, "OUT", tmp_path / "data.js")
+    beequips.write()
+    assert (tmp_path / "data.js").read_text(encoding="utf-8") == (fetch.ROOT / "trackers/beequips-data.js").read_text(encoding="utf-8")
+
+
+@pytest.mark.skipif(not shutil.which("node"), reason="needs Node")
+def test_beequip_judge():
+    done = subprocess.run(["node", "--test", "tests/judge.test.cjs"], cwd=fetch.ROOT, capture_output=True, encoding="utf-8")
+    assert done.returncode == 0, done.stdout

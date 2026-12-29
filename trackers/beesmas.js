@@ -32,7 +32,7 @@ const beesmas = {
     const items = CATALOG.map(c => c[0]), only = (list, ok) => [...new Set(list.filter(x => ok.includes(x)))];
     return { ...base, done: only(s.done, QUESTS.map(q => q.id)), steps: only(s.steps, QUESTS.flatMap(q => q.needs.map((_, i) => q.id + i))),
       boxes: only(s.boxes, BOXES.map(b => b[0])), given: only(s.given, Object.keys(ORNAMENTS)), want: only(s.want, items), bought: only(s.bought, items),
-      hive: GIVE_FIRST[s.hive] ? s.hive : "blue", bears: whole(s.bears), flakes: whole(s.flakes) };
+      hive: Object.hasOwn(GIVE_FIRST, s.hive) ? s.hive : "blue", bears: whole(s.bears), flakes: whole(s.flakes) };
   },
   badge: s => openable(s).length,
   view(s, t) {

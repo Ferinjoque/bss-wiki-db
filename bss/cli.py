@@ -3,7 +3,7 @@ import re
 import sys
 from pathlib import Path
 
-from bss import combos, db, fetch, guides, player
+from bss import beequips, combos, db, fetch, guides, player
 
 
 def find_page(con, name):
@@ -136,8 +136,10 @@ def main():
     if a.cmd == "sync":
         fetch.fetch_combo_site() if a.combos else fetch.sync(a.full)
         db.build()
+        beequips.write()
     elif a.cmd == "build":
         db.build()
+        beequips.write()
     elif a.cmd == "guides":
         guides.fetch_all()
         db.build()

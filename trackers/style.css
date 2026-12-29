@@ -242,3 +242,30 @@ svg text { font: 900 84px Nunito, sans-serif; fill: var(--ink); }
   .craft { grid-template-columns: 110px minmax(0, 1fr); }
   .panel { padding: 6px 14px; } .boxes { padding: 16px; }
 }
+
+/* beequips */
+.judge .seg { width: fit-content; } .judge .seg button { min-width: 44px; padding-inline: 10px; }
+.judge .panel > li { display: flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 60px; padding: 8px 0; }
+.judge .what { flex: 1; } .judge .waxes .num { min-width: 24px; text-align: center; font-size: 18px; font-weight: 900; }
+.judge .waxes li { min-height: 52px; padding: 5px 0; }
+.has { width: 108px; display: grid; place-items: center; } .has input { width: 24px; height: 24px; accent-color: var(--ink); }
+.wide[aria-invalid=true] { border-color: var(--swirled-ink); }
+.judge .tog { padding-inline: 14px; } .judge .tog[aria-pressed=false] { color: var(--ink-soft); }
+.wait { min-height: 160px; display: grid; place-items: center; } .wait p + p { margin-top: 10px; }
+.judge .stay { align-self: start; }
+.dist { width: 100%; height: auto; margin-top: 8px; overflow: visible; }
+.dist text { font: 800 15px Nunito, sans-serif; } .dist .axis { stroke: var(--line); stroke-width: 3; }
+.dist .under { fill: var(--honey); } .dist .over { fill: oklch(74% .06 240); } .dist .me { fill: var(--ink); }
+.odds { display: flex; gap: 28px; margin-top: 14px; } .odds b { font-size: 25px; font-weight: 900; }
+.next { margin-top: 36px; }
+.stars { display: grid; gap: 8px; margin-top: 12px; }
+.stars li { display: grid; grid-template-columns: 64px minmax(0, 1fr) 62px; align-items: center; gap: 14px; font-weight: 700; }
+.stars .meter, .mine .meter { grid-column: auto; margin: 0; } .stars .own { font-weight: 900; } .stars .own .meter { --c: var(--honey); }
+.adds { margin-top: 12px; }
+.mine > li { display: grid; grid-template-columns: 200px minmax(0, 1fr) 110px auto; align-items: center; gap: 20px; padding: 10px 0; }
+.foot { margin: -64px 0 64px; font-size: 14px; color: var(--ink-soft); } .foot a { color: inherit; }
+@media (max-width: 1000px) { .judge .stay { position: static; } }
+@media (max-width: 760px) {
+  .mine > li { grid-template-columns: minmax(0, 1fr) auto; gap: 8px 12px; } .mine .meter { grid-column: 1 / -1; grid-row: 2; } .mine .btns { grid-column: 1 / -1; justify-content: start; }
+  .dist text { font-size: 20px; } .judge .panel > li { gap: 10px; } .judge .wide, .has { width: 84px; } .judge .tog { padding-inline: 10px; }
+}

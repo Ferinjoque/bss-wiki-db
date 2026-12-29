@@ -14,7 +14,7 @@ These are the steps I follow with my own hive. They work for any color, because 
 
 **Combos.** The report compares the bees you own with the bees each combo needs. It can't see where they sit, which mutations they have, or whether two combos want the same slot. Check the drawing with `uv run bss combos "name"` before you move anything.
 
-**Beequips.** Each stat shows its place between the lowest and highest value the game can roll, waxes included. A fresh beequip with no wax sits low, so compare it with others you own.
+**Beequips.** Each stat shows its place between the lowest and highest value the game can roll, waxes included. A fresh beequip with no wax sits low, so compare it with others you own. The Beequips tab of the trackers tells you how often a reroll would beat it.
 
 **Goals.** The missing amounts are per goal. Two goals that need the same item both show the full gap, so pay for them in order.
 

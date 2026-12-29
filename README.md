@@ -19,8 +19,11 @@ There is nothing to install. [Download the project](https://github.com/Ferinjoqu
 | Crafting | What you still need for the seven most expensive items |
 | Timers | When each boss, dispenser and booster is ready again |
 | Stickers | Which of the 293 stickers you own, and which egg prints the ones you lack |
+| Beequips | How often a reroll beats the beequip you have, and what one more wax would do |
 
 ![The Beesmas tracker, with gift boxes in a honeycomb row and the quest list below](docs/beesmas.png)
+
+The Beequips tab copies how the game rolls a beequip, from the game data on the wiki, and compares yours with 4,000 rerolls of the same stars and waxes. You choose which stats matter.
 
 Your progress stays in that browser. The text under Backup moves it to another one.
 
@@ -102,7 +105,7 @@ The first `bss sync` on a new clone takes over 12 minutes, because it asks the w
 
 | Path | Content |
 | --- | --- |
-| `trackers` | The five trackers, in plain HTML and JavaScript |
+| `trackers` | The six trackers, in plain HTML and JavaScript |
 | `wiki/text` | Articles as Markdown, with their tables as JSON next to them |
 | `wiki/source` | Original wikitext of articles, templates, categories and Lua modules |
 | `wiki/index.json` | Revision, last edit and categories of every page |
@@ -114,7 +117,7 @@ The first `bss sync` on a new clone takes over 12 minutes, because it asks the w
 
 ## Credits and licences
 
-The wiki text is the work of the [Bee Swarm Simulator Wiki](https://bee-swarm-simulator.fandom.com) contributors, shared under [CC BY-SA](https://www.fandom.com/licensing). I converted it to Markdown, and everything in `wiki` stays under that licence. The sticker list in `trackers/stickers-data.js` is made from it, so the same licence applies there. `bss show` prints the link to the original page, where you can see its history and authors.
+The wiki text is the work of the [Bee Swarm Simulator Wiki](https://bee-swarm-simulator.fandom.com) contributors, shared under [CC BY-SA](https://www.fandom.com/licensing). I converted it to Markdown, and everything in `wiki` stays under that licence. The sticker list in `trackers/stickers-data.js` is made from it, so the same licence applies there and to `trackers/beequips-data.js`. `bss show` prints the link to the original page, where you can see its history and authors.
 
 The combo positions in `sources/mixante` come from mixante's [hive combo site](https://hive-combos.mixante.workers.dev/). The site states no licence, so the MIT licence here does not cover that file.
 
