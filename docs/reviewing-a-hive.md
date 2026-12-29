@@ -12,7 +12,7 @@ These are the steps I follow with my own hive. They work for any color, because 
 
 **Hive.** A gifted bee gives a bonus to the whole hive, and the bonus counts once per kind, so a first gifted bee of a new kind is worth more than a second one. Star Treats make the bee you feed them to gifted, so they go to mythic and event bees. Jellies change a bee into a random one, so use them on a bee you can lose.
 
-**Combos.** The report compares the bees you own with the bees each combo needs. It can't see where they sit, which mutations they have, or whether two combos want the same slot. Check the drawing with `uv run bss combos "name"` before you move anything.
+**Combos.** The report compares the bees you own with the bees each combo needs. It can't see where they sit, which mutations they have, or whether two combos want the same slot. `bss import` can, if you have drawn your hive in [HiveUtils](https://hiveutils.github.io/) or [BSS Combo Util](https://github.com/volligator/beeswarm-combo-util) and give it the code. Check the drawing with `uv run bss combos "name"` before you move anything.
 
 **Beequips.** Each stat shows its place between the lowest and highest value the game can roll, waxes included. A fresh beequip with no wax sits low, so compare it with others you own. The Beequips tab of the trackers tells you how often a reroll would beat it.
 

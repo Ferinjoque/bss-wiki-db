@@ -96,6 +96,8 @@ Put `uv run` in front of each one.
 | `bss combos --shape "Blue Team Go!"` | Finds combos with the same shape |
 | `bss start` | Makes the `my` folder |
 | `bss report` | Reviews the hive in it |
+| `bss import "CODE"` | Reads a hive code from HiveUtils or BSS Combo Util, and lists the combos in place and those that only lack a gifted bee or a mutation |
+| `bss import "CODE" --save` | The same, and writes the bees to `my/hive.txt` |
 | `bss guides` | Downloads any guide in the list that has no copy here |
 | `bss sync` | Downloads what changed on the wiki and rebuilds the database |
 | `bss build` | Rebuilds the database from the files on disk |

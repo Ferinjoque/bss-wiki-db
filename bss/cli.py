@@ -3,7 +3,7 @@ import re
 import sys
 from pathlib import Path
 
-from bss import beequips, changes, combos, db, fetch, guides, player
+from bss import beequips, changes, combos, db, fetch, guides, layout, player
 
 
 def find_page(con, name):
@@ -19,24 +19,24 @@ def cmd_search(con, a):
         "select title, heading, snippet(search,2,'[',']',' ... ',30) s from search "
         "where search match ? order by bm25(search,10,4,1) limit ?", (words, a.limit)).fetchall()
     for r in rows:
-        print(f"## {r['title']}" + (f" > {r['heading']}" if r["heading"] else ""))
-        print(re.sub(r"\s+", " ", r["s"]) + "\n")
+        yield f"## {r['title']}" + (f" > {r['heading']}" if r["heading"] else "")
+        yield re.sub(r"\s+", " ", r["s"]) + "\n"
     if not rows:
-        print("nothing found")
+        yield "nothing found"
 
 
 def cmd_show(con, a):
     page = find_page(con, a.title)
     if not page:
         sys.exit(f"no page called {a.title!r}, try: bss search {a.title}")
-    print(f"# {page['title']}\n{page['url']} ({'saved' if page['ns'] == 'guides' else 'edited'} {page['updated'][:10]})\n")
-    print(page["text"])
+    yield f"# {page['title']}\n{page['url']} ({'saved' if page['ns'] == 'guides' else 'edited'} {page['updated'][:10]})\n"
+    yield page["text"]
 
 
 def cmd_recent(con, a):
     for r in con.execute("select title, updated from pages where ns='articles' "
                          "order by updated desc limit ?", (a.limit,)):
-        print(r["updated"][:16].replace("T", " "), r["title"])
+        yield r["updated"][:16].replace("T", " ") + " " + r["title"]
 
 
 def load_combos(con):
@@ -80,33 +80,46 @@ def cmd_combos(con, a):
         if hive is not None and (c["size"] < 3 or sum(n for *_, n in need) > a.missing):
             continue
         shown += 1
-        print(f"{c['name']}: {bees_text(c['bees'])}")
+        yield f"{c['name']}: {bees_text(c['bees'])}"
         if need:
-            print(f"  you need: {bees_text(need)}")
+            yield f"  you need: {bees_text(need)}"
         if c["mutation"]:
-            print(f"  mutation: {c['mutation']}")
-        print(f"  bonus: {c['bonus']}\n  reward: {c['reward'] or 'unknown'}")
+            yield f"  mutation: {c['mutation']}"
+        yield f"  bonus: {c['bonus']}\n  reward: {c['reward'] or 'unknown'}"
         if c["slots"]:
-            print(combos.draw(c["slots"]))
+            yield combos.draw(c["slots"])
         if c["notes"]:
-            print(f"  note: {c['notes']}")
-        print()
-    print(f"{shown} of {len(everything)} combos")
+            yield f"  note: {c['notes']}"
+        yield ""
+    yield f"{shown} of {len(everything)} combos"
 
 
 def cmd_report(con, a):
-    for line in player.report(con, list(load_combos(con)), Path(a.folder)):
-        print(line)
+    yield from player.report(con, list(load_combos(con)), Path(a.folder))
 
 
 def cmd_changes(a):
-    for line in changes.report(a.since, a.all):
-        print(line)
+    yield from changes.report(a.since, a.all)
+
+
+def cmd_import(con, a):
+    text = a.code
+    if len(text) < 260 and Path(text).is_file():
+        text = Path(text).read_text(encoding="utf-8-sig")
+    known = {r["title"] for r in con.execute("select distinct title from facts where template='Bee'")}
+    try:
+        hive = layout.read(text, known)
+    except ValueError as problem:
+        sys.exit(f"could not read the hive: {problem}")
+    yield from layout.report(list(load_combos(con)), hive)
+    if a.save:
+        old = layout.save(hive, player.FOLDER / "hive.txt")
+        yield "\nSaved in my/hive.txt." + (f" The one before is {old.name}." if old else "")
 
 
 def cmd_sql(con, a):
     for r in con.execute(a.query):
-        print(" | ".join(str(v) for v in r))
+        yield " | ".join(str(v) for v in r)
 
 
 def main():
@@ -137,6 +150,9 @@ def main():
     sub.add_parser("start", help="make the my folder, where your own hive, items and goals go")
     s = sub.add_parser("report", help="review the hive in the my folder")
     s.add_argument("--folder", default=player.FOLDER, help="review another player's folder")
+    s = sub.add_parser("import", help="read a hive code from HiveUtils or BSS Combo Util and list its active combos")
+    s.add_argument("code", help="the code in quotes, or a file that has it")
+    s.add_argument("--save", action="store_true", help="write the bees to my/hive.txt")
     sub.add_parser("guides", help="download the text of the guides in GUIDES.md")
     s = sub.add_parser("sql", help="run a read-only query")
     s.add_argument("query")
@@ -149,7 +165,8 @@ def main():
         db.build()
         beequips.write()
     elif a.cmd == "changes":
-        cmd_changes(a)
+        for line in cmd_changes(a):
+            print(line)
     elif a.cmd == "guides":
         guides.fetch_all()
         db.build()
@@ -158,7 +175,8 @@ def main():
         print(f"{player.FOLDER}: " + (", ".join(made) + " added" if made else "everything is already there"))
     else:
         con = db.connect()
-        globals()["cmd_" + a.cmd](con, a)
+        for line in globals()["cmd_" + a.cmd](con, a):
+            print(line)
         con.close()
 
 

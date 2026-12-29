@@ -1,12 +1,14 @@
+import base64
 import json
 import shutil
 import sqlite3
 import subprocess
 from collections import Counter
+from urllib.parse import quote
 
 import pytest
 
-from bss import beequips, changes, cli, combos, db, fetch, guides, player, render
+from bss import beequips, changes, cli, combos, db, fetch, guides, layout, player, render
 
 KNOWN = {"Lion Bee", "Vector Bee", "Diamond Bee", "Basic Bee", "Baby Bee", "Stubborn Bee", "Demo Bee"}
 HEAD = '{| class="x"\n!Name\n!Image\n!Bees Required\n!Mutation\n!Reward\n!Bonus\n'
@@ -365,3 +367,53 @@ def test_changes_compares_the_right_snapshots(tmp_path, monkeypatch, capsys):
     (page.parent / "New_Hat.md").write_text("A hat of tin.", encoding="utf-8")
     out = run(monkeypatch, capsys, "changes")
     assert "Free for all." in out and "## New Hat" in out and "A hat of tin." in out
+
+
+KNOWN = {b + " Bee" for b in layout.BEES}
+TRIO = {"name": "Trio", "mutation": "Energy", "bonus": "+1",
+        "slots": [("Cool Bee", False, 0, 1), ("Rad Bee", True, 1, 0), ("Cool Bee", False, 2, 1)]}
+
+
+def test_hive_codes_keep_the_place_of_each_bee():
+    # Slot 1 is column 1, row 1 and slot 7 is column 2, row 2.
+    cells = ["Cool/Energy~Elf Cap!%7B%22lv%22%3A12%2C%22mv%22%3A1%7D"] + [""] * 5 + ["Rad*/Convert Rate"] + [""] * 43
+    expected = {(1, 2): ("Cool Bee", False, "Energy"), (2, 5): ("Rad Bee", True, "Convert Amount")}
+    code = "HIVE1:" + ",".join(cells)
+    assert layout.read(code + "|deco", KNOWN) == expected
+    assert layout.read("https://a.example/#h=" + quote(code), KNOWN) == expected
+    data = bytearray(81)
+    data[0] = 1
+    data[3:6] = (5 | 1 << 7 | 5 << 8).to_bytes(3, "little")
+    data[12:15] = (8 | 1 << 6 | 1 << 7 | 3 << 8).to_bytes(3, "little")
+    code = "BSS1:" + base64.urlsafe_b64encode(data).decode().rstrip("=")
+    assert layout.read(code, KNOWN) == {(1, 2): ("Cool Bee", False, "Energy"), (2, 5): ("Rad Bee", True, "Convert Amount")}
+
+
+@pytest.mark.parametrize("bad", ["", "hello", "HIVE1:Cool", "HIVE1:Evil" + "," * 49, "HIVE1:Cool/Evil" + "," * 49,
+                                 "BSS1:AAAA", "BSS1:%%%", "BSS1:" + "_" * 120])
+def test_damaged_hive_codes_are_refused(bad):
+    with pytest.raises(ValueError):
+        layout.read(bad, KNOWN)
+
+
+def test_combo_counts_only_where_the_bees_sit():
+    cool, rad = ("Cool Bee", True, "Energy"), ("Rad Bee", True, "Energy")
+    # Column 2 sits half a slot higher, so its row 1 is height 3.
+    hive = {(2, 5): cool, (3, 4): rad, (4, 5): cool}
+    assert [p for _, p in layout.match(TRIO, hive)] == [[]]
+    assert list(layout.match(TRIO, hive | {(3, 4): cool})) == []
+    assert list(layout.match(TRIO, {(1, 4): cool, (2, 5): rad, (3, 4): cool})) == []
+    [(_, problems)] = layout.match(TRIO, hive | {(3, 4): ("Rad Bee", False, None)})
+    assert problems == ["Rad Bee at (3,2) needs to be gifted and the Energy mutation"]
+    out = "\n".join(layout.report([TRIO], hive))
+    assert "3 bees" in out and "2 gifted cool bee" in out and "- Trio: +1" in out
+
+
+def test_import_keeps_the_hive_that_was_there(tmp_path):
+    path = tmp_path / "hive.txt"
+    path.write_text("first")
+    hive = {(1, 2): ("Cool Bee", True, None)}
+    layout.save(hive, path)
+    layout.save(hive, path)
+    assert (tmp_path / "hive-old-1.txt").read_text() == "first" and (tmp_path / "hive-old-2.txt").exists()
+    assert combos.read_hive(path.read_text(), KNOWN) == (Counter({("Cool Bee", True): 1}), [])
