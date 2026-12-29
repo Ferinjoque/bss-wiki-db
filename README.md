@@ -1,31 +1,63 @@
-# bss-wiki-db
+<div align="center">
 
-![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-3776ab) ![Code MIT](https://img.shields.io/badge/code-MIT-2ea44f) ![Wiki text CC BY-SA](https://img.shields.io/badge/wiki%20text-CC%20BY--SA-f59e0b)
+<img src="docs/logo.svg" width="84" alt="">
 
-Bee Swarm Simulator is a Roblox game about running a beehive. You hatch up to 50 bees, take them to flower fields to collect pollen, and turn the pollen into honey that pays for better bees and gear. It sounds simple until you learn that there are 46 kinds of bee, 204 bonuses for placing certain bees side by side, and items that cost trillions of honey and weeks of collecting.
+# Bee Swarm trackers and wiki search
 
-The answers are spread over 705 wiki articles and a dozen long guides. This project puts them on your computer in a form you can search, compares them with the hive you have, and gives you trackers for what you do every day.
+Know what to plant, what is ready and which wax to use next in Bee Swarm Simulator.
 
-![The planter tracker, with three planters growing in honeycomb cells and wax goals below](docs/planters.png)
+[![Open the trackers](https://img.shields.io/badge/open%20the%20trackers-fbbc24?style=for-the-badge)](https://ferinjoque.github.io/bss-wiki-db/)
+
+[![Site](https://github.com/Ferinjoque/bss-wiki-db/actions/workflows/pages.yml/badge.svg)](https://github.com/Ferinjoque/bss-wiki-db/actions/workflows/pages.yml)
+[![Last commit](https://img.shields.io/github/last-commit/Ferinjoque/bss-wiki-db)](https://github.com/Ferinjoque/bss-wiki-db/commits/main)
+![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-3776ab?logo=python&logoColor=white)
+[![Code MIT](https://img.shields.io/badge/code-MIT-2ea44f)](LICENSE)
+[![Wiki text CC BY-SA](https://img.shields.io/badge/wiki%20text-CC%20BY--SA-f59e0b)](https://www.fandom.com/licensing)
+
+[Trackers](#use-the-trackers) · [Wiki search](#search-the-wiki) · [Hive review](#review-your-own-hive) · [Guides](#read-the-guides) · [Commands](#commands) · [Credits](#credits-and-licences)
+
+![Harvesting a planter, marking two timers as done and opening the wax plan of a beequip](docs/trackers.gif)
+
+</div>
+
+Bee Swarm Simulator is a Roblox game about running a beehive. You hatch up to 50 bees, send them to flower fields for pollen, and turn the pollen into honey that pays for better bees and gear. Then you find out that there are 46 kinds of bee, 204 bonuses for placing certain bees side by side, and items that cost trillions of honey and weeks of collecting.
+
+The answers are spread over 706 wiki articles and 29 community guides. I keep a copy of both here that you can search offline. On top of it sit a web page for what you do every day and a command that reviews your own hive.
 
 ## Use the trackers
 
-Open [ferinjoque.github.io/bss-wiki-db](https://ferinjoque.github.io/bss-wiki-db/) on a computer or a phone. To use them offline, [download the project](https://github.com/Ferinjoque/bss-wiki-db/archive/refs/heads/main.zip), unzip it and open `trackers/index.html` in your browser.
+Open [ferinjoque.github.io/bss-wiki-db](https://ferinjoque.github.io/bss-wiki-db/) on a computer or a phone. There is no account, and your progress stays in that browser. The text under Backup moves it to another one. To use the trackers offline, [download the project](https://github.com/Ferinjoque/bss-wiki-db/archive/refs/heads/main.zip), unzip it and open `trackers/index.html`.
 
 | Tab | What it answers |
 | --- | --- |
 | Planters | Which planter goes in which field next, and when to harvest it |
+| Timers | What is ready to use, and when each boss, dispenser and booster comes back |
 | Beesmas | Which quests, gift boxes and Presents of the 2026 winter event are left |
-| Crafting | What you still need for the seven most expensive items |
-| Timers | When each boss, dispenser and booster is ready again |
 | Stickers | Which of the 293 stickers you own, and which egg prints the ones you lack |
-| Beequips | How often a reroll beats the beequip you have, and what one more wax would do |
+| Crafting | What you still need for the seven most expensive items |
+| Beequips | How often a reroll beats the beequip you have, and which wax to use next |
+| News | Which prices, rewards and items changed in the game |
 
-![The Beesmas tracker, with gift boxes in a honeycomb row and the quest list below](docs/beesmas.png)
+<table>
+<tr>
+<td width="50%"><img src="docs/beequips.png" alt="The wax plan of an Elf Cap, which says to use a Hard Wax next and gets there 72 times in 100"></td>
+<td width="50%"><img src="docs/timers.png" alt="The Timers tab, with bosses and machines that are ready in two columns"></td>
+</tr>
+<tr>
+<td width="50%"><img src="docs/beesmas.png" alt="The Beesmas tab, with gift boxes in a honeycomb row and the quest list below"></td>
+<td width="50%"><img src="docs/stickers.png" alt="The Stickers tab, with six stickers to stack now and the full list with its odds"></td>
+</tr>
+</table>
 
-The Beequips tab copies how the game rolls a beequip, from the game data on the wiki, and compares yours with 4,000 rerolls of the same stars and waxes. You choose which stats matter.
+### Plan your waxes
 
-Your progress stays in that browser. The text under Backup moves it to another one.
+A beequip is a piece of gear a bee wears, and its stats are random. The Beequips tab rolls yours 4,000 times with the same stars and waxes, using the ranges from the game data on the wiki, and shows how many of those rolls are better.
+
+The wax plan goes further. Type the numbers you would be happy with and the waxes you own, and it picks the next wax, says how often you get there and tells you when to stop. It leaves Caustic Wax out until you allow it, because three times in four that wax destroys the beequip.
+
+### See what changed
+
+The News tab compares saved copies of the wiki and lists the prices, rewards and drops that are different. It is as recent as the last `bss sync` I pushed.
 
 ## Search the wiki
 
@@ -55,7 +87,7 @@ Blue Team Go!: 1 Bucko Bee, 1 Bumble Bee, 1 Cool Bee
 uv run bss start
 ```
 
-This makes a folder called `my` with short text files for your bees, items, beequips (the gear bees wear) and goals. Each one starts with an example. A hive looks like this.
+This makes a folder called `my` with short text files for your bees, items, beequips and goals. Each one starts with an example. A hive looks like this.
 
 ```
 4 gifted spicy bee
@@ -122,7 +154,7 @@ It gets four tools, which search, open an article, find combos and review the hi
 
 | Path | Content |
 | --- | --- |
-| `trackers` | The six trackers, in plain HTML and JavaScript |
+| `trackers` | The seven tabs, in plain HTML and JavaScript with no build step |
 | `wiki/text` | Articles as Markdown, with their tables as JSON next to them |
 | `wiki/source` | Original wikitext of articles, templates, categories and Lua modules |
 | `wiki/index.json` | Revision, last edit and categories of every page |
@@ -134,7 +166,7 @@ It gets four tools, which search, open an article, find combos and review the hi
 
 ## Credits and licences
 
-The wiki text is the work of the [Bee Swarm Simulator Wiki](https://bee-swarm-simulator.fandom.com) contributors, shared under [CC BY-SA](https://www.fandom.com/licensing). I converted it to Markdown, and everything in `wiki` stays under that licence. The sticker list in `trackers/stickers-data.js` is made from it, so the same licence applies there and to `trackers/beequips-data.js`. `bss show` prints the link to the original page, where you can see its history and authors.
+The wiki text is the work of the [Bee Swarm Simulator Wiki](https://bee-swarm-simulator.fandom.com) contributors, shared under [CC BY-SA](https://www.fandom.com/licensing). I converted it to Markdown, and everything in `wiki` stays under that licence. The sticker list in `trackers/stickers-data.js` is made from it, so the same licence applies there, to `trackers/beequips-data.js` and to `trackers/news-data.js`. `bss show` prints the link to the original page, where you can see its history and authors.
 
 The combo positions in `sources/mixante` come from mixante's [hive combo site](https://hive-combos.mixante.workers.dev/). The site states no licence, so the MIT licence here does not cover that file.
 
