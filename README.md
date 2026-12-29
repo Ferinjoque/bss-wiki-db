@@ -108,6 +108,16 @@ Put `uv run` in front of each one.
 
 The first `bss sync` on a new clone takes over 12 minutes, because it asks the wiki for one page per second. Later ones only fetch the edits.
 
+## Ask an AI assistant
+
+Assistants that speak the [Model Context Protocol](https://modelcontextprotocol.io) can search this copy themselves. Give yours this command, with the path to your clone.
+
+```
+uv run --directory PATH/TO/bss-wiki-db --with "mcp>=2,<3" bss mcp
+```
+
+It gets four tools, which search, open an article, find combos and review the hive in `my`. None of them can change a file. The review sends your bees, items and goals to the assistant you connect, so leave `my` empty if you don't want that.
+
 ## What is inside
 
 | Path | Content |

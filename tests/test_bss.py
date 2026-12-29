@@ -8,7 +8,7 @@ from urllib.parse import quote
 
 import pytest
 
-from bss import beequips, changes, check, cli, combos, db, fetch, guides, layout, player, render
+from bss import beequips, changes, check, cli, combos, db, fetch, guides, layout, player, render, server
 
 KNOWN = {"Lion Bee", "Vector Bee", "Diamond Bee", "Basic Bee", "Baby Bee", "Stubborn Bee", "Demo Bee"}
 HEAD = '{| class="x"\n!Name\n!Image\n!Bees Required\n!Mutation\n!Reward\n!Bonus\n'
@@ -438,3 +438,9 @@ def test_tracker_prices_match_the_wiki_and_a_change_is_noticed():
     assert list(check.differences({"Oil": 2, "Glue": 5}, wiki)) == []
     assert list(check.differences({"Oil": 3}, wiki)) == [
         "glue is 0 in the tracker and 5 on the wiki", "oil is 3 in the tracker and 2 on the wiki"]
+
+
+def test_assistant_tools_answer_in_text(fake_wiki, monkeypatch, capsys):
+    run(monkeypatch, capsys, "sync")
+    assert "no page called" in server.show("Nowhere")
+    assert server.search('" OR * (') and "combos" in server.combos("zzz")

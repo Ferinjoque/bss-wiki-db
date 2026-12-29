@@ -158,6 +158,7 @@ def main():
     s.add_argument("code", help="the code in quotes, or a file that has it")
     s.add_argument("--save", action="store_true", help="write the bees to my/hive.txt")
     sub.add_parser("check", help="list the numbers that two sources disagree on")
+    sub.add_parser("mcp", help="let an AI assistant search this copy")
     sub.add_parser("guides", help="download the text of the guides in GUIDES.md")
     s = sub.add_parser("sql", help="run a read-only query")
     s.add_argument("query")
@@ -172,6 +173,9 @@ def main():
     elif a.cmd == "changes":
         for line in cmd_changes(a):
             print(line)
+    elif a.cmd == "mcp":
+        from bss import server
+        server.run()
     elif a.cmd == "guides":
         guides.fetch_all()
         db.build()
