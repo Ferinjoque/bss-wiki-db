@@ -10,7 +10,7 @@ The answers are spread over 705 wiki articles and a dozen long guides. This proj
 
 ## Use the trackers
 
-There is nothing to install. [Download the project](https://github.com/Ferinjoque/bss-wiki-db/archive/refs/heads/main.zip), unzip it and open `trackers/index.html` in your browser.
+Open [ferinjoque.github.io/bss-wiki-db](https://ferinjoque.github.io/bss-wiki-db/) on a computer or a phone. To use them offline, [download the project](https://github.com/Ferinjoque/bss-wiki-db/archive/refs/heads/main.zip), unzip it and open `trackers/index.html` in your browser.
 
 | Tab | What it answers |
 | --- | --- |
