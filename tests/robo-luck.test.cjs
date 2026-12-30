@@ -1,5 +1,5 @@
 const test = require("node:test"), assert = require("node:assert"), fs = require("node:fs"), path = require("node:path");
-const { rerollCost, rarityOdds, priceOf, priceNow, rerollPlan, QUEST_ORDER, QUEST_FIELDS, gains, scoreUpgrade, nextMove, scoreBee, pickQuest, BLUE_BEES, COMBO_BEES, R20, GOLDEN, roundTips } = require("../trackers/robo-advice.js"), { spread, compare, likely } = require("../trackers/luck.js"), { dice } = require("../trackers/judge.js");
+const { rerollCost, rarityOdds, priceOf, priceNow, rerollPlan, QUEST_ORDER, QUEST_FIELDS, gains, scoreUpgrade, nextMove, scoreBee, pickQuest, BLUE_BEES, COMBO_BEES, R20, GOLDEN, roundTips, rerollAdvice } = require("../trackers/robo-advice.js"), { spread, compare, likely } = require("../trackers/luck.js"), { dice } = require("../trackers/judge.js");
 const read = file => fs.readFileSync(path.join(__dirname, "..", file), "utf8");
 const [ROBO, UPGRADES, ROBO_BEES] = new Function(read("trackers/robo-data.js") + ";return [ROBO, UPGRADES, ROBO_BEES]")();
 const up = name => UPGRADES.find(u => u[0] === name);
@@ -226,4 +226,15 @@ test("the other tabs name real things, once each", () => {
   const waiting = new Function(src + ";return JOBS")(); s.wait = Object.fromEntries(waiting.map(j => [j.id, t + 1e12]));
   assert.equal(x.NECTAR[x.rank(s, t, "day", [])[0].field], "Satisfying");
   s.used = { "Pineapple": t - 36e5 }; assert.equal(x.NECTAR[x.rank(s, t, "day", [])[0].field], "Comforting");
+});
+
+test("every step says if a reroll is worth it", () => {
+  const s = { round: 12, hive: "blue", goal: "r20", own: [], team: {}, choice: ["Bear", "", ""], cogs: 40, bought: 0 }, say = (step, more, x) => rerollAdvice(step, { ...s, ...more }, x);
+  assert.match(say("quest", {}, { left: 1 }).text, /Save it for round 16/); assert.match(say("quest", { goal: "r25", round: 17 }, { left: 1 }).text, /round 21/); assert.match(say("quest", { round: 17 }, { left: 0 }).text, /none left/);
+  assert.equal(say("quest", { round: 17 }, { left: 1, best: { move: "reroll", why: "x" } }).yes, true);
+  for (let round = 1; round <= 25; round++) assert.equal(say("bees", { round }).yes, false);
+  assert.equal(say("bees", { round: 14, goal: "drives", own: ["Digital"] }).yes, true); assert.equal(say("bees", { round: 14, goal: "drives", own: ["Bear"] }).yes, false);
+  const ups = (names, more = {}) => say("ups", more, { next: nextMove(ROBO, ROBO_BEES, UPGRADES, { ...RUN, ...more }, names.map(name => ({ name }))) });
+  assert.match(ups([]).text, /Enter what you see/); assert.equal(ups([], { bought: 3 }).yes, true); assert.equal(ups([], { bought: 3, cogs: 15 }).yes, false);
+  assert.match(ups(["Homepage"]).text, /Buy Homepage first/); assert.equal(ups(["VPN"]).yes, true); assert.match(ups(["The Cloud"], { cogs: 10 }).text, /Lock The Cloud/);
 });

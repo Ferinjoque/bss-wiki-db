@@ -12,7 +12,7 @@ const ROBO_SHORT = { "": "Nothing", attack: "Enemies die slowly", capacity: "Bag
 const percent = x => x > 0 && x < .01 ? "under 1%" : x < 1 && x > .99 ? "over 99%" : `${Math.round(x * 100)}%`;
 // Cogs for a red, white or blue drive.
 const DRIVE = 50;
-const LIMITS = { round: [1, 25], cogs: [0, 9999], ups: [0, 50], rolls: [0, 50], combos: [0, 20], used: [0, 3] };
+const LIMITS = { round: [1, 25], cogs: [0, 9999], ups: [0, 50], rolls: [0, 50], bought: [0, 50], combos: [0, 20], used: [0, 3] };
 // What the game asks for, in its order, every round.
 const STEPS = { quest: "Quest", bees: "Bees", ups: "Upgrades", play: "Play" };
 const byName = new Map(UPGRADES.map(u => [u[0], u])), beeOf = new Map(ROBO_BEES.map(b => [b[0], b]));
@@ -42,7 +42,7 @@ const reasons = (x, quest) => {
 };
 const robo = {
   id: "robo", name: "Robo Bear", key: "bss-robo",
-  fresh: () => ({ v: 1, step: "quest", asks: [{}, {}], used: 0, round: 1, cogs: ROBO.cogs, ups: 0, rolls: 0, combos: 0, hive: "blue", goal: "r20", quest: "", short: "", offers: [{}, {}, {}], choice: ["", "", ""], picked: 0, team: {}, have: {}, want: [], own: [], gear: [] }),
+  fresh: () => ({ v: 1, step: "quest", asks: [{}, {}], used: 0, round: 1, cogs: ROBO.cogs, ups: 0, rolls: 0, bought: 0, combos: 0, hive: "blue", goal: "r20", quest: "", short: "", offers: [{}, {}, {}], choice: ["", "", ""], picked: 0, team: {}, have: {}, want: [], own: [], gear: [] }),
   read(text) {
     const s = JSON.parse(text), one = (x, list, or) => typeof x === "string" && Object.hasOwn(list, x) ? x : or;
     if (s?.v !== 1 || !Array.isArray(s.want)) throw new Error("not Robo Bear data");
@@ -65,7 +65,8 @@ const robo = {
   badge: () => 0,
   title(s, next) {
     const { pick, move, plan, cost } = next, name = pick?.name, gain = pick && gainText(pick.gains, s.quest), why = pick && (pick.why[0] || (gain.includes("+") && gain)), first = why ? `${why}.` : "";
-    if (!next.seen.length) return ["Which upgrades do you see?", "Enter your cogs and the upgrades, and this tells you what to do."];
+    if (!next.seen.length && !s.bought) return ["Which upgrades do you see?", "Enter your cogs and the upgrades, and this tells you what to do."];
+    if (!next.seen.length) return move === "reroll" ? [`Reroll for ${cost} cogs`, `You bought what was good. A reroll shows something good you can pay for ${percent(plan[0].chance)} of the time.`] : ["You are done buying", "Save the rest of your cogs, or type an upgrade you still see."];
     if (move === "buy") return [`Buy ${name}`, `${first} ${s.cogs - pick.price} cogs left after it.`.trim()];
     if (move === "lock") return [`Lock ${name}`, `You are ${pick.price - s.cogs} cogs short, and it is worth waiting a round for.`];
     if (move === "reroll") return [`Reroll for ${cost} cogs`, `Nothing here is worth it. A reroll shows something good you can pay for ${percent(plan[0].chance)} of the time.`];
@@ -92,6 +93,8 @@ const robo = {
   setup(s) {
     return `<div class="asks">${this.ask(s, "hive", "Your hive", "The color you play.", ROBO_HIVES, x => ROBO_HIVES[x])}${this.ask(s, "goal", "Your goal", "Where you want to stop.", ROBO_GOALS, x => ROBO_GOALS[x][0])}</div>`;
   },
+  // Says in every step if a reroll is worth it, right above its button.
+  roll: x => `<p class="roll${x.yes ? " yes" : ""}">${x.text}</p>`,
   // Step 1. The game shows two quests.
   quest(s) {
     const best = pickQuest(s, questRerolls(s)), left = questRerolls(s), groups = taskGroups(s.round), most = bossTask(s.round) ? 1 : MAX_TASKS;
@@ -107,18 +110,19 @@ const robo = {
         ${a.key ? `<div class="btns"><button${top ? ' class="main"' : ""} data-act="quest" data-i="${i}" aria-label="I took quest ${i + 1}, ${questName(a.key)}">I took this one</button></div>` : ""}</li>`;
     };
     return { title, help, body: `${s.round === 1 ? this.setup(s) : ""}<ul class="panel rows offers adds">${s.asks.map(row).join("")}</ul>
+      ${this.roll(rerollAdvice("quest", s, { left, best }))}
       <p class="btns next"><button${best?.move === "reroll" ? ' class="main"' : ""} data-act="request"${left ? "" : " disabled"}>I rerolled the quests, ${left} left</button></p>
       <p class="sub note">The cogs are optional. Up to round 14 the better paid quest is usually worth it.</p>` };
   },
   // Step 2. Three bees in the first round and two in the others, each out of three.
   bees(s) {
     const about = { round: s.round, hive: s.hive, short: s.short, team: s.team, quest: s.quest, own: s.own, gear: s.gear }, mine = x => s.own.length ? sortedBees.filter(b => b === x || s.own.includes(b)) : sortedBees, seen = s.choice.map(x => x && scoreBee(beeOf.get(x), about)), top = Math.max(...seen.map(x => x ? x.points : -1)), best = seen.findIndex(x => x && x.points === top);
-    const all = picksIn(s.round), left = Math.max(0, all - s.picked), cost = rerollCost(ROBO, s.round, s.rolls);
+    const roll = rerollAdvice("bees", s), all = picksIn(s.round), left = Math.max(0, all - s.picked), cost = rerollCost(ROBO, s.round, s.rolls);
     const [title, help] = best >= 0 ? [`Take ${s.choice[best]} Bee`, `${seen[best].why}.`] : left ? ["Which bees do you see?", `Bee ${all - left + 1} of ${all} for this round.`] : ["Your bees are in", "Go on to the upgrades."];
     return { title, help, body: `<ul class="panel rows offers adds">${s.choice.map((name, i) => `<li${i === best ? ' class="best"' : ""}><div class="pick"><select data-choice="${i}" aria-label="Bee ${i + 1}"><option value="">Bee ${i + 1}</option>${options(mine(name), name)}</select>${name ? `<button${i === best ? ' class="main"' : ""} data-act="take" data-i="${i}" aria-label="I took ${name} Bee">I took it</button>` : ""}</div>
           ${name ? `<p class="sub">${seen[i].why}</p>` : ""}</li>`).join("")}</ul>
-      <p class="btns next"><button data-act="rebee"${s.cogs < cost ? " disabled" : ""}>I rerolled, ${cost} cogs</button><button class="${left ? "link" : "main"}" data-act="stage" data-v="ups">Go to upgrades</button></p>
-      <p class="sub note">The guides say not to spend cogs on rerolling bees.</p>` };
+      ${left ? this.roll(roll) : ""}
+      <p class="btns next"><button${roll.yes ? ' class="main"' : ""} data-act="rebee"${s.cogs < cost ? " disabled" : ""}>I rerolled, ${cost} cogs</button><button class="${left ? "link" : "main"}" data-act="stage" data-v="ups">Go to upgrades</button></p>` };
   },
   // Step 3. As many upgrades as your cogs can pay for.
   ups(s) {
@@ -138,7 +142,8 @@ const robo = {
     };
     return { title, help, body: `<ul class="panel rows adds">${this.row(s, "cogs", "Cogs", "What you have now")}</ul>
       <ul class="panel rows offers adds">${s.offers.map(offer).join("")}</ul>
-      <p class="btns next"><button${next.seen.length && next.move === "reroll" ? ' class="main"' : ""} data-act="reroll"${s.cogs < cost ? " disabled" : ""}>I rerolled, ${cost} cogs</button><button class="${next.seen.length && next.move === "save" ? "main" : "link"}" data-act="stage" data-v="play">Start the round</button></p>`,
+      ${this.roll(rerollAdvice("ups", s, { next }))}
+      <p class="btns next"><button${(next.seen.length || s.bought) && next.move === "reroll" ? ' class="main"' : ""} data-act="reroll"${s.cogs < cost ? " disabled" : ""}>I rerolled, ${cost} cogs</button><button class="${(next.seen.length || s.bought) && next.move === "save" ? "main" : "link"}" data-act="stage" data-v="play">Start the round</button></p>`,
     after: `<section><h2>If you keep rerolling</h2><p class="sub">Chance to have seen a good upgrade that you can still pay for. ${next.good} of the ${UPGRADES.length} score ${GOOD} or more right now.</p>
       ${plan.length ? `<ul class="panel tries adds">${plan.slice(0, 4).map(p => `<li><span class="what"><b>${p.n} reroll${p.n > 1 ? "s" : ""}</b><small>${p.spent} cogs, ${p.left} left</small></span><span class="meter soft"><i style="transform:scaleX(${p.chance})"></i></span><span class="num">${percent(p.chance)}</span></li>`).join("")}</ul>`
         : `<p class="panel wait adds">${next.slots ? "One more reroll would not leave enough cogs to buy a good one." : "Everything is locked, so a reroll shows nothing new."}</p>`}</section>
@@ -192,7 +197,7 @@ const robo = {
   set(s, k, n) {
     const [low, high] = LIMITS[k], was = s.round;
     s[k] = Math.min(high, Math.max(low, n));
-    if (k === "round" && s.round !== was) Object.assign(s, { step: "quest", asks: [{}, {}], ups: 0, rolls: 0, picked: 0, quest: "", choice: s.choice.map(() => ""), offers: s.offers.map(o => o.locked ? o : {}) });
+    if (k === "round" && s.round !== was) Object.assign(s, { step: "quest", asks: [{}, {}], ups: 0, rolls: 0, bought: 0, picked: 0, quest: "", choice: s.choice.map(() => ""), offers: s.offers.map(o => o.locked ? o : {}) });
   },
   act(s, d, t, change) {
     const go = (text, step, fn) => {
@@ -206,11 +211,11 @@ const robo = {
     if (d.act === "request" && questRerolls(s)) change("Quests rerolled.", () => { s.used++; s.quest = ""; s.asks = [{}, {}]; });
     if (d.act === "rebee") change("Bees rerolled.", () => { s.cogs = Math.max(0, s.cogs - rerollCost(ROBO, s.round, s.rolls)); s.rolls++; s.choice = s.choice.map(() => ""); });
     if (d.act === "step") change("", () => this.set(s, d.k, s[d.k] + +d.n));
-    if (d.act === "reroll") change("Rerolled.", () => { s.cogs = Math.max(0, s.cogs - rerollCost(ROBO, s.round, s.ups)); s.ups++; s.offers = s.offers.map(o => o.locked ? o : {}); });
+    if (d.act === "reroll") change("Rerolled.", () => { s.cogs = Math.max(0, s.cogs - rerollCost(ROBO, s.round, s.ups)); s.ups++; s.bought = 0; s.offers = s.offers.map(o => o.locked ? o : {}); });
     if (d.act === "buy") {
       const o = s.offers[d.i], u = byName.get(o?.name), price = u && (o.price ?? priceNow(ROBO, s.round, u, ownedOf(s.have, o.name)));
       if (!u || price > s.cogs || ownedOf(s.have, o.name) >= u[2]) return;
-      change(`Bought ${o.name}.`, () => { s.cogs -= price; s.have[o.name] = ownedOf(s.have, o.name) + 1; s.offers[d.i] = {}; this.sized(s); });
+      change(`Bought ${o.name}.`, () => { s.cogs -= price; s.bought = Math.min(50, s.bought + 1); s.have[o.name] = ownedOf(s.have, o.name) + 1; s.offers[d.i] = {}; this.sized(s); });
     }
     if (d.act === "lock") change("", () => { const o = s.offers[d.i]; if (o.locked) delete o.locked; else o.locked = true; });
     if (d.act === "take") (s.picked + 1 === picksIn(s.round) ? (text, fn) => go(text, "ups", fn) : change)(`${s.choice[d.i]} Bee is in.`, () => { const x = s.choice[d.i]; s.team[x] = (s.team[x] || 0) + 1; s.picked = Math.min(3, s.picked + 1); s.choice = s.choice.map(() => ""); });

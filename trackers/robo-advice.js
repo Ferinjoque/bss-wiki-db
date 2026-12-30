@@ -64,6 +64,8 @@ function questRank(key, hive, round, goal, have = {}) {
 
 // Which of the two quests to take. The guides say to go for cogs while rounds are easy, without red ones from round 10 on for blue,
 // and to keep the reroll for a late round where both are bad. Blue also uses it on round 20 to get a blue quest.
+// The first round to spend the quest reroll in. A run to 25 saves it for round 21, and a drive run has nothing later to save it for.
+const rerollFrom = (hive, goal) => hive !== "blue" || goal === "drives" ? 11 : goal === "r25" ? 21 : 16;
 function pickQuest({ asks, round, hive, goal, have = {} }, rerolls) {
   if (!asks.every(a => a.key)) return null;
   const [a, b] = asks, off = hive === "blue" ? "red" : "blue", rank = x => questRank(x.key, hive, round, goal, have);
@@ -73,8 +75,7 @@ function pickQuest({ asks, round, hive, goal, have = {} }, rerolls) {
   const hard = x => colorOf(x) === off && !(x === "Mushroom" && ownedOf(have, "Homepage") >= 3);
   const bad = x => { const q = questOf(x.key); return slow(x) || (hive === "blue" ? q.tasks.some(hard) || (q.convert && round > 20) : q.convert); };
   const easy = rank(a) <= rank(b) ? 0 : 1, rich = a.pays >= 0 && b.pays >= 0 && a.pays !== b.pays ? +(b.pays > a.pays) : -1;
-  // A run to 25 saves it for round 21, and a drive run has nothing later to save it for.
-  const from = hive !== "blue" || goal === "drives" ? 11 : goal === "r25" ? 21 : 16;
+  const from = rerollFrom(hive, goal);
   if (rerolls && hive === "blue" && goal !== "r25" && round === 20 && !asks.some(x => questOf(x.key).colors.includes("blue"))) return { move: "reroll", at: easy, why: "Neither one is blue, and this is the round to save your reroll for." };
   if (rerolls && round >= from && asks.every(bad)) return { move: "reroll", at: easy, why: "Both are hard for your hive this late in the run." };
   if (tasksOf(a.key).sort().join() === tasksOf(b.key).sort().join()) return { move: "take", at: Math.max(0, rich), why: "Both ask for the same." };
@@ -236,6 +237,28 @@ function nextMove(rules, bees, list, run, offers) {
   return spare ? { ...out, move: "buy", pick: spare } : { ...out, move: "save" };
 }
 
+// One line for each step on whether to reroll: { yes, text }.
+function rerollAdvice(step, s, { left = 0, best = null, next = null } = {}) {
+  const no = why => ({ yes: false, text: `Don't reroll. ${why}` }), yes = why => ({ yes: true, text: `Reroll. ${why}` });
+  if (step === "quest") {
+    const from = rerollFrom(s.hive, s.goal);
+    if (!left) return no("You have none left.");
+    if (best?.move === "reroll") return yes(best.why);
+    return s.round < from ? no(`Save it for round ${from} or later.`) : best ? no("One of these is good enough.") : no("Enter both quests first.");
+  }
+  if (step === "bees") {
+    // The one case the guides give: a drive run about to end, with a Digital Bee in the hive that never came up.
+    if (s.goal === "drives" && s.round >= 13 && s.own.includes("Digital") && !ownedOf(s.team, "Digital") && !s.choice.includes("Digital") && s.choice.some(Boolean)) return yes("The run ends soon and Digital Bee is not in yet.");
+    return no("Bees are never worth the cogs, so take the best of these.");
+  }
+  const { move, pick, seen, cost } = next;
+  if (!seen.length && !s.bought) return no("Enter what you see first.");
+  if (move === "reroll") return yes(`It costs ${cost} cogs and leaves you ${s.cogs - cost}.`);
+  if (move === "buy") return no(`Buy ${pick.name} first.`);
+  if (move === "lock") return no(`Lock ${pick.name}, and keep your cogs for it.`);
+  return pick ? no(`Keep your cogs for ${pick.name}.`) : no("Keep your cogs for the next round.");
+}
+
 // What the guides say to do in a round, for the last step.
 const GOLDEN = [3, 4, 6, 12, 14, 16, 21, 22];
 function roundTips({ round, hive, have = {}, quest = "" }) {
@@ -286,4 +309,4 @@ function scoreBee([name, , makes], { round, hive, short, team, quest = "", own =
   if (OTHER_BEES[name]) return is(OTHER_BEES[name], { Hasty: "Speed for every quest", Bear: "Its morph lifts everything", Precise: "Attack, Focus and Red Boost", Spicy: "Flames for pollen and attack", Tabby: "Fine, though best before round 10" }[name]);
   return /Haste/.test(makes) ? is(60, "Makes Haste") : is(25, "Not on the guide's list");
 }
-if (typeof module !== "undefined") module.exports = { rerollCost, rarityOdds, priceOf, priceNow, rerollPlan, partsOf, questOf, questRank, pickQuest, QUEST_ORDER, QUEST_FIELDS, gains, scoreUpgrade, nextMove, scoreBee, BLUE_BEES, COMBO_BEES, R20, GOLDEN, roundTips };
+if (typeof module !== "undefined") module.exports = { rerollCost, rarityOdds, priceOf, priceNow, rerollPlan, partsOf, questOf, questRank, pickQuest, QUEST_ORDER, QUEST_FIELDS, gains, scoreUpgrade, nextMove, scoreBee, BLUE_BEES, COMBO_BEES, R20, GOLDEN, roundTips, rerollFrom, rerollAdvice };
