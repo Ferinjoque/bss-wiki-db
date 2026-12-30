@@ -2,7 +2,6 @@
 // bssmeta.org/guides/beesmas. The game asks some players for different stickers, so check your own quest.
 const BEESMAS_END = Date.UTC(2027, 2, 1, 6);
 const quest = (id, name, title, needs, reward, unlocks = "") => ({ id, name, title, needs, reward, unlocks });
-// Quick ones first. Any order works.
 const QUESTS = [
   quest("bee", "Bee Bear", "Three quests so far", ["Beesmas Begins", "The Basics of Beesmas", "Our First Delivery, needs a Present to give"], "1 Present, 3 Gingerbread Bears, 1 Slot-Swapper"),
   quest("mother", "Mother Bear", "Gingerbread House", ["10,000 pollen in Sunflower Field", "100 Treat tokens", "100 Strawberries", "100 Blueberries", "100 Gumdrops", "10 Moon Charms"], "5 Tickets, 5 Neonberries, 1 Gingerbread Bear", "Gingerbread House, 1 Gingerbread Bear every 2 hours"),
@@ -50,10 +49,23 @@ const ORNAMENTS = {
 // every one seen so far kept its 2025 buff.
 const SEEN_2026 = ["Black Bear", "Polar Bear", "Onett", "Spirit Bear", "Robo Bear", "Riley Bee", "Honey Bee"];
 const GIVE_FIRST = {
-  blue: ["Bucko Bee", "Robo Bear", "Black Bear", "Stick Bug", "Spirit Bear", "Honey Bee", "Gummy Bear"],
-  red: ["Robo Bear", "Stick Bug", "Spirit Bear", "Black Bear", "Panda Bear", "Riley Bee", "Honey Bee"],
+  blue: ["Bucko Bee", "Robo Bear", "Black Bear", "Stick Bug", "Spirit Bear", "Science Bear", "Mother Bear", "Gummy Bear", "Honey Bee"],
+  red: ["Robo Bear", "Stick Bug", "Spirit Bear", "Black Bear", "Panda Bear", "Mother Bear", "Riley Bee", "Honey Bee"],
   white: ["Robo Bear", "Stick Bug", "Spirit Bear", "Polar Bear", "Mother Bear", "Black Bear", "Honey Bee", "Gummy Bear"],
 };
+// The order bssmeta.org gives for the quests. Everyone starts with the same seven.
+const QUEST_FIRST = Object.fromEntries(Object.entries({
+  blue: ["bucko", "dapper", "onett", "riley", "stick", "spirit", "honey", "robo", "gummy"],
+  red: ["riley", "dapper", "onett", "spirit", "bucko", "stick", "honey", "robo", "gummy"],
+  white: ["dapper", "spirit", "riley", "stick", "bucko", "onett", "honey", "gummy", "robo"],
+}).map(([hive, rest]) => [hive, ["bee", "mother", "black", "brown", "panda", "polar", "science", ...rest]]));
+// What to buy first, from cixgaming's guide to the catalog of 2026.
+const BUY_FIRST = Object.fromEntries(Object.entries({
+  blue: ["Winter Princess Pack", "Drummer Boy Bundle", "Battlecry Bundle", "Star Treat", "50 Super Smoothies", "Silent Night Bundle", "Wonderful Turpentine", "Beesmas Tree Bundle", "Purpleasant Pack", "Slot-Swappers", "Puppy's Reindeer Antlers", "Diamond Egg", "Mythic Egg", "Beesmas Bean Bundle"],
+  red: ["Battlecry Bundle", "Drummer Boy Bundle", "Star Treat", "50 Super Smoothies", "Beesmas Bean Bundle", "Wonderful Turpentine", "Beesmas Tree Bundle", "Purpleasant Pack", "Slot-Swappers", "Diamond Egg", "Mythic Egg", "Silent Night Bundle", "Winter Princess Pack", "Puppy's Reindeer Antlers"],
+  white: ["Battlecry Bundle", "Drummer Boy Bundle", "Star Treat", "50 Super Smoothies", "Wonderful Turpentine", "Beesmas Bean Bundle", "Beesmas Tree Bundle", "Purpleasant Pack", "Slot-Swappers", "Diamond Egg", "Mythic Egg", "Silent Night Bundle", "Winter Princess Pack", "Puppy's Reindeer Antlers"],
+}).map(([hive, rest]) => [hive, ["Present", "Sticky Bundle", "Season's Assortment", "Red Balloon Bundle", "Moondust Bundle", "Festive Planter", "Big Boostin' Bundle", ...rest,
+  "Beesmas Blooms", "Gifted Silver Egg", "Wavy Festive Hive Skin", "Random Beesmas Light", "Flying Festive Bee Sticker", "Runes of Ruin", "Silver Egg", "Gold Egg", "Gifted Gold Egg", "Gifted Mythic Egg", "Gifted Diamond Egg"]]));
 // Name, contents, Snowflakes, Gingerbread Bears.
 const CATALOG = [
   ["Present", "Give it to a character for an ornament", 250, 10],

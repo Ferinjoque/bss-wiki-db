@@ -36,7 +36,9 @@ const COLORS = ["blue", "red", "white"];
 const QUEST_FIELDS = { "Sunflower": "white", "Dandelion": "white", "Blue Flower": "blue", "Mushroom": "red", "Spider": "white", "Cactus": "", "Pumpkin": "white",
   "Mountain Top": "", "Clover": "", "Strawberry": "red", "Bamboo": "blue", "Pineapple": "white", "Pine Tree": "blue", "Rose": "red" };
 // Easiest first, in the order of the quest lists in the guides. A quest has one to three of these, written with a + between them.
+// r20 is the list in Beating R20 as Blue Hive, blue the one for round 25 in The Official Blue RBC Guide.
 const QUEST_ORDER = {
+  r20: ["blue", "pollen", "honey", "Blue Flower", "Bamboo", "Pine Tree", "Cactus", "Mountain Top", "goo", "Sunflower", "Dandelion", "white", "Clover", "Pumpkin", "Pineapple", "Spider", "Mushroom", "Strawberry", "Rose", "red", "convert"],
   blue: ["blue", "pollen", "honey", "goo", "Blue Flower", "Bamboo", "Sunflower", "Dandelion", "white", "Spider", "Cactus", "Pumpkin", "Mountain Top", "Clover", "Mushroom", "Pineapple", "Strawberry", "Rose", "Pine Tree", "red", "convert"],
   red: ["red", "pollen", "honey", "Mushroom", "Strawberry", "Rose", "goo", "Sunflower", "Dandelion", "white", "Spider", "Cactus", "Pumpkin", "Mountain Top", "Clover", "Blue Flower", "Pineapple", "Bamboo", "Pine Tree", "blue", "convert"],
 };
@@ -52,24 +54,29 @@ function questOf(key) {
 
 // How hard a quest is. Its hardest task decides, and the others add a little. Beating R20 as Blue Hive puts converting
 // far up when it comes alone or with blue pollen, lower with white pollen and last with red pollen.
-function questRank(key, hive, round) {
-  const blue = hive === "blue", order = QUEST_ORDER[blue ? "blue" : "red"], { tasks, colors } = questOf(key), at = x => order.indexOf(x);
-  const convert = !blue || colors.includes("red") ? order.length : colors.includes("white") || round > 20 ? at("Mushroom") - .5 : round >= 16 ? at("Sunflower") - .5 : at("white") - .5;
-  const ranks = tasks.map(x => x === "convert" ? convert : at(x)), top = Math.max(...ranks);
+function questRank(key, hive, round, goal, have = {}) {
+  const blue = hive === "blue", near = blue && goal !== "r25", order = QUEST_ORDER[near ? "r20" : blue ? "blue" : "red"], { tasks, colors } = questOf(key), at = x => order.indexOf(x);
+  const convert = !blue || colors.includes("red") ? order.length : colors.includes("white") || round > 20 ? at("Mushroom") - .5 : round >= 16 ? at(near ? "goo" : "Sunflower") - .5 : at("white") - .5;
+  const place = x => x === "convert" ? convert : near && x === "goo" && round <= 14 && !colors.some(c => c !== "blue") ? -1 : near && x === "Clover" && have["Pseudo-RNG"] ? at("Cactus") - .5 : at(x);
+  const ranks = tasks.map(place), top = Math.max(...ranks);
   return top + (ranks.reduce((a, b) => a + b, 0) - top) * .1;
 }
 
 // Which of the two quests to take. The guides say to go for cogs while rounds are easy, without red ones from round 10 on for blue,
 // and to keep the reroll for a late round where both are bad. Blue also uses it on round 20 to get a blue quest.
-function pickQuest({ asks, round, hive }, rerolls) {
+function pickQuest({ asks, round, hive, goal, have = {} }, rerolls) {
   if (!asks.every(a => a.key)) return null;
-  const [a, b] = asks, off = hive === "blue" ? "red" : "blue", rank = x => questRank(x.key, hive, round);
+  const [a, b] = asks, off = hive === "blue" ? "red" : "blue", rank = x => questRank(x.key, hive, round, goal, have);
   // Converting next to pollen of another color takes two trips' worth of time, so cogs never decide for it.
   const slow = x => { const q = questOf(x.key); return q.convert && q.colors.some(c => c !== hive); };
-  const bad = x => { const q = questOf(x.key); return slow(x) || (hive === "blue" ? q.colors.includes(off) || (q.convert && round > 20) : q.convert); };
+  // Homepage makes Mushroom Field the one red task a blue hive can still do late.
+  const hard = x => colorOf(x) === off && !(x === "Mushroom" && ownedOf(have, "Homepage") >= 3);
+  const bad = x => { const q = questOf(x.key); return slow(x) || (hive === "blue" ? q.tasks.some(hard) || (q.convert && round > 20) : q.convert); };
   const easy = rank(a) <= rank(b) ? 0 : 1, rich = a.pays >= 0 && b.pays >= 0 && a.pays !== b.pays ? +(b.pays > a.pays) : -1;
-  if (rerolls && hive === "blue" && round === 20 && !asks.some(x => questOf(x.key).colors.includes("blue"))) return { move: "reroll", at: easy, why: "Neither one is blue, and this is the round to save your reroll for." };
-  if (rerolls && round >= (hive === "blue" ? 16 : 11) && asks.every(bad)) return { move: "reroll", at: easy, why: "Both are hard for your hive this late in the run." };
+  // A run to 25 saves it for round 21, and a drive run has nothing later to save it for.
+  const from = hive !== "blue" || goal === "drives" ? 11 : goal === "r25" ? 21 : 16;
+  if (rerolls && hive === "blue" && goal !== "r25" && round === 20 && !asks.some(x => questOf(x.key).colors.includes("blue"))) return { move: "reroll", at: easy, why: "Neither one is blue, and this is the round to save your reroll for." };
+  if (rerolls && round >= from && asks.every(bad)) return { move: "reroll", at: easy, why: "Both are hard for your hive this late in the run." };
   if (tasksOf(a.key).sort().join() === tasksOf(b.key).sort().join()) return { move: "take", at: Math.max(0, rich), why: "Both ask for the same." };
   if (rich >= 0 && round < 15 && round !== 10) {
     if (!slow(asks[rich]) && (round < 10 || !bad(asks[rich]))) return { move: "take", at: rich, why: `It pays ${Math.abs(a.pays - b.pays)} more cogs, and this round is still easy.` };
@@ -120,7 +127,21 @@ const NEEDS = { "APM": [/Focus|Target Practice/, "Focus"], "Blue Screen": [/Blue
   "Pop-Up": [/Bubbles/, "Bubbles"], "Synchronize": [/Bomb Sync/, "Bomb Sync"], "Invert": [/Bubbles|Flame|Inferno/, "Bubbles or Flames"] };
 const TIER = { S: 80, A: 60, B: 40, C: 20, "-": 5 }, GOOD = 60, SPARE = 12;
 // Both guides leave these for the end or drop them near it.
-const LATE = { "GPU": 20, "F5": 20, "Furnace": 20, "Respec: Blue": 23, "Respec: Red": 23, "Respec: White": 23 };
+const LATE = { "GPU": 21, "F5": 20, "Furnace": 20, "Respec: Blue": 23, "Respec: Red": 23, "Respec: White": 23 };
+
+// For runs to 25: the last round to buy these, and how many levels are enough.
+const UNTIL = { "Crypto": 5, "RAM": 10, "NFT": 15, "Credit": 20, "FOV": 20, "Stack Overflow": 20 }, ENOUGH = { "Sharpen": 5, "Defragment": 4 };
+// Beating R20 as Blue Hive goes through the upgrades one by one, for exactly this goal: points, first round, last round, and what it adds.
+// Its "always take" is 75 or more and its "optional" is 60. It says to never take the ones it leaves out.
+const R20 = {
+  "Multithread": [95], "Homepage": [92, 1, 25, "The main reason a blue hive beats white quests"], "Stack Overflow": [90, 1, 13], "Optimize": [88], "FOV": [86, 1, 15], "Bluetooth": [85], "HDD": [85],
+  "The Cloud": [82], "SSD: Blue": [82], "Botnet": [80, 1, 14], "Credit": [80, 1, 15], "Monetize": [80, 1, 25], "Overfit: Blue": [80], "Overfit: White": [80], "Nullify": [80], "Saturate": [80], "Inject": [80],
+  "Pop-Up": [80, 6], "Fluid Simulation": [80], "Overclock": [80], "Reboot": [80], "Multi-Core": [80], "Blue Screen": [76], "Commit": [76], "Equalize": [76], "RGB": [76], "Virtual Pet": [76], "Refractor": [76],
+  "Sharpen": [76, 1, 25, "Stop once your attack in the settings reads 2,000, or 3,000 with level 17 bees"], "GPU": [76, 16], "F5": [76, 11], "Subscribe": [75, 1, 15],
+  "Malware": [68, 1, 25, "Good for attack, but it makes converting harder"], "Defragment": [66, 13], "RAM": [66, 1, 5], "Iterate": [62, 1, 25, "Take it if you can spare the cogs, but never lock it"],
+  "Bruteforce": [60], "Pseudo-RNG": [60], "Invert": [60, 1, 25, "Only if you do red quests"], "Router": [50, 1, 25, "Optional, it helps with late Spider and Pineapple quests"],
+  "SSD: White": [45, 1, 25, "Only if your attack is fine and your bag fills too fast"], "Corrupt": [25], "Trojan": [15], "Virus": [10], "Base-15": [10],
+};
 
 // Upgrades a hive only wants on a quest of the other color. Beating R20 as Blue Hive leaves the red ones out and advises against Invert,
 // and the red guide calls Overfit: Blue useless without a blue quest.
@@ -129,8 +150,10 @@ const OFF_COLOR = { blue: ["red", "Overfit: Red", "SSD: Red", "Invert"], red: ["
 // 0 to 100 for buying one more level now, with the reasons. run is { round, last, hive, quest, short, combos, team, have, want }.
 function scoreUpgrade(rules, bees, u, run) {
   const [name, , cap, text, , tiers] = u, owned = ownedOf(run.have, name), left = Math.max(0, run.last - run.round), price = priceNow(rules, run.round, u, owned);
+  // Early on, two combos are what most runs still get to.
+  const table = run.hive === "blue" && run.goal === "r20", row = table && R20[name], combos = name === "Monetize" && run.round <= 10 ? Math.max(2, run.combos) : run.combos;
   const crew = bees.filter(b => run.team[b[0]]), team = crew.flatMap(b => new Array(run.team[b[0]]).fill(b[1] === "Colorless" ? "white" : b[1].toLowerCase()));
-  const perRound = cogsOf(u, run.combos), net = perRound * left - price, g = gains(u, { owned, quest: run.quest, team, hive: run.hive, combos: run.combos });
+  const perRound = cogsOf(u, combos), net = perRound * left - price, g = gains(u, { owned, quest: run.quest, team, hive: run.hive, combos: run.combos });
   const tier = tiers[run.hive === "blue" ? 0 : 1], why = [], done = points => ({ name, owned, price, perRound, net, gains: g, tier, why, points: Math.round(Math.min(100, Math.max(0, points))) });
   if (owned >= cap) { why.push("You have it at the most already"); return done(0); }
   if (run.want.includes(name)) { why.push("It is on your list"); return done(100); }
@@ -139,12 +162,29 @@ function scoreUpgrade(rules, bees, u, run) {
     if (perRound <= 0) why.push("Drive runs only buy upgrades that give cogs");
     return done(net > 0 ? 55 + net * 1.5 : 0);
   }
+  if (combos > run.combos) why.push(`Counts on ${combos} hive combos, so pick bees that complete them`);
+  if (row) {
+    const [, from = 1, to = 25, note] = row;
+    if (run.round < from) { why.push(`Better from round ${from} on`); return done(20); }
+    if (run.round > to) { why.push(`Only worth it up to round ${to}`); return done(0); }
+    if (note) why.push(note);
+  } else if (table) why.push("The round 20 guide leaves it out");
   const only = partsOf(text).every(p => /^cogs? per round/i.test(p.what));
-  let points = TIER[tier];
+  let points = row ? row[0] : table ? Math.min(TIER[tier], 35) : TIER[tier];
   if (perRound > 0) points = only ? (net > 0 ? Math.max(GOOD, points) + net / 2 : 0) : points + Math.min(20, Math.max(-20, net));
-  if (perRound < 0 && left) { points -= Math.min(20, -perRound * left / 3); why.push(`Takes ${-perRound * left} cogs by round ${run.last}`); }
-  if (name === "Multi-Core") points = 20 + 10 * run.combos;
-  const unranked = tier === "-" && !only && name !== "Multi-Core", limit = (x, low, high) => Math.min(high, Math.max(low, x));
+  // The rounds in the list already weigh this cost.
+  if (perRound < 0 && left) { if (!row) points -= Math.min(20, -perRound * left / 3); why.push(`Takes ${-perRound * left} cogs by round ${run.last}`); }
+  if (name === "Monetize" && !combos) { points = 0; why.push("Pays nothing until a hive combo is active"); }
+  if (name === "Multi-Core") points = (table && left ? 60 : 20) + 10 * run.combos;
+  if (table) {
+    const roomy = ["HDD", "The Cloud", "SSD: Blue"].filter(x => x !== name && ownedOf(run.have, x)), white = questOf(run.quest).colors.includes("white"), red = questOf(run.quest).colors.includes("red");
+    if (["Defragment", "The Cloud"].includes(name) && roomy.length) { points = 45; why.push(`Not needed next to ${roomy[0]}`); }
+    if (name === "Overfit: Blue" && owned >= 5) { points = 50; why.push("Five levels are enough, so buy other upgrades first"); }
+    if (name === "Respec: Red" && run.round >= 14) points = run.round >= 19 && !red ? 80 : 45;
+    if (name === "Respec: White" && run.round >= 19 && !white) points = 75;
+    if (name === "Virus" && run.round > 15 && run.short === "attack") points = 50;
+  }
+  const unranked = table ? !row && !/^Respec: (Red|White)$/.test(name) : tier === "-" && !only && name !== "Multi-Core", limit = (x, low, high) => Math.min(high, Math.max(low, x));
   // The quest is only for this round and the upgrade stays, so its fit counts in full on the last round alone.
   points += limit((g.pollen - 1) * 100, -40, 40) * (left ? .5 : 1);
   const { colors: asked, convert } = questOf(run.quest), [off, ...offNames] = OFF_COLOR[run.hive] || [], over = /^Overfit: (.+)$/.exec(name)?.[1].toLowerCase();
@@ -166,11 +206,13 @@ function scoreUpgrade(rules, bees, u, run) {
     if (flat) why.push(`${flat > 0 ? "Adds" : "Takes"} flat attack`);
   }
   const need = NEEDS[name];
-  if (need && crew.length && !crew.some(b => need[0].test(b[2]))) { points -= 30; why.push(`None of your bees makes ${need[1]}`); }
+  if (need && !(row && left) && crew.length && !crew.some(b => need[0].test(b[2]))) { points -= 30; why.push(`None of your bees makes ${need[1]}`); }
   if (["Demarcate", "Network", "Blue Screen"].includes(name) && ownedOf(run.have, "Multithread")) { points += 10; why.push("Better with your Multithread"); }
-  const from = Math.min(LATE[name] ?? 0, run.last);
+  const from = table ? 0 : Math.min(LATE[name] ?? 0, run.last);
+  if (!table && run.hive === "blue" && run.round > (UNTIL[name] ?? 25)) { points -= 40; why.push(`Only worth it up to round ${UNTIL[name]}`); }
+  if (!table && owned >= (ENOUGH[name] ?? 99)) { points -= 40; why.push(`${ENOUGH[name]} levels are enough`); }
   if (run.round < from) { points -= 30; why.push(`Better from round ${from} on`); }
-  if (name === "FOV" && run.round >= 20) { points -= 40; why.push("Too late for it to help"); }
+  if (name === "FOV" && !table && run.round >= 20) { points -= 40; why.push("Too late for it to help"); }
   // What the guides leave out stays below worth buying, however well it fits.
   return done(unranked ? Math.min(points, GOOD - 5) : points);
 }
@@ -179,7 +221,7 @@ function scoreUpgrade(rules, bees, u, run) {
 function nextMove(rules, bees, list, run, offers) {
   const all = list.map(u => scoreUpgrade(rules, bees, u, run)), good = all.filter(x => x.points >= GOOD), last = run.round >= run.last;
   const seen = offers.map((o, at) => ({ ...all.find(x => x.name === o.name), at, price: o.price ?? all.find(x => x.name === o.name).price, locked: !!o.locked })).sort((a, b) => b.points - a.points || a.price - b.price);
-  const worth = seen.filter(x => x.points >= GOOD), buy = worth.find(x => x.price <= run.cogs), dream = worth.find(x => x.price > run.cogs);
+  const worth = seen.filter(x => x.points >= GOOD), buy = worth.find(x => x.price <= run.cogs), dream = worth.find(x => x.price > run.cogs && (x.name !== "Iterate" || x.locked));
   const cost = rerollCost(rules, run.round, run.ups), slots = Math.max(0, 3 + ownedOf(run.have, "FOV") - seen.filter(x => x.locked).length);
   const plan = rerollPlan(rules, list, { round: run.round, cogs: run.cogs, done: run.ups, slots, want: good.map(x => x.name), have: run.have });
   const out = { seen, plan, cost, slots, good: good.length };
@@ -194,23 +236,47 @@ function nextMove(rules, bees, list, run, offers) {
   return spare ? { ...out, move: "buy", pick: spare } : { ...out, move: "save" };
 }
 
+// What the guides say to do in a round, for the last step.
+const GOLDEN = [3, 4, 6, 12, 14, 16, 21, 22];
+function roundTips({ round, hive, have = {}, quest = "" }) {
+  const tips = [], multi = ownedOf(have, "Multithread"), blue = hive === "blue";
+  if (GOLDEN.includes(round)) tips.push(`A Golden Cogmower can show up this round, in Pumpkin, Clover, Mountain Top or Pineapple. Look before you start. Beat it before the quest is done, with Cub Buddy off so no token finishes the quest early.${round > 6 ? " Skip it if the round looks close." : " It pays extra cogs."}`);
+  if (round === 10 && blue) tips.push("The Cogmowers come in three groups: Pine Tree, Pumpkin or Cactus, then Strawberry, Dandelion or Sunflower, then Clover, Bamboo or Pineapple. Keep your Focus stacked while you fight.");
+  if (round >= 15 && blue) tips.push(`Start with your Pop Star at ${multi ? "20 to 22" : "27 to 29"} of 30, so it goes off early in the round.`);
+  if (round >= 16 && blue) tips.push("Your bag fills fast from here on, so use Micro-Converters when the quest is only about pollen.");
+  if (round === 20) tips.push(`${blue ? "Your attack in the settings should read 2,000, or 3,000 with level 17 bees. " : ""}Boost this one with Glitter, a field booster and ${blue ? "Blue Extract, and use a Blue Drive if you have a spare one" : "extracts"}.`);
+  else if (round >= 15 && questOf(quest).colors.includes("white")) tips.push("Use a Tropical Drink for the white pollen.");
+  return tips;
+}
+
 // Blue tiers are from Beating R20 as Blue Hive, the other order from the Proper RBC Guide.
 const BLUE_BEES = ["Bear Vicious Windy Precise Basic Tabby Tadpole Bubble Fuzzy", "Shocked Commander Looker Cool Rage Music", "Shy Lion Bucko Ninja Hasty Demon Bumble", "Brave Diamond", "Buoyant Festive"].map(x => x.split(" "));
 const FOCUS_BEES = { Precise: 92, Music: 90, Commander: 88, Looker: 86, Basic: 76, Puppy: 74 }, FOCUS_GEAR = { Basic: "Pink Shades", Puppy: "Reindeer Antlers" };
 const OTHER_BEES = { Hasty: 92, Bear: 90, Precise: 86, Spicy: 84, Tabby: 74 };
-function scoreBee([name, , makes], { round, hive, short, team, quest = "" }) {
+// The combos Beating R20 builds a hive around.
+const COMBO_BEES = { "Tough Crowd": ["Looker", "Commander", "Rage"], "Battle Momentum": ["Lion", "Ninja", "Hasty"], "Emboldening Song": ["Bumble", "Buoyant", "Music"], "Evapor-Hate": ["Cool", "Demon", "Bucko"],
+  "Furry Friends": ["Tabby", "Bear", "Puppy"], "Limit Breakers": ["Diamond", "Windy", "Shy"] };
+// own is the list of bees in the hive and gear the beequips they wear. With no list, both are unknown.
+function scoreBee([name, , makes], { round, hive, short, team, quest = "", own = [], gear = [] }) {
   const has = x => team[x] || 0, is = (points, why) => ({ name, points, why });
   if (name === "Digital") return is(100, "Always first, for every hive");
   if (hive === "blue") {
-    const focus = ["Precise", "Music", "Commander", "Looker"].reduce((n, x) => n + has(x), 0), tier = BLUE_BEES.findIndex(t => t.includes(name));
+    const bare = FOCUS_GEAR[name] && own.length && !gear.includes(FOCUS_GEAR[name]);
+    const focus = ["Precise", "Music", "Commander", "Looker"].reduce((n, x) => n + has(x), 0) + Object.entries(FOCUS_GEAR).reduce((n, [x, g]) => n + (gear.includes(g) ? has(x) : 0), 0), tier = BLUE_BEES.findIndex(t => t.includes(name));
     if (round <= 10 && name === "Vicious") return is(95, "Clears the mobs of round 10");
-    if (round <= 10 && focus < 4 && FOCUS_BEES[name]) return is(FOCUS_BEES[name], `Makes Focus${FOCUS_GEAR[name] ? ` if it wears ${FOCUS_GEAR[name]}` : ""}. You have ${focus} of the 4 to have by round 10`);
+    if (bare) return is(name === "Basic" ? 28 : 5, `Does little without ${FOCUS_GEAR[name]}`);
+    if (round <= 10 && focus < 4 && FOCUS_BEES[name]) return is(gear.includes(FOCUS_GEAR[name]) ? 85 : FOCUS_BEES[name], `Makes Focus${FOCUS_GEAR[name] && !own.length ? ` if it wears ${FOCUS_GEAR[name]}` : ""}. You have ${focus} of the 4 to have by round 10`);
     if (name === "Tadpole" && has(name) < 3) return is(83, `Get 3 of them. You have ${has(name)}`);
     if (name === "Buoyant" && round > 20) return is(70, "Useful from round 21 on");
     if (short === "attack" && ["Vicious", "Precise", "Brave", "Rage"].includes(name)) return is(85, "Adds attack");
     if (["Buoyant", "Diamond"].includes(name) && (questOf(quest).convert || short === "convert")) return is(82, "Converts fast at the hive");
-    const why = ["Top tier for blue", "Good for blue", "Fine for blue", "Only if the others are worse", "Adds little before round 21"];
-    return tier < 0 ? is(5, "Does little for blue here") : is([80, 62, 45, 30, 20][tier] - BLUE_BEES[tier].indexOf(name) / 2, why[tier]);
+    if (name === "Fuzzy" && has(name)) return is(29, "One is enough");
+    // Bees of a combo go before everything under the top tier, once three Tadpoles are in.
+    const combo = tier !== 0 && !has(name) && Object.entries(COMBO_BEES).find(([, bees]) => bees.includes(name) && (own.length ? bees.every(x => own.includes(x)) : bees.some(has)));
+    if (combo && has("Tadpole") >= 3) return is(72, `Part of ${combo[0]}, and combos pay cogs with Monetize`);
+    if (name === "Tadpole") return is(76, "Good for blue, though Bubble Bee goes first now");
+    if (tier < 0) return ["Puppy", "Gummy"].includes(name) ? is(5, "Does little for blue here") : is(25, "Not on the guide's list");
+    return is([80, 62, 45, 30, 18][tier] - BLUE_BEES[tier].indexOf(name) / 2, ["Top tier for blue", "Good for blue", "Fine for blue", "Only if the others are worse", "Adds little before round 21"][tier]);
   }
   if (name === "Tabby" && round <= 9) return is(88, "Best before round 10");
   if (name === "Vicious") return short === "attack" ? is(85, "Clears mobs while your attack is low") : is(45, "Only when your attack is low");
@@ -220,4 +286,4 @@ function scoreBee([name, , makes], { round, hive, short, team, quest = "" }) {
   if (OTHER_BEES[name]) return is(OTHER_BEES[name], { Hasty: "Speed for every quest", Bear: "Its morph lifts everything", Precise: "Attack, Focus and Red Boost", Spicy: "Flames for pollen and attack", Tabby: "Fine, though best before round 10" }[name]);
   return /Haste/.test(makes) ? is(60, "Makes Haste") : is(25, "Not on the guide's list");
 }
-if (typeof module !== "undefined") module.exports = { rerollCost, rarityOdds, priceOf, priceNow, rerollPlan, partsOf, questOf, questRank, pickQuest, QUEST_ORDER, QUEST_FIELDS, gains, scoreUpgrade, nextMove, scoreBee, BLUE_BEES };
+if (typeof module !== "undefined") module.exports = { rerollCost, rarityOdds, priceOf, priceNow, rerollPlan, partsOf, questOf, questRank, pickQuest, QUEST_ORDER, QUEST_FIELDS, gains, scoreUpgrade, nextMove, scoreBee, BLUE_BEES, COMBO_BEES, R20, GOLDEN, roundTips };

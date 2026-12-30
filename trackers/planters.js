@@ -16,6 +16,13 @@ const NECTAR = {
   "Blue Flower": "Refreshing", "Strawberry": "Refreshing", "Coconut": "Refreshing",
   "Clover": "Invigorating", "Cactus": "Invigorating", "Mountain Top": "Invigorating", "Pepper": "Invigorating",
 };
+// How much each nectar matters for a hive color, from the order in Meta Bee's guides. Blue hives can go without the last one.
+const NECTAR_FIRST = {
+  blue: { Motivating: 10, Comforting: 10, Satisfying: 8, Refreshing: 6, Invigorating: 2 },
+  red: { Invigorating: 10, Refreshing: 9, Satisfying: 8, Motivating: 7, Comforting: 3 },
+  white: { Satisfying: 10, Motivating: 9, Refreshing: 7, Invigorating: 6, Comforting: 2 },
+};
+const hiveColor = () => typeof store === "undefined" ? "blue" : store.beesmas.hive;
 // The wiki says 1 month on some pages and 36 days on others, so monthly drops wait the longer time.
 const MONTH = 36;
 const job = (planter, field, wax, drop, days, score) =>
@@ -38,8 +45,9 @@ const JOBS = [
 // Used when nothing guaranteed is ready. The first field of each list wins ties.
 const FILLERS = [
   ["Pesticide", ["Bamboo", "Spider", "Strawberry"], "caustic", "Chance of Caustic Wax", 50],
-  ["Red Clay", ["Mushroom", "Blue Flower", "Pumpkin", "Bamboo"], "soft", "Soft Wax", 48],
-  ["Tacky", ["Pineapple", "Sunflower", "Pumpkin"], "other", "Field Dice, Satisfying nectar", 40],
+  ["Red Clay", ["Mushroom", "Blue Flower", "Pumpkin", "Bamboo", "Clover"], "soft", "Soft Wax", 48],
+  ["Tacky", ["Pineapple", "Sunflower", "Pumpkin", "Dandelion", "Bamboo"], "other", "Field Dice", 40],
+  ["Blue Clay", ["Spider"], "other", "Micro-Converters", 38],
   ["Blue Clay", ["Blue Flower", "Strawberry", "Pine Tree"], "other", "Blue Extract", 38],
   ["Candy", ["Mushroom", "Stump", "Pineapple"], "other", "Gumdrops, Jelly Beans", 30],
   ["Plastic", ["Mushroom", "Pumpkin", "Pineapple"], "other", "Extra nectar", 20],
@@ -71,7 +79,10 @@ function rank(s, t, pace, taken) {
       const age = t - (s.used[j.field] ?? -Infinity);
       // A harvested field grows the next planter slower, so leave it alone for two days when possible.
       const tired = age < 2 * DAY ? 14 * (1 - age / (2 * DAY)) : 0;
-      return { j, v: j.score + (pace === "night" ? h : -h) * 1.5 + left * 3 - tired };
+      // A nectar runs for up to a day, so one that no harvest gave lately, and that no other plot is about to give, goes first.
+      const nectar = NECTAR[j.field], same = f => NECTAR[f] === nectar, given = Math.max(-Infinity, ...Object.keys(s.used).filter(same).map(f => s.used[f]));
+      const thirst = taken.some(x => same(x.field)) ? 0 : NECTAR_FIRST[hiveColor()][nectar] * Math.min(1, Math.max(0, t - given) / DAY);
+      return { j, v: j.score + (pace === "night" ? h : -h) * 1.5 + left * 3 - tired + thirst };
     }).sort((a, b) => b.v - a.v).map(x => x.j);
 }
 function suggest(s, t, pace) {
@@ -157,7 +168,7 @@ function plotView(s, p, i, pick, t, fresh) {
   const maybe = j.drop.startsWith("Chance");
   let line, acts;
   if (!p) {
-    line = `<p class="sub">${pick.planter} Planter, about ${about(hours(pick.planter, pick.field))}</p>`;
+    line = `<p class="sub">${pick.planter} Planter, about ${about(hours(pick.planter, pick.field))}, ${NECTAR[pick.field]} Nectar</p>`;
     acts = `<button class="main" data-act="plant" data-i="${i}" data-id="${pick.id}">Planted</button>
       <div class="pair"><button class="link" data-act="skip" data-id="${pick.id}">Suggest another</button><button class="link" data-act="choose" data-i="${i}" aria-expanded="${choosing === i}">Choose myself</button></div>
       ${choosing === i ? `<div class="pick"><select aria-label="Planter" id="sp">${options(s.owned.filter(x => !s.plots.some(q => q?.planter === x)), chosen.sp || pick.planter, x => x + " Planter")}</select>
@@ -210,7 +221,7 @@ const planters = {
       return `<div class="goal ${k}">${wax(k, 40)}<div><b>${name}</b><br><span class="sub">${goal} for ${use}</span></div>
         <div class="count"><button data-act="less" data-k="${k}" aria-label="One less ${name}">−</button><input type="number" min="0" data-stock="${k}" aria-label="${name} you have" value="${have}"><button data-act="more" data-k="${k}" aria-label="One more ${name}">+</button></div>
         <div class="meter"><i style="transform:scaleX(${Math.min(1, have / goal)})"></i></div></div>`; }).join("")}</div></section>
-    <section><div class="head">${tabs("planters", PLANTER_VIEWS, "Show")}<p class="sub">${{ week: "What to plant if you harvest on time.", drops: "Each spot gives its drop once a month. Press one you already collected.", own: "The plan only uses the ones you tick." }[now]}</p></div>
+    <section><div class="head">${tabs("planters", PLANTER_VIEWS, "Show")}<p class="sub">${{ week: "What to plant if you harvest on time.", drops: "Each spot gives its drop once a month. Press one you already collected.", own: "The plan only uses the ones you tick. It rotates nectars in the order for your hive color, which you set in Beesmas." }[now]}</p></div>
       ${now === "week" ? `<ol class="week" tabindex="0" aria-label="Your week">${weekView(s, t)}</ol>` : now === "drops" ? `<div class="scroll"><table><thead><tr><th>Planter</th><th><span>${wax("caustic", 22)}Caustic Wax</span></th><th><span>${wax("swirled", 22)}Swirled Wax</span></th><th><span>${wax("other", 22)}Loaded Dice</span></th></tr></thead><tbody>${spotsView(s, t)}</tbody></table></div>` : `<div class="owned">${Object.keys(PLANTERS).map(p =>
         `<label><input type="checkbox" data-own="${p}"${s.owned.includes(p) ? " checked" : ""}>${pot(p, 28)}${p}</label>`).join("")}</div>`}</section>`;
   },

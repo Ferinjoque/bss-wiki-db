@@ -1,5 +1,5 @@
 const test = require("node:test"), assert = require("node:assert"), fs = require("node:fs"), path = require("node:path");
-const { rerollCost, rarityOdds, priceOf, priceNow, rerollPlan, QUEST_ORDER, QUEST_FIELDS, gains, scoreUpgrade, nextMove, scoreBee, pickQuest, BLUE_BEES } = require("../trackers/robo-advice.js"), { spread, compare, likely } = require("../trackers/luck.js"), { dice } = require("../trackers/judge.js");
+const { rerollCost, rarityOdds, priceOf, priceNow, rerollPlan, QUEST_ORDER, QUEST_FIELDS, gains, scoreUpgrade, nextMove, scoreBee, pickQuest, BLUE_BEES, COMBO_BEES, R20, GOLDEN, roundTips } = require("../trackers/robo-advice.js"), { spread, compare, likely } = require("../trackers/luck.js"), { dice } = require("../trackers/judge.js");
 const read = file => fs.readFileSync(path.join(__dirname, "..", file), "utf8");
 const [ROBO, UPGRADES, ROBO_BEES] = new Function(read("trackers/robo-data.js") + ";return [ROBO, UPGRADES, ROBO_BEES]")();
 const up = name => UPGRADES.find(u => u[0] === name);
@@ -97,16 +97,16 @@ test("cog upgrades count only the rounds that are left", () => {
 });
 
 test("bees, lists and levels change the score", () => {
-  assert.ok(score("Blue Screen", { team: { Precise: 3 } }).points < score("Blue Screen", { team: { Tadpole: 3 } }).points);
+  assert.ok(score("Blue Screen", { goal: "r25", last: 25, team: { Precise: 3 } }).points < score("Blue Screen", { goal: "r25", last: 25, team: { Tadpole: 3 } }).points);
   assert.equal(score("Dynamo", { want: ["Dynamo"] }).points, 100); assert.equal(score("Botnet", { have: { Botnet: 1 }, want: ["Botnet"] }).points, 0);
   for (const name of ["SSD: Red", "Invert"]) {
     for (const quest of ["", "blue", "white", "pollen", "Bamboo"]) assert.ok(score(name, { hive: "blue", quest, round: 3 }).points < 60, `${name} ${quest}`);
-    for (const quest of ["red", "Rose", "blue+red"]) assert.ok(score(name, { hive: "blue", quest, round: 3 }).points >= 60, `${name} ${quest}`);
+    for (const quest of ["red", "Rose", "blue+red"]) assert.ok(score(name, { goal: "r25", last: 25, hive: "blue", quest, round: 3 }).points >= 60, `${name} ${quest}`);
   }
   assert.ok(score("SSD: Blue", { hive: "blue", quest: "white", round: 3 }).points >= 60);
   for (const [hive, off] of [["blue", "Red"], ["red", "Blue"]]) {
     for (const quest of ["", "white", "pollen", hive]) assert.ok(score(`Overfit: ${off}`, { hive, quest, round: 3 }).points < 60, `${hive} ${quest}`);
-    assert.ok(score(`Overfit: ${off}`, { hive, quest: off.toLowerCase(), round: 3 }).points >= 60);
+    assert.ok(score(`Overfit: ${off}`, { goal: "r25", last: 25, hive, quest: off.toLowerCase(), round: 3 }).points >= 60);
   }
   assert.ok(score("Overfit: White", { hive: "blue", quest: "blue", round: 3 }).points >= 60); assert.ok(score("Overfit: White", { hive: "blue", quest: "blue", round: 20, last: 20 }).points < 60);
   assert.ok(score("Respec: Blue", { quest: "blue", round: 20 }).points < score("Respec: Blue", { quest: "red", round: 20 }).points);
@@ -129,9 +129,9 @@ test("a quest to convert favors what works at the hive", () => {
 });
 
 test("the next move", () => {
-  assert.equal(move(["Homepage", "VPN", "Iterate"]), "buy Homepage");
-  assert.equal(move(["Dynamo", "VPN", "Iterate"]), "reroll");
-  assert.equal(move(["Dynamo", "VPN", "Iterate"], { cogs: 19 }), "save"); // 8 for the reroll leaves 11
+  assert.equal(move(["Homepage", "VPN", "Iterate"]), "buy Homepage"); assert.equal(move(["Dynamo", "Iterate"]), "buy Iterate"); assert.notEqual(move(["Iterate"], { cogs: 5 }), "lock Iterate");
+  assert.equal(move(["Dynamo", "VPN"]), "reroll");
+  assert.equal(move(["Dynamo", "VPN"], { cogs: 19 }), "save"); // 8 for the reroll leaves 11
   assert.equal(move(["The Cloud", "VPN"], { cogs: 10 }), "lock The Cloud");
   assert.equal(move([{ name: "The Cloud", locked: true }, "VPN"], { cogs: 15 }), "save The Cloud");
   assert.equal(move([{ name: "The Cloud", price: 9 }], { cogs: 10 }), "buy The Cloud");
@@ -170,4 +170,60 @@ test("the better of two quests", () => {
   // The hardest task decides, whatever the order.
   assert.deepEqual(pick("blue+Rose", "white+Dandelion"), ["take", 1]); assert.deepEqual(pick("goo+blue", "blue+goo"), ["take", 0]); assert.equal(pick("goo+blue", "blue+goo", { round: 17 })[0], "take");
   assert.equal(pick("white", "red", { round: 20 })[0], "reroll"); assert.equal(pick("blue", "red", { round: 20 })[0], "take"); assert.equal(pick("convert", "convert", { round: 12, hive: "red" })[0], "reroll");
+});
+
+test("a blue run to round 20 follows its own guide", () => {
+  const guide = read("sources/guides/beating-r20-blue.txt"), buy = (name, round, more) => score(name, { round, ...more }).points >= 60;
+  Object.keys(R20).forEach(name => assert.ok(up(name), name));
+  // Every upgrade it says to always take is worth buying in the rounds it names.
+  for (const line of guide.slice(guide.indexOf("\nCommon\nBotnet"), guide.indexOf("\nExample decision")).split("\n")) {
+    const [, name, rest] = /^([\w:\- ]+?)\s*-\s+(.*)$/.exec(line) || [], u = name && UPGRADES.find(x => x[0].toLowerCase() === name.toLowerCase());
+    if (u && /^Always take/i.test(rest)) assert.ok(buy(u[0], 12, { combos: 1 }), line);
+  }
+  for (const [name, yes, no] of [["Botnet", 14, 15], ["Credit", 15, 16], ["GPU", 16, 15], ["F5", 11, 10], ["RAM", 5, 6], ["Subscribe", 15, 16], ["FOV", 15, 16], ["Stack Overflow", 13, 14], ["Defragment", 13, 12], ["Pop-Up", 6, 5]])
+    assert.deepEqual([buy(name, yes), buy(name, no)], [true, false], name);
+  for (const name of ["Virus", "Trojan", "Base-15", "Corrupt", "Crypto", "NFT", "VPN", "Overfit: Red", "SSD: Red", "Network", "Codec"]) for (const quest of ["", "blue", "red", "convert"]) assert.ok(!buy(name, 8, { quest }), name);
+  assert.ok(!buy("Overfit: Blue", 8, { have: { "Overfit: Blue": 5 } })); assert.ok(!buy("Defragment", 14, { have: { HDD: 1 } })); assert.ok(!buy("The Cloud", 14, { have: { "SSD: Blue": 1 } }));
+  assert.ok(buy("Monetize", 3)); assert.ok(!buy("Monetize", 12)); assert.ok(buy("Respec: Red", 19, { quest: "blue" })); assert.ok(!buy("Respec: Red", 19, { quest: "red" }));
+  assert.ok(!buy("Sharpen", 8, { goal: "r25", last: 25, have: { Sharpen: 5 } }));
+});
+
+test("bees follow the hive they come from", () => {
+  const own = ["Buoyant", "Tadpole", "Music", "Bumble", "Tabby", "Bear", "Puppy", "Basic", "Cool", "Bucko", "Ninja", "Bubble", "Fuzzy", "Frosty"], bee = (name, more = {}) => scoreBee(ROBO_BEES.find(b => b[0] === name), { round: 12, hive: "blue", short: "", team: { Tadpole: 3 }, own, gear: [], ...more });
+  Object.values(COMBO_BEES).flat().forEach(x => assert.ok(ROBO_BEES.some(b => b[0] === x), x));
+  assert.ok(bee("Bumble").points > bee("Cool").points); assert.match(bee("Bumble").why, /Emboldening Song/); assert.doesNotMatch(bee("Cool").why, /Evapor/);
+  assert.ok(bee("Basic").points < bee("Cool").points); assert.ok(bee("Basic", { gear: ["Pink Shades"] }).points > bee("Bumble").points);
+  assert.ok(["Tabby", "Bear", "Bubble"].every(x => bee("Puppy", { round: 5, gear: ["Reindeer Antlers"] }).points > bee(x, { round: 5 }).points)); assert.equal(bee("Puppy", { round: 5 }).points, 5);
+  assert.ok(bee("Bubble").points > bee("Tadpole").points); assert.ok(bee("Bubble", { team: {} }).points < bee("Tadpole", { team: {} }).points);
+  assert.ok(bee("Fuzzy", { team: { Fuzzy: 1 } }).points < bee("Cool").points); assert.ok(bee("Frosty", { team: { Tadpole: 3, Buoyant: 1 } }).points > bee("Buoyant", { team: { Tadpole: 3, Buoyant: 1 } }).points);
+});
+
+test("quests and rerolls follow the goal", () => {
+  const pick = (a, b, more) => { const x = pickQuest({ asks: [{ key: a }, { key: b }], round: 12, hive: "blue", goal: "r20", ...more }, 1); return [x.move, x.at]; };
+  assert.deepEqual(pick("Pine Tree", "Sunflower"), ["take", 0]); assert.deepEqual(pick("goo", "blue"), ["take", 0]); assert.deepEqual(pick("goo", "blue", { round: 17 }), ["take", 1]); assert.deepEqual(pick("goo+white", "Cactus"), ["take", 1]);
+  assert.deepEqual(pick("Clover", "Cactus"), ["take", 1]); assert.deepEqual(pick("Clover", "Cactus", { have: { "Pseudo-RNG": 1 } }), ["take", 0]);
+  assert.equal(pick("Rose", "red", { round: 17 })[0], "reroll"); assert.equal(pick("Rose", "red", { round: 17, goal: "r25" })[0], "take"); assert.equal(pick("Rose", "red", { round: 21, goal: "r25" })[0], "reroll");
+  assert.equal(pick("white", "red", { round: 20, goal: "r25" })[0], "take"); assert.equal(pick("Rose", "red", { round: 12, goal: "drives" })[0], "reroll");
+  assert.equal(pick("Mushroom", "red", { round: 17, have: { Homepage: 3 } })[0], "take"); assert.equal(pick("white", "convert+white", { round: 15 })[0], "take");
+});
+
+test("tips come in their round", () => {
+  const tip = (round, more = {}) => roundTips({ round, hive: "blue", ...more }).join(" ");
+  for (let r = 1; r <= 25; r++) assert.equal(/Golden Cogmower/.test(tip(r)), GOLDEN.includes(r));
+  assert.equal(tip(8), ""); assert.match(tip(15, { quest: "white", have: { Multithread: 1 } }), /20 to 22 of 30.*Tropical Drink/); assert.match(tip(20), /2,000/);
+});
+
+test("the other tabs name real things, once each", () => {
+  const src = ["common.js", "planters.js", "beesmas-data.js", "beequips-data.js", "beequips.js"].map(f => read("trackers/" + f)).join("\n");
+  const x = new Function(src + ";return { CATALOG, BUY_FIRST, QUESTS, QUEST_FIRST, GIVE_FIRST, ORNAMENTS, BEEQUIPS, BLUE_STATS, NECTAR, NECTAR_FIRST, FILLERS, guideCount, rank, fresh }")();
+  for (const hive of ["blue", "red", "white"]) {
+    assert.deepEqual([...x.BUY_FIRST[hive]].sort(), x.CATALOG.map(c => c[0]).sort(), hive); assert.deepEqual([...x.QUEST_FIRST[hive]].sort(), x.QUESTS.map(q => q.id).sort(), hive);
+    assert.ok(x.GIVE_FIRST[hive].every(n => x.ORNAMENTS[n])); assert.deepEqual(Object.keys(x.NECTAR_FIRST[hive]).sort(), [...new Set(Object.values(x.NECTAR))].sort());
+  }
+  for (const [name, stats] of Object.entries(x.BLUE_STATS)) assert.equal(x.guideCount(name).filter(Boolean).length, stats.length, name);
+  // With everything on cooldown, the nectar that ran out decides between two fields of a planter.
+  const t = 2e12, s = { ...x.fresh(), owned: ["Tacky"], used: { "Pine Tree": t - 6e7, "Dandelion": t - 3 * 864e5 } };
+  const waiting = new Function(src + ";return JOBS")(); s.wait = Object.fromEntries(waiting.map(j => [j.id, t + 1e12]));
+  assert.equal(x.NECTAR[x.rank(s, t, "day", [])[0].field], "Satisfying");
+  s.used = { "Pineapple": t - 36e5 }; assert.equal(x.NECTAR[x.rank(s, t, "day", [])[0].field], "Comforting");
 });

@@ -42,7 +42,7 @@ const reasons = (x, quest) => {
 };
 const robo = {
   id: "robo", name: "Robo Bear", key: "bss-robo",
-  fresh: () => ({ v: 1, step: "quest", asks: [{}, {}], used: 0, round: 1, cogs: ROBO.cogs, ups: 0, rolls: 0, combos: 0, hive: "blue", goal: "r20", quest: "", short: "", offers: [{}, {}, {}], choice: ["", "", ""], picked: 0, team: {}, have: {}, want: [] }),
+  fresh: () => ({ v: 1, step: "quest", asks: [{}, {}], used: 0, round: 1, cogs: ROBO.cogs, ups: 0, rolls: 0, combos: 0, hive: "blue", goal: "r20", quest: "", short: "", offers: [{}, {}, {}], choice: ["", "", ""], picked: 0, team: {}, have: {}, want: [], own: [], gear: [] }),
   read(text) {
     const s = JSON.parse(text), one = (x, list, or) => typeof x === "string" && Object.hasOwn(list, x) ? x : or;
     if (s?.v !== 1 || !Array.isArray(s.want)) throw new Error("not Robo Bear data");
@@ -53,7 +53,8 @@ const robo = {
     const asks = [0, 1].map(i => goodQuest(s.asks?.[i]?.key, nums.round) ? { key: s.asks[i].key, ...(Number.isFinite(s.asks[i].pays) && { pays: Math.min(999, whole(s.asks[i].pays)) }) } : {});
     const choice = (Array.isArray(s.choice) ? s.choice : []).slice(0, 4).map(x => beeOf.has(x) ? x : "");
     return this.sized({ v: 1, step: one(s.step, STEPS, "quest"), asks, ...nums, hive, goal: one(s.goal, ROBO_GOALS, "r20"), quest: goodQuest(s.quest, nums.round) ? s.quest : "", short: one(s.short, ROBO_SHORT, ""), offers, choice,
-      picked: Math.min(3, whole(s.picked)), team: count(s.team, beeOf, () => 50), have, want: [...new Set(s.want.filter(x => byName.has(x)))] });
+      picked: Math.min(3, whole(s.picked)), team: count(s.team, beeOf, () => 50), have, want: [...new Set(s.want.filter(x => byName.has(x)))],
+      own: [...new Set((Array.isArray(s.own) ? s.own : []).filter(x => beeOf.has(x)))], gear: Object.values(FOCUS_GEAR).filter(x => Array.isArray(s.gear) && s.gear.includes(x)) });
   },
   // FOV and beeBay each add one option.
   sized(s) {
@@ -80,7 +81,7 @@ const robo = {
       <div class="split"><div>${step.body}</div>
         ${this.side(s)}</div></section>
     ${step.after || ""}
-    <div class="more">${this.about()}</div>`;
+    <div class="more">${this.hiveBees(s)}${this.ready(s)}${this.about()}</div>`;
   },
   row(s, k, name, text) {
     const [low, high] = LIMITS[k];
@@ -111,10 +112,10 @@ const robo = {
   },
   // Step 2. Three bees in the first round and two in the others, each out of three.
   bees(s) {
-    const about = { round: s.round, hive: s.hive, short: s.short, team: s.team, quest: s.quest }, seen = s.choice.map(x => x && scoreBee(beeOf.get(x), about)), top = Math.max(...seen.map(x => x ? x.points : -1)), best = seen.findIndex(x => x && x.points === top);
+    const about = { round: s.round, hive: s.hive, short: s.short, team: s.team, quest: s.quest, own: s.own, gear: s.gear }, mine = x => s.own.length ? sortedBees.filter(b => b === x || s.own.includes(b)) : sortedBees, seen = s.choice.map(x => x && scoreBee(beeOf.get(x), about)), top = Math.max(...seen.map(x => x ? x.points : -1)), best = seen.findIndex(x => x && x.points === top);
     const all = picksIn(s.round), left = Math.max(0, all - s.picked), cost = rerollCost(ROBO, s.round, s.rolls);
     const [title, help] = best >= 0 ? [`Take ${s.choice[best]} Bee`, `${seen[best].why}.`] : left ? ["Which bees do you see?", `Bee ${all - left + 1} of ${all} for this round.`] : ["Your bees are in", "Go on to the upgrades."];
-    return { title, help, body: `<ul class="panel rows offers adds">${s.choice.map((name, i) => `<li${i === best ? ' class="best"' : ""}><div class="pick"><select data-choice="${i}" aria-label="Bee ${i + 1}"><option value="">Bee ${i + 1}</option>${options(sortedBees, name)}</select>${name ? `<button${i === best ? ' class="main"' : ""} data-act="take" data-i="${i}" aria-label="I took ${name} Bee">I took it</button>` : ""}</div>
+    return { title, help, body: `<ul class="panel rows offers adds">${s.choice.map((name, i) => `<li${i === best ? ' class="best"' : ""}><div class="pick"><select data-choice="${i}" aria-label="Bee ${i + 1}"><option value="">Bee ${i + 1}</option>${options(mine(name), name)}</select>${name ? `<button${i === best ? ' class="main"' : ""} data-act="take" data-i="${i}" aria-label="I took ${name} Bee">I took it</button>` : ""}</div>
           ${name ? `<p class="sub">${seen[i].why}</p>` : ""}</li>`).join("")}</ul>
       <p class="btns next"><button data-act="rebee"${s.cogs < cost ? " disabled" : ""}>I rerolled, ${cost} cogs</button><button class="${left ? "link" : "main"}" data-act="stage" data-v="ups">Go to upgrades</button></p>
       <p class="sub note">The guides say not to spend cogs on rerolling bees.</p>` };
@@ -149,7 +150,8 @@ const robo = {
     const help = s.round < end ? `${s.quest ? `Your quest is ${questName(s.quest)}. ` : ""}Come back when you finish it.` : s.goal === "drives" ? "This is where a drive run stops. After it, spend your cogs on drives in Robo Bear's shop." : "Finish it and you reach your goal.";
     const tips = [];
     if (questOf(s.quest).convert) tips.push("Only pollen converted at your hive counts. Collect for about two minutes, then convert for three. Turn Honeysuckles off, and keep Micro-Converters for when your balloons hold enough to finish.");
-    if (s.cogs >= DRIVE) tips.push(`Your cogs are gone when a run ends. A drive in Robo Bear's shop costs ${DRIVE}, so buy one before a round you may lose.`);
+    tips.push(...roundTips(s));
+    if (s.cogs >= DRIVE) tips.push(`Your cogs are gone when a run ends. A drive in Robo Bear's shop costs ${DRIVE}, so buy one before a round you may lose. After the five of each color for Digital Bee, white ones help the most.`);
     return { title: `Play round ${s.round}`, help, body: `${tips.map(x => `<p class="panel tip">${x}</p>`).join("")}<ul class="panel rows adds">${this.row(s, "cogs", "Cogs after the round", "Type the new number")}</ul>
       <div class="asks one">${this.ask(s, "short", "What slowed you down?", "The next bees and upgrades will help with it.", ROBO_SHORT, x => ROBO_SHORT[x])}</div>
       ${more ? `<p class="btns next"><button class="main" data-act="nextround">Finished, go to round ${s.round + 1}</button></p>` : ""}` };
@@ -164,8 +166,16 @@ const robo = {
         <h3 class="when">Upgrades, ${bought.reduce((a, [, n]) => a + n, 0)}</h3>${bought.length ? `<ul class="chips own">${bought.map(([x, n]) => chip("have", x, n)).join("")}</ul>` : '<p class="sub">None yet.</p>'}
         ${total || bought.length ? '<p class="sub note">Press one to take it off.</p>' : ""}${s.step === "quest" && s.round === 1 ? "" : this.setup(s)}</div>`;
   },
-  about: () => fold("roboscore", "How the score works", "Where the numbers come from", `<p class="sub">The score starts at the tier the upgrade has in <a href="https://docs.google.com/document/d/1eaFV5GEiEsdN4xgNJI1ZqmuU-SlwyL7LmMT4U_I9be0/edit" rel="noopener">The Official Blue RBC Guide</a> by riot003 and anthrox0, or in the <a href="https://docs.google.com/document/d/1q4RSp_-a4QUjnFqQBzvUk4VdVjoCKr9EB16ILv9DUYE/edit" rel="noopener">Proper RBC Guide</a> by riot003 for red and white hives. S is 80, A is 60, B is 40 and C is 20.</p>
-      <p class="sub">It then moves with your quest, your bees, what slows you down and the cogs it gives or takes before you stop. How far each of those moves it is our own estimate. Bee picks for blue follow <a href="https://docs.google.com/document/d/18tFgoq3kG-6K5pSmmndsEH98uUcHLBKOMcvKwxJO5oc/edit" rel="noopener">Beating R20 as Blue Hive</a> by PineCheese.</p>
+  hiveBees(s) {
+    const box = (k, x, on, text = x) => `<label><input type="checkbox" data-mine="${k}" value="${x}"${on ? " checked" : ""}>${text}</label>`;
+    return fold("robohive", "Your bees", s.own.length ? `${s.own.length} kinds. The bee menus only show these` : "Tick the ones in your hive, and the menus and advice follow it", `<div class="owned">${sortedBees.map(x => box("own", x, s.own.includes(x))).join("")}</div>
+      <h3 class="when">Beequips that make Focus</h3><div class="owned">${Object.entries(FOCUS_GEAR).map(([bee, x]) => box("gear", x, s.gear.includes(x), `${x} on ${bee} Bee`)).join("")}</div>`);
+  },
+  ready: s => fold("roboready", "Before you start a run", "What the guides have ready", `<ul class="prep">${(s.hive === "blue" ? ["Wear the Diamond Mask. The Demon Mask is wrong for this.", "Have 12 hours or more of Motivating, Comforting and Satisfying Nectar. Refreshing helps with converting.",
+      "Put a Sprinkler, a Whirligig and a Micro-Converter on your hotbar. Go home with the Whirligig, since it also speeds up converting for a moment."] : ["Have the Dark Scythe if you want round 25.", "Put a Sprinkler, a Whirligig and a Micro-Converter on your hotbar."]).concat(["Use Oil the whole run, and the extract of the quest's color. A faster round pays more cogs.",
+      "Use your Sticker Stack from round 15 on, or earlier if it is cheap for you.", "Keep Super Smoothies, Purple Potions and Loaded Dice for round 20.", "Level 18 is what the guides count on. With level 17 you need about 3,000 attack for round 20."]).map(x => `<li>${x}</li>`).join("")}</ul>`),
+  about: () => fold("roboscore", "How the score works", "Where the numbers come from", `<p class="sub">For a blue hive that stops at round 20, every upgrade follows its own line in <a href="https://docs.google.com/document/d/18tFgoq3kG-6K5pSmmndsEH98uUcHLBKOMcvKwxJO5oc/edit" rel="noopener">Beating R20 as Blue Hive</a> by PineCheese, with the rounds it gives. For other runs the score starts at the tier the upgrade has in <a href="https://docs.google.com/document/d/1eaFV5GEiEsdN4xgNJI1ZqmuU-SlwyL7LmMT4U_I9be0/edit" rel="noopener">The Official Blue RBC Guide</a> by riot003 and anthrox0, or in the <a href="https://docs.google.com/document/d/1q4RSp_-a4QUjnFqQBzvUk4VdVjoCKr9EB16ILv9DUYE/edit" rel="noopener">Proper RBC Guide</a> by riot003 for red and white hives. S is 80, A is 60, B is 40 and C is 20.</p>
+      <p class="sub">It then moves with your quest, your bees, what slows you down and the cogs it gives or takes before you stop. How far each of those moves it is our own estimate. Bee picks for blue follow Beating R20 too.</p>
       <p class="sub">Prices, reroll costs and odds use the game's own formulas from the wiki. The percentages compare one more level with what you have. Critical hits and effects on a single source of pollen, like bubbles, are left out of them. A finished round gives 5,000 points and a cog gives 1, so the advice is about surviving the next round.</p>`),
   shelf(s, run, odds) {
     // Sorted as if nothing was ticked, so a row stays put when you tick it.
@@ -206,12 +216,13 @@ const robo = {
     if (d.act === "take") (s.picked + 1 === picksIn(s.round) ? (text, fn) => go(text, "ups", fn) : change)(`${s.choice[d.i]} Bee is in.`, () => { const x = s.choice[d.i]; s.team[x] = (s.team[x] || 0) + 1; s.picked = Math.min(3, s.picked + 1); s.choice = s.choice.map(() => ""); });
     if (d.act === "less") change(`${d.id} is off.`, () => { if (!--s[d.k][d.id]) delete s[d.k][d.id]; if (d.k === "team") s.picked = Math.max(0, s.picked - 1); this.sized(s); });
     if (d.act === "nextround") go(`Round ${s.round + 1}.`, "quest", () => this.set(s, "round", s.round + 1));
-    if (d.act === "restart") go("New run. Your list stays.", "quest", () => Object.assign(s, { ...this.fresh(), want: s.want, hive: s.hive, goal: s.goal }));
+    if (d.act === "restart") go("New run. Your list stays.", "quest", () => Object.assign(s, { ...this.fresh(), want: s.want, own: s.own, gear: s.gear, hive: s.hive, goal: s.goal }));
     if (d.act === "wish") change("", () => { s.want = flip(s.want, d.id); });
   },
   input(s, el, change) {
     const { robo: k, offer, price, choice, ask, more, pays } = el.dataset;
-    if (offer) change("", () => { s.offers[offer] = el.value ? { name: el.value } : {}; });
+    if (el.dataset.mine) change("", () => { s[el.dataset.mine] = flip(s[el.dataset.mine], el.value); });
+    else if (offer) change("", () => { s.offers[offer] = el.value ? { name: el.value } : {}; });
     else if (price) change("", () => { if (el.value === "") delete s.offers[price].price; else s.offers[price].price = Math.min(999, whole(el.value)); });
     else if (ask || more) change("", () => {
       const [i, n] = (more || `${ask}-0`).split("-"), tasks = tasksOf(s.asks[i].key);

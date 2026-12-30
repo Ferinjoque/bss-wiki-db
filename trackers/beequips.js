@@ -1,5 +1,15 @@
 // Judges the beequips you own. The rolls come from judge.js and beequips-data.js.
 const STAT_KIND = { bee: "", hive: "Hive bonus", ability: "Ability" };
+// The stats that The Definitive Blue Guide and BSGH's blue guide look for. The first letter is the kind: bee, hive or ability.
+const BLUE_STATS = {
+  "Pinecone": ["h Pine Tree Forest Capacity%", "h Pine Tree Forest Pollen%"], "Elf Cap": ["h Honey At Hive%", "h Convert Rate At Hive%", "b Convert Rate At Hive%"], "Camphor Lip Balm": ["h Bubble Pollen%", "h Gold Bubble Pollen%"],
+  "Candy Ring": ["h Honey At Hive%", "b Convert Amount%"], "Snow Tiara": ["h Blue Field Capacity%", "h White Field Capacity%", "b Convert Amount%"], "Reindeer Antlers": ["h Capacity%"], "Rose Headband": ["b Convert Amount%"],
+  "Toy Drum": ["h Bee Ability Pollen%"], "Autumn Sunhat": ["h White Field Capacity%", "h Capacity", "b Convert Amount%", "b Ability Rate%"], "Bead Lizard": ["a Token Link", "h Bubble Pollen%", "h Bee Ability Pollen%"],
+  "Paperclip": ["a Token Link", "h Ability Token Lifespan%"], "Beret": ["h Blue Field Capacity%", "h Capacity%", "h Capacity", "b Convert Amount%"], "Festive Wreath": ["h Honey At Hive%"],
+  "Beesmas Tree Hat": ["h Convert Rate At Hive%", "b Convert Amount%", "h Capacity"], "Pink Shades": ["a Focus", "h Super-Crit Chance%"],
+};
+// What to count for a new beequip. Without a guide for the color, every stat counts.
+const guideCount = name => { const list = hiveColor() === "blue" && BLUE_STATS[name], is = s => `${s.kind[0]} ${s.name}${s.unit === "%" ? "%" : ""}`; return list ? BEEQUIPS[name].stats.map(s => list.includes(is(s))) : null; };
 const NO_WAX = { soft: 0, hard: 0, caustic: 0 };
 const waxesOf = b => b.wax.soft + b.wax.hard + b.wax.caustic + b.wax.failed;
 const fmt = (s, x) => s.unit === "x" ? `x${x}` : `${x > 0 ? "+" : ""}${x.toLocaleString("en")}${s.unit}`;
@@ -24,7 +34,8 @@ function check(b) {
   });
   // A missing number is left out of the odds. A blank stat that not every roll has means it is not there.
   const count = b.count.map((x, i) => x && !empty.includes(i) && !given(eq.stats[i]));
-  const some = eq.stats.some((s, i) => b.stats[i] !== null && !given(s) && count[i]);
+  // A bonus that counts can be missing from this one, so any number typed is enough to compare.
+  const some = count.some((x, i) => x && !hidden(b, i)) && eq.stats.some((s, i) => b.stats[i] !== null && !given(s));
   return { eq, empty, wrong, count, ok: some && !Object.keys(wrong).length };
 }
 function verdict(b, full) {
@@ -44,7 +55,7 @@ function hold(b, c) {
     return v > high ? `<b>${s.name}</b> stops at ${fmt(s, high)} with ${n ? "these waxes" : "no wax"}. ${v <= top + 0.51 && n < 5 ? "Add the waxes it has." : "Check the number."}`
       : `<b>${s.name}</b> starts at ${fmt(s, low)}. Check the number.`;
   });
-  return lines.length ? lines : [b.count.some((x, i) => x && !hidden(b, i)) ? "Type the first number to see the odds." : "Tick at least one stat under Counts."];
+  return lines.length ? lines : [b.count.some((x, i) => x && !hidden(b, i)) ? "Type the first number to see the odds." : b.count.some(Boolean) ? "The bonus that counts here only comes from wax. Add the waxes it has, or tick another stat under Counts." : "Tick at least one stat under Counts."];
 }
 const advice = (b, r) => r.better <= 0.25 ? ["Keep it", "caustic"]
   : r.stars && b.stars < 4 && r.stars[5] >= 0.75 ? ["Save your wax for a better one", "other"]
@@ -120,6 +131,7 @@ const beequips = {
       <h3 class="when">Waxes on it, ${used} of 5</h3><ul class="panel rows waxes">${wax("soft", "Soft")}${wax("hard", "Hard that worked")}${wax("caustic", "Caustic")}${wax("failed", "Hard that failed")}</ul>
       <h3 class="when">Stats</h3><p class="sub tip">${plan ? "Type the lowest numbers you would be happy with. Leave a box empty if any number is fine." : "Type the numbers the game shows. Untick a stat you don't care about, and the odds ignore it."}</p>
       <div class="panel"><p class="cols" aria-hidden="true"><span>Yours</span><span>${plan ? "I want" : "Counts"}</span></p><ul class="rows stats">${c.eq.stats.map(row).join("")}</ul></div>
+      ${!plan && guideCount(b.name)?.some((x, i) => x !== b.count[i]) ? '<p class="btns keepall"><button data-act="guide">Count what blue guides look for</button></p>' : ""}
       ${plan ? `${stats ? '<p class="btns keepall"><button data-act="keepall">Want at least what it has</button></p>' : ""}<h3 class="when">Waxes you own</h3><p class="sub tip">The same count as in Planters and Crafting.</p>
       <div class="owns">${Object.entries(WAX_NAMES).map(([k, name]) => `<label>${name}<input class="wide" type="number" min="0" max="9999" data-own="${k}" data-live="1" placeholder="0" value="${ownWax(k) || ""}"></label>`).join("")}</div>
       <div class="owned"><label><input type="checkbox" data-risk="1"${s.risk ? " checked" : ""}>Use Caustic, even if it destroys the beequip 75 times in 100</label></div>` : ""}</div>
@@ -173,7 +185,7 @@ const beequips = {
     if (name) {
       change("", () => {
         const stats = BEEQUIPS[name].stats;
-        s.list.push({ id: s.next, name, stars: 3, wax: { ...NO_WAX, failed: 0 }, stats: stats.map(() => null), count: stats.map(() => true), goal: stats.map(() => null) });
+        s.list.push({ id: s.next, name, stars: 3, wax: { ...NO_WAX, failed: 0 }, stats: stats.map(() => null), count: guideCount(name) || stats.map(() => true), goal: stats.map(() => null) });
         s.open = s.next++;
       });
       return;
@@ -181,6 +193,7 @@ const beequips = {
     if (d.act === "open") { change("", () => { s.open = +d.id; }); scrollTo(0, 0); }
     if (d.act === "drop") change(`${s.list.find(x => x.id === +d.id).name} removed.`, () => { s.list = s.list.filter(x => x.id !== +d.id); if (s.open === +d.id) s.open = 0; });
     if (!b) return;
+    if (d.act === "guide") change("", () => { b.count = guideCount(b.name) || b.count; });
     if (d.act === "keepall") change("", () => { b.goal = b.goal.map((g, i) => g ?? (b.count[i] && canWant(b, BEEQUIPS[b.name].stats[i]) ? b.stats[i] : null)); });
     if (d.act === "did") {
       const own = d.k === "failed" ? "hard" : d.k === "broke" ? "caustic" : d.k;
