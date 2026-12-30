@@ -36,7 +36,7 @@ Open [ferinjoque.github.io/bss-wiki-db](https://ferinjoque.github.io/bss-wiki-db
 | Stickers | Which of the 293 stickers you own, and which egg prints the ones you lack |
 | Crafting | What you still need for the seven most expensive items, and what you can spend without touching it |
 | Beequips | How often a reroll beats the beequip you have, and which wax to use next |
-| Robo Bear | What to buy, lock, reroll or save during a Robo Bear Challenge, and which bee to take, from the offers you see, your quest and your bees |
+| Robo Bear | Goes through each round of a Robo Bear Challenge with you. It says which quest and which bees to take, and which upgrades to buy, lock or skip |
 | Luck | How your waxes and Puffshrooms compare with the real odds |
 | News | Which prices, rewards and items changed in the game |
 

@@ -35,12 +35,48 @@ const COLORS = ["blue", "red", "white"];
 // Main color of each field a quest can ask for. Clover, Cactus and Mountain Top are mixed.
 const QUEST_FIELDS = { "Sunflower": "white", "Dandelion": "white", "Blue Flower": "blue", "Mushroom": "red", "Spider": "white", "Cactus": "", "Pumpkin": "white",
   "Mountain Top": "", "Clover": "", "Strawberry": "red", "Bamboo": "blue", "Pineapple": "white", "Pine Tree": "blue", "Rose": "red" };
-// Easiest first, in the order of the quest lists in the two guides.
+// Easiest first, in the order of the quest lists in the guides. A quest has one to three of these, written with a + between them.
 const QUEST_ORDER = {
-  blue: ["blue", "pollen", "goo", "Blue Flower", "Bamboo", "Sunflower", "Dandelion", "white", "blue+white", "Spider", "Cactus", "Pumpkin", "Mountain Top", "Clover", "Mushroom", "white+goo", "Pineapple", "Strawberry", "Rose", "Pine Tree", "red+white", "red", "blue+red", "red+goo", "convert"],
-  red: ["red", "pollen", "Mushroom", "Strawberry", "Rose", "goo", "Sunflower", "Dandelion", "white", "red+white", "Spider", "Cactus", "Pumpkin", "Mountain Top", "Clover", "Blue Flower", "white+goo", "Pineapple", "Bamboo", "Pine Tree", "blue+white", "blue", "blue+red", "blue+goo", "convert"],
+  blue: ["blue", "pollen", "honey", "goo", "Blue Flower", "Bamboo", "Sunflower", "Dandelion", "white", "Spider", "Cactus", "Pumpkin", "Mountain Top", "Clover", "Mushroom", "Pineapple", "Strawberry", "Rose", "Pine Tree", "red", "convert"],
+  red: ["red", "pollen", "honey", "Mushroom", "Strawberry", "Rose", "goo", "Sunflower", "Dandelion", "white", "Spider", "Cactus", "Pumpkin", "Mountain Top", "Clover", "Blue Flower", "Pineapple", "Bamboo", "Pine Tree", "blue", "convert"],
 };
-const questOf = key => ({ field: key in QUEST_FIELDS ? key : "", colors: key in QUEST_FIELDS ? [QUEST_FIELDS[key]].filter(Boolean) : key.split("+").filter(x => COLORS.includes(x)), goo: key.includes("goo"), convert: key === "convert", any: key === "pollen" || key === "goo" });
+const MAX_TASKS = 3, ANY = ["pollen", "honey", "goo"];
+const tasksOf = key => key ? key.split("+") : [];
+const colorOf = task => QUEST_FIELDS[task] ?? (COLORS.includes(task) ? task : "");
+function questOf(key) {
+  const tasks = tasksOf(key), gather = tasks.filter(x => x !== "convert");
+  // The part of the pollen tasks that a test is true for.
+  const share = test => gather.length ? gather.filter(test).length / gather.length : 0;
+  return { tasks, share, colors: [...new Set(tasks.map(colorOf).filter(Boolean))], convert: tasks.includes("convert") };
+}
+
+// How hard a quest is. Its hardest task decides, and the others add a little. Beating R20 as Blue Hive puts converting
+// far up when it comes alone or with blue pollen, lower with white pollen and last with red pollen.
+function questRank(key, hive, round) {
+  const blue = hive === "blue", order = QUEST_ORDER[blue ? "blue" : "red"], { tasks, colors } = questOf(key), at = x => order.indexOf(x);
+  const convert = !blue || colors.includes("red") ? order.length : colors.includes("white") || round > 20 ? at("Mushroom") - .5 : round >= 16 ? at("Sunflower") - .5 : at("white") - .5;
+  const ranks = tasks.map(x => x === "convert" ? convert : at(x)), top = Math.max(...ranks);
+  return top + (ranks.reduce((a, b) => a + b, 0) - top) * .1;
+}
+
+// Which of the two quests to take. The guides say to go for cogs while rounds are easy, without red ones from round 10 on for blue,
+// and to keep the reroll for a late round where both are bad. Blue also uses it on round 20 to get a blue quest.
+function pickQuest({ asks, round, hive }, rerolls) {
+  if (!asks.every(a => a.key)) return null;
+  const [a, b] = asks, off = hive === "blue" ? "red" : "blue", rank = x => questRank(x.key, hive, round);
+  // Converting next to pollen of another color takes two trips' worth of time, so cogs never decide for it.
+  const slow = x => { const q = questOf(x.key); return q.convert && q.colors.some(c => c !== hive); };
+  const bad = x => { const q = questOf(x.key); return slow(x) || (hive === "blue" ? q.colors.includes(off) || (q.convert && round > 20) : q.convert); };
+  const easy = rank(a) <= rank(b) ? 0 : 1, rich = a.pays >= 0 && b.pays >= 0 && a.pays !== b.pays ? +(b.pays > a.pays) : -1;
+  if (rerolls && hive === "blue" && round === 20 && !asks.some(x => questOf(x.key).colors.includes("blue"))) return { move: "reroll", at: easy, why: "Neither one is blue, and this is the round to save your reroll for." };
+  if (rerolls && round >= (hive === "blue" ? 16 : 11) && asks.every(bad)) return { move: "reroll", at: easy, why: "Both are hard for your hive this late in the run." };
+  if (tasksOf(a.key).sort().join() === tasksOf(b.key).sort().join()) return { move: "take", at: Math.max(0, rich), why: "Both ask for the same." };
+  if (rich >= 0 && round < 15 && round !== 10) {
+    if (!slow(asks[rich]) && (round < 10 || !bad(asks[rich]))) return { move: "take", at: rich, why: `It pays ${Math.abs(a.pays - b.pays)} more cogs, and this round is still easy.` };
+    if (slow(asks[rich]) && rich !== easy) return { move: "take", at: easy, why: "The other one pays more, but converting on top of its pollen takes too long." };
+  }
+  return { move: "take", at: easy, why: "It is the easier one for your hive." };
+}
 
 const partsOf = text => text.split(/[,.] (?=[x+-])/).map(x => /^(x|\+|-)([\d.,]+)(%?) (.+)$/.exec(x)).filter(Boolean).map(([, sign, n, unit, what]) => ({ times: sign === "x", n: (sign === "-" ? -1 : 1) * n.replace(/,/g, ""), unit, what }));
 const cogsOf = ([name, , , text], combos) => {
@@ -61,15 +97,15 @@ function gains(u, { owned, quest, team, hive, combos }) {
   const mix = (m, part) => 1 + (m - 1) * part;
   let field = 1;
   partsOf(text).filter(p => p.times).forEach(p => {
-    const m = stepUp(p, tops.find(x => x.what === p.what), cap, owned), what = p.what.toLowerCase(), color = COLORS.find(c => what.startsWith(c + " ")) || (what.startsWith("colorless") ? "white" : ""), hit = q.colors.includes(color);
+    const m = stepUp(p, tops.find(x => x.what === p.what), cap, owned), what = p.what.toLowerCase(), color = COLORS.find(c => what.startsWith(c + " ")) || (what.startsWith("colorless") ? "white" : "");
     const place = Object.keys(QUEST_FIELDS).find(f => what.startsWith(f.toLowerCase()));
     if (what === "pollen") out.pollen *= m;
-    else if (what === "goo" && q.goo) out.pollen *= m;
-    else if (what === `${color} pollen` && hit) out.pollen *= mix(m, 1 / q.colors.length);
+    else if (what === "goo") out.pollen *= mix(m, q.share(x => x === "goo"));
+    else if (what === `${color} pollen`) out.pollen *= mix(m, q.share(x => colorOf(x) === color));
     // The field buffs of one upgrade never add up, since you stand in one field at a time.
-    else if (place && /pollen$/.test(what)) { if (q.field === place || (!q.field && !q.convert && (q.any || q.colors.includes(QUEST_FIELDS[place])))) field = Math.max(field, mix(m, q.field || q.any ? 1 : 1 / q.colors.length)); }
+    else if (place && /pollen$/.test(what)) field = Math.max(field, mix(m, q.share(x => x === place || ANY.includes(x) || x === QUEST_FIELDS[place])));
     else if (what === "capacity") out.capacity *= m;
-    else if (what === `${color} field capacity` && (hit || q.any)) out.capacity *= hit ? mix(m, 1 / q.colors.length) : m;
+    else if (what === `${color} field capacity`) out.capacity *= mix(m, q.share(x => ANY.includes(x) || colorOf(x) === color));
     else if (what === "bee attack" || what === "attack") out.attack *= m;
     else if (what === `${color} bee attack`) out.attack *= mix(m, share(color));
     else if (what === "convert rate" || (q.convert && what === "convert rate at hive")) out.convert *= m;
@@ -85,6 +121,10 @@ const NEEDS = { "APM": [/Focus|Target Practice/, "Focus"], "Blue Screen": [/Blue
 const TIER = { S: 80, A: 60, B: 40, C: 20, "-": 5 }, GOOD = 60, SPARE = 12;
 // Both guides leave these for the end or drop them near it.
 const LATE = { "GPU": 20, "F5": 20, "Furnace": 20, "Respec: Blue": 23, "Respec: Red": 23, "Respec: White": 23 };
+
+// Upgrades a hive only wants on a quest of the other color. Beating R20 as Blue Hive leaves the red ones out and advises against Invert,
+// and the red guide calls Overfit: Blue useless without a blue quest.
+const OFF_COLOR = { blue: ["red", "Overfit: Red", "SSD: Red", "Invert"], red: ["blue", "Overfit: Blue", "SSD: Blue", "Invert"] };
 
 // 0 to 100 for buying one more level now, with the reasons. run is { round, last, hive, quest, short, combos, team, have, want }.
 function scoreUpgrade(rules, bees, u, run) {
@@ -107,6 +147,18 @@ function scoreUpgrade(rules, bees, u, run) {
   const unranked = tier === "-" && !only && name !== "Multi-Core", limit = (x, low, high) => Math.min(high, Math.max(low, x));
   // The quest is only for this round and the upgrade stays, so its fit counts in full on the last round alone.
   points += limit((g.pollen - 1) * 100, -40, 40) * (left ? .5 : 1);
+  const { colors: asked, convert } = questOf(run.quest), [off, ...offNames] = OFF_COLOR[run.hive] || [], over = /^Overfit: (.+)$/.exec(name)?.[1].toLowerCase();
+  if (offNames.includes(name) && !asked.includes(off)) { points -= 30; why.push(`Only helps on ${off} quests`); }
+  else if (over && !asked.includes(over)) {
+    if (!left) points -= 30;
+    why.push(left ? `Helps on your next ${over} pollen quests` : `Only helps on ${over} quests`);
+  }
+  // Instantly converted pollen never gets to the hive, and only what the hive converts counts for this quest.
+  if (convert) {
+    const instant = /([+-]\d+)% Instant Conversion/.exec(text);
+    if (run.short !== "convert") points += limit((g.convert - 1) * 40, -30, 30);
+    if (instant && +instant[1] > 0) { points -= 10; why.push("Converts pollen before it reaches your hive, which does not help this quest"); }
+  }
   if (run.short) {
     const flat = run.short === "attack" ? partsOf(text).filter(p => !p.times && /bee attack$/i.test(p.what)).reduce((n, p) => n + p.n * 5, 0) : 0;
     const help = (g[run.short] - 1) * 100 + flat;
@@ -146,7 +198,7 @@ function nextMove(rules, bees, list, run, offers) {
 const BLUE_BEES = ["Bear Vicious Windy Precise Basic Tabby Tadpole Bubble Fuzzy", "Shocked Commander Looker Cool Rage Music", "Shy Lion Bucko Ninja Hasty Demon Bumble", "Brave Diamond", "Buoyant Festive"].map(x => x.split(" "));
 const FOCUS_BEES = { Precise: 92, Music: 90, Commander: 88, Looker: 86, Basic: 76, Puppy: 74 }, FOCUS_GEAR = { Basic: "Pink Shades", Puppy: "Reindeer Antlers" };
 const OTHER_BEES = { Hasty: 92, Bear: 90, Precise: 86, Spicy: 84, Tabby: 74 };
-function scoreBee([name, , makes], { round, hive, short, team }) {
+function scoreBee([name, , makes], { round, hive, short, team, quest = "" }) {
   const has = x => team[x] || 0, is = (points, why) => ({ name, points, why });
   if (name === "Digital") return is(100, "Always first, for every hive");
   if (hive === "blue") {
@@ -156,6 +208,7 @@ function scoreBee([name, , makes], { round, hive, short, team }) {
     if (name === "Tadpole" && has(name) < 3) return is(83, `Get 3 of them. You have ${has(name)}`);
     if (name === "Buoyant" && round > 20) return is(70, "Useful from round 21 on");
     if (short === "attack" && ["Vicious", "Precise", "Brave", "Rage"].includes(name)) return is(85, "Adds attack");
+    if (["Buoyant", "Diamond"].includes(name) && (questOf(quest).convert || short === "convert")) return is(82, "Converts fast at the hive");
     const why = ["Top tier for blue", "Good for blue", "Fine for blue", "Only if the others are worse", "Adds little before round 21"];
     return tier < 0 ? is(5, "Does little for blue here") : is([80, 62, 45, 30, 20][tier] - BLUE_BEES[tier].indexOf(name) / 2, why[tier]);
   }
@@ -167,4 +220,4 @@ function scoreBee([name, , makes], { round, hive, short, team }) {
   if (OTHER_BEES[name]) return is(OTHER_BEES[name], { Hasty: "Speed for every quest", Bear: "Its morph lifts everything", Precise: "Attack, Focus and Red Boost", Spicy: "Flames for pollen and attack", Tabby: "Fine, though best before round 10" }[name]);
   return /Haste/.test(makes) ? is(60, "Makes Haste") : is(25, "Not on the guide's list");
 }
-if (typeof module !== "undefined") module.exports = { rerollCost, rarityOdds, priceOf, priceNow, rerollPlan, partsOf, questOf, QUEST_ORDER, QUEST_FIELDS, gains, scoreUpgrade, nextMove, scoreBee, BLUE_BEES };
+if (typeof module !== "undefined") module.exports = { rerollCost, rarityOdds, priceOf, priceNow, rerollPlan, partsOf, questOf, questRank, pickQuest, QUEST_ORDER, QUEST_FIELDS, gains, scoreUpgrade, nextMove, scoreBee, BLUE_BEES };

@@ -1,5 +1,5 @@
 const test = require("node:test"), assert = require("node:assert"), fs = require("node:fs"), path = require("node:path");
-const { rerollCost, rarityOdds, priceOf, priceNow, rerollPlan, QUEST_ORDER, QUEST_FIELDS, gains, scoreUpgrade, nextMove, scoreBee, BLUE_BEES } = require("../trackers/robo-advice.js"), { spread, compare, likely } = require("../trackers/luck.js"), { dice } = require("../trackers/judge.js");
+const { rerollCost, rarityOdds, priceOf, priceNow, rerollPlan, QUEST_ORDER, QUEST_FIELDS, gains, scoreUpgrade, nextMove, scoreBee, pickQuest, BLUE_BEES } = require("../trackers/robo-advice.js"), { spread, compare, likely } = require("../trackers/luck.js"), { dice } = require("../trackers/judge.js");
 const read = file => fs.readFileSync(path.join(__dirname, "..", file), "utf8");
 const [ROBO, UPGRADES, ROBO_BEES] = new Function(read("trackers/robo-data.js") + ";return [ROBO, UPGRADES, ROBO_BEES]")();
 const up = name => UPGRADES.find(u => u[0] === name);
@@ -99,6 +99,16 @@ test("cog upgrades count only the rounds that are left", () => {
 test("bees, lists and levels change the score", () => {
   assert.ok(score("Blue Screen", { team: { Precise: 3 } }).points < score("Blue Screen", { team: { Tadpole: 3 } }).points);
   assert.equal(score("Dynamo", { want: ["Dynamo"] }).points, 100); assert.equal(score("Botnet", { have: { Botnet: 1 }, want: ["Botnet"] }).points, 0);
+  for (const name of ["SSD: Red", "Invert"]) {
+    for (const quest of ["", "blue", "white", "pollen", "Bamboo"]) assert.ok(score(name, { hive: "blue", quest, round: 3 }).points < 60, `${name} ${quest}`);
+    for (const quest of ["red", "Rose", "blue+red"]) assert.ok(score(name, { hive: "blue", quest, round: 3 }).points >= 60, `${name} ${quest}`);
+  }
+  assert.ok(score("SSD: Blue", { hive: "blue", quest: "white", round: 3 }).points >= 60);
+  for (const [hive, off] of [["blue", "Red"], ["red", "Blue"]]) {
+    for (const quest of ["", "white", "pollen", hive]) assert.ok(score(`Overfit: ${off}`, { hive, quest, round: 3 }).points < 60, `${hive} ${quest}`);
+    assert.ok(score(`Overfit: ${off}`, { hive, quest: off.toLowerCase(), round: 3 }).points >= 60);
+  }
+  assert.ok(score("Overfit: White", { hive: "blue", quest: "blue", round: 3 }).points >= 60); assert.ok(score("Overfit: White", { hive: "blue", quest: "blue", round: 20, last: 20 }).points < 60);
   assert.ok(score("Respec: Blue", { quest: "blue", round: 20 }).points < score("Respec: Blue", { quest: "red", round: 20 }).points);
   UPGRADES.forEach(u => ["blue", "red", "white"].forEach(hive => { const x = score(u[0], { hive }).points; assert.ok(x >= 0 && x <= 100); }));
 });
@@ -107,6 +117,15 @@ test("no quest means no field bonus, and what the guides reject stays out", () =
   near(gain("Router", "").pollen, 1, 1e-9); near(gain("Overfit: Blue", "").pollen, 1, 1e-9); near(gain("Router", "pollen").pollen, 1.3, 1e-9);
   for (const hive of ["blue", "red"]) for (const short of ["", "attack", "capacity", "convert", "pollen"]) for (const quest of QUEST_ORDER[hive]) for (const round of [1, 20])
     for (const name of ["Normalize", "Fission", "Dynamo", "Trojan"]) assert.ok(score(name, { hive, short, quest, round }).points < 60, name);
+});
+
+test("a quest to convert favors what works at the hive", () => {
+  assert.ok(score("HDD", { quest: "convert+red" }).points > score("HDD", { quest: "red" }).points);
+  assert.ok(score("Codec", { quest: "convert" }).points < score("Codec", { quest: "blue" }).points); assert.match(score("Torrent", { quest: "convert" }).why.join(), /before it reaches your hive/);
+  assert.ok(!/before it reaches/.test(score("Commit", { quest: "convert" }).why.join()));
+  near(gain("Homepage", "convert").pollen, 1, 1e-9); near(gain("Overfit: Red", "convert+red").pollen, 1.25, 1e-9); near(gain("Overfit: Blue", "blue+white+goo").pollen, 1 + .25 / 3, 1e-9);
+  const bee = (name, quest) => scoreBee(ROBO_BEES.find(b => b[0] === name), { round: 8, hive: "blue", short: "", team: {}, quest }).points;
+  assert.ok(bee("Buoyant", "convert+red") > bee("Bear", "convert+red")); assert.ok(bee("Buoyant", "blue") < bee("Bear", "blue"));
 });
 
 test("the next move", () => {
@@ -134,4 +153,21 @@ test("bees follow the round and the bees already in", () => {
   const names = ROBO_BEES.map(b => b[0]);
   BLUE_BEES.flat().forEach(x => assert.ok(names.includes(x), x));
   Object.values(QUEST_ORDER).forEach(list => { assert.equal(new Set(list).size, list.length); Object.keys(QUEST_FIELDS).forEach(f => assert.ok(list.includes(f), f)); });
+});
+
+test("the better of two quests", () => {
+  const pick = (a, b, more = {}, rerolls = 1) => { const x = pickQuest({ asks: [a, b].map(q => Array.isArray(q) ? { key: q[0], pays: q[1] } : { key: q }), round: 12, hive: "blue", ...more }, rerolls); return x && [x.move, x.at]; };
+  assert.equal(pick("blue", undefined), null);
+  assert.deepEqual(pick("Rose", "blue"), ["take", 1]); assert.deepEqual(pick("Rose", "blue", { hive: "red" }), ["take", 0]);
+  // Cogs decide while rounds are easy, but not for a red quest from round 10 on, and never late.
+  assert.deepEqual(pick(["Rose", 9], ["blue", 6], { round: 3 }), ["take", 0]); assert.deepEqual(pick(["Rose", 9], ["blue", 6]), ["take", 1]);
+  assert.deepEqual(pick(["white", 9], ["blue", 6]), ["take", 0]); assert.deepEqual(pick(["white", 9], ["blue", 6], { round: 17 }), ["take", 1]);
+  assert.deepEqual(pick(["white", 9], ["blue", 6], { round: 10 }), ["take", 1]); assert.deepEqual(pick(["white", 9], "blue", { round: 3 }), ["take", 1]);
+  assert.deepEqual(pick("Rose", "red", { round: 17 }), ["reroll", 0]); assert.deepEqual(pick("Rose", "red", { round: 17 }, 0), ["take", 0]); assert.deepEqual(pick("Rose", "red", { round: 5 }), ["take", 0]);
+  // Converting with other pollen on top never wins by cogs, and alone it is fine for blue.
+  for (const round of [3, 8]) { assert.deepEqual(pick(["convert+red", 14], ["white", 9], { round }), ["take", 1]); assert.deepEqual(pick(["convert", 14], ["white", 9], { round }), ["take", 0]); }
+  assert.deepEqual(pick("convert+red", "red"), ["take", 1]); assert.deepEqual(pick("convert+blue", "Rose", { round: 17 }), ["take", 0]); assert.deepEqual(pick("convert+red", "Rose+red", { round: 17 }), ["reroll", 1]);
+  // The hardest task decides, whatever the order.
+  assert.deepEqual(pick("blue+Rose", "white+Dandelion"), ["take", 1]); assert.deepEqual(pick("goo+blue", "blue+goo"), ["take", 0]); assert.equal(pick("goo+blue", "blue+goo", { round: 17 })[0], "take");
+  assert.equal(pick("white", "red", { round: 20 })[0], "reroll"); assert.equal(pick("blue", "red", { round: 20 })[0], "take"); assert.equal(pick("convert", "convert", { round: 12, hive: "red" })[0], "reroll");
 });
