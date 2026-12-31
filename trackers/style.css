@@ -257,7 +257,7 @@ svg text { font: 900 84px Nunito, sans-serif; fill: var(--ink); }
 .filters { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 14px; } h2 + .filters { margin-top: 14px; } .filters input[type=search] { flex: 1 1 220px; } .filters .seg { flex-wrap: wrap; }
 .filters .seg button { padding-inline: 14px; }
 .groups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 32px; align-items: start; } .groups .when { font-size: 15px; margin: 16px 0 6px; }
-.soon { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 10px; margin-top: 12px; } .soon li { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 64px; } .soon .what > * { display: block; } .soon .btns { gap: 4px; } .soon .link { margin-right: -10px; }
+.soon { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 10px; margin-top: 12px; } .soon li { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 64px; } .soon li:has(#left) { flex-wrap: wrap; } .soon .what > * { display: block; } .soon .btns { gap: 4px; } .soon .link { margin-right: -10px; }
 .now > .head { align-items: start; } .stacked { width: 340px; max-width: 100%; grid-template-columns: minmax(0, 1fr) auto; }
 
 @media (max-width: 1100px) { .hexbox { font-size: 12px; } } @media (max-width: 380px) { .tick .what b { overflow-wrap: anywhere; } .tick { gap: 6px; } }

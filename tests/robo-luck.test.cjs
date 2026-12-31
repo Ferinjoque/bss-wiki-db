@@ -238,3 +238,10 @@ test("every step says if a reroll is worth it", () => {
   assert.match(ups([]).text, /Enter what you see/); assert.equal(ups([], { bought: 3 }).yes, true); assert.equal(ups([], { bought: 3, cogs: 15 }).yes, false);
   assert.match(ups(["Homepage"]).text, /Buy Homepage first/); assert.equal(ups(["VPN"]).yes, true); assert.match(ups(["The Cloud"], { cogs: 10 }).text, /Lock The Cloud/);
 });
+
+test("the Sticker Sprout timer repeats from one spawn", () => {
+  const { nextCycle, warnAt } = new Function(read("trackers/timers.js") + ";return { nextCycle, warnAt }")(), h = 36e5, from = 1e12;
+  assert.equal(nextCycle(from, 3 * h, from - 1), from); assert.equal(nextCycle(from, 3 * h, from), from + 3 * h); assert.equal(nextCycle(from, 3 * h, from + 3 * h - 1), from + 3 * h);
+  assert.equal(nextCycle(from, 3 * h, from + 100 * h), from + 102 * h);
+  assert.equal(warnAt(from, { min: 180 }, from - h), from - 3e5); assert.equal(warnAt(from, { min: 180 }, from - 6e4), from - 3e5 + 3 * h);
+});
