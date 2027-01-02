@@ -14,7 +14,7 @@ Placing gumdrops in a hotbar slot triggers an ON/OFF switch to appear beneath it
 
 ## Ways to Obtain
 
-- Crafting via Blender for:
+- Crafting at the Blender for:
   - [Blueberry] 3 Blueberries
   - [Strawberry] 3 Strawberries
   - 3 Pineapples
@@ -24,7 +24,7 @@ Placing gumdrops in a hotbar slot triggers an ON/OFF switch to appear beneath it
 - As a Cub Buddy gift in increments of 1 or 5.
 - As a possible reward for participating in the Stick Bug Challenge. The number of Gumdrops rewarded increases with score.
 - Collecting tokens from the Supreme Star Amulet passive, "Gummy Star".
-- There is a token worth 5 Gumdrops in a block near the Ant Gate, it is most likely the gumdrop token left behind from the Gummy Invasion event in 2018.
+- There is a token worth 5 Gumdrops in a block near the Ant Gate, most likely left behind from the Gummy Invasion event in 2018.
 - Redeeming certain valid codes:
   - BeesBuzz123 (Gives 10 Gumdrops + other stuff).
   - 15MMembers (Gives 15 Gumdrops + other stuff).

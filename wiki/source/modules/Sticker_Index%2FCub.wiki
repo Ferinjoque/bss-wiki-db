@@ -106,7 +106,7 @@ return {
 			desc = [["A delicate floral cub who's blooming with beauty."]],
 			buff = [[+10,000 Capacity]],
 			reward = [[10 Tickets]],
-			methods = [[*This is the final reward of Bee Bear's April 2026 quests]],
+			methods = [[*This was the final reward of Bee Bear's April 2026 quests]],
 			ids = 'type-Not_Categorized event-Limited',
 		},
 	},

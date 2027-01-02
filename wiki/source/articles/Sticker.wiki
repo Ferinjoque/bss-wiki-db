@@ -288,13 +288,13 @@ These groups are, as of the time of writing:
 |Finding a sticker with a tool other than the Sticker-Seeker
 |-
 |{{Notification|Sticker|Oh! [Bee Name] found something while gathering.}}
-|Bee finding a sticker other than Tabby Scratch Sticker or Tabby From Behind Sticker
+|Bee finding a sticker other than Tabby Scratch Sticker
+|-
+|{{Notification|Sticker|Oh! [Bee Name] has something for you.}}
+|Receiving a sticker from feeding certain treats to a bee
 |-
 |{{Notification|Sticker|Oh! Tabby Bee's love spawned something.}}
 |Finding Tabby Scratch Sticker from Tabby Bee
-|-
-|{{Notification|Sticker|Oh! Tabby Bee has something for you.}}
-|Finding Tabby From Behind Sticker from Tabby Bee
 |-
 |{{Notification|Default|🖨️[Player Name] put a [Egg Type] in the Sticker Printer... 🖨️}}<br>
 {{Notification|Default|🖨️... and got a [Sticker Name]!🖨️}}
@@ -350,9 +350,6 @@ These groups are, as of the time of writing:
 |-
 |{{Notification|Sticker|Oh! Your boots kicked something up.}}
 |Obtaining Yellow Walking Wiggly Person Sticker by walking over a specific flower with the Basic Boots
-|-
-|{{Notification|Sticker|Oh! [Bee Name] has something for you.}}
-|Receiving a sticker from feeding neonberries to a bee
 |-
 |{{Notification|Sticker|Oh! The Field Dice had something on it.}}
 |Obtaining Triple Exclamation Sticker by using field dice
@@ -427,9 +424,6 @@ These groups are, as of the time of writing:
 *"[Tool Name]"
 *"[Planter Name]"
 *"[Gift Box Name]"
-|-
-|{{Notification|Default|+1 [Sticker Name]}}
-|Receiving a sticker through trading
 |-
 |{{Notification|Default|+1 [Sticker Name] [Obtainment Method, if Present] (Sent to Sticker Inbox)}}
 |Stickers directly sent to Sticker Inbox due to insufficient storage
@@ -521,7 +515,9 @@ Bear Bee Offer Sticker from Star Treat.png|Obtaining a Bear Bee Offer Sticker by
 **Invigorating in Pepper Patch.
 **Comforting in Dandelion Field.
 *Stickers dropped from Wild Windy Bee does not specify the Wild variant, only showing it as Windy Bee in the notification.
-*Stickers like TNT and Triple Exclamation will always spawn at the field relating to the player's most recent and relevant activities (Example: Triple Exclamation will Always spawn at the field that was rolled 3 times in a row). xd
+*Stickers like TNT and Triple Exclamation will always spawn at the field relating to the player's most recent and relevant activities (Example: Triple Exclamation will Always spawn at the field that was rolled 3 times in a row).
+*When obtaining multiple of the same sticker at once, the ( +1 [Sticker Name] ) message will appear as many times as the amount of identical stickers you have obtained.
+**Strangely, Play Button Sticker is the only sticker that allows stacking multiple stickers at once ( +[Amount] Play Button Stickers )
 [[Category:Inventory]]
 [[Category:Mechanics]]
 [[zh-tw:貼紙]]

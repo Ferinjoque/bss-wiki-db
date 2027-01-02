@@ -23,6 +23,11 @@ Sometimes, the stats won't show any changes when you use a swirled wax. Most of 
   - Auryn rewards 1 swirled wax.
   - Pearl Girl rewards 1 swirled wax.
 
+- As a discovery reward for adding certain Hive Combos to your Hive:
+  - "Fusion Bomb" hive combo rewards 1 swirled wax.
+  - "Frog's Farewell" hive combo rewards 1 swirled wax.
+  - "Forever Young" hive combo rewards 1 swirled wax.
+
 ### Drops
 
 - As a rare drop from an Epic Puffshroom, an uncommon drop from a Legendary Puffshroom, and a common drop from a Mythic Puffshroom.
@@ -50,6 +55,11 @@ Sometimes, the stats won't show any changes when you use a swirled wax. Most of 
   - "More Than Myth" (#15) rewards 1 swirled wax and other items.
   - "Sticker Style" (#16) rewards 2 swirled waxes and other items.
   - "Barter For The Blue Drive" rewards 1 swirled wax and other items.
+
+### Bee Bear's Catalog
+
+- Silent Night Bundle gives 10Swirled Waxes
+- Wonderful Turpentine gives 10Swirled Waxes
 
 ### Outdated Ways
 

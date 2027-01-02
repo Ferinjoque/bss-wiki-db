@@ -1,6 +1,3 @@
-| [7-Pronged Cog] | This piece of content is unobtainable or inaccessible. / This content can no longer be obtained or accessed but still exists in the game. This content may still be subject to updates, so feel free to edit below. |
-| --- | --- |
-
 Pinecone
 
 [Pinecone]
@@ -424,6 +421,7 @@ Show/hide tables
 ## Ways to Obtain
 
 - As a rare drop from a Festive Nymph
+- Dropped from the 11th Gift Box near the Ace Shop
 
 ### Outdated Ways
 

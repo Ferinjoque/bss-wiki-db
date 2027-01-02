@@ -358,7 +358,7 @@ x
 
 {\displaystyle P(x)=({\frac {0.99}{49999}}(x-1)+0.01)\bullet 100\%}
 
-**2025, 2024, 2022 and 2021**
+**2026, 2025, 2024, 2022 and 2021**
 
 | Buffs (Galentine's Blessing) | Rewards |
 | --- | --- |

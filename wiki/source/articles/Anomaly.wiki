@@ -29,9 +29,7 @@ While the anomaly is active, two sunflowers emit a red beam, which damages the p
 
 As the level of the anomaly increases, the paths of the beams become more erratic and the beams move faster across the field. Each time the anomaly levels up, the sunflowers also switch beam colors, with the white beam moving to a different sunflower.
 
-As the level/rank of the bamboo shots minigame gets completed the player will receive a stack of 1x-3x bamboo field boost
-
-This anomaly does not end when the player dies or leaves the field. Instead, it ends when time runs out to complete the pollen goal. Upon completion of the anomaly, the sunflowers dispense rewards onto the field, mainly dropping large amounts of {{Cost|Sunflower Seed}}, {{Cost|Oil}}, and {{Cost|Treat}}.
+This anomaly does not end when the player dies or leaves the field. Instead, it ends when time runs out to complete the pollen goal. Upon completion of the anomaly, the sunflowers dispense rewards onto the field, mainly dropping large amounts of {{Cost|Sunflower Seed}}, {{Cost|Oil}}, and {{Cost|Treat}}. To rank up on the sunflower beams, you must first achieve the level of sunflowers that proceeds your current sunflower beams rank by 1 or more.
 
 <!-- This table should be removed if the assumption (see above) is incorrect. -->
 {| class="article-table mw-collapsible mw-collapsed"
@@ -55,10 +53,10 @@ This anomaly does not end when the player dies or leaves the field. Instead, it 
 | {{Cost|Slot-Swapper|1}}, {{Cost|Oil|1}}, {{Cost|Silver Egg|1}}
 |-
 | Rank 6
-| {{Cost|Slot-Swapper|1}}, {{Cost|Oil|2}}, TBA
+| {{Cost|Slot-Swapper|1}}, {{Cost|Oil|2}}, {{Cost|Soft Wax|3}}
 |-
 | Rank 7
-| {{Cost|Slot-Swapper|1}}, {{Cost|Oil|2}}, TBA
+| {{Cost|Slot-Swapper|1}}, {{Cost|Oil|2}}, {{Cost|Star Jelly|1}}
 |-
 | Rank 8
 | {{Cost|Slot-Swapper|1}}, {{Cost|Oil|2}}, {{Cost|Neonberry|5}}
@@ -88,11 +86,11 @@ This anomaly does not end when the player dies or leaves the field. Instead, it 
 
 === Bamboo Shoots ===
 {{Main|Bamboo Shoots}}
-On the [[Bamboo Field]], the anomaly is the '''Bamboo Shoots''', in which players have to collect pollen where the field's bamboo stands to make a way up to a tall bamboo shoot.
+On the [[Bamboo Field]], the anomaly is the '''Bamboo Shoots''', in which players have to collect pollen where the field's bamboo stands to make a path leading up to a tall bamboo shoot.
 
-When the anomaly first spawns, a tall bamboo shoot sprouts near the middle of the field, displaying a locked item at the top. Small, ingrown shoots then spawn one after another, forming an obby toward the tall shoot. When the player stands on a shoot, their jump power stat is increased.
+When the anomaly first spawns, a tall bamboo sprouts on the field, spawning further away from the right (ramp) side of the field as its rarity increases, displaying a locked item at the top. Small, ingrown shoots then spawn one after another, forming an obby toward the tall shoot. When the player stands on a shoot, their jump power stat is increased.
 
-The shoots display a pollen meter, which when filled grows the shoot and spawns an item token upon it. Once all of the bamboo shoots are grown, the item on top of the final shoot unlocks. Notably, the items on the smaller shoots despawn shortly after the main reward is collected.
+The shoots display a pollen meter, which when filled grows the shoot and spawns an item token upon it. Once all of the bamboo shoots are grown, the item on top of the final shoot unlocks. Notably, the items on the smaller shoots despawn shortly after all contributing players have collected the main reward.
 
 The shoots can spawn in varying rarities, which offer different rewards. The possible rarities are:
 * Common (green).
@@ -101,7 +99,7 @@ The shoots can spawn in varying rarities, which offer different rewards. The pos
 * Legendary (cyan).
 * Mythic (purple).
 
-Items spawned by smaller shoots can be {{Cost|Bitterberry}}, {{Cost|Blue Extract}}, {{Cost|Field Dice}}, and {{Cost|Smooth Dice}}. After finishing the minigame, Blueberries and Bitterberries will spawn on the field. There may be more unknown rewards from smaller shoots that vary by rank and rarity. A Bamboo Field boost is also activated, which scales based on the rarity and level of the shoots.
+Items spawned by smaller shoots can be {{Cost|Bitterberry}}, {{Cost|Blue Extract}}, {{Cost|Field Dice}}, {{Cost|Smooth Dice}}, and {{Cost|Bloom Shaker}}. After finishing the minigame, Blueberries and Bitterberries will spawn on the field. There may be more unknown rewards from smaller shoots that vary by rank and rarity. A Bamboo Field boost is also activated, which scales based on the rarity and level of the shoots. <!-- Yes, you can actually get Bloom Shakers. Don't remove that. -->
 
 <nowiki>*</nowiki>(currently after rounds 15+ or higher only will spawn mythic shoots and there are also no rank up rewards)
 
@@ -112,6 +110,8 @@ Possible rewards after rank 15:
 * {{Cost|Smooth Dice}}
 * {{Cost|Field Dice}}
 * {{Cost|Purple Potion}}
+* {{Cost|Ticket Voucher}}
+* {{Cost|Super Smoothie}}
 
 <!--[Image/Table here, fill in later when applicable.]-->
 {| class="article-table mw-collapsible mw-collapsed"
@@ -177,8 +177,8 @@ The brambles initially start at the far edges of the field. Clearing all existin
 Once the Rosebud reaches a certain level, stronger variations of the brambles spawn, which are harder for players to clear:
 * '''Writhing Bramble:''' A red bramble that spawns an unbreakable bramble that moves horizontally across the field. The unbreakable bramble continues moving until the bramble it spawned from is cleared.
 * '''Tenacious Bramble:''' A green bramble that constantly resets the pollen collected by players on itself and surrounding brambles.
+Clearing brambles has a chance to drop either Honey Tokens or Stingers.<!-- [Image/table here; fill in later when applicable.] -->
 
-<!-- [Image/table here; fill in later when applicable.] -->
 {| class="article-table mw-collapsible mw-collapsed"
 |+ Rewards per Rank
 ! Rank

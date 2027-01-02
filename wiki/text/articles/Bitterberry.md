@@ -39,7 +39,7 @@ A Bitterberry is a type of treat that, when fed to a bee, raises its bond by 100
   - Brown Bear's 180th quest rewards 50 bitterberries.
   - Brown Bear's 210th quest rewards 50 bitterberries.
 - Every 20th Brown Bear quest rewards a varying amount of bitterberries.
-- As a drop from Sunflower beams
+- As a drop from Sunflower beams and Bamboo shoots
 
 ### Outdated Ways
 

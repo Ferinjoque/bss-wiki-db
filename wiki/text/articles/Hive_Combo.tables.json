@@ -604,7 +604,7 @@
 ],
 [
 "Sensei's Speed",
-"[Sensei s Speed]",
+"[Sensei's Speed]",
 "2 Brave Bees / Ninja Bee",
 "No",
 "5 Stingers",
@@ -740,7 +740,7 @@
 ],
 [
 "Timmy's Wish",
-"[Timmy s Wish]",
+"[Timmy's Wish]",
 "3 Gifted Lion Bees",
 "No",
 "1 Star Jelly",
@@ -800,7 +800,7 @@
 "Frosty Bee / Cool Bee / Puppy Bee",
 "No",
 "3 Jelly Beans",
-"+1 Lob Bounce / +10% Lob Size / +10% Lob Speed"
+"+1 Lob Bounce / +10% Lob Size / -10% Lob Speed"
 ],
 [
 "Mythic Trio",
@@ -855,7 +855,7 @@
 "[Red Team Go!]",
 "Rad Bee / Rascal Bee / Riley Bee",
 "No",
-"3 Blue Extracts",
+"3 Red Extracts",
 "+15% Red Pollen"
 ],
 [
@@ -872,7 +872,7 @@
 "3 Gifted Demon Bees",
 "No",
 "3 Hard Waxes",
-"+20 Unique Instant Conversion"
+"+20% Unique Instant Conversion"
 ],
 [
 "Sip Of Life",
@@ -880,7 +880,7 @@
 "2 Gifted Shy Bees / Gifted Gummy Bee",
 "Gather Amount",
 "1 Ticket Planter",
-"+5 Honey Per Goo / Bees have a 10% chance to lob Inspire while sipping from Planters"
+"+5% Honey Per Goo / Bees have a 10% chance to lob Inspire while sipping from Planters"
 ],
 [
 "Better Off Alone",
@@ -1317,63 +1317,63 @@
 [
 "Distraction",
 "[Distraction]",
-"Looker, Demo, Demo, Looker",
-"",
-"",
-""
+"2 Looker Bees / 2 Demo Bees",
+"No",
+"5 Field Dice",
+"Focus lobs Buzz Bomb"
 ],
 [
 "Demo Derby",
 "[Demo Derby]",
-"Hasty, Demo, Demo, Hasty",
-"",
-"",
-""
+"2 Hasty Bees / 2 Demo Bees",
+"No",
+"5 Field Dice",
+"Haste lobs Buzz Bomb"
 ],
 [
 "The Non-Chalanters",
 "[The Non-Chalanters]",
-"Cool, Cool, Cool, Bucko",
-"",
-"",
-""
+"3 Cool Bees / Bucko Bee",
+"No",
+"3 Blue Extracts",
+"+1 Max Blue Boost Stacks"
 ],
 [
 "Sillies",
 "[Sillies]",
-"Rascal, Basic, Bubble, Bumble",
-"",
-"",
-""
+"Rascal Bee / Basic Bee / Bubble Bee / Bumble Bee",
+"No",
+"5 Jelly Beans",
+"+25% Capacity"
 ],
 [
 "The Radicals",
 "[The Radicals]",
-"Rad, Rad, Rad, Riley",
-"",
-"",
-""
+"3 Rad Bees / Riley Bee",
+"No",
+"3 Red Extracts",
+"+1 Max Red Boost Stacks"
 ],
 [
 "Hot Potato",
 "[Hot Potato]",
-"Fire, Demon, Demon, Fuzzy",
-"",
-"",
-"Popping Fuzz Bombs lob Inferno (up to 10 Fire Bees summoned by this at a time)"
+"Gifted Fire Bee / 2 Gifted Demon Bees / Gifted Fuzzy Bee",
+"No",
+"3 Red Extracts",
+"Fuzz Bombs lob Inferno"
 ],
 [
 "Buzzble Buddies",
 "[Buzzble Buddies]",
-"Bubble, Demo, Demo, Bubble",
-"",
-"",
+"2 Bubble Bees / 2 Demo Bees",
+"No",
+"5 Field Dice",
 "Bubbles have a 5% chance to lob Buzz Bomb+"
 ],
 [
 "Bounce Brigade",
 "[Bounce Brigade]",
-"Demo, Buoyant, Precise, Bomber",
+"Demo Bee / Buoyant Bee / Precise Bee / Bomber Bee",
 "No",
 "5 Jelly Beans",
 "+2 Lob Bounces / +20% Lob Pollen"
@@ -1381,82 +1381,82 @@
 [
 "Brave Bomber",
 "[Brave Bomber]",
-"Brave, Demo, Demo, Brave",
-"",
-"",
+"2 Brave Bees / 2 Demo Bees",
+"No",
+"5 Field Dice",
 "Brave Bee lobs Buzz Bomb+ when Gathering"
 ],
 [
 "Detonation Marks",
 "[Detonation Marks]",
-"Carpenter, Honey, Bomber, Demo",
+"Carpenter Bee / Honey Bee / Bomber Bee / Demo Bee",
 "No",
 "5 Micro-Converters",
 "Marks lob Buzz Bomb when first activated"
 ],
 [
 "Frog's Farewell",
-"[Frog s Farewell]",
-"Bomber, Tadpole, Tadpole, Tadpole",
-"",
-"",
+"[Frog's Farewell]",
+"Bomber Bee / 3 Tadpole Bees",
+"Gather Amount",
+"1 Swirled Wax",
 "+10% Bubble Pollen / +10% Bomb Pollen / Frogs lob Blue Bomb+ when they despawn / Gifted Frogs have a 5% chance to lob Inspire when they despawn"
 ],
 [
 "Colors Of The World Unite",
 "[Colors Of The World Unite]",
-"Lion, Crimson, Cobalt, Demo",
-"",
-"",
+"Lion Bee / Crimson Bee / Cobalt Bee / Demo Bee",
+"No",
+"1 Super Smoothie",
 "Red and Blue Pulse each lob a Colorless Pulse / +25% Pulse Pollen / +25% Instant Pulse Conversion"
 ],
 [
 "Tis The Season",
 "[Tis The Season]",
-"Festive, Frosty, Frosty, Frosty",
-"",
+"Gifted Festive Bee / 3 Gifted Frosty Bees",
+"No",
 "10 Snowflakes",
-"[Hive Bonus] Festive Gift lobs Snowflakes / (during Beesmas Only)"
+"Festive Gift lobs Snowflakes (during Beesmas Only)"
 ],
 [
 "Teddy Toss",
 "[Teddy Toss]",
-"Bear, Shy, Baby, Exhausted",
-"",
-"",
-""
+"Gifted Bear Bee / Gifted Shy Bee / Gifted Baby Bee / Gifted Exhausted Bee",
+"No",
+"10 Jelly Beans",
+"Bear Morph lobs Inspire"
 ],
 [
 "Unbelievable Bloat",
 "[Unbelievable Bloat]",
-"Bumble, Shocked, Shocked, Bumble",
-"",
-"",
-""
+"2 Bumble Bees / 2 Shocked Bees",
+"No",
+"3 Pink Balloons",
+"+20% Capacity"
 ],
 [
 "Courage",
 "[Courage]",
-"Brave, Brave, Brave, Brave",
-"",
-"",
-""
+"4 Brave Bees",
+"No",
+"5 Stingers",
+"+4 Brave Bee Attack"
 ],
 [
 "Lucky Stars",
 "[Lucky Stars]",
-"Baby, Diamond, Honey, Festive",
-"",
-"",
-""
+"Gifted Baby Bee / Gifted Diamond Bee / Gifted Honey Bee / Gifted Festive Bee",
+"No",
+"1 Star Jelly",
+"+10% Loot Luck"
 ],
 [
 "Tenuous Collaboration",
 "[Tenuous Collaboration]",
-"Rad, Bucko, Riley, Cool",
-"",
-"",
-""
+"Rad Bee / Bucko Bee / Riley Bee / Cool Bee",
+"No",
+"1 Purple Potion",
+"Color Boosts grant +1% Pollen per stack / x0.75 Color Boost Duration"
 ],
 [
 "Instant Gratification",
@@ -1548,7 +1548,7 @@
 ],
 [
 "Leader's Wish",
-"[Leader s Wish]",
+"[Leader's Wish]",
 "Gifted Carpenter Bee / Gifted Bucko Bee / Gifted Commander Bee / Gifted Riley Bee / Gifted Lion Bee",
 "No",
 "3 Glues",

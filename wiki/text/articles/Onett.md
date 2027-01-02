@@ -146,7 +146,7 @@ Hello! It's me, the developer of Bee Swarm Simulator. Here to wish you a Merry B
 
 Dialogue
 
-"Added Beesmas 2026 opening quest dialogue" This cant [sic] be a dream right.
+This cant [sic] be a dream right.
 
 I mean, it's just crazy. So much of what I wanted to do, with the help of AI, I'm doing it.
 
@@ -163,173 +163,6 @@ The human element... er... right? The soul so to say. It's real. right?
 Right? But what is it.
 
 What is it that AI can't do? That's what I need to find out complete this piece.
-
-This piece of content goes bye bye.
-
-The following content has been removed from the game. The contents below may be archival, but feel free to edit below.
-
-| Requirements | Rewards |
-| --- | --- |
-| Pop 1,000 Level 5+ Blooms. / Catch 1,000 Petals in the Mountain Top Field. / Collect 10,000,000 Pollen with Bumble Bees. / Collect 12 Hours of Motivating Nectar. / Collect 250 Stacks of Inspire. / Collect 250 Baby Love Tokens. / Collect 25 Tabby Love Tokens. / Boost the Mountain Top Field 10 times. / Defeat 3 Giant Ants. / Defeat 2 King Beetles. / Defeat 1 Stump Snail. / Obtain 1 Shining Star, Cyan Star, or Black Star Sticker to give to Onett. | 500,000,000 Honey / 1 Ticket Voucher / 1 Festive Planter / 1 Star Jelly / 1 Super Smoothie / 5 Gingerbread Bears / Access to Onett's Lid Art |
-
-Dialogue
-
-I wonder, how many peoples Beesmases [sic] this is the first one of. Or... you know what I mean. A lot of people have shown up on the mountain recently, and they might not even know what Beesmas is all about! That's why I want to put some art up that'll really "wow" them. I'm thinking... something that makes a statement. You could call it commentary. But I'd call it - it's just about the magic of bees. Uh huh. Here we see a moonlit manager, which I drew. Sat upon the lid, which I've struggled to open for almost 8 years now. Surrounding a cradle, a whole Bee Swarm crew... But somethings [sic] missing. ANd I just can't figure it out. If I don't come up with that final element, that final "WOW" factor... Then all these new players will probably just go right back to their deers and gardens and brainrots. Think, Onett, think. ... This is going to be difficult.
-
--During-
-
-N/A
-
--Completion-
-
-Hmm, yeaaah... Ok, I think it's coming to me now... What this work of art needs... Is the pure joy, innocence, and charm... And pure helplessness maybe...? Of a Baby Bee!!! What does this all mean? Who knows, not me. Art is for the world to interpret not the artist. I live in the moment and I just channel stuff and let it speak through me. (cough) Ok. And I'm tired and I've been awake a long time and it just felt "right", you know? Just a little baby in a manger, like us all, just trying to get by. I don't know. All I know is, the Yard Art is done, and you are free to gander at it once every 8 hours. When you do, it'll summon 3 temporary bees to join your swarm for 30 minutes. It'll also give you a variety of random gifts. Hopefully to make up for all the time you spent on this quest. And best of all, it'll summon a 🌟 Guiding Star 🌟in a random field for you and your friends to use! Guiding Stars boost pollen, convert rate, capacity for all players in the field. They usually go to fields you've collected the least in, so they're a great way to catch up on your badges. Anyways, I hope you're enjoying the Honeydays! And if you're new here, I hope you haven't found the quests too hard! Thanks to new and old players alike, for coming to celebrate winter right here. Happy Honeymaking!
-
-This piece of content goes bye bye.
-
-The following content has been removed from the game. The contents below may be archival, but feel free to edit below.
-
-| Requirements | Rewards |
-| --- | --- |
-| Collect 250,000,000 Pollen from the Mountain Top Field. / Collect 25,000,000 Pollen from the Hub Field. / Collect 50,000,000 Pollen with the Porcelain Dipper. / Collect 100 stacks of Inspire. / Collect 100 Baby Love Tokens. / Collect 10 Whirligigs. / Collect 5 Star Jellies. / Catch 25 of Science Bear's Falling Beesmas Lights. / Pop 5 Puffshrooms in the Mountain Top Field. / Defeat 5 Giant Ants. / Defeat 2 King Beetles. | 1,000,000,000 Honey / x1 Festive Planter / x1 Star Jelly / x1 White Balloon / x5 Robo Pass / x5 Gingerbread Bears / Access to Onett's Lid Art |
-
-Dialogue
-
-Growing up, I used to love this time of year. As an adult, I dunno. My feelings for it are, uh... complicated. But I still find the Honeyday spirit inspiring. At least inspiring enough to make stuff like this. It's a nativity scene! You know, the famous scene of a very special baby being born in a manger. The kind of thing you'd put up on your front yard to show your neighbors how festive you are. But, I'm having trouble finishing it... can't get myself to draw that baby... I'm just not feeling it... I'll need your help to get me over this productive block. This quest might seem a bit random, but trust me. There's a reason for it all. All part of the artistic process. At least, I hope so.
-
--During-
-
-N/A
-
--Completion-
-
-Hmm, you're absolutely right... Just because I'm an adult, doesn't mean Beesmas has to lose it's magic! The joy of Beesmas can be reborn again and again... Just like the sacred Baby Bee! It never truly leave us, or something like that. Anyways, now that this yard art is done, you can gander at it once every 8 hours. When you do, it'll summon 3 temporary bees to join your swarm for 30 minutes. It'll also give you a variety of random gifts. Hopefully to make up for all the time you spent on this quest. And best of all, it'll summon a 🌟 Guiding Star 🌟 in a random field for you and your friends to use! Guiding Stars boost pollen, convert rate, and capacity for all players in the field. They usually go to fields you've collected the least in, so they're a great way to catch up on your badges. Hope this helps you throughout this entire Beesmas! Thanks for helping me get over my creative block. And for playing the game! Happy Honeymaking!
-
-This piece of content goes bye bye.
-
-The following content has been removed from the game. The contents below may be archival, but feel free to edit below.
-
-| Requirements | Rewards |
-| --- | --- |
-| Collect 25,000,000 Pollen from the Mountain Top Field. / Collect 10,000,000 Pollen with Gifted Bees. / Collect 10,000,000 Pollen with the Porcelain Dipper. / Earn 2 Sticker Stack badges. / Collect a Sticker spawned by your Tool while Gathering. / Obtain 4 Green Circles or 2 Blue Squares (The green circles are twice as likely to be given) / Obtain 1 Blob Bumble Bee or 4 Happy Fish Stickers to give to Onett. / Obtain 1 Porcini, Fly Agaric or White Button Mushroom Sticker to give to Onett. / Obtain 1 Golden Rake or Porcelain Dipper Sticker to give to Onett. | 100,000,000 Honey / x1 Festive Planter / x1 Star Jelly / x1 Paper Angel / x1 White Balloon / x1 Super Smoothie / x5 Gingerbread Bears / Access to Onett's Lid Art |
-
-Dialogue
-
-This lid has been a formidable foe of mine for years now. By lid I mean this white platform to my left... I can't undo it no matter what. Like, it's really on there tight. And if anything neat was under it, well it's probably gone by now. So I've given up on trying to open it this summer and instead I'm using the lid as a canvas. A canvas for my Beesmas yard art! It's a nativity scene! As you can see, it's almost complete. Got some of my favorite Bee Swarm friends up there. But the cradle in the middle is empty... I just can't figure out what should go there. I'll need your help to rekindle my inspiration. You know, decorating with Stickers can be pretty artistic. If you gather some Stickers for me, I think that'll get my creative juices flowing. But gathering Stickers isn't that easy. I recommend you trade with friends to speed up the process. After I finish this yard art, I think it could really inspire you and your bees! Oh, by the way, have you been using the Sticker Stack? You can add 1 of each type of Sticker to the Sticker Stack in the 15 Bee Zone, near Honey Bee. And when you do, it activates a special Sticker Stack boost. The boost improves with every Sticker you add to the stack, in both stats and duration. So Stickers aren't technically just cosmetics after all... (cough) They're more like a bunch of tiny perks that can add up. Once you have enough of them it's pretty strong! And you'll need to have a Sticker Stack height of 50 Stickers to complete this quest anyhow.
-
--During-
-
-N/A
-
--Completion-
-
-Wow, you actually got all those Stickers? Now THAT'S what I call inspiring. Hmm, yep, and now the answer is so clear... Exactly what this yard art needs. It can only be one thing. A Baby Bee! The perfect symbol of hope, joy and cheer! And pretty easy to draw, so that's nice. Anyways, now that this yard art is done, you can gander at it once every 8 hours. When you do, it'll summon 3 temporary bees to join your swarm for 30 minutes. It'll also give you a variety of random gifts. Hopefully to make up for the resources you spent on those Stickers. And best of all, it'll summon a 🌟 Guiding Star 🌟 in a random field for you and your friends to use! Guiding Stars boost pollen, convert rate, and capacity for all players in the field. They usually go to fields you've collected the least in, so they're a great way to catch up on your badges. Hope this helps you throughout this entire Beesmas! Thanks for gathering all those Stickers for me! And for playing my game! Happy Summersmas! Or whatever we're calling this.
-
-This piece of content goes bye bye.
-
-The following content has been removed from the game. The contents below may be archival, but feel free to edit below.
-
-| Requirements | Rewards |
-| --- | --- |
-| Collect 50,000,000 Pollen. / Collect 100 Inspire Tokens. / Collect 250 Cogs. / Reroll Bees in Robo Bear's Challenge 3 times. / Reroll Upgrades in Robo Bear's Challenge 3 times. / Reroll Quests in Robo Bear's Challenge 1 time. / Purchase 1 Epic Upgrade in Robo Bear's Challenge 1 time. / Defeat 1 Golden Cogmower. | 100,000,000 Honey / 3x Robo Passes / 1x Star Jelly / 1x Festive Planter / 1x Refreshing Vial / 5x Red Balloons / 1x Super Smoothie / Access to Onett's Lid Art |
-
-Dialogue
-
-Cogs. Machines. AI generated art. Where does it stop? Huh? What are the limits of creativity? The limits of soul? In my distress over these questions and... many more... I've returned to the classic visual arts. Searching for authentic human meaning, beyond mechanical replication. I represent to you: Bee Nativity - by Onett (Marker on Cardboard, 2020/2022 Revisited) Technology has ripped us from our human connotations... Robots, taking our jobs. Neural networks, drawing our logos and.. pictures of things... Robo Bear, invading our mountain with Mechsquitos and Cogmowers. In the center: an empty cradle. The innocent days of humanity's reign, lost. But is this really the end for us humans? And us bees, and bears or whoever else? Let's take a stand and fight back. Basically, what I'm trying to say is: You'll have to do Robo Bear's Challenge for my quest. If you do, I'll make this work of art a little less depressing. And a little more functional.
-
--During-
-
-N/A
-
--Completion-
-
-Procedurally generated challenges. What's next? AI game developers? I think not. Could an AI create... This? Something so symbolic? And multifaceted in meaning? Could a neural network draw a face so sloppy? Would a neural network have the audacity to put up something so incoherent and poorly executed For thousands of payers [sic] to see? I really hope not. Anyways, now that it's done, you can gander at this "yard art" once every 8 hours. When you do, it'll summon 3 temporary bees to join your swarm for 30 minutes. It'll also give you a variety of random gifts. And best of all, it'll summon a 🌟 Guiding Star 🌟 in a random field for you and your friends to use! Guiding Stars boost pollen and capacity for all players in the field. They usually go to fields you've collected the least in, so they're a great way to catch up on your badges. Hope this helps you throughout this entire season! Oh, but keep in mind: When you're doing Robo Bear's Challenge, stuff like Decorations and Ornaments are disabled. The bees they summon won't help you in the challenge. That's to keep it consistent throughout the year. With that said, Merry Beesmas! Hope you have fun and thanks for playing!
-
-This piece of content goes bye bye.
-
-The following content has been removed from the game. The contents below may be archival, but feel free to edit below.
-
-| Requirements | Rewards |
-| --- | --- |
-| Collect 25,000,000 White Pollen. / Collect 25,000,000 Red Pollen. / Collect 25,000,000 Blue Pollen. / Collect 6 Hours of Motivating Nectar from Planters. / Defeat 25 Puffshrooms in the Clover Field. / Defeat 25 Puffshrooms in the Pumpkin Patch. / Defeat 25 Puffshrooms in the Pineapple Patch. / Collect 25 Inspire Tokens. / Collect 25 Ticket Tokens. / Collect 25 Royal Jelly Tokens. / Collect 25 Tokens from Bean Bugs. / Catch 25 of Science Bear’s Falling Beesmas Lights. / Use 25 Whirligigs. / Use 100 Snowflakes. / Use 1 Loaded Dice. | 150,000,000 Honey / 5x Tickets / 5x Gingerbread Bears / 1x Ticket Planter / 1x Hard Wax / 1x Purple Potion / 1x Glue / 1x Box-O-Frogs / 1x Black Balloon / 1x Peppermint Antennas / 1x Beesmas Top / 1x Star Jelly / Access to Onett's Lid Art |
-
-Dialogue
-
-It’s a new year! And that means it’s time to put up my lid art. To celebrate the new year! No, it’s not Beesmas related. Not everything is about Beesmas, although I do wish you a Merry Beesmas. Every year I put up some painted cardboard cut-puts on this lid I’ve been trying to open It really brings this place together. Plus it provokes some thouht, right? But this year I’m not quite done yet but...Here, take a look. This scene is a metaphorical representation of how uh each year, we come together To look into the “cradle” of our upcoming opportunities. And, uh...That empty cradle itself symbolizes, the hope we have...(Cough) Um...So you see Stick Bug? He’s got a crown because he’s the oldest and he’s seen the most new years. And Spirit Bear has one because she’s also old, and they’re both wise...And Bumble Bee has one because of the rule of threes. I used a loose, free-hand, very rough style to embody the, like, the spontaneity We feel when we’re, when it’s a new year and it’s a new you. I’m going for a sort of baroque feel...worh the chiaroscuro...But honestly it’s just not there yet. There’s something missing, not stylistyically or metaphorically really Some special accent. But I’m at a creative block, OK? I’ve hit a wall. I’ll need you and your bees to help inspire me, cause I’ve tried everything. I think I’ll need some Motivating Nectar to help me get through this funk. You can get some from Planters in the Mushroom, Spider, Stump, or Rose Fields. Collect some of this and that and maybe we’ll come up with the perfect touch to finish my art. What can I add that’ll really make it scream “Happy New Year!”? Oh, and before you go: If you notice your Planter plant start to turn brown, that means the field is degraded. Every time you harvest a Planter from a field, the field degrades a little bit, slowing growth. The browner the bulb, the slower the growth. The field will slowly return to a normal in a few days, so don’t worry. For the fastest growth, it’s best to rotate your Planters around different fields.
-
--During-
-
-N/A
-
--Completion-
-
-OOH! I know! Seeing you complete stuff gave me the perfect idea. To symbolize the new year... Why not add a new bee? A newbie. A new BORN bee! A Baby Bee! This is perfect! I admit that it's starting to look a little bit uhh festive. And that really wasn't the goal. New Years is it's own distinct honeyday. But you can't fight inspiriation, right? And when something fits, it just fits. Can't a piece of art be about 2 things at the same time? My art my rules. Anyways, now that it's done you can gander at my yard art once every 8 hours. When you do, it'll summon 3 temporary bees to join your swarm for 30 minutes. It'll also give you a variety of random gifts. And best of all, it'll summon a 🌟 Guiding Star 🌟 in a random field for you and your friends to use! Guiding Stars boost pollen and capacity for all players in the field. They usually go to fields you've collected the least in, so they're a great way to catch up on your badges. This out to help start your new year off on the right foot! Let it always remind you that, each year is a new opportunity to be "reborn" as a BETTER beekeeper. See? It all came together! Art is awesome. Happy Honeydays, and Happy New Year!
-
-This piece of content goes bye bye.
-
-The following content has been removed from the game. The contents below may be archival, but feel free to edit below.
-
-| Requirements | Rewards |
-| --- | --- |
-| Collect 50,000,000 Pollen. / Use 100 Snowflakes. / Feed 5 Gingerbread Bears to your bees. / Admire Black Bear's Honey Wreath 3 times. / Check Mother Bear's Gingerbread House 3 times. / Dig into Polar Bear's Beesmas Feast 3 times. / Catch 50 of Science Bear's Falling Beesmas Lights. / Collect 25 Inspire tokens. / Defeat 1 Spider. / Defeat 1 Werewolf. / Defeat 1 King Beetle. / Summon and Defeat a Level 3 Snowbear. | 100,000,000 Honey / 1x Super Smoothie / 10x Gingerbread Bear / 5x Field Dice / 5x Micro-Converter Access to Onett's Lid Art |
-
-Dialogue
-
-This is Bee Swarm's latest-to-arrive Winter Update yet! This time I didn't even finish by Christmas day... But I have a good excuse. I was working on this. It's my Yard Art. Well, it's kind of yard art. I don't have a yard, so I'm using it to decorate the lid. The big white platform - that's the lid I've been trying to open. Anyways Look, there's Black Bear and Mother Bear in the center, staring at something. On the right, that's King Stick Bug and King Bumble Bee. They're wise and came from far away. On the left, that's Queen Spirit Bear, who rode King Beetle over 100 miles just to join the scene. So, as you can see, it's coming along. But... I just feel like it's missing something. I don't know what exactly. If you complete my quest, maybe it'll come to me. After that, I can keep working on the rest of the Beesmas update. I've put the Quest in your Quest menu. It's a lot of Beesmas related stuff! Oh, and you'll need to collect some Inspire Tokens. Those are created by Gifted Bees. You can get one by purchasing the [Star Jelly] in Bee Bear's Catalog. Hopefully, if we do a little bit of everything, that'll get my creativity flowing.
-
--During-
-
-N/A
-
--Completion-
-
-Oh! You finished my quest! Well, sorry to tell you this, but I don't need your help anymore. That's ok though. It came to me in a vision... I know what my Lid Art needs... Something very special... Look! It's Baby Bee in the manger! Finally it's done! Now that I see it complete, I can say it was definitely worth delaying the update to finish it. And it's not just for looks: Now, you'll be able to gander at it once every 8 hours. When you do, it'll summon 3 temporary bees to join your swarm for 30 minutes. It'll also give you a variety of random gifts. And best of all, it'll summon a 🌟 Guiding Star 🌟 in a random field for you and your friends to use! Guiding Stars boost pollen and capacity for all players in the field. Anyways, I hope you're enjoying the Honeydays! They usually go to fields you've collected the least in, so they're a great way to catch up on your badges. Anyways, you'll be able to enjoy the winter activities in Bee Swarm until February [sic] Cause that's just how late we do things around here. If you come back in a week or so, Spirit Bear and Stick Bug will have quests ready for you, I think. Well, that's all I've got to say! Except for Merry Beesmas!
-
-## Gallery
-
-Onett with his wreath during Beesmas 2018.
-
-Onett with his reindeer mask during Beesmas 2019.
-
-Onett wearing the Swarming Egg of the Hive during the Egg Hunt 2020 Event.
-
-Onett with a party hat and a party horn during Beesmas 2021.
-
-Onett with a green robot mask and a cog on his belt during Beesmas 2022.
-
-Onett with many stickers stuck on his gear while holding a Sticker Seeker during Beesmas Summer 2024.
-
-Onett with a fruit cake-decorated outfit during Beesmas Winter 2024.
-
-Onett wearing red gear with a large tongue on his mask dressed up as Krampus during Beesmas 2025.
-
-Onett wearing a glitched Porcelain Port-O-Hive.
-
-Onett with most of his gear broken.
-
-## Trivia
-
-- He is the first and only robloxian-species quest giver.
-  - He and the Mysterious Figure are the only NPCs of the robloxian-species.
-  - He is the only quest giver whose appearance changes during every event.
-- There is a Statue of Onett on top of the 1st hive (from the right) with the Honey Dipper and the Port-O-Hive as a backpack, while the Onett NPC has a Porcelain Dipper, Porcelain Port-O-Hive, Mondo Belt Bag, Riley Guard, Bucko Guard, Beekeeper's Mask, and Beekeeper's Boots.
-  - The pollen in the backpack of said statue is a Code.
-- Star Journey 1 was originally planned for players to collect 500 haste tokens, not 5,000. However, because of a scripting error, the requirement was set to 5,000 haste tokens.
-  - The requirement was later reduced to 2,500 haste tokens.
-- The amount of pollen in Onett's backpack (32318) represents the date when Bee Swarm Simulator was first released (on March 23, 2018).
-- On Onett's backpack, it says that its capacity is the equivalent to 500k. However, considering the items he wears, it should be about at least 900k of total capacity.
-- Onett gives only 5 quests (not including limited quests), the least of all non-event quest givers in the game.
-- Onett is usually the third to last quest giver to be accessed in the game, the second to last being Bubble Bee Man, and the last being Spirit Bear.
-- During Beesmas, once the player finished all of Onett's quests, the player could give him a Present. However, there was a temporary glitch where it wasn't possible to give him one.
-- Onett, Tunnel Bear, and Gummy Bear were "Naughty" in 2018, as stated by Bee Bear.
-  - Onett was also the only NPC who could have been given a present to who was on Bee Bear's "naughty" list.
-- He is one of the two quest givers who did not give an Egg Hunt quest, the other being Honey Bee.
-- During the Egg Hunt 2020 Event, Onett wore the Swarming Egg of the Hive, which given to players when they completed the egg hunt with Sun Bear.
-- When you give Onett a present in Beesmas 2020, the present you gave him includes a collection of Korean skin care products. The detail that states the products are specifically Korean refers to how Korean skin care products are generally very high-quality.
-- During Beesmas 2020, there was a temporary glitch which allowed players to claim the Honeyday Event buff and other stuff from Onett by talking to him (or rejoining the game) multiple times. This glitch was soon fixed after a shutdown.
-- When interacting with Onett while still having the Star Journey 1 quest, the text at the end of the dialogue would give a riddle for one of the codes that would give a 7-Pronged Cog, which was used to craft the Strange Goggles in the Ready Player Two event. The Ready Player Two event, along with the dialogue, has since been removed.
-- Onett and Polar Bear are the only NPCs whose interaction have been a requirement to complete a quest.
-  - The player had to talk to Onett for Mother Bear's "⌛Waiting With Sun Bear (5/6): And Mother Bear. Again" quest.
-- In the 2026-04-23 update, all Port-O-Hive variants, including the one Onett was wearing, had its mesh scaled down due to a bug. Its cause is unknown.
 
 **2025**
 
@@ -462,3 +295,50 @@ N/A
 -Completion-
 
 Oh! You finished my quest! Well, sorry to tell you this, but I don't need your help anymore. That's ok though. It came to me in a vision... I know what my Lid Art needs... Something very special... Look! It's Baby Bee in the manger! Finally it's done! Now that I see it complete, I can say it was definitely worth delaying the update to finish it. And it's not just for looks: Now, you'll be able to gander at it once every 8 hours. When you do, it'll summon 3 temporary bees to join your swarm for 30 minutes. It'll also give you a variety of random gifts. And best of all, it'll summon a 🌟 Guiding Star 🌟 in a random field for you and your friends to use! Guiding Stars boost pollen and capacity for all players in the field. Anyways, I hope you're enjoying the Honeydays! They usually go to fields you've collected the least in, so they're a great way to catch up on your badges. Anyways, you'll be able to enjoy the winter activities in Bee Swarm until February [sic] Cause that's just how late we do things around here. If you come back in a week or so, Spirit Bear and Stick Bug will have quests ready for you, I think. Well, that's all I've got to say! Except for Merry Beesmas!
+
+## Gallery
+
+Onett with his wreath during Beesmas 2018.
+
+Onett with his reindeer mask during Beesmas 2019.
+
+Onett wearing the Swarming Egg of the Hive during the Egg Hunt 2020 Event.
+
+Onett with a party hat and a party horn during Beesmas 2021.
+
+Onett with a green robot mask and a cog on his belt during Beesmas 2022.
+
+Onett with many stickers stuck on his gear while holding a Sticker Seeker during Beesmas Summer 2024.
+
+Onett with a fruit cake-decorated outfit during Beesmas Winter 2024.
+
+Onett wearing red gear with a large tongue on his mask dressed up as Krampus during Beesmas 2025.
+
+Onett wearing a glitched Porcelain Port-O-Hive.
+
+Onett with most of his gear broken.
+
+## Trivia
+
+- He is the first and only robloxian-species quest giver.
+  - He and the Mysterious Figure are the only NPCs of the robloxian-species.
+  - He is the only quest giver whose appearance changes during every event.
+- There is a Statue of Onett on top of the 1st hive (from the right) with the Honey Dipper and the Port-O-Hive as a backpack, while the Onett NPC has a Porcelain Dipper, Porcelain Port-O-Hive, Mondo Belt Bag, Riley Guard, Bucko Guard, Beekeeper's Mask, and Beekeeper's Boots.
+  - The pollen in the backpack of said statue is a Code.
+- Star Journey 1 was originally planned for players to collect 500 haste tokens, not 5,000. However, because of a scripting error, the requirement was set to 5,000 haste tokens.
+  - The requirement was later reduced to 2,500 haste tokens.
+- The amount of pollen in Onett's backpack (32318) represents the date when Bee Swarm Simulator was first released (on March 23, 2018).
+- On Onett's backpack, it says that its capacity is the equivalent to 500k. However, considering the items he wears, it should be about at least 900k of total capacity.
+- Onett gives only 5 quests (not including limited quests), the least of all non-event quest givers in the game.
+- Onett is usually the third to last quest giver to be accessed in the game, the second to last being Bubble Bee Man, and the last being Spirit Bear.
+- During Beesmas, once the player finished all of Onett's quests, the player could give him a Present. However, there was a temporary glitch where it wasn't possible to give him one.
+- Onett, Tunnel Bear, and Gummy Bear were "Naughty" in 2018, as stated by Bee Bear.
+  - Onett was also the only NPC who could have been given a present to who was on Bee Bear's "naughty" list.
+- He is one of the two quest givers who did not give an Egg Hunt quest, the other being Honey Bee.
+- During the Egg Hunt 2020 Event, Onett wore the Swarming Egg of the Hive, which given to players when they completed the egg hunt with Sun Bear.
+- When you give Onett a present in Beesmas 2020, the present you gave him includes a collection of Korean skin care products. The detail that states the products are specifically Korean refers to how Korean skin care products are generally very high-quality.
+- During Beesmas 2020, there was a temporary glitch which allowed players to claim the Honeyday Event buff and other stuff from Onett by talking to him (or rejoining the game) multiple times. This glitch was soon fixed after a shutdown.
+- When interacting with Onett while still having the Star Journey 1 quest, the text at the end of the dialogue would give a riddle for one of the codes that would give a 7-Pronged Cog, which was used to craft the Strange Goggles in the Ready Player Two event. The Ready Player Two event, along with the dialogue, has since been removed.
+- Onett and Polar Bear are the only NPCs whose interaction have been a requirement to complete a quest.
+  - The player had to talk to Onett for Mother Bear's "⌛Waiting With Sun Bear (5/6): And Mother Bear. Again" quest.
+- In the 2026-04-23 update, all Port-O-Hive variants, including the one Onett was wearing, had its mesh scaled down due to a bug. Its cause is unknown.

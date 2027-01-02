@@ -2839,8 +2839,9 @@ return {
 			buff = '+1% Critical Power',
 			reward = '3 Neonberries',
 			methods = [[*Catching a Green Falling Beesmas Light (1 in 10,000 chance)
-*Was a potential reward from the Flourescent Gift Box of 2024
-*Was potentially included in the Blinding Bundle in Bee Bear's Catalog 2024]],
+*Purchased in Bee Bear's Catalog as a Random Beesmas Light (1 in 4 chance)
+*Was a possible reward in the Blinking Gift Box of 2025
+*Was included in various previous Beesmas bundles and gift boxes]],
 			ids = 'type-Not_Categorized event-Beesmas',
 		},
 		["Blue Beesmas Light"] = {
@@ -2849,8 +2850,9 @@ return {
 			buff = '+2% Blue Pollen',
 			reward = '3 Neonberries',
 			methods = [[*Catching a Blue Falling Beesmas Light (1 in 10,000 chance)
-*Was a potential reward from the Flourescent Gift Box of 2024
-*Was potentially included in the Blinding Bundle in Bee Bear's Catalog 2024]],
+*Purchased in Bee Bear's Catalog as a Random Beesmas Light (1 in 4 chance)
+*Was a possible reward in the Blinking Gift Box of 2025
+*Was included in various previous Beesmas bundles and gift boxes]],
 			ids = 'type-Not_Categorized event-Beesmas',
 		},
 		["Red Beesmas Light"] = {
@@ -2859,8 +2861,9 @@ return {
 			buff = '+2% Red Pollen',
 			reward = '3 Neonberries',
 			methods = [[*Catching a Red Falling Beesmas Light (1 in 10,000 chance)
-*Was a potential reward from the Flourescent Gift Box of 2024
-*Was potentially included in the Blinding Bundle in Bee Bear's Catalog 2024]],
+*Purchased in Bee Bear's Catalog as a Random Beesmas Light (1 in 4 chance)
+*Was a possible reward in the Blinking Gift Box of 2025
+*Was included in various previous Beesmas bundles and gift boxes]],
 			ids = 'type-Not_Categorized event-Beesmas',
 		},
 		["Yellow Beesmas Light"] = {
@@ -2869,8 +2872,9 @@ return {
 			buff = '+10% Convert Rate',
 			reward = '3 Neonberries',
 			methods = [[*Catching a Yellow Falling Beesmas Light (1 in 10,000 chance)
-*Was a potential reward from the Flourescent Gift Box of 2024
-*Was potentially included in the Blinding Bundle in Bee Bear's Catalog 2024]],
+*Purchased in Bee Bear's Catalog as a Random Beesmas Light (1 in 4 chance)
+*Was a possible reward in the Blinking Gift Box of 2025
+*Was included in various previous Beesmas bundles and gift boxes]],
 			ids = 'type-Not_Categorized event-Beesmas',
 		},
 		["Critter In A Stocking"] = {
@@ -2879,8 +2883,9 @@ return {
 			buff = '+2% Bee Gathering Pollen',
 			reward = '1 Magic Bean',
 			methods = [[*Brown Bear's Stockings (Extremely Rare)
-*Included in the Critter Comforts Pack in Bee Bear's Catalog
-*Was included in the Purple Planter Pack of 2024]],
+*Was included in the Critter Comforts Pack in Bee Bear's Catalog
+*Was included in the Purple Planter Pack of Summer 2024
+*Was included in the Stocking-Stuffer Stuff pack of 2025]],
 			ids = 'type-Animal event-Beesmas',
 		},
 		["Flying Festive Bee"] = {
@@ -2916,7 +2921,9 @@ return {
 			desc = [["They call him ol' Saint Puff." ]],
 			buff = '+2% Bomb Pollen',
 			reward = '10 Tickets',
-			methods = [[*Was included in the Pokey Gift Box of 2024
+			methods = [[*Included in the Puffy Gift Box
+*Was included in the Saint Puff's Pack in Bee Bear's Catalog of 2025
+*Was included in the Pokey Gift Box of 2024
 *Reward from Bee Bear's 17th quest of Winter 24/25]],
 			ids = 'type-Animal event-Beesmas',
 		},

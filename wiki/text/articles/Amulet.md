@@ -69,4 +69,4 @@ A visual bug where the Supreme Star and Ant Amulets are colored black.
 ## Trivia
 
 - Supreme amulets are the only amulets that change color slightly.
-  - Sometimes, a rare visual bug will cause a supreme amulet to appear black. There is currently no known cause of this.
+  - Sometimes, a rare visual bug will cause a supreme amulet to appear black. There is currently no known cause of this. *secret bottom text i added to see if mods will fix it and i will be laughing lmao 👀*

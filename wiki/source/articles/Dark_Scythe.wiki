@@ -3,11 +3,12 @@
 |price= (Needs to have 250 Gifted Riley Bee quests complete) 1,500 Red Extracts, 150 Stingers, 100 Hard Waxes, 50 Caustic Waxes, 50 Super Smoothies, 3 Invigorating Vials, {{Hover|2.5T|2,500,000,000,000}}
 |shop= Red HQ
 |pattern= Crescent
-|range= {{Hover|30-36|Varies depending on the orientation and position of the player.}}
+|range= {{Texttip|30-36|Varies depending on the orientation and position of the player.}}
 |time= 0.5
 |collectbase= 13
 |specialmultiplier= ?
-}}<small>''Not to be confused with the [[Scythe]].''</small>
+}}
+{{Redirect|Not to be confused with the [[Scythe]].}}
 
 {{Quote|quote=Harvest flames to unlock their Dark potential. Tend a violent field of violet fire to enhance your Super-Crit power and Red Ability Conversion.}}
 
@@ -28,7 +29,7 @@ It collects 13 pollen from 30 to 36 patches in 0.5 seconds, depending on the ori
 
 If a [[flame]] gets hit by the Dark Scythe's collection, it will turn it into a [[Flame#Dark Flames|Dark Flame]] and [[Ability Tokens#Flame Fuel|flame fuel]] (if active) is reapplied, as well as its lifespan being reset.
 
-A Dark Flame grants a stack of [[Buffs & Debuffs#From Tools|Dark Heat]], which grants +10% Instant Red Ability Conversion and x1.05 Super-Crit Power, with each additional Dark Flame granting an extra x0.05 Super-Crit Power to the stack and +1% Instant Red Ability Conversion, capping at x6 Super-Crit Power and 109% Instant Red Ability Conversion. An active Dark Flame always gives the player a stack of dark heat whether they are touching the flame or not.
+A Dark Flame grants a stack of [[Buffs & Debuffs#From Tools|Dark Heat]], which grants +10% Instant Red Ability Conversion and x1.05 Super-Crit Power, with each additional Dark Flame granting an extra +0.05x Super-Crit Power to the stack and +1% Instant Red Ability Conversion, capping at x6 Super-Crit Power and 109% Instant Red Ability Conversion. An active Dark Flame always gives the player a stack of dark heat whether they are touching the flame or not.
 
 Touching a Dark Flame grants 33% more growth to [[Passive Abilities#Scorching Star|Scorching Stars]] than normal flames. Dark Flames also deal 50% more damage than regular flames. 
 

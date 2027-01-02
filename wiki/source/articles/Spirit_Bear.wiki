@@ -1077,6 +1077,17 @@ Note: You need to complete her first quest (Spirit's Starter) in order to claim 
 *Donate 1 [[Star Jelly]] to the [[Wind Shrine]]
 *Obtain [[Stickers]] to give to Spirit Bear. Sticker requirements may vary between players, the following are confirmed assignments:
 **1 Pale Heart Sticker, 1 Pink Chair Sticker, 1 Petal Wand Sticker, or 1 Shrugging Heart Sticker
+|
+{{Cost|Honey|{{Hover|12B|12,000,000,000}}}}<br>
+{{Cost|Festive Planter|1}}<br>
+{{Cost|Glitter|10}}<br>
+{{Cost|Pink Balloon|3}}<br>
+{{Cost|Soft Wax|10}}<br>
+{{Cost|Bloom Shaker|10}}<br>
+{{Cost|Snowflake|100}}<br>
+Summons a [[Snow Storm]]<br>
+Access to the [[Memory Match#Winter Memory Match|Winter Memory Match]]<br>
+Turns [[Wind Shrine]] into Galentine Shrine
 |}
 |-|2025=
 {{RemovedContent}}
@@ -1528,6 +1539,7 @@ N/A
 |}
 </tabber>
 
+
 == Other Quests ==
 <tabber>
 2019 Ornament Quest=
@@ -1625,7 +1637,7 @@ Hivesticker sideways spirit bear.png|The Sideways Spirit Bear [[Sticker]].
 * The dialogue of her quest "Witness Grandeur" reveals she has known [[Brown Bear]] since he was a cub.
 * In the quest "Bear Without Despair", Spirit Bear talks about her mother and sister's deaths, suggesting that the bears in the game also have a lifespan.
 * In the quest “Beauty Duty“, she mentions that her fur was originally a shade of white, specifically one close to a cream color.
-* Spirit Bear mentions in her quest “The Ways Of The Winds / The Wind And Its Ways” that her mother was always in a state of stress, and that she would pull on her fur as a nervous tick.
+* Spirit Bear mentions in her quest “The Ways Of The Winds / The Wind And Its Ways” that her mother was always in a state of stress, and that she would pull on her fur as a nervous tic.
 
 === Exclusive Information ===
 Spirit Bear's dialogue contains information that ''by game design'' were made to teach the player more about the game. This table below provides a quick overview of information straight from the dialogue. ''Some stats listed may be outdated.''

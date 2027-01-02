@@ -1,3 +1,7 @@
+This piece of content recently got an update.
+
+We are in the process of catching up to the game. Please feel free to help us by updating this information.
+
 The Help button.
 
 The tutorial, labeled "Help", provides information on the game and its basic mechanics. For new players, it immediately opens after the game loads. Closing the tutorial window will prevent it from automatically opening in the future. The tutorial can be reopened by pressing the red circle with a question mark on it, located at the top right.

@@ -4,13 +4,12 @@
 }}
 A {{Color|Slot-Swapper}} is an [[item]] added in the [[Updates#2026-12-25|2026-12-25 update]] used to swap the locations of two [[bees]]' [[Hive Slot|hive slots]]. Clicking it prompts to select two bees to swap, and dragging it onto a bee prompts to select the second bee. Swapped bees retain all previous stats, including [[beequip]]s and [[Bond|levels]].
 
-This [[Items|item]] makes it much easier to discover [[Hive Combo|Hive Combos.]]
-
 ==Ways to Obtain==
-* As a guaranteed drop by completing [[Anomaly|anomalies]]:
+* As an uncommon drop by completing [[Anomaly|anomalies]]:
 **[[Bamboo Shoots]].
 **[[Rosebud Brambles]].
 **[[Sunflower Beams]].
+*As a guaranteed reward for completing the Ranked version of Bamboo Shoots, Rosebud Brambles, and Sunflower Beams.
 *By purchasing them in [[Bee Bear's Catalog]] for {{Cost|Snowflake|33}} and {{Cost|Gingerbread Bear|5}}.
 *By purchasing the Purpleasant Pack in [[Bee Bear's Catalog]] for {{Cost|Snowflake|10000}}.
 *Completing [[Brown Bear|Brown Bear's]] Beesmas quest.
@@ -28,6 +27,7 @@ This [[Items|item]] makes it much easier to discover [[Hive Combo|Hive Combos.]]
 <gallery>
 Bee swap.gif|Two slots being swapped.
 </gallery>
+
 {{Items}}
 
 [[Category:Items]]

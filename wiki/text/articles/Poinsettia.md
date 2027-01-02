@@ -1,6 +1,3 @@
-| [7-Pronged Cog] | This piece of content is unobtainable or inaccessible. / This content can no longer be obtained or accessed but still exists in the game. This content may still be subject to updates, so feel free to edit below. |
-| --- | --- |
-
 Poinsettia
 
 [Poinsettia]
@@ -439,6 +436,9 @@ Show/hide tables
 | 5 ★ | 1.473% | 13.869% | 38.128% | 46.529% | +4.3% |
 
 ## Ways To Obtain
+
+- Can be obtained from Trading.
+- As a rare reward from Ant Challenge (Average potential scales from score).
 
 ### Outdated Ways
 

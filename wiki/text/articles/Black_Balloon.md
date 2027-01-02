@@ -21,7 +21,6 @@ Black balloons have a cap of 25 in the player's inventory. Obtaining one while a
 - Completing Dapper Bear's 12th quest rewards 1 black balloon and other items.
 - Sticking the Black Star Sticker to the Sticker Stacker rewards one Black Balloon.
 - As a drop from Robo Party mobs.
-- Purchasing the Saint Puff's Pack in Bee Bear's Catalog during Beesmas 2025 gives you 1 Black Balloon and other items.
 
 ### Outdated Ways
 
@@ -32,10 +31,11 @@ Black balloons have a cap of 25 in the player's inventory. Obtaining one while a
   - Purchasing the Cyber Monday Pack for 800 robux gave 1 black balloon and other items.
 - Completing Onett's Beesmas 2021 Quest "Onett's Yard Art on The Lid" rewarded 1 Black Balloon and other items.
 - Completing Bee Bear's 5th Snow Cub Reformation rewarded 3 Black Balloons and other items.
-- As a reward from completing Panda Bear's Beesmas 2022 quest (Rewards 1 Black Balloon + other items).
+- As a reward from completing Panda Bear's Beesmas 2022 quest (Rewards 1 Black Balloon and other items).
 - Purchasing certain offers in Bee Bear's Catalog.
-  - Purchasing the Balloon Bundle in Bee Bear's Catalog during Beesmas 2022, granting 1 Black Balloon + other items.
-  - Purchasing the Dicey Bundle in Beesmas 2024 gave 1 black balloon and other items.
+  - Purchasing the Balloon Bundle in Bee Bear's Catalog during Beesmas 2022 gave 1 Black Balloon and other items.
+  - Purchasing the Dicey Bundle in in Bee Bear's Catalog during Beesmas 2024 gave 1 Black Balloon and other items.
+  - Purchasing the Saint Puff's Pack in Bee Bear's Catalog during Beesmas 2025 gave 1 Black Balloon and other items.
 - Completing Sun Bear's Waiting With Sun Bear (6/6): Still Stranded rewards 1 Black Balloon and other items.
 - As a reward from completing Bee Bear's 20th Beesmas 2022 quest (Rewards 5 Black Balloons + other items).
 

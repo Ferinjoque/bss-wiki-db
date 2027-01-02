@@ -4,39 +4,99 @@
 [
 [
 "Hive Combo",
-"Effect on lobs"
+"Lob Pollen",
+"Size / Speed",
+"Bounce Effects"
 ],
 [
-"Jugglers",
-"+1 Lob Bounce."
-],
-[
-"Mischief Maker",
-"+1 Lob Bounce."
+"Balloon Barrage",
+"+10%",
+"",
+""
 ],
 [
 "Bounce Brigade",
-"+2 Lob Bounces."
-],
-[
-"Cool Catchers",
-"+1 Lob Bounce, +10% Lob Size, and -10% Lob Speed."
+"+20%",
+"",
+"+2 Bounces"
 ],
 [
 "Boundary Bouncers",
-"+1 Lob Field Boundary Bounce."
+"+20%",
+"",
+"+1 Field Boundary Bounce"
 ],
 [
-"Rascal Traps",
-"+1 Lob Field Boundary Bounce."
+"Cool Catchers",
+"",
+"+10% Lob Size / -10% Lob Speed",
+"+1 Bounce"
+],
+[
+"Epic Jugglers",
+"+10%",
+"",
+""
+],
+[
+"Fast Fetchers",
+"+50%",
+"+25% Lob Speed",
+""
+],
+[
+"Forever Young",
+"",
+"x0.75 Lob Size",
+""
+],
+[
+"Jugglers",
+"",
+"",
+"+1 Bounce"
 ],
 [
 "Liquid Gold",
-"+1 Lob Field Boundary Bounce."
+"",
+"",
+"+1 Field Boundary Bounce"
+],
+[
+"Lobflation",
+"",
+"+25% Lob Size",
+""
+],
+[
+"Mischief Maker",
+"",
+"",
+"+1 Bounce"
+],
+[
+"Out Of Reach",
+"+25%",
+"",
+""
+],
+[
+"Rascal Traps",
+"",
+"",
+"+1 Field Boundary Bounce"
+],
+[
+"Tiny Dancers",
+"+50%",
+"-40% Lob Size",
+""
 ],
 [
 "Trampoline",
-"+1 Lob Field Boundary Bounce. Lobs also bounce off of Triangulates."
+"",
+"",
+"+1 Field Boundary Bounce, Lobs bounce off of Triangulates"
 ]
 ]
 ]

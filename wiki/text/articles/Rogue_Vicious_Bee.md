@@ -22,7 +22,7 @@ Rogue Vicious Bee is a Mini-Boss that can spawn in the Clover, Spider, Cactus, R
 
 Rogue Vicious Bee has a small chance to spawn as a gifted variant (roughly 1 in 30-40 chance, or 2.5-3.3% chance). When gifted, it has more health, higher attack rate, and more damage. In return, it rewards a much larger amount of Stingers and honey.
 
-When it is summoned, a spike sound is played along with a short tune, indicating its presence. The player will need to find it hiding in a field with a small gray spike (golden if gifted) sticking out; it will attack if a player touches or goes near its spike. Once the player walks close/onto this spike (whether silver or golden), the Rogue Vicious Bee will be summoned. This also damages the player if they touched the spike. Everyone in the server will receive a notification and a screen that shows its location when a Rogue Vicious Bee attacks a player via a server-wide message:
+When it is summoned, a spike sound is played along with a short tune, indicating its presence. The player will need to find it hiding in a field with a small silver spike (golden if gifted) sticking out; it will attack if a player touches or goes near its spike. Once the player walks close/onto this spike (whether silver or golden), the Rogue Vicious Bee will be summoned. This also damages the player if they touched the spike. Everyone in the server will receive a notification and a screen that shows its location when a Rogue Vicious Bee attacks a player via a server-wide message:
 
 ⚠ [Gifted] Vicious Bee is attacking {Username} in the {Field Name}! ⚠.
 
@@ -32,15 +32,13 @@ When it's defeated, a message announces:
 
 ## Attack Pattern and Rewards
 
-Rogue Vicious Bee attacks players by summoning spikes from the ground. It has two attack patterns: tracking and attacking randomly. Rogue Vicious Bee sends out 3 spikes to each player in its range and faces the nearest player. After this, it sends out random spikes while spinning in a circle. After each volley of attacks, it moves to a different spot on the field. The higher the level the bee is, the greater the number of spikes summoned. Red circles indicate where a spike is about to appear. The spikes will deal 40 damage to players, and 50 if gifted (before taking [[
-
-defense]] is applied.
+Rogue Vicious Bee attacks players by summoning spikes from the ground. It has two attack patterns: tracking and attacking randomly. Rogue Vicious Bee sends out 3 spikes to each player in its range and faces the nearest player. After this, it sends out random spikes while spinning in a circle. After each volley of attacks, it moves to a different spot on the field. The higher the level the bee is, the greater the number of spikes summoned. Red circles indicate where a spike is about to appear. The spikes will deal 40 damage to players, and 50 if gifted before Defense is applied.
 
 Gifted Rogue Vicious Bee's spikes are sent more quickly, allowing it to move more often. It also sends out 4 targeting spikes compared to 3.
 
 Unlike other mobs, Rogue Vicious Bee's spikes are able to damage other entities and have no damage cap.
 
-Upon defeat, Rogue Vicious Bee drops stingers and Honey. Bees gain 50 Bond plus an additional 50 for every level of Rogue Vicious Bee above 2. The amount of honey rewarded is based on the total damage dealt to the bee. Stingers are awarded as long as the player deals any amount of damage to the bee, even if the player leaves the field before it is fully defeated and/or if they get killed. The higher the level of the Rogue Vicious Bee, the more stingers are yielded. A daily bonus of 5 Stingers is also given for the first Rogue Vicious Bee defeated that day, with a cooldown of 22 hours after the daily reward.
+Upon defeat, Rogue Vicious Bee drops stingers and Honey. Bees gain 50 Bond plus an additional 50 for every level of Rogue Vicious Bee above 2. The amount of honey rewarded is based on the total damage dealt to the bee. Stingers are awarded as long as the player deals any amount of damage to the bee, even if the player leaves the field before it is fully defeated and/or if they get killed. The higher the level of the Rogue Vicious Bee, the more stingers are yielded. A daily bonus of 5 Stingers is also given for the first Rogue Vicious Bee defeated that day, with a cooldown of 22 hours after the daily reward. Additionally, if the player has a Vicious Bee in their hive, it will increase the total amount of stingers awarded by approximately 50% (100% if the bee is gifted) from its Stinger Seeker passive.
 
 Level 7-9 Vicious Bee rewards.
 

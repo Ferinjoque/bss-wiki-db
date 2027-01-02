@@ -1,32 +1,34 @@
 {{Mob
  |title=Escaped Ant
  |location=In front of the [[Gift Boxes/2026|Puffy Gift Box]]
- |hp=TBA
- |damage=TBA
+ |hp=Level 6 - 540
+Level 7 - 660
+ |damage=40
  |points=None
  |bond=None
- |honey=TBA
- |level=5 - 7 (Possible Additional Levels)
+ |honey=~1400-1700
+ |level=6–7
  |image=ant-0.png
 |timer=2 hours (102 minutes with Gifted Vicious Bee)}}
 {{Redirect|Not to be confused with [[Ants]], the family of mobs that includes Ants along with the other ant types.}}
 
-An '''Escaped Ant''' is a mob introduced as part of the [[Updates#2026-12-25|2026-12-25 update]]. It spawns when a player approaches the [[Gift Boxes/2026|Puffy Gift Box]].
+An '''Escaped Ant''' is a mob introduced as part of the [[Updates#2026-12-25|2026-12-25 update]]. Two of them spawn when a player approaches the [[Gift Boxes/2026|Puffy Gift Box]].
 
-Escaped Ants move in a path targeting the player with a slow speed, similar to [[Giant Ant]]s.
+Two Escaped Ants move in a path targeting the player at a slow speed when within range.
 
 == Drops ==
 {| class="article-table"
 !Guaranteed Drops list
 |-
-|{{Cost|Honey|2400}} (?) (increased by [[System Page#Honey From Tokens|Honey From Tokens]])<br>
-{{Cost|Neonberry|1-2}}
-
+|{{Cost|Honey|~1400-1700}}(increased by [[System Page#Honey From Tokens|Honey From Tokens]])<br>
 |}
 {| class="article-table"
 !Possible Drops list
 |-
-|{{Cost|Whirligig|4=0}}
+|
+{{Cost|Neonberry|1–2}}<!--<br>
+{{Cost|Gumdrops|4=0}}--><br>
+{{Cost|Whirligig|4=0}}
 |}
 
 

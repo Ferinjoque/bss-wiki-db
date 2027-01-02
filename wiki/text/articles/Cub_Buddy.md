@@ -35,12 +35,12 @@ Cub Buddies age depending on how long it has been equipped while the player is i
 
 ### Outdated Ways
 
-- Purchasing in the Ticket Tent for 2,000 Tickets (gives a cub buddy and the Black Cub skin).
+- Purchasing in the Ticket Tent for 2,000 Tickets (gave a cub buddy and the Black Cub skin).
 - Beesmas 2019:
   - Completing Bee Bear's 10th quest, "A Beesmas Miracle" (gave a cub buddy and the Black Cub skin).
   - Completing Bee Bear's 15th quest, "Bee Cub Workshop 5" (gave the Bee Cub skin).
   - Purchasing the Cub Buddy Launch Pack for 800R$ (gave a cub buddy, the Black Cub skin, and the Noob Cub skin).
-- Beesmas 2020: Purchasing in Bee Bear's Catalog for 250 Gingerbread Bears (gives a cub buddy (only if not already owned), the Black Cub Skin, Gingerbread Cub skin and a star treat (2 if the player already owns a cub buddy when buying it).
+- Beesmas 2020: Purchasing in Bee Bear's Catalog for 250 Gingerbread Bears (gave a cub buddy (only if not already owned), the Black Cub Skin, Gingerbread Cub skin and a star treat (2 if the player already owns a cub buddy when buying it).
 - Beesmas 2021:
   - Completing Bee Bear's 15th quest, "Cub Buddy Beckoning" (gave the Black Cub skin or a Star Treat if the player already has a cub buddy)
   - Completing Bee Bear's 20th quest, "Snow Cub Reformation 5/5" (gave the Snow Cub skin).
@@ -183,6 +183,8 @@ A Petal Cub on Bee Bear's present.
 A Petal Cub in-game.
 
 A Bee Cub's arms glitching due to a bug related to Roblox loading animations wrong in the 2026-04-23 update.
+
+A Peppermint Robo Cub behind glass.
 
 ## Trivia
 

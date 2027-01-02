@@ -19,6 +19,7 @@ A Neonberry is a type of treat that, when fed to a bee, raises its bond by 500 a
 
 ### Drops
 
+- As a common drop from Escaped Ants.
 - Has a low chance of dropping from rhino beetles, ladybugs, mantises, King Beetle, Stump Snail, Mondo Chick, and Coconut Crab.
 - Has a low chance of appearing when harvesting Sparkles.
 - Farming in the Blue Flower Field, Pineapple Patch, Mountain Top Field, and the Pine Tree Forest has a rare chance to drop neonberries.

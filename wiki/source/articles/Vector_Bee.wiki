@@ -61,7 +61,7 @@ File:Hivesticker 4-pronged vector bee.png|The 4-Pronged Vector Bee [[sticker]].
 * Vector Bee, [[Spicy Bee]], [[Precise Bee]] and [[Buoyant Bee]] emit light when they are gifted.
 * Vector Bee shares similar color schemes with [[Brave Bee]].
 * Triangulate is [[Onett (Developer)|Onett]]'s favorite ability, due to the fact that he thinks it's satisfying.
-* Mark Surge token is considered by the game as "mark" token despite what the ability does doesn't create mark like what all other mark tokens do. This means the collection of Mark Surge token counts toward some quests, [[Passive Abilities#Coin Scatter|Coin Scatter passive ability]], and anything that requires the collection of "mark" tokens.
+* Mark Surge tokens are considered a "mark token "by the game despite the fact that the ability doesn't create a mark like all other mark tokens do. This means the collection of Mark Surge tokens count toward some quests, [[Passive Abilities#Coin Scatter|Coin Scatter passive ability]], and anything that requires the collection of "mark" tokens.
 ** Triangulate, however, is not considered as "mark" ability token.
 ** In a similar fashion, Fuzz Bombs ([[Fuzzy Bee]]'s ability token), Bomb Sync ([[Cobalt Bee]] and [[Crimson Bee]]'s ability token) are not considered "bomb" ability tokens, and Honey Mark isn't considered as "honey" token.
 

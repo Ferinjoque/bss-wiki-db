@@ -247,9 +247,11 @@ GOO-d work, soldier! The beacon is nearly charged! Aligning sugar signals... pro
 
 ## Gallery
 
-Gummy Bear's old pose in his lair.
+Gummy Bear in his lair.
 
-Gummy Bear's new pose, changed in an unknown update.
+Gummy Bear's old pose.
+
+Gummy Bear during the Gummy Invasion event.
 
 Gummy Bear appearing during a Gummy Siege.
 

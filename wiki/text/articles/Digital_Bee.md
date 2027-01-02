@@ -205,6 +205,6 @@ A "~" shape created from collecting a ☺︎ ability token in Spider Field.
 - Digital Bee is the only event bee that has a passive and gifted ability.
   - It is also the only non-mythic bee to have a gifted ability.
 - Digital Bee is the only event bee to have a negative stat, whose movespeed has a value of 11.9 which is below the normal speed value (14).
-- Digital Bee's ☺ is a reference to an old computer malware called "You are an idiot" aka "youdontknowwhoiam" aka "offiz trojan" which overloads your computer's RAM and CPU usage every time you try to close the program; Digital Bee references this behavior with its ability.
+- Digital Bee's ☺ is a reference to the "You Are an Idiot" trojan, whose black and white smile iconography is reference by Digital Bee in its abilities.
 - Digital Bee's gifted form's face resembles the blue screen of death, which is a common problem for Windows computers.
 - Digital Bee, Windy Bee, Gummy Bee, Vicious Bee, and Bear Bee are the only event bees that have an obtainment method not involving tickets.

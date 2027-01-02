@@ -18,7 +18,7 @@ Recommended once per week.
 | 8: | MaqqtyXleotaran | 1.0724 Qn |
 | 9: | BBBB_Ayaan | 1.0301 Qn |
 | 10: | TokenLinkPaperClip | 1.0002 Qn |
-| Page last updated on 09/2/2026 |  |  |
+| Page last updated on 12/31/2026 |  |  |
 
 The All-Time Top Honeymakers is one of the 64 leaderboards in the game. This leaderboard shows how much honey players have collected over time. It shows 10 leaderboard positions at one time. The player can scroll down the leaderboard to see more players, all the way to the 100th place. Only legitimate players appear on the leaderboards for lengths of time (exploiters will be removed).
 
@@ -72,6 +72,8 @@ It is located near the hives and on the opposite side of the fence to the Dandel
 | 2024-05-26 | FragileSilence surpassed ethanolodj. |
 | 2025-04-08 | FragileSilence made a total of 1 quintillion honey! |
 | 2026-02-28 | ruiream surpassed FragileSilence. |
+| 2026-12-29 | PollenMarks surpassed ruiream |
+| 2026-12-30 | ruiream surpassed PollenMarks |
 
 ## Gallery
 

@@ -1,4 +1,3 @@
-{{Unobtainable}}
 {{Beequip}}
 A {{Color|Poinsettia}} is a [[Bond|level]] 6 [[:Category:Beesmas|Beesmas]] [[beequip]]. It has an equip limit of two. There is no color requirement. They can only be equipped to bees that know the [[Ability Tokens#Boost|Boost]] ability.
 __TOC__
@@ -12,6 +11,9 @@ For smaller ranges, see [[/Probability|the linked subpage]].
 
 {{#invoke:Beequip Stats|main|GetProbabilityTables|Poinsettia|true}}
 == Ways To Obtain ==
+*Can be obtained from [[Trading]].
+*As a rare reward from [[Ant Challenge]] (Average potential scales from score).
+
 ===Outdated Ways===
 {| class="mw-collapsible mw-collapsed article-table"
 |+

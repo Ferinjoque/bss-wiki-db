@@ -6,33 +6,50 @@
 |-
 |[[Black Bear]]
 | -
-|Honey Jar
+|[[File:Honey Jar Ornament.png|25px]] Honey Jar Ornament:
 * +25% Convert Rate
 * +25% [[Sunflower Field]] Capacity
 * +5% Honey Per Pollen
 {{Cost|Snowflake|25}}<br>
 {{Cost|Smooth Dice|5}}<br>
-x3 [[Mountain Top Field|Sunflower Field]] Boost
+[[File:Sunflower Field Icon.png|25px]]x3 [[Sunflower Field]] Boost
 |-
 |[[Mother Bear]]
 | -
-|
+|[[File:Stuffed Heart Ornament.png|25px]] Stuffed Heart Ornament:
+* +25% Convert Rate
+* +25% [[Strawberry Field]] Capacity
+* +10% Bee Gather Pollen
+
+{{Cost|Gingerbread Bear|3}}<br>
+{{Cost|Glue|3}}<br>
+[[File:Dandelion Field Icon.png|25px]]x3 [[Dandelion Field]] Boost
 |-
 |[[Brown Bear]]
 | -
 |
 |-
 |[[Panda Bear]]
-| -
-|
+| - 
+|[[File:Boxing Glove Ornament.png|25px]] Boxing Glove Ornament:
+* +25% Convert Rate
+* +25% [[Bamboo Field]] Capacity
+* +5% Bee Attack <!--someone put in rewards?-->
 |-
 |[[Science Bear]]
 | -
-|
+|[[File:Conical Flask Ornament.png|25px]] Conical Flask Ornament:
+* +25% Convert Rate
+* +25% [[Pineapple Patch]] Capacity
+* +25% Convert Rate At Hive
+
+{{Cost|Snowflake|25}}<br>
+{{Cost|Neonberry|25}}<br>
+[[File:Pineapple Patch Icon.png|25px]]x3 [[Pineapple Patch]] Boost
 |-
 |[[Polar Bear]]
 | -
-|[[File:Cast Iron Skillet Ornament.png|25px]] Cast Iron Skillet
+|[[File:Cast Iron Skillet Ornament.png|25px]] Cast Iron Skillet Ornament:
 
 * +25% Convert Rate
 * +25% [[Pumpkin Patch]] capacity
@@ -44,7 +61,14 @@ x3 [[Mountain Top Field|Sunflower Field]] Boost
 |-
 |[[Dapper Bear]]
 | -
-|
+|[[File:Potpourri Ornament.png|25px]] Potpourri Ornament:
+* +25% Convert Rate
+* +25% [[Dandelion Field]] Capacity
+* +5% [[Nectar]]
+
+{{Cost|Ticket Planter|1}}<br>
+{{Cost|Refreshing Vial|1}}<br>
+[[File:Spider Field Icon.png|25px]]x3 [[Spider Field]] Boost
 |-
 |[[Onett]]
 | -
@@ -52,8 +76,7 @@ x3 [[Mountain Top Field|Sunflower Field]] Boost
 
 * +25% Convert Rate
 * +25% [[Mountain Top Field]] Capacity
-* +20% Tool Pollen [[Gingerbread Bear]]
-
+* +20% Tool Pollen
 {{Cost|Slot-Swapper|1}}<br>
 {{Cost|Rune Shards|1}}<br>
 {{Cost|Super Smoothie|4=0}} Buff<br>
@@ -67,7 +90,10 @@ x3 [[Mountain Top Field|Sunflower Field]] Boost
 * +25% [[Stump Field]] Capacity
 * +5% Bee Ability Pollen
 
-25 Snowflakes 3 Glitters 3 Bloom Shakers Summons a Snow Storm
+{{Cost|Snowflake|25}}<br>
+{{Cost|Glitter|3}}<br>
+{{Cost|Bloom Shaker|3}}<br>
+[[File:Snowflake.png|25px]] Summons a [[Snow Storm]]<br>
 |-
 |[[Robo Bear]]
 |Completing [[Robo Bear#Main Quest - Repairing Robo Bear|Robo Bear's Repairing Robo Bear]].
@@ -90,11 +116,34 @@ x3 [[Mountain Top Field|Sunflower Field]] Boost
 |-
 |[[Gifted Bucko Bee]]
 |NPC must have been given a {{Cost|Translator|4=0}}.
-|
+|[[File:Snowman Ornament.png|25px]] Snowman Ornament: 
+
+* +25% Convert Rate
+* +25% [[Blue Flower Field]] Capacity
+* +25% [[Pine Tree Forest]] Capacity
+* +15% Bubble Pollen
+
+{{Cost|Snowflake|50}}<br>
+{{Cost|Blue Extract|10}}<br>
+{{Cost|Whirligig|25}}<br>
+{{Cost|Comforting Vial|1}}<br>
+{{Cost|Blue Extract|4=0}} buff<br>
+[[File:Blue Flower Field Icon.png|25px]]x3 [[Blue Flower Field]] Boost
 |-
 |[[Stick Bug]]
 |NPC must have been given a {{Cost|Translator|4=0}}.
-|
+||[[File:Partridge In A Stick Bug Ornament.png|25px]] Partridge In A Stick Bug Ornament:
+
+* +25% Convert Rate
+* +25% [[Cactus Field]] Capacity
+* +25% [[Pepper Patch]] Capacity
+* +5% Gifted Bee Pollen
+
+{{Cost|Gingerbread Bear|3}}<br>
+{{Cost|Loaded Dice|3}}<br>
+{{Cost|Tropical Drink|5}}<br>
+⚠️ Summons [[Stick Bug Challenge]]
+
 |-
 |[[Honey Bee (NPC)|Honey Bee]]
 |Player must be wearing [[Honey Mask]].
@@ -112,9 +161,18 @@ x3 [[Mountain Top Field|Sunflower Field]] Boost
 |-
 |[[Gummy Bear]]
 |Player must have completed [[Gummy Bear#Beesmas Quest - Goo Years Beacon|Gummy Bear's Goo Years Beacon]].
-|
+|[[File:Gummy Globe Ornament.png|25px]] Gummy Globe Ornament:
+
+* +10% [[System Page#Capacity|Capacity]]
+* +25% [[Coconut Field]] Capacity
+* +10% [[System Page#Goo|Goo]]
+* +1% [[System Page#Super-Crit Chance|Super-Crit Chance]]
+
+{{Cost|Robo Pass|5}}<br>
+{{Cost|Rune Shards|5}}<br>
+[[File:Coconut Field Icon.png|25x25px]]x3 [[Coconut Field]] Boost<!--
 |-
 |[[Bubble Bee Man]]
 |Player must have gifted every other NPC a Present.
-|
+|-->
 |}

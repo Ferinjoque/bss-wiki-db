@@ -26,23 +26,21 @@ This type of rune can spawn naturally without the usage of a hive combo badge. I
 
 ### Permanent Runes
 
-This type of rune spawns via player intervention. The player must have a cadet or higher rank hive combo badge in order to see them next to a field. The hotshot and ace ranks add 1 more permanent rune to the player's vision on the 2 remaining eligible fields.[1] These have 2 cooldowns, a sleep cooldown and a shape change cooldown, both being 2-3 hours long. If the shape change cooldown expires before the sleep cooldown, the permanent rune will prompt it's player to change the shape of the rune. Now, the player must have an active hive combo with the new shape in order to activate their permanent rune. These always spawn in a different spot next to the field than the respective random rune. These are client sided.
+This type of rune spawns via player intervention. The player must have a cadet or higher rank hive combo badge in order to see them next to a field. The hotshot and ace ranks add 1 more permanent rune to the player's vision on the 2 remaining eligible fields.[1] These have 2 cooldowns, a sleep cooldown and a shape change cooldown, both being 2-3 hours long. If the shape change cooldown expires before the sleep cooldown, the permanent rune will prompt it's player to change the shape of the rune. Now, the player must have an active hive combo with the new shape in order to activate their permanent rune. These always spawn in a different spot next to the field than the respective random rune. These are client sided, meaning their shapes only appear to you.
 
 ## Shapes
 
 Runes come in all the different hive combo shapes that consist of 3 bees. Each anomaly has a certain set of hive combo shapes that it can use.
 
-It is not confirmed However you can change the rune shape.
-
 ## Minigames
 
-Minigames (Also known as Anomalies) can be unlocked with a rune, It requires you to have the hive combo shape in your hive in order to activate, this consists of 3 minigames
+Minigames (also known as Anomalies) can be unlocked with a rune. It requires you to have the hive combo shape in your hive in order to activate. This consists of 3 minigames.
 
 May be wrong about the rose level rewards
 
-1. Bamboo Shoots. Activated by Runes in The Bamboo field. It requires you to collect pollen around them (Simmilar to Puffshrooms and Blooms) In order to grow them into a trampoline With Loot on. which gets higher and requires more pollen until you reach the final shoot and win the minigame.
-2. Sunflower Beams. Activated by Runes in The Sunflower field. It requires you to stand in the Sunbeam from one of the three flowers, The quota for levels doubles each time. The 1st change is Moving the Sunbeam, Followed by Adding harmful sunbeams from the other two, Then making Every beam faster. it drops loot each level in a simmilar way to Meteors.
-3. Rosebud Brambles. Activated by a rune in Rose field. It requires you to defeat Brambles Which appear at the Robo Bear end and the Sunflower field end of the field. There is a required ammount of Brambles needed to be defeated in order to level up the rose in the middle, which then spews out rewards each level (Similar to Stick Bug). Once the Brambles reach The rose, the game ends and the rose spews out more rewards.
+1. Bamboo Shoots. Activated by Runes in the Bamboo field. It requires you to collect pollen around them (similar to Puffshrooms and Blooms) in order to grow them, which grants loot and makes the grown bamboo gain collision, and functions as a trampoline to the bigger grown bamboos. The shoots require more pollen after growing them and lead up to the final shoot which holds a large token that is (usually) a Slot Swapper.
+2. Sunflower Beams. Activated by Runes in The Sunflower field. It requires you to collect pollen within the sunbeam from one of the three flowers. The quota for levels doubles each time. The 1st change is moving the sunbeam, followed by adding harmful red sunbeams, that deal small tick damage, from the other two. Continued leveling up of the sunbeam will make all the beams slightly faster. It drops loot each level in a similar way to Meteors. The anomaly ends when the timer atop the largest of the three sunflowers runs out.
+3. Rosebud Brambles. Activated by a rune in Rose field. It requires you to defeat Brambles which appear at two ends of the field. There is a required amount of Brambles needed to be defeated in order to level up the rosebud in the middle, which then spews out rewards each level (similar to Stick Bug). Once the Brambles reach the rosebud, the game ends and the rosebud clears all the Brambles, and spews out a large amount of rewards.
 
 ## Audio
 
@@ -74,7 +72,7 @@ The sound that plays when a rune you can't use is ready to have its shape change
 
 An active rune.
 
-A rune in the Bamboo Field.
+A permanent rune in the Bamboo Field.
 
 A rune in the Rose Field.
 

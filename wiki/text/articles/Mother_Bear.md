@@ -244,7 +244,7 @@ The Sitting Mother Bear Sticker.
 - She, Panda Bear, Brown Bear, and Onett are the only quest givers to give a star treat.
 - She is the first permanent bear released in an Update, before Spirit Bear.
 - Mother Bear gives 65 Tickets in total.
-  - She also gives a total of 19,438,250 honey throughout her quests.
+  - She also gives a total of 19,438,500 honey throughout her quests.
 - Like Dapper Bear, Mother Bear uses the Stylish Animation Pack.
 - Mother Bear, when giving the player the "Search for Sunflower Seeds" quest, tells the player to get 3 bees to level 6 even though the quest requires 6 level 6 bees.
   - Also, when receiving the "Search for Sunflower Seeds" quest, she mentions that the Werewolf is level 6 when it is actually level 7. This is because the werewolf was level 6 when Mother Bear was introduced to the game but was Leveled up to level 7 later on.

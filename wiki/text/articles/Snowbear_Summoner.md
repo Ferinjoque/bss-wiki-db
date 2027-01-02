@@ -1,7 +1,3 @@
-This piece of content goes bye bye.
-
-The following content has been removed from the game. The contents below may be archival, but feel free to edit below.
-
 The Snowbear Summoner is a Beesmas-exclusive summoner machine. It would be located next to the Basic Bee Gate, Highest Snowbear Level leaderboard, and Spider Field. It can be used after completing Panda Bear's Snowbear quest. It has a cooldown of 90 minutes before being able to be used again to avoid instant farming or overcrowding of Snowbears in the Spider Field.
 
 If a player attempts to use the summoner without completing Panda Bear's Snowbear quest, the following message will appear: 'Last year's Snowbear is already complete! But it's starting to melt...'

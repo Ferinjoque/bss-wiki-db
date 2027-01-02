@@ -32,12 +32,12 @@ Cub Buddies age depending on how long it has been equipped while the player is i
 |+
 |-
 |
-*Purchasing in the [[Ticket Tent]] for {{Cost|Ticket|2,000}} (gives a cub buddy and the Black Cub skin).
+*Purchasing in the [[Ticket Tent]] for {{Cost|Ticket|2,000}} (gave a cub buddy and the Black Cub skin).
 *Beesmas 2019: 
 **Completing [[Bee Bear|Bee Bear's]] 10th quest, "A Beesmas Miracle" (gave a cub buddy and the Black Cub skin).
 **Completing [[Bee Bear|Bee Bear's]] 15th quest, "Bee Cub Workshop 5" (gave the Bee Cub skin).
 **Purchasing the Cub Buddy Launch Pack for 800R$ (gave a cub buddy, the Black Cub skin, and the Noob Cub skin).
-*Beesmas 2020: Purchasing in [[Bee Bear’s Catalog|Bee Bear's Catalog]] for {{Cost|Gingerbread Bear|250}} (gives a cub buddy (only if not already owned), the Black Cub Skin, Gingerbread Cub skin and a star treat (2 if the player already owns a cub buddy when buying it).
+*Beesmas 2020: Purchasing in [[Bee Bear’s Catalog|Bee Bear's Catalog]] for {{Cost|Gingerbread Bear|250}} (gave a cub buddy (only if not already owned), the Black Cub Skin, Gingerbread Cub skin and a star treat (2 if the player already owns a cub buddy when buying it).
 *Beesmas 2021:
 **Completing [[Bee Bear|Bee Bear's]] 15th quest, "Cub Buddy Beckoning" (gave the Black Cub skin or a {{Cost|Star Treat|4=0}} if the player already has a cub buddy)
 **Completing [[Bee Bear|Bee Bear's]] 20th quest, "Snow Cub Reformation 5/5" (gave the Snow Cub skin).
@@ -263,7 +263,7 @@ Cub buddies will produce gifts in a ring of 5 tokens, which usually contain comm
 |}
 
 ==Gallery==
-<gallery widths="185">
+<gallery>
 File:Cub dance.PNG|A Black Cub Buddy dancing.
 File:Cub teleport.PNG|A cub's teleporting animation.
 File:NubCubBuddy.png|A Noob Cub Buddy in-game.
@@ -297,6 +297,7 @@ File:Cub Buddy Promo.png|Promotion for Cub Buddy.
 File:Petal Cub In Game.png|A Petal Cub on Bee Bear's present.
 File:Petal Cub 1.png|A Petal Cub in-game.
 File:DabeeCub.png|A Bee Cub's arms glitching due to a bug related to Roblox loading animations wrong in the [[Updates#2026-04-23|2026-04-23 update]].
+File:ppm behind glass.png|A Peppermint Robo Cub behind glass.
 </gallery>
 
 ==Trivia==

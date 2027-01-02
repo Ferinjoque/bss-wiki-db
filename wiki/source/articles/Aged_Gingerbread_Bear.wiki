@@ -1,4 +1,3 @@
-{{Unobtainable}}
 {{Consumables
 |image=Gingerbread Bear.png
 |description=This cookie has aged an entire year or more! Gives 500 bond to the fed bee and has a 1.1% chance to turn that bee Gifted.

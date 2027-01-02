@@ -535,14 +535,13 @@ Note that this stat may be displayed as its rounded value in-game. It is not rou
 
 ## Ways to Obtain
 
-There are currently no ways to obtain a Warm Scarf without trading.
+- As a drop from the Stockings.
+- As a drop from a scorpion.
 
 ### Outdated Ways
 
 - Giving Dapper Bear a Present.
 - Buying it from Bee Bear’s Catalog.
-- As a drop from the Stockings.
-- As a drop from a scorpion.
 
 ## Gallery
 

@@ -111,7 +111,7 @@ Note: You need to complete her first quest (Spirit's Starter) in order to claim 
 
 | Quest | Requirements | Reward |
 | --- | --- | --- |
-| Spirit Bear's Galentine Shrine | Collect 4,000,000,000 White Pollen. / Collect 40,000,000 Goo from the Rose Field. / Catch 4,000 White Bloom Petals. / Collect 1,100 Tokens from Wild Windy Bee. / Let Lobs bounce 400 times. / Share 400 Jelly Bean Tokens. / Match 80 Pairs in Memory Match Games. / Grow a Rosebud to Level 10. / Donate 1 Star Jelly to the Wind Shrine / Obtain Stickers to give to Spirit Bear. Sticker requirements may vary between players, the following are confirmed assignments: / 1 Pale Heart Sticker, 1 Pink Chair Sticker, 1 Petal Wand Sticker, or 1 Shrugging Heart Sticker |  |
+| Spirit Bear's Galentine Shrine | Collect 4,000,000,000 White Pollen. / Collect 40,000,000 Goo from the Rose Field. / Catch 4,000 White Bloom Petals. / Collect 1,100 Tokens from Wild Windy Bee. / Let Lobs bounce 400 times. / Share 400 Jelly Bean Tokens. / Match 80 Pairs in Memory Match Games. / Grow a Rosebud to Level 10. / Donate 1 Star Jelly to the Wind Shrine / Obtain Stickers to give to Spirit Bear. Sticker requirements may vary between players, the following are confirmed assignments: / 1 Pale Heart Sticker, 1 Pink Chair Sticker, 1 Petal Wand Sticker, or 1 Shrugging Heart Sticker | 12B Honey / 1 Festive Planter / 10 Glitter / 3 Pink Balloons / 10 Soft Waxes / 10 Bloom Shakers / 100 Snowflakes / Summons a Snow Storm / Access to the Winter Memory Match / Turns Wind Shrine into Galentine Shrine |
 
 **2025**
 
@@ -282,7 +282,7 @@ The Sideways Spirit Bear Sticker.
 - The dialogue of her quest "Witness Grandeur" reveals she has known Brown Bear since he was a cub.
 - In the quest "Bear Without Despair", Spirit Bear talks about her mother and sister's deaths, suggesting that the bears in the game also have a lifespan.
 - In the quest “Beauty Duty“, she mentions that her fur was originally a shade of white, specifically one close to a cream color.
-- Spirit Bear mentions in her quest “The Ways Of The Winds / The Wind And Its Ways” that her mother was always in a state of stress, and that she would pull on her fur as a nervous tick.
+- Spirit Bear mentions in her quest “The Ways Of The Winds / The Wind And Its Ways” that her mother was always in a state of stress, and that she would pull on her fur as a nervous tic.
 
 ### Exclusive Information
 

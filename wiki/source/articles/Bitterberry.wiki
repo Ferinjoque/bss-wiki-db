@@ -35,7 +35,7 @@ A {{Color|Bitterberry}} is a type of [[Treats|treat]] that, when fed to a [[Bees
 ** Brown Bear's 180th quest rewards 50 bitterberries.
 ** Brown Bear's 210th quest rewards 50 bitterberries.
 * Every 20th Brown Bear quest rewards a varying amount of bitterberries.
-* As a drop from [[Sunflower Beams|Sunflower beams]]
+* As a drop from [[Sunflower Beams|Sunflower beams]] and Bamboo shoots
 
 === Outdated Ways ===
 {| class="mw-collapsible mw-collapsed article-table"

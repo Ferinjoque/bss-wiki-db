@@ -315,7 +315,7 @@ The following sound plays when players on the server receive the balloon generat
 [[File:Fuzz Bombs Token.png|thumb|left|The '''Fuzz Bombs''' token.]] [[File:FuzzyAbility.png|thumb|Summoned fuzz bombs on a field.]]
 '''Fuzz Bombs''' is an ability exclusive to [[Fuzzy Bee]].
 
-When activated, 2 fuzz bombs (+1 every 5 levels) are summoned. Fuzz bombs wander around the field in a zigzag path on which they are spawned for 8 seconds. When touched by players, tornadoes, or [[Petal Wand|Petal Shurikens]], it collects pollen from 29 surrounding flowers and may [[Pollination|pollinate]] nearby [[flowers]]. It also grants the [[Buffs & Debuffs#Bomb Combo|Bomb Combo]] buff, which increases Bomb Power. The amount of pollen collected scales with [[System Page#Buzz Bomb Pollen|Buzz Bomb multiplier]] and bee level.
+When activated, 2 fuzz bombs (+1 every 5 levels) are summoned. Fuzz bombs wander around the field in a zigzag path on which they are spawned for 8 seconds. When touched by players, tornadoes, [[Petal Wand|Petal Shurikens]], or [[Puppy Bee|Puppy Bee's]] [[#Fetch|Fetch]] ball it collects pollen from 29 surrounding flowers and may [[Pollination|pollinate]] nearby [[flowers]]. It also grants the [[Buffs & Debuffs#Bomb Combo|Bomb Combo]] buff, which increases Bomb Power. The amount of pollen collected scales with [[System Page#Buzz Bomb Pollen|Buzz Bomb multiplier]] and bee level.
 
 {{#invoke:Ability Tokens|main|GetStatString|Fuzz Bombs}}
 
@@ -325,6 +325,7 @@ The following audio plays when the token is collected:<br/>[[File:Fuzzbombtoken.
 The following audio plays when a fuzz bomb is hit:<br/>[[File:Fuzzbombhit.ogg]]
 
 {{Clear}}
+
 ===Pollen Haze===
 [[File:Pollen Haze Token.png|thumb|left|The '''Pollen Haze''' token.]]
 '''Pollen Haze''' is an ability exclusive to [[Fuzzy Bee|Gifted Fuzzy Bee]].
@@ -342,7 +343,7 @@ The following audio plays when the token is collected:<br/>[[File:Pollen haze.wa
 [[File:Target Pratice Token.png|left|thumb|The '''Target Practice''' token.]]
 '''Target Practice''' is an ability exclusive to [[Precise Bee]].
 
-When collected on a field, it causes the bee to fly above the field the player is inand face the part of the field it is opposite from. Then it projects 3 targets, from the closest to farthest from the bee. Walking on and passing the target(s) activates it.
+When collected on a field, it causes the bee to fly above the field the player is in and face the part of the field it is opposite from. Then it projects 3 targets, from the closest to farthest from the bee. Walking on and passing the target(s) activates it.
 
 After a few seconds:
 * All of the activated targets will be shot by the bee, collecting pollen from 29 surrounding flowers and spawning a [[#Focus|Focus]] token. 
@@ -491,7 +492,7 @@ Two [[Passive Abilities]], [[Passive Abilities#Haste Pulser|Haste Pulser]] and [
 [[File:Bomb Sync Token.png|left|thumb|185px|The '''Blue Bomb Sync''' (left) and '''Red Bomb Sync''' (right) token.]]
 '''Bomb Sync''' refers to 2 abilities, '''Blue Bomb Sync''' and '''Red Bomb Sync''', exclusive to [[Cobalt Bee]] and [[Crimson Bee]] respectively.
 
-When collected, the player is granted the [[Buffs & Debuffs#Bomb Sync|Bomb Sync]] buff of the matching color, which allows matching-color [[#Bombs|Bombs]] to collect pollen from white flowers for 30 seconds (Blue Bombs for Blue Bomb Sync, Red Bombs for Red Bomb Sync), and also grants extra pollen and matching-color [[instant conversion]].
+When collected, the player is granted the [[Buffs & Debuffs#Bomb Sync|Bomb Sync]] buff of the matching color, which allows matching-color [[#Bombs|Bombs]] to collect pollen from white flowers for 30 seconds (Blue Bombs for Blue Bomb Sync, Red Bombs for Red Bomb Sync), and also grants extra pollen and matching-color [[Instant Conversion]].
 
 If both are active, both Blue and Red Bombs can collect pollen from all flowers.
 
@@ -500,6 +501,7 @@ If both are active, both Blue and Red Bombs can collect pollen from all flowers.
 The following audio plays when the token is collected:<br/>[[File:Bsync.ogg]]
 
 {{clear}}
+
 ===Festive Gift===
 [[File:Festive Gift Token.png|thumb|left|90px|The '''Festive Gift''' token.]]
 '''Festive Gift''' is an ability exclusive to [[Festive Bee]].

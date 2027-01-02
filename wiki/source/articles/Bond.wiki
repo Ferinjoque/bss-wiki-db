@@ -48,7 +48,7 @@ The maximum level a bee can achieve is 25. It is generally difficult to reach le
 |0
 |0
 |0
-|'''0'''
+|
 |'''0'''
 |'''0'''
 |-

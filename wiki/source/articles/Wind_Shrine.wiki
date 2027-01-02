@@ -801,7 +801,7 @@ The following equation determines the probability of receiving the Galentine's B
 <math>P(x) = (\frac{0.99}{49999}(x-1) + 0.01) \bullet 100%</math>
 {{Clear}}
 {{Tabber
-|2025, 2024, 2022 and 2021|{{{!}} class{{=}}"article-table"
+|2026, 2025, 2024, 2022 and 2021|{{{!}} class{{=}}"article-table"
 !Buffs ([[Buffs & Debuffs#From Areas|Galentine's Blessing]])
 !Rewards
 {{!}}-

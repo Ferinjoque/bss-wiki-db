@@ -179,17 +179,17 @@ Attempting to use a specific bee jelly on a bee that is already the one that's g
 === Event Bee Jelly ===
 Royal Jelly specific to a single [[Bees/Event|Event Bee]] that is kept permanently. These are obtained after hatching the [[Egg#Event Bee Eggs|Event bee egg]] of their type and '''can be used only when the specific bee is not in the hive'''
 [[File:EventBeeJellies1.png|right|frameless|Five Event Bee jellies.]]
-** [[Bear Bee]] Jelly turns any bee into a Bear Bee.
-** [[Cobalt Bee]] Jelly turns any bee into a Cobalt Bee.
-** [[Crimson Bee]] Jelly turns any bee into a Crimson Bee.
-** [[Digital Bee]] Jelly turns any bee into a Digital Bee.
-** [[Festive Bee]] Jelly turns any bee into a Festive Bee.
-** [[Gummy Bee]] Jelly turns any bee into a Gummy Bee.
-** [[Photon Bee]] Jelly turns any bee into a Photon Bee.
-** [[Puppy Bee]] Jelly turns any bee into a Puppy Bee.
-** [[Tabby Bee]] Jelly turns any bee into a Tabby Bee.
-** [[Vicious Bee]] Jelly turns any bee into a Vicious Bee.
-** [[Windy Bee]] Jelly turns any bee into a Windy Bee.
+* {{BeeJelly|Royal Jelly|Bear|black|35}} [[Bear Bee]] Jelly turns any bee into a Bear Bee.
+* {{BeeJelly|Royal Jelly|Cobalt|35}} [[Cobalt Bee]] Jelly turns any bee into a Cobalt Bee.
+* {{BeeJelly|Royal Jelly|Crimson|black|35}} [[Crimson Bee]] Jelly turns any bee into a Crimson Bee.
+* {{BeeJelly|Royal Jelly|Digital|35}} [[Digital Bee]] Jelly turns any bee into a Digital Bee.
+* {{BeeJelly|Royal Jelly|Festive|black|35}} [[Festive Bee]] Jelly turns any bee into a Festive Bee.
+* {{BeeJelly|Royal Jelly|Gummy|black|35}} [[Gummy Bee]] Jelly turns any bee into a Gummy Bee.
+* {{BeeJelly|Royal Jelly|Photon|black|35}} [[Photon Bee]] Jelly turns any bee into a Photon Bee.
+* {{BeeJelly|Royal Jelly|Puppy|black|35}} [[Puppy Bee]] Jelly turns any bee into a Puppy Bee.
+* {{BeeJelly|Royal Jelly|Tabby|black|35}} [[Tabby Bee]] Jelly turns any bee into a Tabby Bee.
+* {{BeeJelly|Royal Jelly|Vicious|35}} [[Vicious Bee]] Jelly turns any bee into a Vicious Bee.
+* {{BeeJelly|Royal Jelly|Windy|black|35}} [[Windy Bee]] Jelly turns any bee into a Windy Bee.
 
 == Chances ==
 {{JellyTable}}

@@ -1,0 +1,21 @@
+.bj { display:inline-block; position:relative; line-height:0; vertical-align:middle; }
+.bj img { display:block; }
+.bj-icon { position:absolute; top:0; left:0; margin:54% 0 0 18%; border:0 solid #f0f0f0; border-radius:17%; overflow:hidden; }
+.bj-egg .bj-icon { margin:37% 0 0 26%; }
+.bj-black .bj-icon { border-color:#000; }
+.bj-b1 .bj-icon { border-width:1px; }
+.bj-b2 .bj-icon { border-width:2px; }
+.bj-b3 .bj-icon { border-width:3px; }
+.bj-b4 .bj-icon { border-width:4px; }
+.bj-b5 .bj-icon { border-width:5px; }
+.bj-b6 .bj-icon { border-width:6px; }
+.bj-b7 .bj-icon { border-width:7px; }
+.bj-b8 .bj-icon { border-width:8px; }
+.bj-b9 .bj-icon { border-width:9px; }
+.bj-b10 .bj-icon { border-width:10px; }
+.bj-icon { width:54%; box-sizing:content-box; }
+.bj-egg .bj-icon { width:38%; }
+.bj-icon span, .bj-icon a { display:block; }
+.bj-icon img { width:100% !important; height:auto !important; }
+.bj { width:max-content; }
+.bj img { max-width:none !important; }

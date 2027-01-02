@@ -21,6 +21,8 @@ Attempting to use a Whirligig without claiming a hive will prompt the message: {
 * As a Stack Reward for adding certain [[sticker]]s to the [[Sticker Stack]]:
 ** The Launching Rocket rewards 10 whirligigs.
 ** The Simple Mountain rewards 10 whirligigs.
+* As a drop from Robo Party mobs.
+* As a drop from [[Escaped Ant|Escaped Ants]].
 
 === Outdated Ways ===
 {| class="mw-collapsible mw-collapsed article-table"
@@ -28,7 +30,6 @@ Attempting to use a Whirligig without claiming a hive will prompt the message: {
 |-
 |
 * As a reward from finishing your own [[Robo Party]].
-* As a drop from Robo Party mobs.
 * As a reward from certain quests.
 ** [[Bee Bear|Bee Bear's]] 3rd quest in Beesmas 2025 gave 5 whirligigs and other items.
 ** Bee Bear's 3rd quest in Summer Beesmas 2024 gave 3 whirligigs and other items.

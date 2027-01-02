@@ -1,6 +1,3 @@
-| [7-Pronged Cog] | This piece of content is unobtainable or inaccessible. / This content can no longer be obtained or accessed but still exists in the game. This content may still be subject to updates, so feel free to edit below. |
-| --- | --- |
-
 Snow Tiara
 
 [Snow Tiara]
@@ -650,7 +647,7 @@ Note that this stat may be displayed as its rounded value in-game. It is not rou
 
 ## Ways to Obtain
 
-There are currently no ways to obtain a Snow Tiara without trading.
+- Can be obtained by purchasing the Winter Princess Pack from Bee Bear's Catalog.
 
 ### Outdated Ways
 

@@ -1,7 +1,3 @@
-This piece of content goes bye bye.
-
-The following content has been removed from the game. The contents below may be archival, but feel free to edit below.
-
 The Gummy Cannon is Gummy Bear's personal cannon that he used to fire gumdrops onto fields. It was brought to the mountain in the 2018-05-26 update and was removed alongside Gummy Bear at a later date. The Gummy Cannon's color scheme is identical to the color of goo, gumdrops, Gummy Bee, and Gummy Bear, with a teal base and a pink barrel. It was found next to Gummy Bear and Gummy Bee.
 
 When Gummy Bear launched the cannon, all players in the server would get a notification that said:

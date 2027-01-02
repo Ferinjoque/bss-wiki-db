@@ -166,17 +166,17 @@ Royal Jelly specific to a single Event Bee that is kept permanently. These are o
 
 Five Event Bee jellies.
 
-  - Bear Bee Jelly turns any bee into a Bear Bee.
-  - Cobalt Bee Jelly turns any bee into a Cobalt Bee.
-  - Crimson Bee Jelly turns any bee into a Crimson Bee.
-  - Digital Bee Jelly turns any bee into a Digital Bee.
-  - Festive Bee Jelly turns any bee into a Festive Bee.
-  - Gummy Bee Jelly turns any bee into a Gummy Bee.
-  - Photon Bee Jelly turns any bee into a Photon Bee.
-  - Puppy Bee Jelly turns any bee into a Puppy Bee.
-  - Tabby Bee Jelly turns any bee into a Tabby Bee.
-  - Vicious Bee Jelly turns any bee into a Vicious Bee.
-  - Windy Bee Jelly turns any bee into a Windy Bee.
+- [RoyalJelly] / [BearIcon] / Bear Bee Jelly turns any bee into a Bear Bee.
+- [RoyalJelly] / [CobaltIcon] / Cobalt Bee Jelly turns any bee into a Cobalt Bee.
+- [RoyalJelly] / [CrimsonIcon] / Crimson Bee Jelly turns any bee into a Crimson Bee.
+- [RoyalJelly] / [DigitalIcon] / Digital Bee Jelly turns any bee into a Digital Bee.
+- [RoyalJelly] / [FestiveIcon] / Festive Bee Jelly turns any bee into a Festive Bee.
+- [RoyalJelly] / [GummyIcon] / Gummy Bee Jelly turns any bee into a Gummy Bee.
+- [RoyalJelly] / [PhotonIcon] / Photon Bee Jelly turns any bee into a Photon Bee.
+- [RoyalJelly] / [PuppyIcon] / Puppy Bee Jelly turns any bee into a Puppy Bee.
+- [RoyalJelly] / [TabbyIcon] / Tabby Bee Jelly turns any bee into a Tabby Bee.
+- [RoyalJelly] / [ViciousIcon] / Vicious Bee Jelly turns any bee into a Vicious Bee.
+- [RoyalJelly] / [WindyIcon] / Windy Bee Jelly turns any bee into a Windy Bee.
 
 ## Chances
 

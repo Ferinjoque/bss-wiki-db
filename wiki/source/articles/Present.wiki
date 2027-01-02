@@ -11,8 +11,7 @@ To give a present, the player needs to talk to an NPC of their choice. When inte
 
 {{clear}}
 
-<!-- To edit a previous year, place the year after the link (e.g. /2020)-->
-{{Tabber
+<!-- To edit a previous year, place the year after the link (e.g. /2020)-->* {{Tabber
 |2026|{{/2026}}
 |2025|{{/2025}}
 |2024 (Winter)|{{/2024 (Winter)}}

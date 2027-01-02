@@ -1,7 +1,7 @@
 {{Update}}{{Stub}}
-
-'''Sunflower Beams''' are the  [[Anomaly|Anomalies]] that spawns in the [[Sunflower Field]]. It can be activated through [[Runes]] on the wall leading up to the [[Red HQ]] and the [[Rose Field]]. Collecting pollen within the white beam helps level up the beams and grant more rewards. The red beams move randomly and target players the step in their area. Affected players take damage. Staring at rank 12, the sunflower closest to the 3 gift box will begin shooting a high damage, slow moving, concentrated laser. 
-
+'''Sunflower Beams''' are the  [[Anomaly|Anomalies]] that spawns in the [[Sunflower Field]]. It can be activated through [[Runes]] on the wall leading up to the [[Red HQ]] and the [[Rose Field]]. Collecting pollen within the white beam helps level up the beams and grant more rewards. The red beams move randomly and target players the step in their area. Affected players take damage. Starting at rank 12, the sunflower closest to the 3 gift box will begin shooting a high damage, slow moving, concentrated laser. 
+[[File:Sunflower123.png|thumb|right]]
+[[File:Sunflower4.png|thumb|right]]
 ==Moves and Mechanics==
 There are 3 Sunflower Beams that will illuminate in the Sunflower Field. Two of them will become colored red and one will be colored white. They will each pass on the white colored light. Red Lights damage the player while the White Light illuminates the space where the players can collect pollen to level up the beams. The higher the level of the beams, the faster they will move around.
 
@@ -13,8 +13,8 @@ There are 3 Sunflower Beams that will illuminate in the Sunflower Field. Two of 
 
 ==Rewards==
 {| class="article-table"
-!{{Cost|Bitterberry}}<br>{{Cost|Sunflower Seed}}<br>{{Cost|Oil}}<br>{{Cost|Glitter}}<br>{{Cost|Soft Wax}}<br>
-{{Cost|Slot-Swapper}}<br>{{Cost|Bloom Shaker}}<br>{{Cost|Swirled Wax|||0}} (Very Rare)<br>{{Cost|Ticket Voucher}} (Extremely Rare)
+|{{Cost|Bitterberry}}<br>{{Cost|Sunflower Seed}}<br>{{Cost|Oil}}<br>{{Cost|Glitter}}<br>{{Cost|Soft Wax}}<br>
+{{Cost|Slot-Swapper}}<br>{{Cost|Bloom Shaker}}<br>{{Cost|Swirled Wax|||0}} (Very Rare)<br>{{Cost|Ticket Voucher}} (Extremely Rare)<br>{{Cost|Star Egg}} (Nearly Impossible)
 |}
 
 == Rank rewards ==
@@ -38,11 +38,16 @@ After obtaining [[Badges|Hive Combo Hotshot]], a Ranked mode is unlocked availab
 |5
 |{{Cost|Slot-Swapper|1}}, {{Cost|Oil|1}}, {{Cost|Silver Egg|1}}
 |}
-
-== Gallery ==
+<!-- Add audio descriptions -->
+==Audio==
 <gallery>
-Sunflower123.png|The first 3 Sunflower Beams
-Sunflower4.png|The fourth Sunflower Beam.
+SB BurnSizzle.ogg
+SB ChargeUp.ogg
+SB ImpactBoom.ogg
+SB LaserBlast.ogg
+SB LaserLoop.ogg
+SB LightOn.ogg
+SB WarmHumLoop.ogg
+SB WarningBlip.ogg
 </gallery>
-
 [[Category:Anomalies]]

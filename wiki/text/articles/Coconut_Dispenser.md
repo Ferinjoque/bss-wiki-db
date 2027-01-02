@@ -60,4 +60,3 @@ The Coconut Dispenser as seen in the Coconut Cave.
 - This is the second mechanic that guarantees a certain field boost, the first one being glitter.
 - This is the only dispenser that gives a different message after using: "Earn coconut badges to receive more coconuts!"
 - This and the Glue Dispenser are the only dispensers to give more items based on the rank of a badge.
-- The amount of field boost applied to the coconut field is shown in this chart:

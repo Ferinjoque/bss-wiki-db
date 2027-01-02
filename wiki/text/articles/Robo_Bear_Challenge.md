@@ -55,7 +55,7 @@ After a round is finished or if the challenge ends, all mobs exclusive in the ch
 
 During and between rounds, cogs may be spent at Robo Bear's Shop.
 
-All cogs in the player's inventory are removed once the challenge ends, which happens when either the player hatches or transforms a bee, the timer of the challenge quest runs out, if the player leaves the game, or if the player presses the “Quit” button which appears on the challenge quest box.
+All cogs in the player's inventory are removed once the challenge ends, which happens when either the player hatches or transforms a bee, swaps a bee's position with the Slot-Swapper, the timer of the challenge quest runs out, if the player leaves the game during the challenge, or if the player presses the “Quit” button which appears on the challenge quest box.
 
 https://bee-swarm-simulator.fandom.com/wiki/File:Rbcloading.ogg
 

@@ -505,7 +505,7 @@ Show/hide tables
 
 ## Ways to Obtain
 
-There are currently no ways to obtain a Bubble Light without trading.
+- As a rare drop from Spiders.
 
 ### Outdated Ways
 

@@ -1,10 +1,6 @@
-This piece of content goes bye bye.
-
-The following content has been removed from the game. The contents below may be archival, but feel free to edit below.
-
 The Samovar when completed.
 
-The Samovar is a machine that was added in Beesmas 2021 and has returned in Beesmas 2022, 2024, and 2025. This machine can be unlocked by completing Dapper Bear's Beesmas quest, and when activated, it rewards a random Nectar type and items near the cup. The Samovar has a cooldown of 6 hours.
+The Samovar is a machine that was added in Beesmas 2021 and has returned in Beesmas 2022, 2024, and 2025 and now 2026. This machine can be unlocked by completing Dapper Bear's Beesmas quest, and when activated, it rewards a random Nectar type and items near the cup. The Samovar has a cooldown of 6 hours.
 
 If a player stands on the activation platform with Samovar without completing Dapper Bear's Beesmas 2021/2022 quest, the following message will appear:
 

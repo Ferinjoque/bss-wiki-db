@@ -15,7 +15,7 @@
 | [Night Bell] / Silent Night Bundle | 7,500 Snowflakes / 75 Gingerbread Bears | 10 Night Bells / 10 Swirled Waxes / 100 Honeysuckles / 1 Black Balloon / [Basic Egg] 1 Gifted Exhausted Bee Egg |
 | [Beesmas Tree Hat] / Beesmas Tree Bundle | 150 Snowflakes / 150 Gingerbread Bears | 1 Beesmas Tree Hat / 10 Super Smoothies / 10 Glitter / 50 Whirligigs / [Neonberry] 50 Neonberries |
 | [Purple Potion] / Big Boostin' Bundle | 1,000 Snowflakes / 50 Gingerbread Bears | 5 Marshmallow Bees / 5 White Balloons / 10 Purple Potions / 10 Bloom Shakers / 10 Glitter |
-| [Motivating Vial] / Purpleasant Pack | 10,000 Snowflakes | 25 Purple Potions / 50 Red Extracts / 50 Blue Extracts / [Slot-Swapper] 10 Slot Swappers / 1 Motivating Vial |
+| [Motivating Vial] / Purpleasant Pack | 10,000 Snowflakes | 25 Purple Potions / 50 Red Extracts / 50 Blue Extracts / 10 Slot-Swappers / 1 Motivating Vial |
 | [Festive Bean] / Beesmas Bean Bundle | 25,000 Snowflakes | 5 Festive Beans / 25 Magic Beans / 100 Jelly Beans |
 | Wonderful Turpentine | 25,000 Snowflakes / 250 Gingerbread Bears | 1 Turpentine / 10 Festive Planters / 10 Caustic Waxes / 10 Swirled Waxes / 25 Rune Shards / 50 Bloom Shakers |
 

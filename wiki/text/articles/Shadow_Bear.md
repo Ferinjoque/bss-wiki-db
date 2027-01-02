@@ -18,6 +18,6 @@ It may be easier to use the Parachute as it is slower than the Glider, so you ca
 - Before the 2021 Beesmas Event, you could rapidly jump on the floor and grab the Diamond Egg without dying. Currently, this method is patched.
 - Shadow Bear is the largest of all the bears. Other than its greater size and the fact that it does not chase you, it looks exactly like Tunnel Bear.
 - It is the only bear who has no function: it doesn't give quests, it doesn't run a shop, and it doesn't protect an area. Noob Bear, Pro Bear, and Top Bear have no function, but they run shops.
-- Shadow Bear, Spirit Bear, all Cub Buddies, and Stick Bug are the only NPCs who use a dance emote (/e dance, /e dance2, and /e dance3 are types of Roblox dances, Shadow Bear is using /e dance3). Other bears can do /e wave, which is also an emote.
+- Shadow Bear, Spirit Bear, all Cub Buddies, and Stick Bug are the only NPCs who use a dance emote (dance1, dance2, and dance3 are types of Roblox dances — Shadow Bear is using dance3). Other bears can do /e wave, which is also an emote.
 - Shadow Bear, Tunnel Bear, and Snowbear are the only faceless bears.
 - Shadow Bear could possibly be the Giant Bear that Black Bear alludes to in his "Solo On The Stump" quest.

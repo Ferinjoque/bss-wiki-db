@@ -63,7 +63,7 @@ It collects 13 pollen from 30 to 36 patches in 0.5 seconds, depending on the ori
 
 If a flame gets hit by the Dark Scythe's collection, it will turn it into a Dark Flame and flame fuel (if active) is reapplied, as well as its lifespan being reset.
 
-A Dark Flame grants a stack of Dark Heat, which grants +10% Instant Red Ability Conversion and x1.05 Super-Crit Power, with each additional Dark Flame granting an extra x0.05 Super-Crit Power to the stack and +1% Instant Red Ability Conversion, capping at x6 Super-Crit Power and 109% Instant Red Ability Conversion. An active Dark Flame always gives the player a stack of dark heat whether they are touching the flame or not.
+A Dark Flame grants a stack of Dark Heat, which grants +10% Instant Red Ability Conversion and x1.05 Super-Crit Power, with each additional Dark Flame granting an extra +0.05x Super-Crit Power to the stack and +1% Instant Red Ability Conversion, capping at x6 Super-Crit Power and 109% Instant Red Ability Conversion. An active Dark Flame always gives the player a stack of dark heat whether they are touching the flame or not.
 
 Touching a Dark Flame grants 33% more growth to Scorching Stars than normal flames. Dark Flames also deal 50% more damage than regular flames.
 

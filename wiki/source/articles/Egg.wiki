@@ -12,7 +12,6 @@ Please also note that due to regulations in the United Kingdom, the Netherlands,
 
 <u>Ways to obtain a Basic Egg:</u>
 
-* First-time players receive a free {{Color|Basic Egg}} in their inventory.
 * Purchasing from the [[Basic Egg Shop]] located near the [[Sunflower Field]] for a base price of {{Cost|Honey|1,000}} and capping at {{Cost|Honey|10,000,000}}. Every time the player purchases a {{Color|Basic Egg}}, the price of the next {{Color|Basic Egg}} scales up.
 * Adding the Round Basic Bee [[Sticker]] to the [[Sticker Stack]] rewards 1 {{Color|Basic Egg}}.
 |Silver Egg|{{=}}{{=}}{{=}} Silver Egg {{=}}{{=}}{{=}}
@@ -31,7 +30,7 @@ Please also note that due to regulations in the United Kingdom, the Netherlands,
 * A low chance to drop from [[Sprout|Rare Sprouts]].
 * An extremely rare chance from [[leaves]] when collecting [[pollen]] in the [[Clover Field]].
 * As a drop from a {{Cost|Festive Planter|||0}}.
-*Reaching rank 5 on the bamboo shoots anomaly
+*Finishing Rank 5 on [[Bamboo Shoots]].
 
 {{=}}{{=}}{{=}}{{=}} Outdated Ways {{=}}{{=}}{{=}}{{=}}
 {{{!}} class{{=}}"mw-collapsible mw-collapsed article-table"
@@ -84,6 +83,7 @@ Please also note that due to regulations in the United Kingdom, the Netherlands,
 * A rare chance to drop from [[Sprout|Epic sprouts]].
 * An extremely rare chance of dropping from [[leaves]] when collecting pollen in the [[Clover Field]].
 * A rare drop from a {{Cost|Ticket Planter|||0}}, {{Cost|Candy Planter|||0}}, {{Cost|Red Clay Planter|||0}}, {{Cost|Festive Planter|||0}}, {{Cost|Pesticide Planter|||0}} and {{Cost|Petal Planter|||0}}.
+*As a reward from the [[Bamboo Shoots]].
 
 {{=}}{{=}}{{=}}{{=}} Outdated Ways {{=}}{{=}}{{=}}{{=}}
 {{{!}} class{{=}}"mw-collapsible mw-collapsed article-table"
@@ -115,6 +115,7 @@ Please also note that due to regulations in the United Kingdom, the Netherlands,
 * Completing the 150th quest of the [[Sticker-Seeker Quest Machine]] rewards {{Cost|Gifted Gold Egg|1}}.
 * A very rare chance of dropping upon defeating the [[Stump Snail]] and the [[Coconut Crab]].
 * An exceptionally rare chance to drop from [[mantis]].
+
 
 {{=}}{{=}}{{=}}{{=}} Outdated Ways {{=}}{{=}}{{=}}{{=}}
 {{{!}} class{{=}}"mw-collapsible mw-collapsed article-table"
@@ -325,62 +326,69 @@ A {{Color|Choose-A-Mythic Egg}} allows the player to pick whichever Mythic Bee t
 == Specific Non-Event Bee Eggs ==
 Instead of hatching into a random bee of a particular rarity, '''specific bee eggs''' will always hatch into the egg's respective bee. All of these eggs share the same appearance of a basic egg.
 {{Tabber
+|Basic Bee Egg|{{=}}{{=}}{{=}} Basic Bee Egg {{=}}{{=}}{{=}}
+{{BeeJelly|Basic Egg|Basic|100}} The Basic Bee Egg will always hatch into a Basic Bee (100%)
+{{clear}}
+
+<u>Ways to obtain a Basic Bee Egg:</u>
+
+*Granted when joining the game for the first time as part of the [[Tutorial]].
 |Bumble Bee Egg|{{=}}{{=}}{{=}} Bumble Bee Egg {{=}}{{=}}{{=}}
-[[File:Bumble Bee Egg.png|left|100px]] The {{Color|Bumble Bee Egg}}  will always hatch into a Bumble Bee (100%)
+{{BeeJelly|Silver Egg|Bumble|100}} The {{Color|Bumble Bee Egg}}  will always hatch into a Bumble Bee (100%)
 {{clear}}
 
 <u>Ways to obtain a Bumble Bee Egg:</u>
 
 *As a drop from [[Rhino Beetle]] (Exceptionally Rare)
 |Rascal Bee Egg|{{=}}{{=}}{{=}} Rascal Bee Egg {{=}}{{=}}{{=}}
-[[File:Rascal Bee Egg.png|left|100px]] The {{Color|Rascal Bee Egg}}  will always hatch into a Rascal Bee (100%)
+{{BeeJelly|Silver Egg|Rascal|100}} The {{Color|Rascal Bee Egg}}  will always hatch into a Rascal Bee (100%)
 {{clear}}
 
 <u>Ways to obtain a Rascal Bee Egg:</u>
 
 *As a drop from [[Ladybug]] (Exceptionally Rare)
-|Baby Bee Egg|{{=}}{{=}}{{=}} Baby Egg {{=}}{{=}}{{=}}
-[[File:Baby Bee Egg.png|left|100px]] The {{Color|Baby Bee Egg}}  will always hatch into a Baby Bee (100%)
-{{clear}}
-
-<u>Ways to obtain a Baby Bee Egg:</u>
-
-*As a drop from [[Tunnel Bear]] (Extremely Rare)
-|Honey Bee Egg|{{=}}{{=}}{{=}} Honey Bee Egg {{=}}{{=}}{{=}}
-[[File:Honey Bee Egg.png|left|100px]] The {{Color|Honey Bee Egg}}  will always hatch into a Honey Bee (100%)
-{{clear}}
-
-<u>Ways to obtain a Honey Bee Egg:</u>
-
-*As a drop from Cave Monster (Uncommon)
-|Fuzzy Bee Egg|{{=}}{{=}}{{=}} Fuzzy Bee Egg {{=}}{{=}}{{=}}
-[[File:Fuzzy Bee Egg.png|left|100px]] The {{Color|Fuzzy Bee Egg}}  will always hatch into a Fuzzy Bee (100%)
-{{clear}}
-
-<u>Ways to obtain a Fuzzy Bee Egg:</u>
-
-*By purchasing the Fuzzy Pack in the Robux Shop for {{Cost|Robux|800}}. (Unobtainable)
-|Tadpole Bee Egg|{{=}}{{=}}{{=}} Tadpole Bee Egg {{=}}{{=}}{{=}}
-[[File:Tadpole Bee Egg.png|left|100px]] The {{Color|Tadpole Bee Egg}}  will always hatch into a Tadpole Bee (100%)
-{{clear}}
-
-<u>Ways to obtain a Tadpole Bee Egg:</u>
-
-*Rewarded along with other rewards for giving Bubble Bee Man a Present during the Beesmas 2020 event.
 |Bubble Bee Egg|{{=}}{{=}}{{=}} Bubble Bee Egg {{=}}{{=}}{{=}}
-[[File:Bubble Bee Egg.png|left|100px]] The {{Color|Bubble Bee Egg}}  will always hatch into a Bubble Bee (100%)
+{{BeeJelly|Gold Egg|Bubble|black|100}} The {{Color|Bubble Bee Egg}}  will always hatch into a Bubble Bee (100%)
 {{clear}}
 
 <u>Ways to obtain a Bubble Bee Egg:</u>
 
 *Rewarded when completing BBM's Naughty List quest from Bubble Bee Man. (Unobtainable)
 |Commander Bee Egg|{{=}}{{=}}{{=}} Commander Bee Egg {{=}}{{=}}{{=}}
-[[File:Commander Bee Egg.png|left|100px]] The {{Color|Commander Bee Egg}}  will always hatch into a Commander Bee (100%)
+{{BeeJelly|Gold Egg|Commander|black|100}} The {{Color|Commander Bee Egg}}  will always hatch into a Commander Bee (100%)
 {{clear}}
 
 <u>Ways to obtain a Commander Bee Egg:</u>
 
 *By capturing the Commando Chick for the 200th time.
+|Honey Bee Egg|{{=}}{{=}}{{=}} Honey Bee Egg {{=}}{{=}}{{=}}
+{{BeeJelly|Gold Egg|Honey|black|100}} The {{Color|Honey Bee Egg}}  will always hatch into a Honey Bee (100%)
+{{clear}}
+
+<u>Ways to obtain a Honey Bee Egg:</u>
+
+*As a drop from Cave Monster (Uncommon)
+|Baby Bee Egg|{{=}}{{=}}{{=}} Baby Egg {{=}}{{=}}{{=}}
+{{BeeJelly|Diamond Egg|Baby|100}} The {{Color|Baby Bee Egg}}  will always hatch into a Baby Bee (100%)
+{{clear}}
+
+<u>Ways to obtain a Baby Bee Egg:</u>
+
+*As a drop from [[Tunnel Bear]] (Extremely Rare)
+|Fuzzy Bee Egg|{{=}}{{=}}{{=}} Fuzzy Bee Egg {{=}}{{=}}{{=}}
+{{BeeJelly|Mythic Egg|Fuzzy|black|100}} The {{Color|Fuzzy Bee Egg}}  will always hatch into a Fuzzy Bee (100%)
+{{clear}}
+
+<u>Ways to obtain a Fuzzy Bee Egg:</u>
+
+*By purchasing the Fuzzy Pack in the Robux Shop for {{Cost|Robux|800}}. (Unobtainable)
+|Tadpole Bee Egg|{{=}}{{=}}{{=}} Tadpole Bee Egg {{=}}{{=}}{{=}}
+{{BeeJelly|Mythic Egg|Tadpole|black|100}} The {{Color|Tadpole Bee Egg}}  will always hatch into a Tadpole Bee (100%)
+{{clear}}
+
+<u>Ways to obtain a Tadpole Bee Egg:</u>
+
+*Rewarded along with other rewards for giving Bubble Bee Man a Present during the Beesmas 2020 event.
 |Buoyant Bee Egg|{{=}}{{=}}{{=}} Buoyant Bee Egg {{=}}{{=}}{{=}}
 [[File:Buoyant Bee Egg.png|left|100px]] The {{Color|Buoyant Bee Egg}}  will always hatch into a Buoyant Bee (100%)
 {{clear}}
@@ -452,77 +460,77 @@ Instead of hatching into a random bee of a particular rarity, '''specific bee eg
 And instead of hatching into a random bee of a particular rarity,  '''specific event bee eggs''' will always hatch into the egg's respective event bee. All of these eggs share the same appearance of the basic egg.
 {{Tabber
 |Bear Bee Egg|{{=}}{{=}}{{=}} Bear Bee Egg {{=}}{{=}}{{=}}
-[[File:Bear Bee Egg.png|left|100px]] The {{Color|Bear Bee Egg}}  will always hatch into a Bear Bee (100%)
+{{BeeJelly|Basic Egg|Bear|black|100}} The {{Color|Bear Bee Egg}}  will always hatch into a Bear Bee (100%)
 {{clear}}
 
 <u>Ways to obtain a Bear Bee Egg:</u>
 
 *A {{Color|Bear Bee Egg}} can be obtained in the Robux Shop for {{Cost|Robux|800}} This once cost {{Cost|Robux|1,000}}, and on the game's release and certain events, it was reduced to {{Cost|Robux|650/600}} for a short while (discount expired January 2, 2019). You can also obtain a {{Cost|Bear Bee Voucher|4=0}} from players who have bought the {{Cost|Bear Bee Egg|4=0}}.
 |Cobalt Bee Egg|{{=}}{{=}}{{=}} Cobalt Bee Egg {{=}}{{=}}{{=}}
-[[File:Cobalt Bee Egg.png|left|100px]] The {{Color|Cobalt Bee Egg}} will always hatch into a Cobalt Bee (100%)
+{{BeeJelly|Basic Egg|Cobalt|100}} The {{Color|Cobalt Bee Egg}} will always hatch into a Cobalt Bee (100%)
 {{clear}}
 
 <u>Ways to obtain a Cobalt Bee Egg:</u>
 
 *A {{Color|Cobalt Bee Egg}} can be obtained at the Ticket Tent for {{Cost|Ticket|250}}.
 |Crimson Bee Egg|{{=}}{{=}}{{=}} Crimson Bee Egg {{=}}{{=}}{{=}}
-[[File:Crimson Bee Egg.png|left|100px]] The {{Color|Crimson Bee Egg}} will always hatch into a Crimson Bee (100%)
+{{BeeJelly|Basic Egg|Crimson|black|100}} The {{Color|Crimson Bee Egg}} will always hatch into a Crimson Bee (100%)
 {{clear}}
 
 <u>Ways to obtain a Crimson Bee Egg:</u>
 
 *A {{Color|Crimson Bee Egg}} can be obtained at the Ticket Tent for {{Cost|Ticket|250}}.
 |Digital Bee Egg|{{=}}{{=}}{{=}} Digital Bee Egg {{=}}{{=}}{{=}}
-[[File:Digital Bee Egg.png|left|100px]] The {{Color|Digital Bee Egg}} will always hatch into a Digital Bee (100%)
+{{BeeJelly|Basic Egg|Digital|100}} The {{Color|Digital Bee Egg}} will always hatch into a Digital Bee (100%)
 {{clear}}
 
 <u>Ways to obtain a Digital Bee Egg:</u>
 
 *A {{Color|Digital Bee Egg}} can be obtained at Robo Bear's Shop after getting a Diamond Cog Amulet, {{Cost|Honey|7,777,777}} and 5 of all Drives. This once could be bought from the Digital Bee Pack for {{Cost|Robux|2,500}} (expired May 7, 2023) which gave you a 1st Edition Digital Bee.
 |Festive Bee Egg|{{=}}{{=}}{{=}} Festive Bee Egg {{=}}{{=}}{{=}}
-[[File:Festive Bee Egg.png|left|100px]] The {{Color|Festive Bee Egg}} will always hatch into a Festive Bee (100%)
+{{BeeJelly|Basic Egg|Festive|black|100}} The {{Color|Festive Bee Egg}} will always hatch into a Festive Bee (100%)
 {{clear}}
 
 <u>Ways to obtain a Festive Bee Egg:</u>
 
 *A {{Color|Festive Bee Egg}} can be obtained in the Ticket Tent for {{Cost|Ticket|500}}, from finishing the 15th quest of Bee Bear (Festive Fight Finale) during Beesmas 2020 (if the player doesn't have Festive Bee yet, otherwise it gives {{Cost|Ticket|500}}, or from opening the Festive Present during Beesmas 2019. This could once get received from completing all of Bee Bear's quests during his first visit, and it could once have been bought from the Festive Bee Pack for {{Cost|Robux|800}}.
 |Gummy Bee Egg|{{=}}{{=}}{{=}} Gummy Bee Egg {{=}}{{=}}{{=}}
-[[File:Gummy Bee Egg.png|left|100px]] The {{Color|Gummy Bee Egg}} will always hatch into a Gummy Bee (100%)
+{{BeeJelly|Basic Egg|Gummy|black|100}} The {{Color|Gummy Bee Egg}} will always hatch into a Gummy Bee (100%)
 {{clear}}
 
 <u>Ways to obtain a Gummy Bee Egg:</u>
 
 *A {{Color|Gummy Bee Egg}} can be obtained for  {{Cost|Gumdrops|2,500}} at the Gummy Bee Egg Claim. This could once have been obtained from completing all of Gummy Bear's quests during the Gummy Invasion event, and it could once have been purchased in the Ticket Tent for  {{Cost|Ticket|500}}.
 |Photon Bee Egg|{{=}}{{=}}{{=}} Photon Bee Egg {{=}}{{=}}{{=}}
-[[File:Photon Bee Egg.png|left|100px]] The {{Color|Photon Bee Egg}} will always hatch into a Photon Bee (100%)
+{{BeeJelly|Basic Egg|Photon|black|100}} The {{Color|Photon Bee Egg}} will always hatch into a Photon Bee (100%)
 {{clear}}
 
 <u>Ways to obtain a Photon Bee Egg:</u>
 
 *A {{Color|Photon Bee Egg}} can be obtained at the Ticket Tent for {{Cost|Ticket|500}}.
 |Puppy Bee Egg|{{=}}{{=}}{{=}} Puppy Bee Egg {{=}}{{=}}{{=}}
-[[File:Puppy Bee Egg.png|left|100px]] The {{Color|Puppy Bee Egg}} will always hatch into a Puppy Bee (100%)
+{{BeeJelly|Basic Egg|Puppy|black|100}} The {{Color|Puppy Bee Egg}} will always hatch into a Puppy Bee (100%)
 {{clear}}
 
 <u>Ways to obtain a Puppy Bee Egg:</u>
 
 *A {{Color|Puppy Bee Egg}} can be obtained at the Ticket Tent for {{Cost|Ticket|500}}, This was once for sale for only {{Cost|Ticket|250}}. A {{Color|Puppy Bee Egg}} could be bought for {{Cost|Robux|800}} during Beesmas 2020.
 |Tabby Bee Egg|{{=}}{{=}}{{=}} Tabby Bee Egg {{=}}{{=}}{{=}}
-[[File:Tabby Bee Egg.png|left|100px]] The {{Color|Tabby Bee Egg}} will always hatch into a Tabby Bee (100%)
+{{BeeJelly|Basic Egg|Tabby|black|100}} The {{Color|Tabby Bee Egg}} will always hatch into a Tabby Bee (100%)
 {{clear}}
 
 <u>Ways to obtain a Tabby Bee Egg:</u>
 
 *A {{Color|Tabby Bee Egg}} can be obtained at the Ticket Tent for {{Cost|Ticket|500}}.
 |Vicious Bee Egg|{{=}}{{=}}{{=}} Vicious Bee Egg {{=}}{{=}}{{=}}
-[[File:Vicious Bee Egg.png|left|100px]] The {{Color|Vicious Bee Egg}} will always hatch into a Vicious Bee (100%)
+{{BeeJelly|Basic Egg|Vicious|100}} The {{Color|Vicious Bee Egg}} will always hatch into a Vicious Bee (100%)
 {{clear}}
 
 <u>Ways to obtain a Vicious Bee Egg:</u>
 
 *A {{Color|Vicious Bee Egg}} can be obtained at the [[Vicious Bee Egg Claim]] for {{Cost|Stinger|250}}.
 |Windy Bee Egg|{{=}}{{=}}{{=}} Windy Bee Egg {{=}}{{=}}{{=}}
-[[File:Windy Bee Egg.png|left|100px]] The {{Color|Windy Bee Egg}} will always hatch into a Windy  Bee (100%)
+{{BeeJelly|Basic Egg|Windy|black|100}} The {{Color|Windy Bee Egg}} will always hatch into a Windy  Bee (100%)
 {{clear}}
 
 <u>Ways to obtain a Windy Bee Egg:</u>

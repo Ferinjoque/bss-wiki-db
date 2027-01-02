@@ -7,7 +7,9 @@
 
 == Ways to Obtain ==
 * Defeating [[Rogue Vicious Bee]] always grants stingers. The number of stingers dropped depends on the Rogue Vicious Bee's level, and whether it is gifted or not.
-* A rare drop from a [[Aphid#Rage Aphid|Rage Aphid]], [[Aphid#Armored Aphid|Armored Aphid]], [[scorpion]], or [[spider]].
+* As a drop from [[Rosebud Brambles|Brambles]].
+* As a reward from [[Rosebud Brambles]] Anomaly.
+* As a rare drop from a [[Aphid#Rage Aphid|Rage Aphid]], [[Aphid#Armored Aphid|Armored Aphid]], [[scorpion]], or [[spider]].
 * As a Stack Reward for adding certain [[Sticker]]s to the [[Sticker Stack]]:
 ** Flying Brave Bee rewards {{Cost|Stinger|3}}.
 ** Walking Stick Nymph rewards {{Cost|Stinger|3}}.
@@ -21,7 +23,8 @@
 ** 12 captures gives {{Cost|Stinger|3}} and other items.
 ** 30 captures gives {{Cost|Stinger|10}} and other items.
 ** 40 captures gives {{Cost|Stinger|10}} and other items.
-* Buying one for 10 tickets in the [[Stinger Shop]].
+* Buying one for {{Cost|Ticket|10}} in the [[Stinger Shop]].
+** Owning a [[Vicious Bee]] reduces the cost to {{Cost|Ticket|8}} (7 if gifted).
 * A rare drop from [[leaves]] in the [[Cactus Field]].
 * Shivering certain [[badges]] in the [[Wind Shrine]] by donating certain items (Battle, Clover, Spider, Cactus, and Rose badge rewards Stinger + other stuff).
 * Completing certain [[quests]] ([[Black Bear]], [[Gifted Riley Bee]], and [[Spirit Bear]]).

@@ -1,6 +1,3 @@
-| [7-Pronged Cog] | This piece of content is unobtainable or inaccessible. / This content can no longer be obtained or accessed but still exists in the game. This content may still be subject to updates, so feel free to edit below. |
-| --- | --- |
-
 Toy Horn
 
 [Toy Horn]
@@ -521,7 +518,8 @@ Note that this stat may be displayed as its rounded value in-game. It is not rou
 
 ## Ways to Obtain
 
-There are currently no ways to obtain a Toy Horn without trading.
+- Can be obtained by purchasing the Battle Cry bundle in Bee Bear's Catalog.
+- As an extremely rare drop from Onett's Lid Art
 
 ### Outdated Ways
 
@@ -532,7 +530,6 @@ There are currently no ways to obtain a Toy Horn without trading.
 - Purchasing the Fanfare Bundle from Bee Bear's Catalog gave 1 Toy Horn + other rewards.
 - By completing Spirit Bear's "Spirit Bear's Galentine Shrine" quest.
 - By purchasing the Musical Mega-Bundle from Bee Bear's Catalog.
-- As a drop from Onett's Lid Art.
 - Purchasing the Feelin' Festive Robux pack grants 1 Toy Horn as well as other items.
 
 ## Gallery

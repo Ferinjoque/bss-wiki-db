@@ -1,7 +1,3 @@
-This piece of content goes bye bye.
-
-The following content has been removed from the game. The contents below may be archival, but feel free to edit below.
-
 The Gummy Beacon after the player has turned in Gummy Bear's Beesmas quest.
 
 The Gummy Beacon is a Beesmas 2020+ machine that can be unlocked after completing Gummy Bear's Beesmas quest. It is located on top of the Noob Shop, on the corner closest to the Royal Jelly Dispenser next to the Clover Field, in front of the Star Hall. If the player attempts to activate it without completing Gummy Bear's Beesmas quest, it reads: "The satellite dish isn't working, but it still emits bad vibes..." Completing his quest allows the player to activate a Gummy Siege.
@@ -43,4 +39,4 @@ Gummy Bee in the Beesmas 2025 update spinning much quicker than it's supposed to
 - This and Onett's Lid Art are the only ways to have multiple Event Bees. However, they only last for a limited amount of time.
 - This, Onett's Lid Art and the Naughty List are Beesmas machines that have the longest cooldowns in the game, at 8 hours.
 - The Gummy Bees from the Gummy Siege are not affected by the Gummy Morph Passive from the Gummy Mask, however their abilities will still contribute to activating the passive.
-- After the Beesmas 2025 update, The summoned Gummy Bee NPC will appear extremely shaky when it idles. This is due to its model still using Roblox's old movement engine that broke with an update.
+- During the Beesmas 2025 update, The summoned Gummy Bee NPC will appear extremely shaky when it idles. This is due to its model still using Roblox's old movement engine that broke with an update.

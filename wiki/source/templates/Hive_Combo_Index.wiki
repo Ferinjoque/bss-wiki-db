@@ -1,0 +1,27 @@
+<!--==Hive Combo Index==--><noinclude>
+To add or update hive combos, edit [[Module:Hive Combo Index/data]].
+</noinclude>
+<div class="mobile-hidden">
+<div class="mw-collapsible" id="mw-customcollapsible-ComboIndex">
+''Click a combo to see its details. You can also <span class="mw-customtoggle-ComboIndex mw-customtoggle-ComboTable" style="cursor:pointer; text-decoration:underline">use the table version</span>.''
+{| style="width:100%"
+|-
+| style="width:55%; vertical-align:top" |
+<div class="IndexScrollbar" style="height:520px; overflow-y:auto">
+{{#invoke:Hive Combo Index|main|Buttons}}
+</div>
+| style="width:45%; vertical-align:top" |
+<div style="height:520px; overflow:hidden">
+{{#invoke:Hive Combo Index|main|Info}}
+</div>
+|}
+</div>
+<div class="mw-collapsible mw-collapsed" id="mw-customcollapsible-ComboTable">
+''<span class="mw-customtoggle-ComboIndex mw-customtoggle-ComboTable" style="cursor:pointer; text-decoration:underline">Return to the index version</span>.''
+{{#invoke:Hive Combo Index|main|Table}}
+</div>
+</div>
+<div class="mobileonly">
+{{#invoke:Hive Combo Index|main|Table|collapsed}}
+</div>
+<noinclude>[[Category:Templates]][[Category:Templates made with AI]]</noinclude>

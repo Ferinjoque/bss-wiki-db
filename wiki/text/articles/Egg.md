@@ -16,7 +16,6 @@ The Basic Egg is the most common type of egg found in the game. It will almost a
 
 Ways to obtain a Basic Egg:
 
-- First-time players receive a free Basic Egg in their inventory.
 - Purchasing from the Basic Egg Shop located near the Sunflower Field for a base price of 1,000 Honey and capping at 10,000,000 Honey. Every time the player purchases a Basic Egg, the price of the next Basic Egg scales up.
 - Adding the Round Basic Bee Sticker to the Sticker Stack rewards 1 Basic Egg.
 
@@ -38,7 +37,7 @@ Ways to obtain a Silver Egg:
 - A low chance to drop from Rare Sprouts.
 - An extremely rare chance from leaves when collecting pollen in the Clover Field.
 - As a drop from a Festive Planter.
-- Reaching rank 5 on the bamboo shoots anomaly
+- Finishing Rank 5 on Bamboo Shoots.
 
 #### Outdated Ways
 
@@ -89,6 +88,7 @@ Ways to obtain a Gold Egg:
 - A rare chance to drop from Epic sprouts.
 - An extremely rare chance of dropping from leaves when collecting pollen in the Clover Field.
 - A rare drop from a Ticket Planter, Candy Planter, Red Clay Planter, Festive Planter, Pesticide Planter and Petal Planter.
+- As a reward from the Bamboo Shoots.
 
 #### Outdated Ways
 
@@ -305,9 +305,23 @@ Ways to obtain a Star Egg:
 
 Instead of hatching into a random bee of a particular rarity, specific bee eggs will always hatch into the egg's respective bee. All of these eggs share the same appearance of a basic egg.
 
+**Basic Bee Egg**
+
+### Basic Bee Egg
+
+[BasicIcon]
+
+The Basic Bee Egg will always hatch into a Basic Bee (100%)
+
+Ways to obtain a Basic Bee Egg:
+
+- Granted when joining the game for the first time as part of the Tutorial.
+
 **Bumble Bee Egg**
 
 ### Bumble Bee Egg
+
+[BumbleIcon]
 
 The Bumble Bee Egg will always hatch into a Bumble Bee (100%)
 
@@ -319,55 +333,19 @@ Ways to obtain a Bumble Bee Egg:
 
 ### Rascal Bee Egg
 
+[RascalIcon]
+
 The Rascal Bee Egg will always hatch into a Rascal Bee (100%)
 
 Ways to obtain a Rascal Bee Egg:
 
 - As a drop from Ladybug (Exceptionally Rare)
 
-**Baby Bee Egg**
-
-### Baby Egg
-
-The Baby Bee Egg will always hatch into a Baby Bee (100%)
-
-Ways to obtain a Baby Bee Egg:
-
-- As a drop from Tunnel Bear (Extremely Rare)
-
-**Honey Bee Egg**
-
-### Honey Bee Egg
-
-The Honey Bee Egg will always hatch into a Honey Bee (100%)
-
-Ways to obtain a Honey Bee Egg:
-
-- As a drop from Cave Monster (Uncommon)
-
-**Fuzzy Bee Egg**
-
-### Fuzzy Bee Egg
-
-The Fuzzy Bee Egg will always hatch into a Fuzzy Bee (100%)
-
-Ways to obtain a Fuzzy Bee Egg:
-
-- By purchasing the Fuzzy Pack in the Robux Shop for 800 Robux. (Unobtainable)
-
-**Tadpole Bee Egg**
-
-### Tadpole Bee Egg
-
-The Tadpole Bee Egg will always hatch into a Tadpole Bee (100%)
-
-Ways to obtain a Tadpole Bee Egg:
-
-- Rewarded along with other rewards for giving Bubble Bee Man a Present during the Beesmas 2020 event.
-
 **Bubble Bee Egg**
 
 ### Bubble Bee Egg
+
+[BubbleIcon]
 
 The Bubble Bee Egg will always hatch into a Bubble Bee (100%)
 
@@ -379,11 +357,61 @@ Ways to obtain a Bubble Bee Egg:
 
 ### Commander Bee Egg
 
+[CommanderIcon]
+
 The Commander Bee Egg will always hatch into a Commander Bee (100%)
 
 Ways to obtain a Commander Bee Egg:
 
 - By capturing the Commando Chick for the 200th time.
+
+**Honey Bee Egg**
+
+### Honey Bee Egg
+
+[HoneyIcon]
+
+The Honey Bee Egg will always hatch into a Honey Bee (100%)
+
+Ways to obtain a Honey Bee Egg:
+
+- As a drop from Cave Monster (Uncommon)
+
+**Baby Bee Egg**
+
+### Baby Egg
+
+[BabyIcon]
+
+The Baby Bee Egg will always hatch into a Baby Bee (100%)
+
+Ways to obtain a Baby Bee Egg:
+
+- As a drop from Tunnel Bear (Extremely Rare)
+
+**Fuzzy Bee Egg**
+
+### Fuzzy Bee Egg
+
+[FuzzyIcon]
+
+The Fuzzy Bee Egg will always hatch into a Fuzzy Bee (100%)
+
+Ways to obtain a Fuzzy Bee Egg:
+
+- By purchasing the Fuzzy Pack in the Robux Shop for 800 Robux. (Unobtainable)
+
+**Tadpole Bee Egg**
+
+### Tadpole Bee Egg
+
+[TadpoleIcon]
+
+The Tadpole Bee Egg will always hatch into a Tadpole Bee (100%)
+
+Ways to obtain a Tadpole Bee Egg:
+
+- Rewarded along with other rewards for giving Bubble Bee Man a Present during the Beesmas 2020 event.
 
 **Buoyant Bee Egg**
 
@@ -487,6 +515,8 @@ And instead of hatching into a random bee of a particular rarity, specific event
 
 ### Bear Bee Egg
 
+[BearIcon]
+
 The Bear Bee Egg will always hatch into a Bear Bee (100%)
 
 Ways to obtain a Bear Bee Egg:
@@ -496,6 +526,8 @@ Ways to obtain a Bear Bee Egg:
 **Cobalt Bee Egg**
 
 ### Cobalt Bee Egg
+
+[CobaltIcon]
 
 The Cobalt Bee Egg will always hatch into a Cobalt Bee (100%)
 
@@ -507,6 +539,8 @@ Ways to obtain a Cobalt Bee Egg:
 
 ### Crimson Bee Egg
 
+[CrimsonIcon]
+
 The Crimson Bee Egg will always hatch into a Crimson Bee (100%)
 
 Ways to obtain a Crimson Bee Egg:
@@ -516,6 +550,8 @@ Ways to obtain a Crimson Bee Egg:
 **Digital Bee Egg**
 
 ### Digital Bee Egg
+
+[DigitalIcon]
 
 The Digital Bee Egg will always hatch into a Digital Bee (100%)
 
@@ -527,6 +563,8 @@ Ways to obtain a Digital Bee Egg:
 
 ### Festive Bee Egg
 
+[FestiveIcon]
+
 The Festive Bee Egg will always hatch into a Festive Bee (100%)
 
 Ways to obtain a Festive Bee Egg:
@@ -536,6 +574,8 @@ Ways to obtain a Festive Bee Egg:
 **Gummy Bee Egg**
 
 ### Gummy Bee Egg
+
+[GummyIcon]
 
 The Gummy Bee Egg will always hatch into a Gummy Bee (100%)
 
@@ -547,6 +587,8 @@ Ways to obtain a Gummy Bee Egg:
 
 ### Photon Bee Egg
 
+[PhotonIcon]
+
 The Photon Bee Egg will always hatch into a Photon Bee (100%)
 
 Ways to obtain a Photon Bee Egg:
@@ -556,6 +598,8 @@ Ways to obtain a Photon Bee Egg:
 **Puppy Bee Egg**
 
 ### Puppy Bee Egg
+
+[PuppyIcon]
 
 The Puppy Bee Egg will always hatch into a Puppy Bee (100%)
 
@@ -567,6 +611,8 @@ Ways to obtain a Puppy Bee Egg:
 
 ### Tabby Bee Egg
 
+[TabbyIcon]
+
 The Tabby Bee Egg will always hatch into a Tabby Bee (100%)
 
 Ways to obtain a Tabby Bee Egg:
@@ -577,6 +623,8 @@ Ways to obtain a Tabby Bee Egg:
 
 ### Vicious Bee Egg
 
+[ViciousIcon]
+
 The Vicious Bee Egg will always hatch into a Vicious Bee (100%)
 
 Ways to obtain a Vicious Bee Egg:
@@ -586,6 +634,8 @@ Ways to obtain a Vicious Bee Egg:
 **Windy Bee Egg**
 
 ### Windy Bee Egg
+
+[WindyIcon]
 
 The Windy Bee Egg will always hatch into a Windy Bee (100%)
 

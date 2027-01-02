@@ -52,6 +52,7 @@ x
 
 - Using Mother Bear's Gingerbread House (1 for every 2 hours of playtime).
 - As a prize from the Winter Memory Match.
+- As a token from behind the Public Sticker Board.
 
 ### Outdated Ways
 

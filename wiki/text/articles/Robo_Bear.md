@@ -178,6 +178,24 @@ Dear User: Time is the essence. Don't delay!
 
 ## Beesmas Quest - Robo Bear's Party Cake
 
+**2026**
+
+| Requirements | Rewards |
+| --- | --- |
+| Collect 134,217,728 Goo. / Collect 512 Cogs. / Complete 64 Rounds 5 or higher in Robo Bear’s Challenge. / Activate 32 Hive Combos in Robo Bear’s Challenge. / Defeat 8 Golden Cogmowers. / Complete 4 "Make Honey" Quests in Robo Bear’s Challenge. / Complete 2 "Collect Mountain Field Pollen" Quests in Robo Bear’s Challenge. / Complete 2 "Convert Pollen" Quests in Robo Bear’s Challenge. / Purchase the Autocomplete Upgrade in Robo Bear's Challenge. / Purchase the DDoS Upgrade in Robo Bear's Challenge. / Obtain 1 Barcode/Pink Cupcake Sticker to give to Robo Bear. | 2,147,483,648 Honey / 128 Snowflakes / 64 Tickets / [Neonberry] 32 Neonberries / 16 Hard Waxes / 16 Micro-Converters / 8 Bloom Shakers / 4 Rune Shards / 2 Super Smoothies / 1 Sweatband / Access to Robo Party Cake. |
+
+Dialogue
+
+*BEEP* *BOOP* *BEEP BEEP* >> Commencing Anniversary Celebratory Sequence Dear User, I am pleased to inform you that this game, Bee Swarm Simulator, Is nearly 9 years old! For that reason, I have begun assembling the foundations for a Robo Party Cake. As you may be able to deduce, the cake has not finished loading. I require your assistance to assemble the remainder. If you complete the cake, you'll be able to host Robo Parties And surprise the entire server with a celebratory robot invasion! One moment please. >> UPLOADING QUEST TO USER'S QUEST MENU >> UPLOAD COMPLETE Good Luck!
+
+-During-
+
+N/A
+
+-Completion-
+
+*BEEP* *BOOP* *BEEP BEEP* QUEST COMPLETION DETECTED Good work User! We're now able to assemble the remaining elements of the Robo Party Cake >> UPLOADING CAKE PARTS TO SCAFFOLDING ... >> CAKE ASSEMBLED! READY TO PARTY Now that this delicious cake is complete, you can initiate a Robo Party once every 3 hours. When you do, an assortment of Party Robots will spawn all over the map. You and the rest of the players in the server will have 3 minutes to defeat them. Defeating Party Robots can grant items and [Robo Party Blessing]. Defeating all the robots grants bonus rewards and blessing, and ranks up your cake! But failing to defeat all the robots in 3 mins ranks your cake down : ( The higher the rank, the stronger the robots, and the better your rewards. Work together with other players to complete your Robo Parties. Teamwork is optimal for maximizing jubilation, and benefits everyone. Happy Anniversary! And Good Luck!
+
 **2025**
 
 This piece of content goes bye bye.

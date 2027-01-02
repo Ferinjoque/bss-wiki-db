@@ -6,7 +6,7 @@ Escaped Ant
 
 | Health | Damage |
 | --- | --- |
-| TBA | TBA |
+| Level 6 - 540 / Level 7 - 660 | 40 |
 
 | Battle Points | Bond |
 | --- | --- |
@@ -14,23 +14,23 @@ Escaped Ant
 
 | Honey | Level |
 | --- | --- |
-| TBA | 5 - 7 (Possible Additional Levels) |
+| ~1400-1700 | 6–7 |
 
 Not to be confused with Ants, the family of mobs that includes Ants along with the other ant types.
 
-An Escaped Ant is a mob introduced as part of the 2026-12-25 update. It spawns when a player approaches the Puffy Gift Box.
+An Escaped Ant is a mob introduced as part of the 2026-12-25 update. Two of them spawn when a player approaches the Puffy Gift Box.
 
-Escaped Ants move in a path targeting the player with a slow speed, similar to Giant Ants.
+Two Escaped Ants move in a path targeting the player at a slow speed when within range.
 
 ## Drops
 
 Guaranteed Drops list
 
-2,400 Honey (?) (increased by Honey From Tokens)
-
-[Neonberry] 1-2 Neonberries
+~1400-1700 Honey(increased by Honey From Tokens)
 
 Possible Drops list
+
+[Neonberry] 1–2 Neonberries
 
 Whirligig
 

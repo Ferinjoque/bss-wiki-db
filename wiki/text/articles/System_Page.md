@@ -20,7 +20,7 @@ Boosts the base conversion of your bees before multipliers by a certain amount.
 
 Example: A Basic Bee with 20 Convert Amount will convert 100 Honey in 4 seconds instead of 80 Honey in 4 seconds.
 
-It can be boosted with amulets, the B.B.M. Mask, the Honey Mask and certain belts. This stat was formerly named 'Conversion Amount' until it was changed in the Beesmas 2019 update.
+It can be boosted with mutations, amulets, the B.B.M. Mask, the Honey Mask and certain belts. This stat was formerly named 'Conversion Amount' until it was changed in the Beesmas 2019 update.
 
 ### Convert Rate
 
@@ -337,8 +337,8 @@ The Auto-Jelly Settings can be found at the bottom of the System Page. There are
 - Until Legendary: Jellies will auto roll until you get a Legendary or Mythic Bee.
 - Until Mythic: Jellies will auto roll until you get a Mythic Bee.
 - Until Bee Type: If enabled, jellies will auto roll until the target bee type. There is also a setting to stop if a higher rarity is rolled.
-- Require Gifted: Jellies will auto roll until you get a Gifted or Mythic Bee.
-- Require Mutation: Jellies will auto roll until you get a Mutated or Mythic Bee.
+- Require Gifted: Jellies will auto roll until you get a Gifted Bee only.
+- Require Mutation: Jellies will auto roll until you get a Mutated Bee or Mythic Bee.
 
 Multiple options can be turned on at a time, whilst also making the auto jelly stop on the combined requirement.
 

@@ -29,7 +29,7 @@ Vicious Bee likes the [[Cactus Field]] and the [[Rose Field]]. It dislikes the [
 === Abilities===
 *'''[[Ability Tokens#Impale|[Impale]]]''' Summons spikes (1 per level) to damage enemies equal to 5% of their current health (Increased by Vicious Bee's attack. [Reduced damage if larger than 1000]). Creates a honey token per enemy hit (worth 50 honey plus 50 per bee level). Multiple spikes on the same target deal less damage. Impale can damage [[mobs]] that target other players but will not target other players' [[Tunnel Bear]], [[King Beetle]], [[Stump Snail]], or [[Coconut Crab]]. If gifted, Impale has +1 level of accuracy.
 *'''[[Ability Tokens#Bomb|[Blue Bomb+]]]''' Collects 10 pollen from 29 surrounding blue [[Flowers]] (+10% pollen per Level). Combo with other bombs to increase power.
-* '''[[Passive Abilities#Stinger Seeker|[Passive: Stinger Seeker]]]''' Having this bee in your hive reduces the Ticket Cost of Stingers by 2 (3 if Gifted). Additionally, it increases the Stingers received from defeating Brambles and from the Rosebud by approximately 50% (100% if Gifted).
+* '''[[Passive Abilities#Stinger Seeker|[Passive: Stinger Seeker]]]''' Having this bee in your hive reduces the Ticket Cost of Stingers by 2 (3 if Gifted). Additionally, it increases the Stingers received from Rogue Vicious Bees, from defeating Brambles and from the Rosebud by approximately 50% (100% if Gifted).
 
 {| class="article-table"
 !Mob

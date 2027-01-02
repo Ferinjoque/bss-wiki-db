@@ -725,14 +725,16 @@ GOO-d work, soldier! The beacon is nearly charged! Aligning sugar signals... pro
 
 ==Gallery==
 <gallery>
-GummyLairBeesmas2021.png|Gummy Bear's old pose in his [[Gummy Bear's Lair|lair]].
-GummyBear_NewPose.jpeg|Gummy Bear's new pose, changed in an unknown update.
+GummyBear NewPose.jpeg|Gummy Bear in his [[Gummy Bear's Lair|lair]].
+GummyLairBeesmas2021.png|Gummy Bear's old pose.
+Gummy Bear Gummy Invasion.png|Gummy Bear during the [[:Category:Gummy Invasion|Gummy Invasion]] event.
 Gummy bear's plataform.png|Gummy Bear appearing during a [[Gummy Beacon|Gummy Siege]].
 Hivesticker glowering gummy bear.png|The Glowering Gummy Bear [[Sticker]].
 File:BSSGummyInvasionUpdate.png|Gummy Bear in the game's [[Bee Swarm Simulator#Icons|icon]] during the [[:Category:Gummy Invasion|Gummy Invasion]].
 Basix updore.PNG|Gummy Bear in one of the game's icons.
 File:BSSHeMadeAStatementSoGoo-d.png|Gummy Bear in one of the game's icons.
 </gallery>
+
 ==Trivia== 
 *Gummy Bear was originally the [[:Category:Traveling Bears|traveling bear]] for the Gummy Invasion event, spanning from May 26 to June 24, 2018 (30 days, or 4 weeks and 2 days). He gave 15 [[quests]] with a final reward of a {{Cost|Gummy Bee Egg|||0}}. He came back in the [[Updates#2018-11-25|2018-11-25 Update]].  
 **[[Onett (Developer)|Onett]] added 1 more week to the Gummy Bear's timer when he first arrived because many players requested an extension.<!-- move this trivia if a Gummy Invasion page is ever made -->

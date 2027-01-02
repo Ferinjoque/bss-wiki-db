@@ -1,0 +1,27 @@
+<includeonly><div style="container-type:inline-size; width:872px; max-width:100%; margin:auto;">
+<div style="position:relative; width:100%; height:76.147cqw; color:#fff; font-weight:bold; text-shadow:0.23cqw 0.23cqw 0 #333, -0.11cqw -0.11cqw 0 #333;">
+<div style="position:absolute; left:3.096cqw; top:4.587cqw; width:94.151cqw; height:35.894cqw; background:#ecd744;"></div>
+<div style="position:absolute; left:0.000cqw; top:1.950cqw; width:30.734cqw; height:4.817cqw; line-height:4.358cqw; text-align:center; font-size:2.752cqw; background:#d64a25; border-radius:2.523cqw; transform:rotate(-2deg);">What I Have</div>
+<div style="position:absolute; left:33.257cqw; top:0.000cqw; width:33.257cqw; height:8.601cqw; line-height:8.028cqw; text-align:center; font-size:5.505cqw; background:#3285ff; border-radius:0.917cqw; ">Trading...</div>
+<div style="position:absolute; left:69.151cqw; top:2.064cqw; width:30.849cqw; height:4.817cqw; line-height:4.817cqw; text-align:center; font-size:2.752cqw; background:#4fab3d; border-radius:2.523cqw; transform:rotate(3deg);">What I Need</div>
+<div style="position:absolute; left:5.390cqw; top:8.486cqw; width:35.665cqw; height:29.817cqw; overflow-y:auto; background:#b4a535;">{{{have|}}}</div>
+<div style="position:absolute; left:40.482cqw; top:8.716cqw; width:0.459cqw; height:24.312cqw; background:#8c8128;"></div>
+<div style="position:absolute; left:58.945cqw; top:8.486cqw; width:35.665cqw; height:29.587cqw; overflow-y:auto; background:#b4a535;">{{{need|}}}</div>
+<div style="position:absolute; left:41.170cqw; top:12.156cqw; width:17.546cqw; height:5.963cqw; transform:rotate(3deg);"><div style="position:absolute; left:0.000cqw; top:1.720cqw; width:11.468cqw; height:2.523cqw; background:#e8504f;"></div><div style="position:absolute; left:11.124cqw; top:0.000cqw; border-top:2.982cqw solid transparent; border-bottom:2.982cqw solid transparent; border-left:6.422cqw solid #e8504f;"></div></div>
+<div style="position:absolute; left:41.170cqw; top:22.362cqw; width:17.546cqw; height:5.963cqw; transform:rotate(3deg);"><div style="position:absolute; left:0.000cqw; top:0.000cqw; border-top:2.982cqw solid transparent; border-bottom:2.982cqw solid transparent; border-right:6.422cqw solid #4cd61f;"></div><div style="position:absolute; left:6.078cqw; top:1.720cqw; width:11.468cqw; height:2.523cqw; background:#4cd61f;"></div></div>
+<div style="position:absolute; left:43.005cqw; top:29.243cqw; width:13.991cqw; height:4.358cqw; line-height:4.128cqw; text-align:center; font-size:2.408cqw; background:#6ddf3f; border-radius:0.688cqw; border-bottom:0.573cqw solid #55b332; color:#3a7d25; text-shadow:none;">Accept</div>
+<div style="position:absolute; left:43.005cqw; top:34.748cqw; width:13.991cqw; height:4.128cqw; line-height:4.128cqw; text-align:center; font-size:2.408cqw; background:#f95533; border-radius:0.688cqw; border-bottom:0.688cqw solid #a82c1c; color:#222; text-shadow:none;">Cancel</div>
+<div style="position:absolute; left:2.752cqw; top:41.514cqw; width:54.817cqw; height:34.518cqw; background:#3285ff; border-radius:2.294cqw;"></div>
+<div style="position:absolute; left:5.734cqw; top:42.317cqw; width:21.789cqw; height:3.899cqw; white-space:nowrap; font-size:2.867cqw; line-height:3.899cqw;">Your Tradables</div>
+<div style="position:absolute; left:27.638cqw; top:42.890cqw; width:10.550cqw; height:3.096cqw; line-height:2.867cqw; text-align:center; font-size:1.606cqw; background:#ecd744; border-radius:0.688cqw; border-bottom:0.344cqw solid #b8a62c;">Cosmetics</div>
+<div style="position:absolute; left:39.106cqw; top:42.890cqw; width:10.550cqw; height:3.096cqw; line-height:2.867cqw; text-align:center; font-size:1.606cqw; background:#ecd744; border-radius:0.688cqw; border-bottom:0.344cqw solid #b8a62c;">Beequips</div>
+<div style="position:absolute; left:5.046cqw; top:47.248cqw; width:49.885cqw; height:26.147cqw; overflow-y:auto; background:#2257a8;">{{{tradables|}}}</div>
+<div style="position:absolute; left:54.358cqw; top:47.477cqw; width:0.573cqw; height:20.183cqw; background:#1b4585;"></div>
+<div style="position:absolute; left:58.830cqw; top:41.399cqw; width:38.417cqw; height:34.633cqw; background:#3285ff; border-radius:2.294cqw;"></div>
+<div style="position:absolute; left:58.830cqw; top:41.399cqw; width:38.417cqw; height:3.555cqw; text-align:center; font-size:2.867cqw; line-height:3.555cqw;">Item Inspector</div>
+<div style="position:absolute; left:61.124cqw; top:44.954cqw; width:33.601cqw; height:27.982cqw; overflow-y:auto; background:#2257a8;">{{{notes|}}}</div>
+<div style="position:absolute; left:93.005cqw; top:45.872cqw; width:1.491cqw; height:20.757cqw; border-radius:0.803cqw; background:#132c55;"></div>
+</div>
+</div></includeonly>
+
+<noinclude>WARNING: DOES NOT WORK ON MOBILE<br>Works best on profiles<br>{{TradeOffer}}[[Category:Templates]][[Category:Templates made with AI]]</noinclude>

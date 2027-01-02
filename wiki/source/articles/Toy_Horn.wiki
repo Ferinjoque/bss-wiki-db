@@ -1,4 +1,3 @@
-{{Unobtainable}}
 {{Beequip}}
 A {{Color|Toy Horn}} is a [[Bond|level]] 9 [[:Category:Beesmas|Beesmas]] [[beequip]]. It has an equip limit of two. There is no color requirement. It can only be equipped to [[Brave Bee|Brave]], [[Rage Bee|Rage]], [[Lion Bee|Lion]], [[Cobalt Bee|Cobalt]], or [[Crimson Bee|Crimson]] [[Bees]].
 __TOC__
@@ -11,8 +10,10 @@ The tables below give the probability of a stat of Toy Horn falling within a giv
 For smaller ranges, see [[/Probability|the linked subpage]].
 
 {{#invoke:Beequip Stats|main|GetProbabilityTables|Toy Horn|true}}
-== Ways to Obtain ==
-'''There are currently no ways to obtain a {{Cost|Toy Horn|||0}} without trading.'''
+==Ways to Obtain==
+*Can be obtained by purchasing the Battle Cry bundle in [[Bee Bear's Catalog]].
+*As an extremely rare drop from [[Onett's Lid Art]]
+
 === Outdated Ways ===
 {| class="mw-collapsible mw-collapsed article-table"
 |+
@@ -25,7 +26,6 @@ For smaller ranges, see [[/Probability|the linked subpage]].
 *Purchasing the Fanfare Bundle from [[Bee Bear’s Catalog|Bee Bear's Catalog]] gave 1 Toy Horn + other rewards.
 * By completing [[Spirit Bear]]'s "Spirit Bear's Galentine Shrine" quest.
 * By purchasing the Musical Mega-Bundle from [[Bee Bear's Catalog]].
-* As a drop from [[Onett's Lid Art]].
 * Purchasing the Feelin' Festive Robux pack grants 1 Toy Horn as well as other items.
 |}
 == Gallery ==

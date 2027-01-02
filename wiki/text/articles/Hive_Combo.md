@@ -4,13 +4,13 @@ You can help Bee Swarm Simulator Wiki by expanding or improving existing text.
 
 The "Prairie Dogs" hive combo.
 
-A Hive Combo is a special consecutive arrangement of three or more bees that grants hive bonuses while active in the player's hive. All discovered hive combos can be accessed at the top of the bee menu. Certain combos require bees to be gifted or mutated, though hive combos aren't gifted specific, meaning hive combos that don't need gifted bees can still be obtained using gifted bees. A bee cannot be in more than one hive combo at once. In total, there are 204 hive combos.
+A hive combo is a special consecutive arrangements of three or more bees that grants hive bonuses while active in the player's hive. All discovered hive combos can be accessed at the top of the bee menu. Certain combos require bees to be gifted or mutated, though hive combos aren't gifted specific, meaning hive combos that don't need gifted bees can still be obtained using gifted bees. A bee cannot be in more than one hive combo at once. There are currently 204 hive combos.
 
 Combos will only provide their buffs while active, so removing a combo will remove its hive bonus.
 
-Certain combos have shapes that match certain runes that spawn in Sunflower Field, Rose Field, and Bamboo Field. If the player has a combo that matches shape with the rune, the rune will be available to activate an anomaly.
+Previously formed combos will stay until a bee within it changes, meaning that forming a new possible combo where one of the bees overlaps in the previous combo will not result in a new combo forming.
 
-Combos cannot overlap. This means one bee cannot be reused for multiple combos. This means that bees part of an already active hive combo cannot form a different hive combo until the previous hive combo is broken.
+Certain combos have shapes that match certain runes that spawn in Sunflower Field, Rose Field, and Bamboo Field. If the player has a combo that matches shape with the rune, the rune will be available to activate an anomaly. Certain quests and other things around the map will give Rune Shards. When standing in one of the fields above, using a rune shard will spawn the anomaly associated with the field.
 
 | Name | Image | Bees Required | Mutation | Discovery Reward | Hive Bonus |
 | --- | --- | --- | --- | --- | --- |
@@ -88,7 +88,7 @@ Combos cannot overlap. This means one bee cannot be reused for multiple combos. 
 | Bumble Buddies | [Bumble Buddies] | Bumble Bee / Basic Bee / Bumble Bee | No | 3 Pink Balloons | +10% Capacity |
 | Furry Frenzy | [Furry Frenzy] | Fuzzy Bee / Bear Bee / Lion Bee | No | 1 Bloom Shaker | +20% chance for Buzz Bomb to lob Buzz Bomb |
 | Frisbee Team | [Frisbee Team] | Bucko Bee / Commander Bee / Puppy Bee | No | 1 Atomic Treat | +20% chance for Blue Boost to lob Buzz Bomb |
-| Sensei's Speed | [Sensei s Speed] | 2 Brave Bees / Ninja Bee | No | 5 Stingers | +100% Brave Bee Attack Speed / +25% Brave Bee Movespeed / +2 Brave Bee Attack |
+| Sensei's Speed | [Sensei's Speed] | 2 Brave Bees / Ninja Bee | No | 5 Stingers | +100% Brave Bee Attack Speed / +25% Brave Bee Movespeed / +2 Brave Bee Attack |
 | Nectar Of The Gods | [Nectar Of The Gods] | 2 Gifted Shy Bees / Gifted Fuzzy Bee | Convert Amount | 1 Nectar Shower Vial | +5% Nectar |
 | Blue Team Go! | [Blue Team Go!] | Bucko Bee / Bumble Bee / Cool Bee | No | 3 Blue Extracts | +15% Blue Pollen |
 | Forest Fire | [Forest Fire] | Demon Bee / Bear Bee / Fire Bee | No | 3 Hard Waxes | Bear Morphs grant +25% Unique Instant Conversion / Bear Morph grants +25% Flame Pollen |
@@ -105,24 +105,24 @@ Combos cannot overlap. This means one bee cannot be reused for multiple combos. 
 | Buzz Buds | [Buzz Buds] | Shy Bee / Demo Bee / Shocked Bee | No | 1 Bloom Shaker | Blooms lob Buzz Bomb+ |
 | The Kindlers | [The Kindlers] | Gifted Shy Bee / Gifted Fire Bee / Gifted Carpenter Bee | Gather Amount | 3 Red Balloons | Catching a Bloom Petal has a 50% chance to spawn a Flame on the field |
 | Honey Fountain | [Honey Fountain] | Honey Bee / Stubborn Bee / Carpenter Bee | No | 3 Oils | Honey Marks lob Honey Gift when first activated |
-| Timmy's Wish | [Timmy s Wish] | 3 Gifted Lion Bees | No | 1 Star Jelly | Lion Bees have a 10% chance to spawn a Shooting Star when gathering |
+| Timmy's Wish | [Timmy's Wish] | 3 Gifted Lion Bees | No | 1 Star Jelly | Lion Bees have a 10% chance to spawn a Shooting Star when gathering |
 | Pre-Workout | [Pre-Workout] | Lion Bee / Rage Bee / Fuzzy Bee | Attack | 1 Invigorating Vial | +5% Invigorating Nectar |
 | Feel The Force | [Feel The Force] | Ninja Bee / Bomber Bee / Lion Bee | Gather Amount | 5 Micro-Converters | +25% Bomb Pollen / +25% Unique Instant Bomb Conversion |
 | Natural Disaster | [Natural Disaster] | Windy Bee / Demon Bee / Demo Bee | No | 5 Stingers | Tornado lobs Buzz Bombs+ |
 | Fleeting Focus | [Fleeting Focus] | Hasty Bee / Looker Bee / Baby Bee | Ability Rate | 5 Whirligigs | +2 Max Focus Stacks / x0.5 Focus Duration |
 | Liquid Gold | [Liquid Gold] | Gifted Honey Bee / Gifted Tadpole Bee / Gifted Diamond Bee | No | 2 Oils | +1 Lob Field Boundary Bounce / Golden Bubbles lob Honey Gift |
 | Knock On Wood | [Knock On Wood] | Basic Bee / Commander Bee / Carpenter Bee | No | 10 Coconuts | +10% Bomb Pollen / Catching a Coconut lobs a Buzz Bomb+ |
-| Cool Catchers | [Cool Catchers] | Frosty Bee / Cool Bee / Puppy Bee | No | 3 Jelly Beans | +1 Lob Bounce / +10% Lob Size / +10% Lob Speed |
+| Cool Catchers | [Cool Catchers] | Frosty Bee / Cool Bee / Puppy Bee | No | 3 Jelly Beans | +1 Lob Bounce / +10% Lob Size / -10% Lob Speed |
 | Mythic Trio | [Mythic Trio] | Tadpole Bee / Vector Bee / Spicy Bee | No | 1 Super Smoothie | +5% Mythic Bee Pollen |
 | Molotovers | [Molotovers] | Rascal Bee / Demo Bee / Demon Bee | No | 1 Loaded Dice | +20% chance for Red Bomb to lob Red Bomb |
 | Explosively Cool | [Explosively Cool] | Cool Bee / Bomber Bee | No | 2 Blue Extracts | +10% chance for Blue Boost to lob Buzz Bomb |
 | Chubby Cheeks | [Chubby Cheeks] | 3 Gifted Bumble Bees | No | 2 Blue Extracts | +25% Capacity |
 | Microboosters | [Microboosters] | Cool Bee / Basic Bee / Rad Bee | No | 3 Field Dice | +5% Pollen |
 | Unexpected Surprise | [Unexpected Surprise] | Gifted Shy Bee / Buoyant Bee / Gifted Shocked Bee | Critical Chance | 1 White Balloon | +20% Capacity / Bombs have a 0.5% chance to lob Inspire |
-| Red Team Go! | [Red Team Go!] | Rad Bee / Rascal Bee / Riley Bee | No | 3 Blue Extracts | +15% Red Pollen |
+| Red Team Go! | [Red Team Go!] | Rad Bee / Rascal Bee / Riley Bee | No | 3 Red Extracts | +15% Red Pollen |
 | The Undyed | [The Undyed] | Hasty Bee / Brave Bee / Bomber Bee | No | 5 Gumdrops | +10% White Pollen |
-| Melting Malice | [Melting Malice] | 3 Gifted Demon Bees | No | 3 Hard Waxes | +20 Unique Instant Conversion |
-| Sip Of Life | [Sip Of Life] | 2 Gifted Shy Bees / Gifted Gummy Bee | Gather Amount | 1 Ticket Planter | +5 Honey Per Goo / Bees have a 10% chance to lob Inspire while sipping from Planters |
+| Melting Malice | [Melting Malice] | 3 Gifted Demon Bees | No | 3 Hard Waxes | +20% Unique Instant Conversion |
+| Sip Of Life | [Sip Of Life] | 2 Gifted Shy Bees / Gifted Gummy Bee | Gather Amount | 1 Ticket Planter | +5% Honey Per Goo / Bees have a 10% chance to lob Inspire while sipping from Planters |
 | Better Off Alone | [Better Off Alone] | Gifted Diamond Bee / Gifted Lion Bee / Gifted Demon Bee | No | 1 Star Jelly | +5% Pollen / +5% Red Pollen / +5% White Pollen / +5% Blue Pollen / +5% Capacity / +5% Convert Rate / +5% Convert Rate At Hive / +5% Honey At Hive / +5% Honey From Tokens / +5% Unique Instant Conversion |
 | Super Rangers | [Super Rangers] | Gifted Crimson Bee / Gifted Photon Bee / Gifted Cobalt Bee | No | 1 Super Smoothie | Photon Bee learns Colorless Pulse / Colorless Pulse lobs Red and Blue Pulse / +25% Instant Pulse Conversion |
 | Boosted Bombs | [Boosted Bombs] | Bucko Bee / Demo Bee / Riley Bee | Ability Rate | 3 Smooth Dice | +10% Bomb Pollen / Buzz Bombs have a 25-75% chance to lob Red or Blue Boost at random. Chance scales with bee lvl. |
@@ -177,24 +177,24 @@ Combos cannot overlap. This means one bee cannot be reused for multiple combos. 
 | Pyronado | [Pyronado] | Fire Bee / Windy Bee / Demon Bee / Spicy Bee | No | 1 Atomic Treat | Flames hit by Tornado lob Red Bombs |
 | Little Legion | [Little Legion] | Hasty Bee / Brave Bee / Stubborn Bee / Bomber Bee | No | 5 Stingers | +1 Bee Attack |
 | Bet It All On Boosts | [Bet It All On Boosts] | Gifted Honey / Gifted Hasty Bee / Gifted Riley Bee / Gifted Bucko Bee | Ability Rate | 1 Atomic Treat | +3 Max Color Boost Stacks / x0.5 Color Boost Duration |
-| Distraction | [Distraction] | Looker, Demo, Demo, Looker |  |  |  |
-| Demo Derby | [Demo Derby] | Hasty, Demo, Demo, Hasty |  |  |  |
-| The Non-Chalanters | [The Non-Chalanters] | Cool, Cool, Cool, Bucko |  |  |  |
-| Sillies | [Sillies] | Rascal, Basic, Bubble, Bumble |  |  |  |
-| The Radicals | [The Radicals] | Rad, Rad, Rad, Riley |  |  |  |
-| Hot Potato | [Hot Potato] | Fire, Demon, Demon, Fuzzy |  |  | Popping Fuzz Bombs lob Inferno (up to 10 Fire Bees summoned by this at a time) |
-| Buzzble Buddies | [Buzzble Buddies] | Bubble, Demo, Demo, Bubble |  |  | Bubbles have a 5% chance to lob Buzz Bomb+ |
-| Bounce Brigade | [Bounce Brigade] | Demo, Buoyant, Precise, Bomber | No | 5 Jelly Beans | +2 Lob Bounces / +20% Lob Pollen |
-| Brave Bomber | [Brave Bomber] | Brave, Demo, Demo, Brave |  |  | Brave Bee lobs Buzz Bomb+ when Gathering |
-| Detonation Marks | [Detonation Marks] | Carpenter, Honey, Bomber, Demo | No | 5 Micro-Converters | Marks lob Buzz Bomb when first activated |
-| Frog's Farewell | [Frog s Farewell] | Bomber, Tadpole, Tadpole, Tadpole |  |  | +10% Bubble Pollen / +10% Bomb Pollen / Frogs lob Blue Bomb+ when they despawn / Gifted Frogs have a 5% chance to lob Inspire when they despawn |
-| Colors Of The World Unite | [Colors Of The World Unite] | Lion, Crimson, Cobalt, Demo |  |  | Red and Blue Pulse each lob a Colorless Pulse / +25% Pulse Pollen / +25% Instant Pulse Conversion |
-| Tis The Season | [Tis The Season] | Festive, Frosty, Frosty, Frosty |  | 10 Snowflakes | [Hive Bonus] Festive Gift lobs Snowflakes / (during Beesmas Only) |
-| Teddy Toss | [Teddy Toss] | Bear, Shy, Baby, Exhausted |  |  |  |
-| Unbelievable Bloat | [Unbelievable Bloat] | Bumble, Shocked, Shocked, Bumble |  |  |  |
-| Courage | [Courage] | Brave, Brave, Brave, Brave |  |  |  |
-| Lucky Stars | [Lucky Stars] | Baby, Diamond, Honey, Festive |  |  |  |
-| Tenuous Collaboration | [Tenuous Collaboration] | Rad, Bucko, Riley, Cool |  |  |  |
+| Distraction | [Distraction] | 2 Looker Bees / 2 Demo Bees | No | 5 Field Dice | Focus lobs Buzz Bomb |
+| Demo Derby | [Demo Derby] | 2 Hasty Bees / 2 Demo Bees | No | 5 Field Dice | Haste lobs Buzz Bomb |
+| The Non-Chalanters | [The Non-Chalanters] | 3 Cool Bees / Bucko Bee | No | 3 Blue Extracts | +1 Max Blue Boost Stacks |
+| Sillies | [Sillies] | Rascal Bee / Basic Bee / Bubble Bee / Bumble Bee | No | 5 Jelly Beans | +25% Capacity |
+| The Radicals | [The Radicals] | 3 Rad Bees / Riley Bee | No | 3 Red Extracts | +1 Max Red Boost Stacks |
+| Hot Potato | [Hot Potato] | Gifted Fire Bee / 2 Gifted Demon Bees / Gifted Fuzzy Bee | No | 3 Red Extracts | Fuzz Bombs lob Inferno |
+| Buzzble Buddies | [Buzzble Buddies] | 2 Bubble Bees / 2 Demo Bees | No | 5 Field Dice | Bubbles have a 5% chance to lob Buzz Bomb+ |
+| Bounce Brigade | [Bounce Brigade] | Demo Bee / Buoyant Bee / Precise Bee / Bomber Bee | No | 5 Jelly Beans | +2 Lob Bounces / +20% Lob Pollen |
+| Brave Bomber | [Brave Bomber] | 2 Brave Bees / 2 Demo Bees | No | 5 Field Dice | Brave Bee lobs Buzz Bomb+ when Gathering |
+| Detonation Marks | [Detonation Marks] | Carpenter Bee / Honey Bee / Bomber Bee / Demo Bee | No | 5 Micro-Converters | Marks lob Buzz Bomb when first activated |
+| Frog's Farewell | [Frog's Farewell] | Bomber Bee / 3 Tadpole Bees | Gather Amount | 1 Swirled Wax | +10% Bubble Pollen / +10% Bomb Pollen / Frogs lob Blue Bomb+ when they despawn / Gifted Frogs have a 5% chance to lob Inspire when they despawn |
+| Colors Of The World Unite | [Colors Of The World Unite] | Lion Bee / Crimson Bee / Cobalt Bee / Demo Bee | No | 1 Super Smoothie | Red and Blue Pulse each lob a Colorless Pulse / +25% Pulse Pollen / +25% Instant Pulse Conversion |
+| Tis The Season | [Tis The Season] | Gifted Festive Bee / 3 Gifted Frosty Bees | No | 10 Snowflakes | Festive Gift lobs Snowflakes (during Beesmas Only) |
+| Teddy Toss | [Teddy Toss] | Gifted Bear Bee / Gifted Shy Bee / Gifted Baby Bee / Gifted Exhausted Bee | No | 10 Jelly Beans | Bear Morph lobs Inspire |
+| Unbelievable Bloat | [Unbelievable Bloat] | 2 Bumble Bees / 2 Shocked Bees | No | 3 Pink Balloons | +20% Capacity |
+| Courage | [Courage] | 4 Brave Bees | No | 5 Stingers | +4 Brave Bee Attack |
+| Lucky Stars | [Lucky Stars] | Gifted Baby Bee / Gifted Diamond Bee / Gifted Honey Bee / Gifted Festive Bee | No | 1 Star Jelly | +10% Loot Luck |
+| Tenuous Collaboration | [Tenuous Collaboration] | Rad Bee / Bucko Bee / Riley Bee / Cool Bee | No | 1 Purple Potion | Color Boosts grant +1% Pollen per stack / x0.75 Color Boost Duration |
 | Instant Gratification | [Instant Gratification] | Gifted Precise Bee / Gifted Honey Bee / Gifted Demon Bee / Gifted Vector Bee | Instant Conversion | 1 Caustic Wax | +10% White Pollen / +10% Unique Instant Conversion / +10% Honey From Instant Conversion |
 | I Want My Honey And I Want It Now | [I Want My Honey And I Want It Now] | Gifted Diamond Bee / Gifted Honey Bee / Gifted Gummy Bee / Gifted Stubborn Bee | Convert Rate | 3 Enzymes | 10% Honey From Tokens / x1.2 Convert Rate |
 | Bubblegum Grenades | [Bubblegum Grenades] | Gummy Bee / Bubble Bee / Demo Bee / Gifted Stubborn Bee | No | 1 Glue | +5% Honey Per Goo / Bubbles popped over Goo are empowered. They consume the Goo to collect more pollen, lob a Buzz Bomb+, and deal damage to nearby enemies. |
@@ -206,7 +206,7 @@ Combos cannot overlap. This means one bee cannot be reused for multiple combos. 
 | Basic Squad | [Basic Squad] | 5 Basic Bees | No | 1 Star Jelly | +20% Basic Bee Pollen |
 | Epic Winners | [Epic Winners] | Gifted Frosty Bee / Gifted Commander Bee / Gifted Honey Bee / Gifted Exhausted Bee / Gifted Rage Bee | No | 1 Star Jelly | Epic Bees have a 5% chance to lob Inspire when gathering |
 | Fighter Jet | [Fighter Jet] | 2 Gifted Vector Bees / Gifted Precise Bee / Gifted Carpenter Bee / Gifted Commander Bee | Movespeed | 1 White Balloon | +10% White Pollen / +10% White Field Capacity / + 10% Unique Instant Conversion / Triangulates lob Buzz Bomb+ |
-| Leader's Wish | [Leader s Wish] | Gifted Carpenter Bee / Gifted Bucko Bee / Gifted Commander Bee / Gifted Riley Bee / Gifted Lion Bee | No | 3 Glues | x1.2 Tool Pollen / Every 40th Collector Swing spawns a Shooting Star |
+| Leader's Wish | [Leader's Wish] | Gifted Carpenter Bee / Gifted Bucko Bee / Gifted Commander Bee / Gifted Riley Bee / Gifted Lion Bee | No | 3 Glues | x1.2 Tool Pollen / Every 40th Collector Swing spawns a Shooting Star |
 | Rock Star | [Rock Star] | Gifted Vector Bee / Gifted Spicy Bee / 3 Gifted Music Bees | Critical Chance | 1 Star Jelly | Melody grants +25% Super-Crit Power / Melody has a 50% chance to spawn a Shooting Star |
 | Walk On The Wild Side | [Walk On The Wild Side] | Gifted Spicy Bee / Gifted Lion Bee / Gifted Vicious Bee / Gifted Ninja Bee / Gifted Music Bee | No | 1 Caustic Wax | x1.2 Capacity / Haste grants x1.05 Pollen per Stack / x0.5 Haste Duration |
 | Flower Power | [Flower Power] | 2 Gifted Fuzzy Bees / 2 Gifted Shy Bees / Gifted Baby Bee | No | 3 Bloom Shakers | Blooms may summon a Shooting Star. Chance increases with Bloom Level. |
@@ -224,10 +224,16 @@ An attempt to overlap hive combos. Note that only the original existing combo re
 
 Another attempt to overlap combos. Carpenter, along with Honey and Stubborn, should activate "Honey Fountain". However, the preexisting "Honey Buds" combo blocks it.
 
+A hive concept in which every bee makes part of a hive combo.
+
 ## Trivia
 
-- The "Viscous Bee" hive combo is a play on the aforementioned latter name (Vicious Bee).
-- The "Getting Revenge" hive combo is a reference to a video created by silk.bss where Vector Bee and Precise Bee get revenge on Bucko Bee after they get kicked out of the Blue HQ.
+- The "Viscous Bee" hive combo is a play on the proximity of the spelling for "vicious" and "viscous".
+- The "Getting Revenge" hive combo is a reference to a video created by silk.bss where Vector Bee and Precise Bee get revenge on Bucko Bee after having been kicked out of the Blue HQ.
 - The "Basic Squad" hive combo is currently the only hive combo in the game where it requires you to get 5 of the same exact bee.
 - The "Squad" combos (including "Epic Winners") are the only hive combos to give a Star Jelly while having 5 of the same exact bee rarities.
 - The "Better Off Alone" combo is the combo that has the most bonuses.
+- The "Hot Potato" hive combo does not work on other player's fuzz bombs. Only your hive's fuzz bombs lob inferno.
+- The "Yellow Magic Orchestra" hive combo is a reference to the japanese electronic music band of the same name.
+- "The Main Event", "Myth-O-Logy", and the "True Blue" hive combo are the only hive combos that require six bees.
+  - Additionally, the "The Main Event", and "Myth-O-Logy" hive combo are the only hive combos that require all six bees to be the same rarity/type.

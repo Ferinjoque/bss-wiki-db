@@ -7,7 +7,7 @@
 [[File:GumdropsLandField.png|thumb|Gumdrops falling in a field.]]Placing '''gumdrops''' in a hotbar slot triggers an ON/OFF switch to appear beneath it. Toggling the switch allows the player to use gumdrops automatically every two seconds. The switch can be turned off by manually using gumdrops in any way.
 
 ==Ways to Obtain==
-* Crafting via [[Blender]] for:
+* Crafting at the [[Blender]] for:
 ** {{Cost|Blueberry|3}}
 ** {{Cost|Strawberry|3}}
 ** {{Cost|Pineapple|3}}
@@ -17,7 +17,7 @@
 *As a {{Cost|Cub Buddy|||1}} gift in increments of 1 or 5.
 *As a possible reward for participating in the [[Stick Bug Challenge]]. The number of {{Cost|Gumdrops}} rewarded increases with score.
 *Collecting tokens from the [[Star Amulet|Supreme Star Amulet]] passive, "Gummy Star".
-*There is a token worth {{Cost|Gumdrops|5}} in a block near the Ant Gate, it is most likely the gumdrop token left behind from the Gummy Invasion event in 2018.
+*There is a token worth {{Cost|Gumdrops|5}} in a block near the Ant Gate, most likely left behind from the Gummy Invasion event in 2018.
 *Redeeming certain valid [[codes]]:
 **BeesBuzz123 (Gives {{Cost|Gumdrops|10}} + other stuff).
 **15MMembers (Gives {{Cost|Gumdrops|15}} + other stuff).

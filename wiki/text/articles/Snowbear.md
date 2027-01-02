@@ -79,15 +79,15 @@ Guaranteed drops per kill of specific levels:
 | --- | --- |
 | 3 Soft Waxes | 3 |
 | 3 Ant Passes | 4 |
-| TBA | 5 |
-| TBA | 7 |
-| TBA | 10 |
-| TBA | 11 |
-| TBA | 13 |
-| TBA | 15 |
-| TBA | 17 |
-| TBA | 18 |
-| TBA | 20 |
+| 3 Hard Waxes | 5 |
+| 1 Thumbtack | 7 |
+| 1 Invigorating Vial | 10 |
+| 1 Robo Pass | 11 |
+| 3 Swirled Waxes | 13 |
+| 1 Icicles | 15 |
+| 3 Caustic Waxes | 17 |
+| 1 Robo Pass | 18 |
+| 1 Snow Tiara | 20 |
 
 **2025**
 

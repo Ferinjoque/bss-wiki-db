@@ -8,7 +8,7 @@ The tab also lists many of the player's active stat values, though not all of th
 === Convert Amount ===
 Boosts the base conversion of your bees before multipliers by a certain amount.<br>
 Example: A [[Basic Bee]] with 20 Convert Amount will convert {{Cost|Honey|100||0}} in 4 seconds instead of {{Cost|Honey|80||0}} in 4 seconds.<br>
-It can be boosted with [[amulet]]s, the [[B.B.M. Mask]], the [[Honey Mask]] and certain [[:Category:Belts|belts]]. This stat was formerly named 'Conversion Amount' until it was changed in the [[Updates#2019-12-23|Beesmas 2019 update]].
+It can be boosted with [[Mutation|mutations]], [[amulet]]s, the [[B.B.M. Mask]], the [[Honey Mask]] and certain [[:Category:Belts|belts]]. This stat was formerly named 'Conversion Amount' until it was changed in the [[Updates#2019-12-23|Beesmas 2019 update]].
 
 ===Convert Rate ===
 Boosts your bees conversion by the following percentage.<br>
@@ -225,8 +225,8 @@ The '''Auto-Jelly Settings''' can be found at the bottom of the System Page. The
 *Until Legendary: Jellies will auto roll until you get a [[Bees/Legendary|Legendary]] or [[Bees/Mythic|Mythic]] Bee.
 *Until Mythic: Jellies will auto roll until you get a Mythic Bee.
 *Until Bee Type: If enabled, jellies will auto roll until the target bee type. There is also a setting to stop if a higher rarity is rolled. 
-*Require Gifted: Jellies will auto roll until you get a [[Gifted Bee|Gifted]] or Mythic Bee.
-*Require Mutation: Jellies will auto roll until you get a [[mutation|Mutated]] or Mythic Bee.
+*Require Gifted: Jellies will auto roll until you get a [[Gifted Bee|Gifted]] Bee only.
+*Require Mutation: Jellies will auto roll until you get a [[mutation|Mutated]] Bee or [[Bees/Mythic|Mythic]] Bee.
 Multiple options can be turned on at a time, whilst also making the auto jelly stop on the combined requirement.<br>
 Example: When the Legendary and Gifted options are turned on, the jellies will auto roll until you get a Gifted Legendary Bee. When the Legendary, Gifted, and Mutation options are turned on, the jellies will auto roll until you get a Gifted Legendary Bee with a Mutation.
 

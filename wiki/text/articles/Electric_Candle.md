@@ -1,6 +1,3 @@
-| [7-Pronged Cog] | This piece of content is unobtainable or inaccessible. / This content can no longer be obtained or accessed but still exists in the game. This content may still be subject to updates, so feel free to edit below. |
-| --- | --- |
-
 Electric Candle
 
 [Electric Candle]
@@ -480,7 +477,9 @@ Note that this stat may be displayed as its rounded value in-game. It is not rou
 
 ## Ways to Obtain
 
-There are currently no ways to obtain an Electric Candle without trading.
+- Can be obtained from Trading.
+- As a reward for completing Gifted Riley Bee's Honeyday Candles quest.
+- As a rare drop from Stockings
 
 ### Outdated Ways
 

@@ -28,11 +28,12 @@ You must claim a hive to use a Whirligig
 - As a Stack Reward for adding certain stickers to the Sticker Stack:
   - The Launching Rocket rewards 10 whirligigs.
   - The Simple Mountain rewards 10 whirligigs.
+- As a drop from Robo Party mobs.
+- As a drop from Escaped Ants.
 
 ### Outdated Ways
 
 - As a reward from finishing your own Robo Party.
-- As a drop from Robo Party mobs.
 - As a reward from certain quests.
   - Bee Bear's 3rd quest in Beesmas 2025 gave 5 whirligigs and other items.
   - Bee Bear's 3rd quest in Summer Beesmas 2024 gave 3 whirligigs and other items.

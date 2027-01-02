@@ -1,4 +1,3 @@
-{{Unobtainable}}
 {{Beequip}}
 The {{Color|Festive Wreath}} is a [[Bond|level]] 10 [[:Category:Beesmas|Beesmas]] [[beequip]]. It has an equip limit of one. It has a red color requirement. It can only be equipped to [[Festive Bee]].
 __TOC__

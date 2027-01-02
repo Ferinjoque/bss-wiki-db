@@ -11,7 +11,9 @@ Stingers are an inventory item added in the 2018-09-10 update. When used, it wil
 ## Ways to Obtain
 
 - Defeating Rogue Vicious Bee always grants stingers. The number of stingers dropped depends on the Rogue Vicious Bee's level, and whether it is gifted or not.
-- A rare drop from a Rage Aphid, Armored Aphid, scorpion, or spider.
+- As a drop from Brambles.
+- As a reward from Rosebud Brambles Anomaly.
+- As a rare drop from a Rage Aphid, Armored Aphid, scorpion, or spider.
 - As a Stack Reward for adding certain Stickers to the Sticker Stack:
   - Flying Brave Bee rewards 3 Stingers.
   - Walking Stick Nymph rewards 3 Stingers.
@@ -25,7 +27,8 @@ Stingers are an inventory item added in the 2018-09-10 update. When used, it wil
   - 12 captures gives 3 Stingers and other items.
   - 30 captures gives 10 Stingers and other items.
   - 40 captures gives 10 Stingers and other items.
-- Buying one for 10 tickets in the Stinger Shop.
+- Buying one for 10 Tickets in the Stinger Shop.
+  - Owning a Vicious Bee reduces the cost to 8 Tickets (7 if gifted).
 - A rare drop from leaves in the Cactus Field.
 - Shivering certain badges in the Wind Shrine by donating certain items (Battle, Clover, Spider, Cactus, and Rose badge rewards Stinger + other stuff).
 - Completing certain quests (Black Bear, Gifted Riley Bee, and Spirit Bear).

@@ -101,31 +101,31 @@ Guaranteed drops per kill of specific levels:
 {{!}}{{Cost|Ant Pass|3}}
 {{!}}4
 {{!}}-
-{{!}}TBA
+{{!}}{{Cost|Hard Wax|3}}<br>
 {{!}}5
 {{!}}-
-{{!}}TBA
+{{!}}{{Cost|Thumbtack|1}}
 {{!}}7
 {{!}}-
-{{!}}TBA
+{{!}}{{Cost|Invigorating Vial|1}}
 {{!}}10
 {{!}}-
-{{!}}TBA
+{{!}}{{Cost|Robo Pass|1}}
 {{!}}11
 {{!}}-
-{{!}}TBA
+{{!}}{{Cost|Swirled Wax|3}}
 {{!}}13
 {{!}}-
-{{!}}TBA
+{{!}}{{Cost|Icicles|1}}
 {{!}}15
 {{!}}-
-{{!}}TBA
+{{!}}{{Cost|Caustic Wax|3}}
 {{!}}17
 {{!}}-
-{{!}}TBA
+{{!}}{{Cost|Robo Pass|1}}
 {{!}}18
 {{!}}-
-{{!}}TBA
+{{!}}{{Cost|Snow Tiara|1}}
 {{!}}20
 {{!}}}
 |2025|{{{!}} class{{=}}"article-table"

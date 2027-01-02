@@ -352,7 +352,7 @@ Upon maxing out with all 2000 Drives, Digital Bee gains +10 [[Stats#Speed|Movesp
 {{Clear}}
 
 === Stinger Seeker ===
-'''Stinger Seeker''' is a passive ability exclusive to [[Vicious Bee]]. {{Cost|Stinger}} purchased in the [[Stinger Shop]] will have their price reduced by 2 (3 if gifted). Additionally, it increases the stingers received from defeating brambles and from the rosebud by approximately 50% (100% if gifted).
+'''Stinger Seeker''' is a passive ability exclusive to [[Vicious Bee]]. {{Cost|Stinger}} purchased in the [[Stinger Shop]] will have their price reduced by 2 (3 if gifted). Additionally, it increases the stingers received from defeating Rogue Vicious Bees, defeating brambles, and from the rosebud by approximately 50% (100% if gifted).
 <br>{{Clear}}
 
 == Other Passives ==

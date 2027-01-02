@@ -11,7 +11,7 @@ A {{Color|Bloom Shaker}} is an [[:Category:Inventory|inventory item]] added in t
 ** Completing [[Gifted Bucko Bee|Bucko Bee]]'s "Petals" quest rewards {{Cost|Bloom Shaker|1|4=1}} and other items.
 ** Completing [[Gifted Riley Bee|Riley Bee]]'s "Petals" quest rewards {{Cost|Bloom Shaker|1|4=1}} and other items.
 ** Completing Dapper Bear's 16th quest rewards {{Cost|Bloom Shaker|1|4=1}} and other items.
-* There is a {{Cost|Bloom Shaker|||1}} token on top of the [[Dapper Bear's Shop]].
+* There is a {{Cost|Bloom Shaker|||1}} token on top on [[Dapper Bear's Shop]].
 * As a rare reward from [[Anomaly|Anomalies]].
 ===Outdated Ways===
 {| class="mw-collapsible mw-collapsed article-table"

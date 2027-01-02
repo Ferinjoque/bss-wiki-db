@@ -6,7 +6,7 @@ This article is a stub.
 
 You can help Bee Swarm Simulator Wiki by expanding or improving existing text.
 
-Sunflower Beams are the Anomalies that spawns in the Sunflower Field. It can be activated through Runes on the wall leading up to the Red HQ and the Rose Field. Collecting pollen within the white beam helps level up the beams and grant more rewards. The red beams move randomly and target players the step in their area. Affected players take damage. Staring at rank 12, the sunflower closest to the 3 gift box will begin shooting a high damage, slow moving, concentrated laser.
+Sunflower Beams are the Anomalies that spawns in the Sunflower Field. It can be activated through Runes on the wall leading up to the Red HQ and the Rose Field. Collecting pollen within the white beam helps level up the beams and grant more rewards. The red beams move randomly and target players the step in their area. Affected players take damage. Starting at rank 12, the sunflower closest to the 3 gift box will begin shooting a high damage, slow moving, concentrated laser.
 
 ## Moves and Mechanics
 
@@ -39,6 +39,8 @@ Swirled Wax (Very Rare)
 
 Ticket Vouchers (Extremely Rare)
 
+Star Eggs (Nearly Impossible)
+
 ## Rank rewards
 
 After obtaining Hive Combo Hotshot, a Ranked mode is unlocked available for the player who unlocked it. It increases every completion. These are the rewards of each rank.
@@ -51,8 +53,20 @@ After obtaining Hive Combo Hotshot, a Ranked mode is unlocked available for the 
 | 4 | 1 Slot-Swapper, 1 Oil, 1 Magic Bean |
 | 5 | 1 Slot-Swapper, 1 Oil, 1 Silver Egg |
 
-## Gallery
+## Audio
 
-The first 3 Sunflower Beams
+SB BurnSizzle.ogg
 
-The fourth Sunflower Beam.
+SB ChargeUp.ogg
+
+SB ImpactBoom.ogg
+
+SB LaserBlast.ogg
+
+SB LaserLoop.ogg
+
+SB LightOn.ogg
+
+SB WarmHumLoop.ogg
+
+SB WarningBlip.ogg

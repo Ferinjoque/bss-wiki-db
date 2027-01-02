@@ -7,6 +7,7 @@
   - Returning items: Snowflakes, Gingerbread Bears, Ornaments, and Presents! Presents can be collected, which can be given to NPCs in exchange for their ornament, which they can view on the Beesmas Tree.
   - Returning shop: Bee Bear's Catalog
     - When the Catalog is opened, a mini Bee Bear now follows your mouse around wherever you click.
+  - Removed Bubble Bee Man for unknown reasons.
 - New feature: Hive Combos!
   - 204 Hive Combos have been added. They are activated by putting specific bees in a pre-set configurations and grant hive bonuses.
   - Some Hive Combos also have an exclusive ability: Lobbing. When a bee lobs an ability, it turns into a sphere with the ability's icon on it and is thrown away from the bee. You must catch it before it touchdes the ground to activate its ability.

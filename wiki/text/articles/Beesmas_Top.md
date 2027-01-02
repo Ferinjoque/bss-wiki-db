@@ -1,6 +1,3 @@
-| [7-Pronged Cog] | This piece of content is unobtainable or inaccessible. / This content can no longer be obtained or accessed but still exists in the game. This content may still be subject to updates, so feel free to edit below. |
-| --- | --- |
-
 Beesmas Top
 
 [Beesmas Top]
@@ -465,14 +462,11 @@ Show/hide tables
 
 ## Ways to Obtain
 
-There are currently no ways to obtain a Beesmas Top without trading.
-
-### Outdated Ways
-
-- As a reward from the Sky Blue Gift Box.
-- As a reward from the Playful Gift Box.
-- As a drop from the Stockings.
-- As a rare drop from a Mantis.
+- As a reward from the Sky Blue Gift Box
+- As a reward from the Playful Gift Box
+- As a drop from the Stockings
+- As a rare drop from a Mantis
+- Trading
 
 ## Gallery
 

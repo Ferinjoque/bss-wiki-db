@@ -84,7 +84,7 @@ The maximum level a bee can achieve is 25. It is generally difficult to reach le
 | Level | Bond required for level | Honey cost for level (assuming each Treat is priced at 10K honey) | Honey cost for level (assuming each Treat is priced at 10K honey) | Honey cost for level (assuming each Treat is priced at 10K honey) | Honey cost for level (assuming each Treat is priced at 10K honey) | Honey cost for level (assuming each Treat is priced at 10K honey) | Honey cost for level (assuming each Treat is priced at 10K honey) | Honey cost for level (assuming each Treat is priced at 10K honey) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Level | Bond required for level | Base | With Moon Amulet Max (+10% BFT) | With Gifted Puppy Bee (+20% BFT) | Both (+30% BFT) | Base cost for 50 bees | Cost for 50 bees with Gifted Puppy Bee (+20% BFT) | Cost for 50 bees with Both (+30% BFT) |
-| 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 1 | 0 | 0 | 0 | 0 | 0 |  | 0 | 0 |
 | 2 | 10 | 10K | 9.09K | 8.33K | 7.69K | 500K | 416.7K | 384.6K |
 | 3 | 40 | 40K | 36.4K | 33.3K | 30.8K | 2M | 1.667M | 1.538M |
 | 4 | 200 | 200K | 182K | 167K | 154K | 10M | 8.333M | 7.692M |

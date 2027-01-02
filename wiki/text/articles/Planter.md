@@ -25,7 +25,7 @@ Planters drop items and nectars upon harvesting, the quality and amount of items
 | Ticket | Planters can sometimes drop tickets, the quantity of the tickets depend on the type of the Planter. / The Ticket Planter exclusively drops tickets as a bonus drop, ranging between 10 and 150. |
 | Gumdrops | The Candy Planter drops Gumdrops as a bonus drop. / Placing the Candy Planter in Blue Flower Field, Strawberry Field, or Pineapple Patch makes it drop more gumdrops. / Planters in Stump Field can drop Gumdrops. / The Planter Of Plenty drops Gumdrops as a bonus drop and has a rare chance to drop 100 gumdrops. |
 | Coconut | Planters in the 35 Bee Zone can drop Coconuts. |
-| Micro-Converter | Planting the Blue Clay Planter in the Spider Field guarantees at least 10 Micro-Converters. / The Planter Of Plenty drops Micro-Converters as a bonus drop. |
+| Micro-Converter | Planting the Blue Clay Planter in the Spider Field guarantees at least 10 Micro-Converters (unknown cooldown). / The Planter Of Plenty drops Micro-Converters as a bonus drop. |
 | Stinger | Fully growing the Red Clay Planter in the Clover Field, Spider Field and Cactus Field consecutively rewards 10 stingers (2 weeks cooldown). / Planters grown in the Cactus Field and Rose Field have a chance to drop stingers. / The Heat-Treated Planter drops 10 Stingers when fully grown in Cactus Field. |
 | Whirligig | Planters in the Pine Tree Forest can drop whirligigs. |
 | Field Dice | The Tacky Planter and Petal Planter drop Field Dice as bonus drop. |

@@ -311,7 +311,6 @@ Onett starting the Stick Bug Challenge 7 minutes before Beesmas 2021 ended.
   - Even when the player beginning the quest "Dancing With Stick Bug" has completed Stick Bug's Beesmas Quest, Festive Nymphs will not spawn.
 - The second in-game message that played before the first Stick Bug Challenge was "Stick Bug will spawn in the Sunflower Field. Work together to defeat him and level him up. The higher the level, the better the rewards."
 - If players join a server that has already started the challenge, the stat file will say Stick Bug is level 1, but when Stick Bug is defeated again, the level in the stat file will return to normal.
-- Giving Stick Bug a present will start a Stick Bug Challenge.
 - Completing Stick Bug's Beesmas 2020/2021/2024 Summer and Winter/2025 quests will also start a Stick Bug Challenge.
 - There is a glitch where if the player dies while having the splinter trap activated, it will still keep the effect and damage the player until they die again.
   - The pollen counter is still there though, and you can remove them by collecting pollen, it is just invisible.

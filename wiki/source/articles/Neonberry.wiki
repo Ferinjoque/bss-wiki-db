@@ -16,6 +16,7 @@
 ** {{Cost|Atom Symbol Sticker|||0}} rewards 5 neonberries.
 
 === Drops ===
+* As a common drop from [[Escaped Ant|Escaped Ants]].
 * Has a low chance of dropping from [[Rhino Beetle|rhino beetles]], [[ladybug]]s, [[mantis]]es, [[King Beetle]], [[Stump Snail]], [[Mondo Chick]], and [[Coconut Crab]].
 * Has a low chance of appearing when harvesting [[Sparkles]].
 * Farming in the [[Blue Flower Field]], [[Pineapple Patch]], [[Mountain Top Field]], and the [[Pine Tree Forest]] has a rare chance to drop neonberries.

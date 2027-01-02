@@ -556,7 +556,7 @@ Summoned fuzz bombs on a field.
 
 Fuzz Bombs is an ability exclusive to Fuzzy Bee.
 
-When activated, 2 fuzz bombs (+1 every 5 levels) are summoned. Fuzz bombs wander around the field in a zigzag path on which they are spawned for 8 seconds. When touched by players, tornadoes, or Petal Shurikens, it collects pollen from 29 surrounding flowers and may pollinate nearby flowers. It also grants the Bomb Combo buff, which increases Bomb Power. The amount of pollen collected scales with Buzz Bomb multiplier and bee level.
+When activated, 2 fuzz bombs (+1 every 5 levels) are summoned. Fuzz bombs wander around the field in a zigzag path on which they are spawned for 8 seconds. When touched by players, tornadoes, Petal Shurikens, or Puppy Bee's Fetch ball it collects pollen from 29 surrounding flowers and may pollinate nearby flowers. It also grants the Bomb Combo buff, which increases Bomb Power. The amount of pollen collected scales with Buzz Bomb multiplier and bee level.
 
 Fuzz Bombs falls into the Gather category, meaning it spawns while gathering from flowers.
 
@@ -598,7 +598,7 @@ The Target Practice token.
 
 Target Practice is an ability exclusive to Precise Bee.
 
-When collected on a field, it causes the bee to fly above the field the player is inand face the part of the field it is opposite from. Then it projects 3 targets, from the closest to farthest from the bee. Walking on and passing the target(s) activates it.
+When collected on a field, it causes the bee to fly above the field the player is in and face the part of the field it is opposite from. Then it projects 3 targets, from the closest to farthest from the bee. Walking on and passing the target(s) activates it.
 
 After a few seconds:
 
@@ -799,7 +799,7 @@ The Blue Bomb Sync (left) and Red Bomb Sync (right) token.
 
 Bomb Sync refers to 2 abilities, Blue Bomb Sync and Red Bomb Sync, exclusive to Cobalt Bee and Crimson Bee respectively.
 
-When collected, the player is granted the Bomb Sync buff of the matching color, which allows matching-color Bombs to collect pollen from white flowers for 30 seconds (Blue Bombs for Blue Bomb Sync, Red Bombs for Red Bomb Sync), and also grants extra pollen and matching-color instant conversion.
+When collected, the player is granted the Bomb Sync buff of the matching color, which allows matching-color Bombs to collect pollen from white flowers for 30 seconds (Blue Bombs for Blue Bomb Sync, Red Bombs for Red Bomb Sync), and also grants extra pollen and matching-color Instant Conversion.
 
 If both are active, both Blue and Red Bombs can collect pollen from all flowers.
 

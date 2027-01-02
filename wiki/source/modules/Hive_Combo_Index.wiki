@@ -1,0 +1,195 @@
+-- Module:Hive Combo Index
+-- {{#invoke:Hive Combo Index|main|Buttons}}  (or Info, or Table)
+-- No JavaScript needed
+
+local p = {}
+
+local data = mw.loadData('Module:Hive Combo Index/data')
+
+local function picture(name, size, target)
+	return '[[File:' .. name .. '.png|' .. size .. 'px|link=' .. (target or '') .. ']]'
+end
+
+-- Turns "*line" lists into a table of plain lines
+local function lines(text)
+	local out = {}
+	for line in (text or ''):gmatch('[^\r\n]+') do
+		out[#out + 1] = (line:gsub('^%*%s*', ''))
+	end
+	return out
+end
+
+local GOOD, BAD = '#ffe45c', '#ff6b6b'
+
+-- Expands {{Cost}} and turns its link text black
+local function blackLinks(frame, text)
+	text = frame:preprocess(text)
+	-- replace text colors set by the template (not background colors)
+	text = text:gsub('([%a%-]*color)%s*:%s*[^;"\']+', function(prop)
+		if prop == 'color' then
+			return 'color:#000'
+		end
+	end)
+	-- color the label of every link except images
+	text = text:gsub('%[%[([^%[%]|]+)|?([^%[%]]*)%]%]', function(target, label)
+		if target:match('^File:') or target:match('^Image:') then
+			return nil
+		end
+		if label == '' then
+			label = target
+		end
+		return '[[' .. target .. '|<span style="color:#000">' .. label .. '</span>]]'
+	end)
+	return text
+end
+
+local function mutationText(combo)
+	if combo.mutation == '' then
+		return 'None'
+	end
+	return combo.mutation
+end
+
+local views = {}
+
+function views.Buttons()
+	local root = mw.html.create('div')
+		:css('display', 'flex')
+		:css('flex-wrap', 'wrap')
+		:css('justify-content', 'center')
+		:css('gap', '6px')
+		:css('padding', '8px')
+		:css('background', '#aab0b4')
+		:css('border-radius', '10px')
+
+	for i, name in ipairs(data.indexOrder) do
+		local combo = data.comboData[name]
+		if combo then
+			local button = root:tag('div')
+				:attr('title', name)
+				:css('width', '72px')
+				:css('height', '72px')
+				:css('display', 'flex')
+				:css('align-items', 'center')
+				:css('justify-content', 'center')
+				:css('overflow', 'hidden')
+				:css('box-sizing', 'border-box')
+				:css('background', '#c6c9cc')
+				:css('color', '#1f2a33')
+				:css('border-radius', '6px')
+				:css('text-align', 'center')
+			-- The image is the link; the name shows when hovering
+			button:wikitext('[[File:' .. name .. '.png|60x60px|link=#HiveCombo'
+				.. i .. '|' .. name .. ']]')
+		else
+			root:tag('div'):addClass('error'):wikitext('No data: ' .. name)
+		end
+	end
+
+	return root
+end
+
+function views.Info(_, frame)
+	local root = mw.html.create('div')
+
+	for i, name in ipairs(data.indexOrder) do
+		local combo = data.comboData[name]
+		if combo then
+			-- The tile links scroll to these ids. The 520px gap keeps other
+			-- combos out of view, even if the wiki scrolls slightly off target.
+			-- The height leaves room for that offset inside the 520px window.
+			local panel = root:tag('div')
+				:attr('id', 'HiveCombo' .. i)
+				:css('height', '440px')
+				:css('margin-bottom', '520px')
+				:css('overflow-y', 'auto')
+			local box = panel:tag('div')
+				:css('background', '#aab0b4')
+				:css('color', '#1f2a33')
+				:css('border-radius', '10px')
+				:css('padding', '8px')
+				:css('min-height', '100%')
+				:css('box-sizing', 'border-box')
+				:css('text-align', 'center')
+
+			local function card(background, text)
+				return box:tag('div')
+					:css('background', background)
+					:css('border-radius', '6px')
+					:css('margin-top', '6px')
+					:css('padding', '8px')
+					:css('font-weight', 'bold')
+					:wikitext(text)
+			end
+
+			box:tag('div'):wikitext(picture(name, 100))
+			card('#f1f2f3', '"' .. name .. '"'):css('font-size', '18px')
+			-- inline-block keeps the bullets next to their text
+			card('#c6c9cc', 'Bees Required<br>'
+				.. '<div style="display:inline-block; text-align:left">\n'
+				.. combo.bees .. '\n</div>')
+			if combo.mutation ~= '' then
+				card('#c6c9cc', 'Requires <span style="color:#2f7d12">'
+					.. combo.mutation .. '</span> Mutations')
+			end
+			card('#c6c9cc', 'Discovery Reward<br>' .. blackLinks(frame, combo.reward))
+
+			-- Positive bonuses first, negative ones at the bottom
+			for _, line in ipairs(lines(combo.buff)) do
+				card('#565c61', '[Hive Bonus] ' .. line):css('color', GOOD)
+			end
+			for _, line in ipairs(lines(combo.debuff)) do
+				card('#565c61', '[Hive Bonus] ' .. line):css('color', BAD)
+			end
+		end
+	end
+
+	return root
+end
+
+function views.Table(collapsed)
+	local root = mw.html.create('table')
+		:addClass('article-table sortable')
+		:css('width', '100%')
+
+	if collapsed then
+		root:addClass('mw-collapsible mw-collapsed')
+	end
+
+	local header = root:tag('tr')
+	for _, title in ipairs({'Name', 'Image', 'Bees Required', 'Mutation',
+		'Discovery Reward', 'Hive Bonus'}) do
+		header:tag('th'):wikitext(title)
+	end
+
+	for _, name in ipairs(data.indexOrder) do
+		local combo = data.comboData[name]
+		if combo then
+			local row = root:tag('tr')
+			row:tag('td'):wikitext(name)
+			row:tag('td'):wikitext(picture(name, 60))
+			row:tag('td'):wikitext('\n' .. combo.bees .. '\n')
+			row:tag('td'):wikitext(mutationText(combo))
+			row:tag('td'):wikitext(combo.reward)
+			local cell = row:tag('td')
+			cell:tag('div'):wikitext('\n' .. combo.buff .. '\n')
+			if combo.debuff then
+				cell:tag('div'):css('color', '#d32f2f')
+					:wikitext('\n' .. combo.debuff .. '\n')
+			end
+		end
+	end
+
+	return root
+end
+
+function p.main(frame)
+	local view = views[frame.args[1]]
+	if not view then
+		return '<span class="error">Use Buttons, Info or Table</span>'
+	end
+	-- preprocess expands templates such as {{Cost}} inside the data
+	return frame:preprocess(tostring(view(frame.args[2] == 'collapsed', frame)))
+end
+
+return p

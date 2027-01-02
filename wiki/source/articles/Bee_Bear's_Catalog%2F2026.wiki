@@ -63,7 +63,7 @@
 {{!}}-
 {{!}}[[File:Rune_Shards.png|50px|center]]<div style{{=}}"text-align: center;">Runes of Ruin
 {{!}}{{Cost|Gingerbread Bear|200}}
-{{!}}[[File:Rune_Shards.png|25px]]10 [[Rune Shards]]<br>
+{{!}}{{Cost|Rune Shards|10}}<br>
 {{Cost|Caustic Wax|10}}<br>
 {{Cost|Atomic Treat|10}}<br>
 {{Cost|Invigorating Vial|1}}<br>
@@ -101,7 +101,7 @@
 {{!}}{{Cost|Purple Potion|25}}<br>
 {{Cost|Red Extract|50}}<br>
 {{Cost|Blue Extract|50}}<br>
-[[File:Slot-Swapper.png|25px]]10 [[Slot Swapper|Slot Swappers]]<br>
+{{Cost|Slot-Swapper|10}}<br>
 {{Cost|Motivating Vial|1}}
 {{!}}-
 {{!}}[[File:Festive Bean.png|50px|center]]<div style{{=}}"text-align: center;">Beesmas Bean Bundle
@@ -117,7 +117,7 @@
 {{Cost|Festive Planter|10}}<br>
 {{Cost|Caustic Wax|10}}<br>
 {{Cost|Swirled Wax|10}}<br>
-[[File:Rune_Shards.png|25px]]25 [[Rune Shards]]<br>
+{{Cost|Rune Shards|25}}<br>
 {{Cost|Bloom Shaker|50}}
 {{!}}}
 |Eggs|{{{!}} class{{=}}"article-table"
@@ -191,7 +191,7 @@
 {{Cost|Gingerbread Bear|10}}
 {{!}}A festively wrapped gift. Exchange it with an NPC for prizes!
 {{!}}-
-{{!}}[[File:Slot-Swapper.png|50px|center]]<div style{{=}}"text-align: center;">3 [[Slot Swapper|Slot Swappers]]
+{{!}}[[File:Slot-Swapper.png|50px|center]]<div style{{=}}"text-align: center;">3 {{Color|Slot-Swapper|Slot Swappers}}
 {{!}}{{Cost|Snowflake|33}}<br>
 {{Cost|Gingerbread Bear|3}}
 {{!}}3 Slot Swappers. Used to swap the position of 2 bees in the hive.

@@ -38,7 +38,7 @@ Planters drop items and nectars upon harvesting, the quality and amount of items
 |-
 |[[File:Micro-Converter.png|50px|center]]<div style="text-align: center;">{{Color|Micro-Converter}}</div>
 |
-* Planting the {{Cost|Blue Clay Planter|||0}} in the [[Spider Field]] guarantees at least 10 Micro-Converters.
+* Planting the {{Cost|Blue Clay Planter|||0}} in the [[Spider Field]] guarantees at least 10 Micro-Converters (unknown cooldown).
 *{{Cost|The Planter Of Plenty|||0}} drops Micro-Converters as a bonus drop.
 |-
 |[[File:Stinger.png|50px|center]]<div style="text-align: center;">{{Color|Stinger}}</div>

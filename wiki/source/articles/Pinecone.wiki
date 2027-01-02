@@ -1,4 +1,3 @@
-{{Unobtainable}}
 {{Beequip}}
 A {{Color|Pinecone}} is a [[Bond|level]] 9 [[:Category:Beesmas|Beesmas]] [[beequip]]. It has an equip limit of two. There is no color requirement. It can only be equipped to [[Bumble Bee|Bumble]], [[Stubborn Bee|Stubborn]], [[Bucko Bee|Bucko]], [[Frosty Bee|Frosty]], [[Carpenter Bee|Carpenter]], or [[Bear Bee|Bear]] [[Bees]]. 
 __TOC__
@@ -14,6 +13,7 @@ For smaller ranges, see [[/Probability|the linked subpage]].
 == Ways to Obtain ==
 
 * As a rare drop from a Festive Nymph
+* Dropped from the 11th Gift Box near the Ace Shop
 
 ===Outdated Ways===
 {| class="mw-collapsible mw-collapsed article-table"

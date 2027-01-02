@@ -161,6 +161,8 @@ Onett is able to plant sprouts server-wide throughout the game. Some of them hav
 
 "🌱 Golden Party Cogmower (Lvl 23) has planted a Festive Sprout...🌱"
 
+🌱 2027 has summoned a Festive Sprout... 🌱
+
 **Debug**
 
 "🌱Onett has planted a Debug Sprout...🌱"

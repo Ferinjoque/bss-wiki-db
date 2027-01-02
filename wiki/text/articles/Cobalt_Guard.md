@@ -33,6 +33,7 @@ It is equipped on the right shoulder. When equipped, it leaves a trail behind it
 - +Passive Ability: Haste Pulser.
   - Effects: Each 30th haste token releases a blue pulse that hops to each blue bee, collecting pollen around them. Power increases with each hop.
     - Unlike the ability token, this effect cannot trigger a red pulse, even if the player owns a Crimson Bee or the Crimson Guard.
+    - If the player has a gifted Cobalt Bee, the pulse will cause bees to convert 25% of their convert amount when it hops to them (+25% per field boost stack).
 
 ## Gallery
 

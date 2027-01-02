@@ -46,8 +46,10 @@ return {
 			desc = [["Permanently allows Planters and Blender to progress offline (up to 24 hours at a time)."]],
 			buff= '+5% Epic Bee Pollen',
 			reward = '1 Nectar Shower Vial',
-			methods = [[*Included in the Seasonal Slumber Special
-*Included in the Restful Gift Box
+			methods = [[*Included in the Snowy Starlight Special
+*Included in the Corrugated Gift Box
+*Was included in the Seasonal Slumber Special of 2025
+*Was included in the Restful Gift Box of 2025
 *Reward from Stick Bug Challenge (Unfathomably Rare)
 *Reward from Robo Bear Challenge (Unfathomably Rare)
 *Sticker Planter (Unfathomably Rare)]],
@@ -59,7 +61,7 @@ return {
 			buff= '+1% Ticket Chance',
 			reward = '1 Ticket Planter',
 			methods = [[*Purchased for 400 Robux
-*Included in various Beemsas bundles and quest rewards
+*Included in various Beemsas bundles, gift boxes, and quest rewards
 *Reward for completing 250 Sticker-Seeker quests
 *Reward for finishing in the top 100 of the following Daily Leaderboards: Ant Challenge, Stick Bug Challenge, Robo Bear Challenge, Retro Swarm Challenge, Damage to a Single Puffshroom
 *Ticket Planter (Unfathomably Rare)]],

@@ -1,6 +1,3 @@
-| [7-Pronged Cog] | This piece of content is unobtainable or inaccessible. / This content can no longer be obtained or accessed but still exists in the game. This content may still be subject to updates, so feel free to edit below. |
-| --- | --- |
-
 Snowglobe
 
 [Snowglobe]
@@ -412,7 +409,8 @@ Note that this stat may be displayed as its rounded value in-game. It is not rou
 
 ## Ways to Obtain
 
-There are currently no ways to obtain a Snowglobe without trading.
+- Can be obtained from Trading.
+- As a rare drop from Mondo Chick.
 
 ### Outdated Ways
 
@@ -423,7 +421,6 @@ There are currently no ways to obtain a Snowglobe without trading.
 - By opening the Lapis Gift Box.
 - As a reward for completing Gifted Bucko Bee's Beesmas 2024 Quest.
 - As a drop from the Glass Gift Box.
-- As a drop from Mondo Chick (rare).
 - By purchasing the Super Snowman Bundle from Bee Bear's Catalog.
 
 ## Gallery

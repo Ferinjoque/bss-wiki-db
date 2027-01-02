@@ -33,6 +33,7 @@ It is equipped on the left shoulder. When equipped, it leaves a trail behind it 
 - +Passive Ability: Focus Pulser.
   - Effects: Every 30th focus token releases a red pulse, which hops to each red bee, collecting pollen around them. Power increases with each hop.
     - Unlike the ability token, this effect does not trigger a blue pulse, even if the player owns a Cobalt Bee or the Cobalt Guard.
+    - If the player has a gifted Crimson Bee, the pulse will cause bees to convert 25% of their convert amount when it hops to them (+25% per field boost stack).
 
 ## Gallery
 
