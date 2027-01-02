@@ -228,6 +228,16 @@ test("the other tabs name real things, once each", () => {
   s.used = { "Pineapple": t - 36e5 }; assert.equal(x.NECTAR[x.rank(s, t, "day", [])[0].field], "Comforting");
 });
 
+test("the planter cycle picks wax and extract before dice", () => {
+  const src = ["common.js", "planters.js"].map(f => read("trackers/" + f)).join("\n"), x = new Function(src + ";return { JOBS, fresh, forecast }")(), t = 2e12;
+  const cooling = { ...x.fresh(), wait: Object.fromEntries(x.JOBS.map(j => [j.id, t + 90 * 864e5])) };
+  for (const s of [x.fresh(), cooling]) {
+    const drops = x.forecast(s, t, 30).flatMap(r => r.picks.map(j => j.drop));
+    assert.ok(drops.length > 100); assert.deepEqual(drops.filter(d => /Dice/.test(d)), []);
+  }
+  const only = { ...cooling, owned: ["Tacky"] }; assert.equal(x.forecast(only, t, 1)[0].picks[0].drop, "Field Dice");
+});
+
 test("every step says if a reroll is worth it", () => {
   const s = { round: 12, hive: "blue", goal: "r20", own: [], team: {}, choice: ["Bear", "", ""], cogs: 40, bought: 0 }, say = (step, more, x) => rerollAdvice(step, { ...s, ...more }, x);
   assert.match(say("quest", {}, { left: 1 }).text, /Save it for round 16/); assert.match(say("quest", { goal: "r25", round: 17 }, { left: 1 }).text, /round 21/); assert.match(say("quest", { round: 17 }, { left: 0 }).text, /none left/);

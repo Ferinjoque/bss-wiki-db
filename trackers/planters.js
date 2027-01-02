@@ -40,15 +40,15 @@ const JOBS = [
   job("Blue Clay", "Spider", "swirled", "1 Swirled Wax", MONTH, 100),
   job("Tacky", "Pumpkin", "swirled", "1 Swirled Wax", MONTH, 100),
   job("Pesticide", "Strawberry", "swirled", "1 Swirled Wax", MONTH, 100),
-  job("Tacky", "Mountain Top", "other", "1 Loaded Dice", MONTH, 80),
+  job("Tacky", "Mountain Top", "other", "1 Loaded Dice", MONTH, 22),
 ];
-// Used when nothing guaranteed is ready. The first field of each list wins ties.
+// Used when nothing guaranteed is ready. Wax and extract come first and dice last. The first field of each list wins ties.
 const FILLERS = [
   ["Pesticide", ["Bamboo", "Spider", "Strawberry"], "caustic", "Chance of Caustic Wax", 50],
-  ["Red Clay", ["Mushroom", "Blue Flower", "Pumpkin", "Bamboo", "Clover"], "soft", "Soft Wax", 48],
-  ["Tacky", ["Pineapple", "Sunflower", "Pumpkin", "Dandelion", "Bamboo"], "other", "Field Dice", 40],
+  ["Red Clay", ["Mushroom", "Blue Flower", "Pumpkin", "Bamboo", "Clover"], "soft", "Soft Wax, Red Extract", 48],
+  ["Tacky", ["Pineapple", "Sunflower", "Pumpkin", "Dandelion", "Bamboo"], "other", "Field Dice", 20],
   ["Blue Clay", ["Spider"], "other", "Micro-Converters", 38],
-  ["Blue Clay", ["Blue Flower", "Strawberry", "Pine Tree"], "other", "Blue Extract", 38],
+  ["Blue Clay", ["Blue Flower", "Strawberry", "Pine Tree"], "other", "Blue Extract", 46],
   ["Candy", ["Mushroom", "Stump", "Pineapple"], "other", "Gumdrops, Jelly Beans", 30],
   ["Plastic", ["Mushroom", "Pumpkin", "Pineapple"], "other", "Extra nectar", 20],
 ].flatMap(([p, fields, wax, drop, score]) => fields.map((f, i) => job(p, f, wax, drop, 0, score - i * .1)));
@@ -75,7 +75,7 @@ function rank(s, t, pace, taken) {
       && !taken.some(x => x.planter === j.planter || x.field === j.field))
     .map(j => {
       const h = hours(j.planter, j.field);
-      const left = JOBS.filter(x => x.planter === j.planter && isReady(s, x, t)).length;
+      const left = JOBS.filter(x => x.planter === j.planter && x.wax !== "other" && isReady(s, x, t)).length;
       const age = t - (s.used[j.field] ?? -Infinity);
       // A harvested field grows the next planter slower, so leave it alone for two days when possible.
       const tired = age < 2 * DAY ? 14 * (1 - age / (2 * DAY)) : 0;
