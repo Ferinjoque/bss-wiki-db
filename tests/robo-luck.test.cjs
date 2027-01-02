@@ -228,6 +228,19 @@ test("the other tabs name real things, once each", () => {
   s.used = { "Pineapple": t - 36e5 }; assert.equal(x.NECTAR[x.rank(s, t, "day", [])[0].field], "Comforting");
 });
 
+test("Bee Bear's quests share one row and open no gift box", () => {
+  const src = ["common.js", "beesmas-data.js", "beesmas.js"].map(f => read("trackers/" + f)).join("\n"), x = new Function(src + ";return { QUESTS, BEE_BEAR, helped, openable, beeDone, beeRow, beesmas }")();
+  const all = [...x.BEE_BEAR, ...x.QUESTS], steps = all.flatMap(q => q.needs.map((_, i) => q.id + i));
+  assert.deepEqual(x.BEE_BEAR.map(q => q.id), ["bee", ...[4, 5, 6, 7, 8, 9, 10].map(n => "bee" + n)]); assert.equal(new Set(steps).size, steps.length);
+  const s = { ...x.beesmas.fresh(), done: ["mother", "black", ...x.BEE_BEAR.map(q => q.id)] };
+  assert.equal(x.helped(s), 2); assert.equal(x.openable(s).length, 0);
+  assert.match(x.beeRow(x.beesmas.fresh()), /Quests 1 to 3/); assert.match(x.beeRow(s), /Quest 10.*Finished/s);
+  const at4 = x.beeRow({ ...s, done: ["bee"] }); assert.match(at4, /Quest 4: .*0 of 9.*Back to quests 1 to 3/s);
+  // A save from before keeps what was ticked, and a later quest means the earlier ones are done.
+  const old = x.beesmas.read(JSON.stringify({ ...x.beesmas.fresh(), done: ["bee", "bee5"], steps: ["bee0", "bee61", "panda0"] }));
+  assert.deepEqual([old.done, old.steps, x.beeDone(old)], [["bee", "bee5"], ["bee0", "bee61", "panda0"], 3]);
+});
+
 test("the planter cycle picks wax and extract before dice", () => {
   const src = ["common.js", "planters.js"].map(f => read("trackers/" + f)).join("\n"), x = new Function(src + ";return { JOBS, fresh, forecast }")(), t = 2e12;
   const cooling = { ...x.fresh(), wait: Object.fromEntries(x.JOBS.map(j => [j.id, t + 90 * 864e5])) };

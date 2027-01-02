@@ -2,8 +2,18 @@
 // bssmeta.org/guides/beesmas. The game asks some players for different stickers, so check your own quest.
 const BEESMAS_END = Date.UTC(2027, 2, 1, 6);
 const quest = (id, name, title, needs, reward, unlocks = "") => ({ id, name, title, needs, reward, unlocks });
+// Bee Bear's quests come one after another. He has no decoration, so they don't count for the gift boxes.
+const BEE_BEAR = [
+  quest("bee", "Bee Bear", "Quests 1 to 3", ["Beesmas Begins", "The Basics of Beesmas", "Our First Delivery, needs a Present to give"], "1 Present, 3 Gingerbread Bears, 1 Slot-Swapper"),
+  quest("bee4", "Bee Bear", "Quest 4: Beesmas Is A Business", ["Make 200,000 Honey", "50,000 pollen in Spider Field", "250 Honey tokens", "25 black Bloom petals", "25 Snowflakes", "1 Gingerbread Bear", "Defeat 2 Spiders", "Buy 1 item from his catalog", "Help 1 character decorate, needs a Present to give"], "5 Tickets, 25 Gumdrops, 1 Gingerbread Bear, 1 Present"),
+  quest("bee5", "Bee Bear", "Quest 5: Sticky Season", ["100,000 goo", "50 Gumdrops", "Feed 25 Strawberries to your bees", "10 Sparkles tokens", "5 stickers, trades don't count", "Put 3 stickers on the Sticker Stack", "Stick 1 sticker to your hive"], "5 Tickets, 1 Star Jelly, 1 Micro-Converter, 1 Slot-Swapper, 1 Gingerbread Bear"),
+  quest("bee6", "Bee Bear", "Quest 6: Snow Swappers", ["200,000 pollen in Clover Field", "100,000 pollen in Pineapple Patch", "100 Snowflakes", "20 stacks of field boosts", "Collect 1 Slot-Swapper", "Use 1 Slot-Swapper", "Discover 1 hive combo", "Admire Black Bear's Honey Wreath"], "5 Tickets, 1 Bloom Shaker, 1 Present, 2 Gingerbread Bears"),
+  quest("bee7", "Bee Bear", "Quest 7: Up On The Bamboo Top", ["500,000 pollen from white flowers", "500,000 pollen in Bamboo Field", "Defeat 25 Rhino Beetles", "Grow 20 Bamboo Shoots", "10 Field Dice", "5 Neonberries", "25 Snowflakes", "Give 2 Presents"], "5 Tickets, 1 Rune Shard, 1 Neonberry, 2 Gingerbread Bears"),
+  quest("bee8", "Bee Bear", "Quest 8: Beesmas Is Beaming", ["1.5M pollen in Sunflower Field", "Level up Sunflower Beams 10 times", "100 Sunflower Seeds", "10 tokens from Sticker Sprouts", "10 Oil", "10 Gingerbread Bears", "Check the Gingerbread House 2 times", "Buy 2 items from his catalog"], "5 Tickets, 25 Honeysuckle, 2 Gingerbread Bears, 1 Present"),
+  quest("bee9", "Bee Bear", "Quest 9: Catching The Festive Feeling", ["3M pollen from red flowers", "Catch 50 lobs", "Pop 1 level 6+ Bloom", "50 violet Bloom petals", "25 Stingers", "Level up the Rosebud to level 6", "Defeat 50 brambles", "Defeat 10 Scorpions", "8 tokens from Brown Bear's Stockings"], "5 Tickets, 1 Slot-Swapper, 3 Magic Beans, 2 Gingerbread Bears"),
+  quest("bee10", "Bee Bear", "Quest 10: Hero Of The Honeydays", ["7.5M pollen from white flowers", "1M pollen in Pine Tree Forest", "10,000 damage with Brave Bees", "2 hours of Invigorating Nectar", "Complete 25 anomalies", "250 Bitterberries", "10,000 damage with the Firebrand in Retro Swarm", "Round 8 in Retro Swarm", "Rank up your Bamboo anomaly to rank 4", "Defeat 3 Werewolves", "Defeat a level 7+ Snowbear", "Give 5 Presents"], "1 Ticket Voucher, 1 Festive Planter, 1 Rune Shard, 2 Gingerbread Bears, 1 Present"),
+];
 const QUESTS = [
-  quest("bee", "Bee Bear", "Three quests so far", ["Beesmas Begins", "The Basics of Beesmas", "Our First Delivery, needs a Present to give"], "1 Present, 3 Gingerbread Bears, 1 Slot-Swapper"),
   quest("mother", "Mother Bear", "Gingerbread House", ["10,000 pollen in Sunflower Field", "100 Treat tokens", "100 Strawberries", "100 Blueberries", "100 Gumdrops", "10 Moon Charms"], "5 Tickets, 5 Neonberries, 1 Gingerbread Bear", "Gingerbread House, 1 Gingerbread Bear every 2 hours"),
   quest("black", "Black Bear", "Honey Wreath", ["Make 5,000 Honey", "2,500 white pollen", "Catch 25 Bloom petals", "25 Honey tokens", "10 tokens from leaves", "10 Snowflakes"], "5 Tickets, 3 Field Dice, 10 Snowflakes", "Honey Wreath, every 30 minutes"),
   quest("brown", "Brown Bear", "Stockings", ["1M pollen in Clover Field", "500 ability tokens", "250 tokens from Sprouts", "25 Bitterberries", "5 Field Dice", "5 Micro-Converters"], "10 Tickets, 1 Star Jelly, 1 Gingerbread Bear", "Stockings, a beequip every hour"),
@@ -37,28 +47,26 @@ const BOXES = [
 ];
 // The buff each ornament gives until the event ends. All but Robo Bear's and Gummy Bear's also add
 // +25% Convert Rate, and most add +25% capacity in that character's field.
+// Buffs of 2026, from the wiki's Present/2026 page. Brown Bear's and Robo Bear's are from cixgaming's guide.
 const ORNAMENTS = {
   "Black Bear": "+5% Honey Per Pollen", "Mother Bear": "+10% Bee Gather Pollen", "Brown Bear": "+20% Bomb Pollen", "Panda Bear": "+5% Bee Attack",
   "Science Bear": "+25% Convert Rate at Hive", "Polar Bear": "+3% Colorless Bee Pollen", "Dapper Bear": "+5% Nectar",
   "Onett": "+20% Tool Pollen, Super Smoothie buff", "Spirit Bear": "+5% Bee Ability Pollen, starts a Snow Storm",
   "Robo Bear": "+10% Capacity, 5 Robo Passes", "Riley Bee": "+15% Flame Pollen, needs a Translator", "Bucko Bee": "+15% Bubble Pollen, needs a Translator",
-  "Stick Bug": "+5% Gifted Bee Pollen, needs a Translator", "Honey Bee": "+10% Honey From Tokens, wear the Honey Mask",
+  "Stick Bug": "+5% Gifted Bee Pollen, starts the Stick Bug Challenge, needs a Translator", "Honey Bee": "+10% Honey From Tokens, wear the Honey Mask",
   "Gummy Bear": "+10% Capacity, after its Beesmas quest", "Bubble Bee Man": "Not known yet, after everyone else has one",
 };
-// Seen in Beesmas 2026 on the wiki's Present/2026 page or bssmeta. The others are from 2025, and
-// every one seen so far kept its 2025 buff.
-const SEEN_2026 = ["Black Bear", "Polar Bear", "Onett", "Spirit Bear", "Robo Bear", "Riley Bee", "Honey Bee"];
 const GIVE_FIRST = {
   blue: ["Bucko Bee", "Robo Bear", "Black Bear", "Stick Bug", "Spirit Bear", "Science Bear", "Mother Bear", "Gummy Bear", "Honey Bee"],
   red: ["Robo Bear", "Stick Bug", "Spirit Bear", "Black Bear", "Panda Bear", "Mother Bear", "Riley Bee", "Honey Bee"],
   white: ["Robo Bear", "Stick Bug", "Spirit Bear", "Polar Bear", "Mother Bear", "Black Bear", "Honey Bee", "Gummy Bear"],
 };
-// The order bssmeta.org gives for the quests. Everyone starts with the same seven.
+// The order bssmeta.org gives for the quests. Everyone starts with Bee Bear and the same six.
 const QUEST_FIRST = Object.fromEntries(Object.entries({
   blue: ["bucko", "dapper", "onett", "riley", "stick", "spirit", "honey", "robo", "gummy"],
   red: ["riley", "dapper", "onett", "spirit", "bucko", "stick", "honey", "robo", "gummy"],
   white: ["dapper", "spirit", "riley", "stick", "bucko", "onett", "honey", "gummy", "robo"],
-}).map(([hive, rest]) => [hive, ["bee", "mother", "black", "brown", "panda", "polar", "science", ...rest]]));
+}).map(([hive, rest]) => [hive, ["mother", "black", "brown", "panda", "polar", "science", ...rest]]));
 // What to buy first, from cixgaming's guide to the catalog of 2026.
 const BUY_FIRST = Object.fromEntries(Object.entries({
   blue: ["Winter Princess Pack", "Drummer Boy Bundle", "Battlecry Bundle", "Star Treat", "50 Super Smoothies", "Silent Night Bundle", "Wonderful Turpentine", "Beesmas Tree Bundle", "Purpleasant Pack", "Slot-Swappers", "Puppy's Reindeer Antlers", "Diamond Egg", "Mythic Egg", "Beesmas Bean Bundle"],
